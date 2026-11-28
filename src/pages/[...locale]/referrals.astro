@@ -8,6 +8,7 @@ import { getData, isLive, isReferral } from "../../data";
 import { docs } from "../../lib/links";
 import { CATEGORY_ORDER, categoryIcon } from "../../lib/catalog";
 import { catalogText } from "../../lib/catalog-text";
+import { allLinked } from "../../lib/shops";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
@@ -18,6 +19,8 @@ const groups = CATEGORY_ORDER.map((key) => ({
   key,
   services: referrals.filter((s) => s.category === key),
 })).filter((g) => g.services.length > 0);
+// Shops with an affiliate link (src/lib/shops.ts). None yet, so none show.
+const shops = allLinked();
 ---
 <Base t={t} route="/referrals/" title={t("referrals.metaTitle")} description={t("referrals.description")}>
   <section class="page-hero">
@@ -100,6 +103,23 @@ const groups = CATEGORY_ORDER.map((key) => ({
           </div>
         </section>
       ))
+    }
+
+    {
+      shops.length > 0 && (
+        <section class="ref__group" id="shops" aria-labelledby="h-shops">
+          <h2 id="h-shops">{t("referrals.shopsTitle")}</h2>
+          <p class="ref__count">{t("referrals.shopsLead")}</p>
+          <ul>
+            {shops.map((s) => (
+              <li>
+                <a href={s.url} rel="sponsored noopener">{s.name}</a> ({t("paid.label")})
+                <span class="url" dir="ltr">{s.url}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
     }
   </div>
 </Base>

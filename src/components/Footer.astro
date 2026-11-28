@@ -27,6 +27,7 @@ const { agentsDoc } = await getData();
           <li><a href={t.href("/download/")}>{t("footer.download")}</a></li>
           <li><a href={docs.home}>{t("footer.docs")}</a></li>
           <li><a href={t.href("/referrals/")}>{t("footer.referrals")}</a></li>
+          <li><a href={t.href("/hardware/")}>{t("footer.hardware")}</a></li>
           {agentsDoc && <li><a href={docs.forAgents}>{t("footer.agents")}</a></li>}
         </ul>
       </nav>

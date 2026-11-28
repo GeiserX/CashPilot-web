@@ -48,6 +48,8 @@ export const docs = {
   truenas: `${DOCS}/app-stores/#truenas-scale`,
   casaos: `${DOCS}/app-stores/#casaos`,
   arm: `${DOCS}/arm/`,
+  runningCosts: `${DOCS}/fleet/#running-costs`,
+  miningDevices: `${DOCS}/mining-devices/`,
   fleet: `${DOCS}/fleet/`,
   guides: `${DOCS}/guides/`,
   guide: (slug: string) => `${DOCS}/guides/${slug}/`,
