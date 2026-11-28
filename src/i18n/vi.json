@@ -37,8 +37,14 @@
     "description": "Phần mềm miễn phí, mã nguồn mở, chạy các dịch vụ chia sẻ băng thông, DePIN, đào coin, GPU và lưu trữ trên máy của chính bạn, và hiển thị mọi khoản thanh toán trên một bảng điều khiển. CashPilot có thể tách các ứng dụng này khỏi mạng gia đình của bạn, để chúng chỉ ra được internet và không vào được nơi nào khác.",
     "hero": {
       "pill": "Miễn phí và mã nguồn mở, GPL-3.0",
-      "title": "Tận dụng phần cứng đang để không. Xem mọi khoản thanh toán trên một bảng điều khiển.",
-      "lead": "CashPilot cài đặt các dịch vụ chia sẻ băng thông, DePIN, đào coin, GPU và lưu trữ trên máy tính, máy chủ tại nhà và Raspberry Pi của bạn. CashPilot có thể tách các ứng dụng này khỏi mạng gia đình của bạn, để chúng chỉ ra được internet và không vào được nơi nào khác. CashPilot đọc số dư của bạn từ từng nhà cung cấp và lưu lịch sử ở một nơi, ngay trên máy của bạn.",
+      "title": "Tận dụng phần cứng đang để không.",
+      "titleAccent": "Xem mọi khoản thanh toán trên một bảng điều khiển.",
+      "lead": "CashPilot cài đặt các ứng dụng chia sẻ băng thông, DePIN, đào coin, GPU và lưu trữ trên những máy tính bạn đã có, và theo dõi số tiền mỗi ứng dụng trả cho bạn.",
+      "claims": {
+        "machines": "Mọi máy của bạn trên một màn hình",
+        "fence": "Có thể tách ứng dụng khỏi mạng gia đình",
+        "history": "Lịch sử nằm ngay trên máy của bạn"
+      },
       "download": "Tải về",
       "selfhost": "Tự triển khai với Docker",
       "expect": "CashPilot không trả tiền cho bạn. Các nhà cung cấp mới là bên trả. Thu nhập phụ thuộc vào quốc gia, kết nối và phần cứng của bạn.",

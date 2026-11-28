@@ -37,8 +37,14 @@
     "description": "Libre at open-source na software na nagpapatakbo ng bandwidth sharing, DePIN, mining, GPU at storage service sa sarili mong mga makina, at ipinapakita ang bawat payout sa iisang dashboard. Kaya nitong ihiwalay ang mga app na ito sa home network mo, para internet lang ang maabot nila at wala nang iba.",
     "hero": {
       "pill": "Libre at open source, GPL-3.0",
-      "title": "Paganahin ang hardware mong nakatengga. Tingnan ang bawat payout sa iisang dashboard.",
-      "lead": "Sine-set up ng CashPilot ang mga bandwidth sharing, DePIN, mining, GPU at storage service sa iyong mga computer, home server at Raspberry Pi. Kaya nitong ihiwalay ang mga app na ito sa home network mo, para internet lang ang maabot nila at wala nang iba. Binabasa nito ang balance mo sa bawat provider at itinatabi ang history sa iisang lugar, sa sarili mong makina.",
+      "title": "Paganahin ang hardware mong nakatengga.",
+      "titleAccent": "Tingnan ang bawat payout sa iisang dashboard.",
+      "lead": "Sine-set up ng CashPilot ang mga bandwidth sharing, DePIN, mining, GPU at storage app sa mga computer na mayroon ka na, at sinusubaybayan kung magkano ang ibinabayad sa iyo ng bawat isa.",
+      "claims": {
+        "machines": "Lahat ng makina mo sa iisang view",
+        "fence": "Kayang ilayo ang mga app sa home network mo",
+        "history": "Nananatili ang history mo sa makina mo"
+      },
       "download": "I-download",
       "selfhost": "I-self-host gamit ang Docker",
       "expect": "Hindi ang CashPilot ang nagbabayad sa iyo. Ang mga provider ang nagbabayad. Nakadepende ang kita sa iyong bansa, koneksyon at hardware.",
