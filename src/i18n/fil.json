@@ -550,6 +550,28 @@
       "p1": "A host link shows here only when the host pays the project a commission on what you rent. Each one says \"Paid link\". The commission does not change your price, and it does not change what this page says."
     }
   },
+  "cashOut": {
+    "title": "Cash out your tokens",
+    "metaTitle": "Where to sell the tokens you earn",
+    "description": "Which venues with a MiCA authorisation list the tokens that CashPilot users earn, and which tokens have none.",
+    "lead": "Some earners pay in their own token. This page lists where you can sell each token in the EU. MiCA is the EU law for crypto-asset services. Since 1 July 2026, only venues with a MiCA authorisation can serve customers in the EU.",
+    "risk": {
+      "title": "Risk warning",
+      "text": "The price of a token can fall fast, and you can lose all of its value. A token with few buyers can be hard to sell at the price you see. A MiCA authorisation covers the venue. It does not protect you from a drop in the price of the token. This page is not financial or tax advice."
+    },
+    "table": {
+      "caption": "Where each token can be sold",
+      "token": "Token",
+      "authorised": "Venues with a MiCA authorisation",
+      "none": "None found"
+    },
+    "noVenue": "On its first page of venues, {symbol} has no venue with a MiCA authorisation, only these: {venues}. Each one is a decentralised exchange or a venue with no EU authorisation, and that carries more risk.",
+    "checked": "Checked on {date}, from the first page of venues for each token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
+    "how": {
+      "title": "How we choose venue links",
+      "p1": "A venue link shows only when the venue pays the project a commission. Each one says \"Paid link\". Venues show in alphabetical order, and the commission does not change the order or what this page says."
+    }
+  },
   "referrals": {
     "title": "Mga referral link",
     "metaTitle": "Mga referral link ng CashPilot at kung paano gumagana ang mga ito",
@@ -659,7 +681,8 @@
     "legal": "Alamin ang batas sa lugar mo at ang terms ng internet provider mo. Hindi ito payong pinansyal.",
     "credit": "Gawa ng mga contributor ng CashPilot. Free software sa ilalim ng GPL-3.0-or-later.",
     "hardware": "Hardware",
-    "vps": "VPS hosting"
+    "vps": "VPS hosting",
+    "cashOut": "Cash out"
   },
   "categories": {
     "bandwidth": "Bandwidth sharing",

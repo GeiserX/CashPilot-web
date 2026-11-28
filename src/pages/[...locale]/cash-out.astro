@@ -1,0 +1,107 @@
+---
+import Base from "../../layouts/Base.astro";
+import { localeFromPath, localeParams, useT } from "../../i18n";
+import { checked, tokens } from "../../lib/cash-out";
+import { shops } from "../../lib/shops";
+
+export const getStaticPaths = () => localeParams();
+const t = useT(localeFromPath(Astro.params.locale));
+const noVenue = tokens.filter((tk) => tk.authorised.length === 0);
+// A venue's link, only when the project has an affiliate code with it.
+const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
+---
+<Base t={t} route="/cash-out/" title={t("cashOut.metaTitle")} description={t("cashOut.description")}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{t("cashOut.title")}</h1>
+      <p>{t("cashOut.lead")}</p>
+    </div>
+  </section>
+  <div class="container page-body">
+    <section class="co__risk card" aria-labelledby="h-risk">
+      <h2 id="h-risk">{t("cashOut.risk.title")}</h2>
+      <p>{t("cashOut.risk.text")}</p>
+    </section>
+
+    <div class="table-wrap co__table" tabindex="0" role="region" aria-label={t("cashOut.table.caption")}>
+      <table>
+        <caption class="visually-hidden">{t("cashOut.table.caption")}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{t("cashOut.table.token")}</th>
+            <th scope="col">{t("cashOut.table.authorised")}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            tokens.map((tk) => (
+              <tr id={`token-${tk.symbol.toLowerCase()}`}>
+                <th scope="row" dir="ltr">{tk.symbol}</th>
+                <td>
+                  {tk.authorised.length === 0 && <span class="co__none">{t("cashOut.table.none")}</span>}
+                  {tk.authorised.map((v, i) => {
+                    const url = linkOf(v.shop);
+                    return (
+                      <>
+                        {i > 0 && ", "}
+                        {url ? (
+                          <>
+                            <a href={url} rel="sponsored noopener">{v.name}</a> <span class="co__paid">({t("paid.label")})</span>
+                          </>
+                        ) : (
+                          v.name
+                        )}
+                      </>
+                    );
+                  })}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <div class="prose">
+      {noVenue.map((tk) => <p>{t("cashOut.noVenue", { symbol: tk.symbol, venues: tk.other.join(", ") })}</p>)}
+      <p>{t("cashOut.checked", { date: t.date(`${checked}T00:00:00Z`) })}</p>
+      <section aria-labelledby="h-how">
+        <h2 id="h-how">{t("cashOut.how.title")}</h2>
+        <p>{t("cashOut.how.p1")}</p>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page-body {
+    padding-bottom: var(--section);
+  }
+  .co__risk {
+    max-width: 44rem;
+    border-inline-start: 3px solid var(--accent);
+  }
+  .co__risk h2 {
+    font-size: 1.25rem;
+  }
+  .co__risk p {
+    margin-top: 0.5rem;
+    color: var(--text);
+  }
+  .co__table {
+    margin-top: 2rem;
+    max-width: 44rem;
+  }
+  .co__table th,
+  .co__table td {
+    padding: 0.8rem 0.9rem;
+    font-size: 0.9375rem;
+  }
+  .co__table td {
+    color: var(--muted);
+  }
+  .co__none,
+  .co__paid {
+    color: var(--faint);
+  }
+</style>
