@@ -7,14 +7,16 @@ import { linked, type ShopId } from "../lib/shops";
 interface Props {
   t: Translator;
   shops: readonly ShopId[];
+  /** The i18n key of the words before the links. */
+  lead?: string;
 }
-const { t, shops } = Astro.props;
+const { t, shops, lead = "hardware.buyAt" } = Astro.props;
 const list = linked(shops);
 ---
 {
   list.length > 0 && (
     <p class="paid-links">
-      {t("hardware.buyAt")}{" "}
+      {t(lead)}{" "}
       {list.map((s, i) => (
         <>
           {i > 0 && ", "}

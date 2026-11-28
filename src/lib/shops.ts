@@ -1,4 +1,4 @@
-// Shops that pay the project a commission on what a visitor buys.
+// Shops and hosts that pay the project a commission on what a visitor buys.
 //
 // A shop shows on the site only once `url` holds a link with the project's
 // affiliate code. Until then it renders nothing: a plain link to a shop would
@@ -17,6 +17,13 @@ export const shops = {
   amazonEs: { name: "Amazon.es", url: null },
   // FreshMiners affiliate programme (EU): 5%. https://freshminers.com/affiliates/
   freshminers: { name: "FreshMiners", url: null },
+  // netcup affiliate programme: 10% of the referee's revenue while both stay
+  // customers, paid out in cash to business customers only.
+  // https://www.netcup.com/en/helpcenter/documentation/general/affiliate-program
+  netcup: { name: "netcup", url: null },
+  // Contabo affiliate programme through CJ: a fixed sum on the first order.
+  // https://contabo.com/en/affiliate-program/
+  contabo: { name: "Contabo", url: null },
 } satisfies Record<string, Shop>;
 
 export type ShopId = keyof typeof shops;

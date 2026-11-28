@@ -51,3 +51,11 @@ export const isLive = (s: Service) => s.status === "active" || s.status === "bet
 /** A signup link that carries a referral code for the project. */
 export const isReferral = (s: Service) =>
   Boolean(s.signupUrl && s.code && s.signupUrl.includes(s.code)) || Boolean(s.signupUrl && s.codeEntry);
+
+/**
+ * A service a VPS can run: deployable as a container, no GPU, and the catalog
+ * says a datacenter IP earns. The offline snapshot predates `vpsIp`, so it
+ * falls back to the opposite of `residentialIp`, as the catalog schema does.
+ */
+export const runsOnVps = (s: Service) =>
+  isLive(s) && s.docker && !s.gpu && (s.vpsIp ?? (s.residentialIp === null ? null : !s.residentialIp)) === true;
