@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Disclosure from "../../components/Disclosure.astro";
 import PaidLinks from "../../components/PaidLinks.astro";
+import TypedCode from "../../components/TypedCode.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isReferral, runsOnVps } from "../../data";
 import { docs } from "../../lib/links";
@@ -41,6 +42,7 @@ const vars = { runningCostsUrl: docs.runningCosts };
                 {s.signupUrl && isReferral(s) && <a href={s.signupUrl} rel="sponsored noopener">{t("vps.services.link")}</a>}
                 {" "}
                 <a href={docs.guide(s.slug)}>{t("vps.services.guide")}</a>
+                <TypedCode t={t} service={s} idPrefix="vps" compact />
               </li>
             ))
           }
