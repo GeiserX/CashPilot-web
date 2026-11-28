@@ -485,6 +485,45 @@
       }
     }
   },
+  "hardware": {
+    "title": "Hardware for CashPilot",
+    "metaTitle": "Hardware that runs CashPilot",
+    "description": "Which hardware runs CashPilot and its earners, and how to check whether a new device can pay for itself.",
+    "lead": "You do not need new hardware. A machine that is on all day anyway is the cheapest place to run earners. Buy a device only when the numbers work for you.",
+    "buyAt": "Buy at:",
+    "check": {
+      "title": "Check the numbers before you buy",
+      "p1": "Most devices never pay for themselves. CashPilot promises no earnings, and nothing on this page is a typical result.",
+      "p2": "Before you buy, enter the device's wall draw and your electricity price in the <a href=\"{runningCostsUrl}\">Running costs</a> block on the Fleet page. It shows what each machine earned, what it cost and the electricity price at which it breaks even."
+    },
+    "items": {
+      "own": {
+        "title": "A computer you already own",
+        "text": "An old laptop, a desktop or a NAS that is on anyway costs you only the extra power the earners use. That is usually the best deal. Fence the earners off from your home network first: <a href=\"{homeSecurityUrl}\">how</a>."
+      },
+      "pi": {
+        "title": "Raspberry Pi and other ARM boards",
+        "text": "A small ARM board draws little power and runs the CashPilot worker. Not every earner has an image for ARM. Check the <a href=\"{armUrl}\">list of services on ARM</a> before you buy."
+      },
+      "minipc": {
+        "title": "A mini PC with an x86 processor",
+        "text": "A small mini PC, for example one with an Intel N100 processor, runs every service that CashPilot deploys, except the ones that need a GPU. Measure its draw at the wall: it depends on the model, the power supply and the disks."
+      },
+      "bitaxe": {
+        "title": "Bitaxe and other small Bitcoin miners",
+        "text": "Solo mining with a small miner is a lottery. A miner at 1.2 TH/s has about a 1 in 16,000 chance a year to find a block. That figure uses the network difficulty of 27 November 2026 (145.09 T). Most owners never find one. A pool pays small, steady amounts instead. CashPilot reads <a href=\"{miningDevicesUrl}\">Bitaxe and other AxeOS miners</a> on your network."
+      },
+      "deeper": {
+        "title": "Deeper Connect",
+        "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first."
+      }
+    },
+    "deeperLink": "Deeper Connect shop",
+    "how": {
+      "title": "How we choose shop links",
+      "p1": "A shop link shows next to a device only when the shop pays the project a commission on what you buy. Each one says \"Paid link\". The commission does not change your price, and it does not change what this page says."
+    }
+  },
   "referrals": {
     "title": "Реферальные ссылки",
     "metaTitle": "Реферальные ссылки CashPilot и как они работают",
@@ -505,7 +544,9 @@
     "guideLabel": "Инструкция CashPilot для {name}",
     "toc": "Перейти к группе",
     "tocCount": "С реферальной ссылкой: {count}",
-    "caption": "{group}: реферальные ссылки и что даёт каждая"
+    "caption": "{group}: реферальные ссылки и что даёт каждая",
+    "shopsTitle": "Shops",
+    "shopsLead": "These shops pay the project a commission on what you buy through their links. The commission does not change your price."
   },
   "privacy": {
     "title": "Конфиденциальность",
@@ -590,7 +631,8 @@
     "agents": "Для ИИ-агентов",
     "contact": "Контакты",
     "legal": "Проверьте местные законы и условия своего интернет-провайдера. Это не финансовый совет.",
-    "credit": "Создано участниками проекта CashPilot. Свободная программа под лицензией GPL-3.0-or-later."
+    "credit": "Создано участниками проекта CashPilot. Свободная программа под лицензией GPL-3.0-or-later.",
+    "hardware": "Hardware"
   },
   "categories": {
     "bandwidth": "Раздача трафика",
@@ -607,5 +649,8 @@
     "wise": "Wise",
     "bank": "Банковский перевод",
     "stripe": "Stripe"
+  },
+  "paid": {
+    "label": "Paid link"
   }
 }

@@ -1,0 +1,80 @@
+---
+import Base from "../../layouts/Base.astro";
+import Disclosure from "../../components/Disclosure.astro";
+import PaidLinks from "../../components/PaidLinks.astro";
+import { localeFromPath, localeParams, useT } from "../../i18n";
+import { getData, isLive, isReferral } from "../../data";
+import { docs } from "../../lib/links";
+import type { ShopId } from "../../lib/shops";
+
+export const getStaticPaths = () => localeParams();
+const t = useT(localeFromPath(Astro.params.locale));
+const data = await getData();
+const vars = {
+  runningCostsUrl: docs.runningCosts,
+  homeSecurityUrl: docs.homeSecurity,
+  armUrl: docs.arm,
+  miningDevicesUrl: docs.miningDevices,
+};
+// The shops that may sell each device, in the order they show once each has
+// an affiliate link. Commission never sets this order.
+const items: { key: string; shops: ShopId[] }[] = [
+  { key: "own", shops: [] },
+  { key: "pi", shops: ["amazonEs"] },
+  { key: "minipc", shops: ["amazonEs"] },
+  { key: "bitaxe", shops: ["heliumdeploy", "freshminers"] },
+];
+// Deeper Connect is a catalog service, so its link and code come from the catalog.
+const deeper = data.services.find((s) => s.slug === "deeper-network" && isLive(s) && isReferral(s));
+---
+<Base t={t} route="/hardware/" title={t("hardware.metaTitle")} description={t("hardware.description")}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{t("hardware.title")}</h1>
+      <p>{t("hardware.lead")}</p>
+    </div>
+  </section>
+  <div class="container page-body">
+    <div class="prose">
+      <section aria-labelledby="h-check">
+        <h2 id="h-check">{t("hardware.check.title")}</h2>
+        <p>{t("hardware.check.p1")}</p>
+        <p set:html={t("hardware.check.p2", vars)} />
+      </section>
+      {
+        items.map(({ key, shops }) => (
+          <section aria-labelledby={`h-${key}`}>
+            <h2 id={`h-${key}`}>{t(`hardware.items.${key}.title`)}</h2>
+            <p set:html={t(`hardware.items.${key}.text`, vars)} />
+            <PaidLinks t={t} shops={shops} />
+          </section>
+        ))
+      }
+      {
+        deeper && (
+          <section aria-labelledby="h-deeper">
+            <h2 id="h-deeper">{t("hardware.items.deeper.title")}</h2>
+            <p>{t("hardware.items.deeper.text")}</p>
+            <p>
+              <a href={deeper.signupUrl} rel="sponsored noopener">{t("hardware.deeperLink")}</a>
+            </p>
+            <Disclosure t={t} />
+          </section>
+        )
+      }
+      <section aria-labelledby="h-how">
+        <h2 id="h-how">{t("hardware.how.title")}</h2>
+        <p>{t("hardware.how.p1")}</p>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page-body {
+    padding-bottom: var(--section);
+  }
+  .page-body section:first-child h2 {
+    margin-top: 0.5rem;
+  }
+</style>

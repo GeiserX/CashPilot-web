@@ -1,0 +1,33 @@
+---
+// Links to the shops that sell a device, each marked "Paid link". A shop with
+// no affiliate link yet is left out, and with none the block renders nothing.
+import type { Translator } from "../i18n";
+import { linked, type ShopId } from "../lib/shops";
+
+interface Props {
+  t: Translator;
+  shops: readonly ShopId[];
+}
+const { t, shops } = Astro.props;
+const list = linked(shops);
+---
+{
+  list.length > 0 && (
+    <p class="paid-links">
+      {t("hardware.buyAt")}{" "}
+      {list.map((s, i) => (
+        <>
+          {i > 0 && ", "}
+          <a href={s.url} rel="sponsored noopener">{s.name}</a> <span class="paid-links__label">({t("paid.label")})</span>
+        </>
+      ))}
+    </p>
+  )
+}
+
+<style>
+  .paid-links__label {
+    color: var(--faint);
+    font-size: 0.875rem;
+  }
+</style>
