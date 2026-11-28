@@ -554,8 +554,8 @@
   "cashOut": {
     "title": "Cash out your tokens",
     "metaTitle": "Where to sell the tokens you earn",
-    "description": "Which venues with a MiCA authorisation list the tokens that CashPilot users earn, and which tokens have none.",
-    "lead": "Some earners pay in their own token. This page lists where you can sell each token in the EU. MiCA is the EU law for crypto-asset services. Since 1 July 2026, only venues with a MiCA authorisation can serve customers in the EU.",
+    "description": "Where to sell the tokens that CashPilot users earn, at EU venues authorised under MiCA, and which tokens have none.",
+    "lead": "Some earners pay in their own token or in Bitcoin. This page covers {tokens}, and lists where you can sell each one in the EU. MiCA is the EU law for crypto-asset services. Since 1 July 2026, a firm needs a MiCA authorisation, or must be a bank or other licensed financial firm that notified its regulator under MiCA, to offer crypto services in the EU.",
     "risk": {
       "title": "Risk warning",
       "text": "The price of a token can fall fast, and you can lose all of its value. A token with few buyers can be hard to sell at the price you see. A MiCA authorisation covers the venue. It does not protect you from a drop in the price of the token. This page is not financial or tax advice."
@@ -567,6 +567,10 @@
       "none": "None found"
     },
     "noVenue": "On its first page of venues, {symbol} has no venue with a MiCA authorisation, only these: {venues}. Each one is a decentralised exchange or a venue with no EU authorisation, and that carries more risk.",
+    "notes": {
+      "storj": "For older STORJ balances. Storj now pays in USDC.",
+      "xmr": "We found no venue with a MiCA authorisation that offers XMR to EU customers. Kraken delisted it in the EEA in 2024. From 10 July 2027, the EU anti-money-laundering regulation bars these venues from handling it."
+    },
     "checked": "Checked on {date}, from the first page of venues for each token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
     "how": {
       "title": "How we choose venue links",

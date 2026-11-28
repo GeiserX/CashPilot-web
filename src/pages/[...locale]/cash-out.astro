@@ -6,7 +6,8 @@ import { shops } from "../../lib/shops";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
-const noVenue = tokens.filter((tk) => tk.authorised.length === 0);
+const noVenue = tokens.filter((tk) => tk.authorised.length === 0 && tk.other.length > 0);
+const covered = tokens.map((tk) => tk.symbol).join(", ");
 // A venue's link, only when the project has an affiliate code with it.
 const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
 ---
@@ -14,7 +15,7 @@ const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
   <section class="page-hero">
     <div class="container">
       <h1>{t("cashOut.title")}</h1>
-      <p>{t("cashOut.lead")}</p>
+      <p>{t("cashOut.lead", { tokens: covered })}</p>
     </div>
   </section>
   <div class="container page-body">
@@ -54,6 +55,7 @@ const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
                       </>
                     );
                   })}
+                  {tk.note && <span class="co__note">{t(`cashOut.notes.${tk.note}`)}</span>}
                 </td>
               </tr>
             ))
@@ -103,5 +105,11 @@ const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
   .co__none,
   .co__paid {
     color: var(--faint);
+  }
+  .co__note {
+    display: block;
+    margin-top: 0.25rem;
+    color: var(--faint);
+    font-size: 0.875rem;
   }
 </style>
