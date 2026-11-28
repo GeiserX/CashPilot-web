@@ -7,13 +7,15 @@ interface Props {
   t: Translator;
   /** Hide the "How referrals work" link, for use on the referrals page itself. */
   noLink?: boolean;
+  /** A translated note in place of the sign-up one, for a link where the visitor buys something. */
+  text?: string;
 }
-const { t, noLink = false } = Astro.props;
+const { t, noLink = false, text } = Astro.props;
 ---
 <p class="disclosure">
   <Icon name="info" />
   <span>
-    {t("disclosure.short")}{" "}
+    {text ?? t("disclosure.short")}{" "}
     {!noLink && <a href={t.href("/referrals/")}>{t("disclosure.more")}</a>}
   </span>
 </p>

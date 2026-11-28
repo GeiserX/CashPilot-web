@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Disclosure from "../../components/Disclosure.astro";
 import PaidLinks from "../../components/PaidLinks.astro";
+import TypedCode from "../../components/TypedCode.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isLive, isReferral } from "../../data";
 import { docs } from "../../lib/links";
@@ -56,9 +57,10 @@ const deeper = data.services.find((s) => s.slug === "deeper-network" && isLive(s
             <h2 id="h-deeper">{t("hardware.items.deeper.title")}</h2>
             <p>{t("hardware.items.deeper.text")}</p>
             <p>
-              <a href={deeper.signupUrl} rel="sponsored noopener">{t("hardware.deeperLink")}</a>
+              <a href={deeper.signupUrl} rel="sponsored noopener">{t("hardware.deeperLink")}</a> ({t("paid.label")})
             </p>
-            <Disclosure t={t} />
+            <TypedCode t={t} service={deeper} idPrefix="hw" />
+            <Disclosure t={t} text={t("hardware.deeperDisclosure")} />
           </section>
         )
       }
