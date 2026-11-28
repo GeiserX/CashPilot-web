@@ -37,8 +37,14 @@
     "description": "Free, open-source software that runs bandwidth sharing, DePIN, mining, GPU and storage services on your own machines and shows every payout in one dashboard. It can fence these apps off from your home network, so they reach the internet and nothing else.",
     "hero": {
       "pill": "Free and open source, GPL-3.0",
-      "title": "Put your idle hardware to work. See every payout in one dashboard.",
-      "lead": "CashPilot sets up bandwidth sharing, DePIN, mining, GPU and storage services on your computers, home servers and Raspberry Pi. It can fence these apps off from your home network, so they reach the internet and nothing else. It reads your balance from each provider and keeps the history in one place, on your own machine.",
+      "title": "Put your idle hardware to work.",
+      "titleAccent": "See every payout in one dashboard.",
+      "lead": "CashPilot sets up bandwidth sharing, DePIN, mining, GPU and storage apps on the computers you already own, and tracks what each one pays you.",
+      "claims": {
+        "machines": "All your machines in one view",
+        "fence": "Can keep apps off your home network",
+        "history": "Your history stays on your machine"
+      },
       "download": "Download",
       "selfhost": "Self-host with Docker",
       "expect": "CashPilot does not pay you. The providers do. Earnings depend on your country, connection and hardware.",

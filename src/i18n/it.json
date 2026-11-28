@@ -37,8 +37,14 @@
     "description": "Software libero e open source che esegue servizi di condivisione della banda, DePIN, mining, GPU e archiviazione sulle tue macchine e mostra tutti i pagamenti in un'unica dashboard. Può isolare queste app dalla tua rete di casa, così raggiungono internet e nient'altro.",
     "hero": {
       "pill": "Libero e open source, GPL-3.0",
-      "title": "Fai lavorare l'hardware inutilizzato. Controlla tutti i pagamenti in un'unica dashboard.",
-      "lead": "CashPilot configura servizi di condivisione della banda, DePIN, mining, GPU e archiviazione sui tuoi computer, server di casa e Raspberry Pi. Può isolare queste app dalla tua rete di casa, così raggiungono internet e nient'altro. Legge il tuo saldo presso ogni fornitore e conserva lo storico in un unico posto, sulla tua macchina.",
+      "title": "Fai lavorare l'hardware inutilizzato.",
+      "titleAccent": "Controlla tutti i pagamenti in un'unica dashboard.",
+      "lead": "CashPilot configura app di condivisione della banda, DePIN, mining, GPU e archiviazione sui computer che hai già, e tiene traccia di quanto ti paga ciascuna.",
+      "claims": {
+        "machines": "Tutte le tue macchine in un'unica vista",
+        "fence": "Può tenere le app fuori dalla tua rete di casa",
+        "history": "Lo storico resta sulla tua macchina"
+      },
       "download": "Scarica",
       "selfhost": "Self-hosting con Docker",
       "expect": "Non è CashPilot a pagarti, sono i fornitori. I guadagni dipendono dal tuo Paese, dalla tua connessione e dal tuo hardware.",

@@ -37,8 +37,14 @@
     "description": "Logiciel libre et open source qui fait tourner des services de partage de bande passante, DePIN, minage, GPU et stockage sur vos propres machines et affiche tous vos paiements dans un seul tableau de bord. Il peut isoler ces applications de votre réseau domestique, pour qu'elles atteignent Internet et rien d'autre.",
     "hero": {
       "pill": "Libre et open source, GPL-3.0",
-      "title": "Faites travailler votre matériel inutilisé. Suivez tous vos paiements dans un seul tableau de bord.",
-      "lead": "CashPilot installe des services de partage de bande passante, DePIN, minage, GPU et stockage sur vos ordinateurs, vos serveurs domestiques et vos Raspberry Pi. Il peut isoler ces applications de votre réseau domestique, pour qu'elles atteignent Internet et rien d'autre. Il relève votre solde chez chaque fournisseur et garde l'historique au même endroit, sur votre propre machine.",
+      "title": "Faites travailler votre matériel inutilisé.",
+      "titleAccent": "Suivez tous vos paiements dans un seul tableau de bord.",
+      "lead": "CashPilot installe des applications de partage de bande passante, DePIN, minage, GPU et stockage sur les ordinateurs que vous avez déjà, et suit ce que chacune vous verse.",
+      "claims": {
+        "machines": "Toutes vos machines dans une seule vue",
+        "fence": "Peut tenir les applications à l'écart de votre réseau domestique",
+        "history": "Votre historique reste sur votre machine"
+      },
       "download": "Télécharger",
       "selfhost": "Auto-héberger avec Docker",
       "expect": "Ce n'est pas CashPilot qui vous paie, ce sont les fournisseurs. Vos gains dépendent de votre pays, de votre connexion et de votre matériel.",

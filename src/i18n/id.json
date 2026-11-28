@@ -37,8 +37,14 @@
     "description": "Perangkat lunak gratis dan open source yang menjalankan layanan berbagi bandwidth, DePIN, mining, GPU, dan penyimpanan di mesin Anda sendiri serta menampilkan semua pembayaran di satu dasbor. CashPilot dapat memisahkan aplikasi-aplikasi ini dari jaringan rumah Anda, sehingga aplikasi itu menjangkau internet dan tidak menjangkau apa pun selain itu.",
     "hero": {
       "pill": "Gratis dan open source, GPL-3.0",
-      "title": "Manfaatkan perangkat Anda yang menganggur. Lihat semua pembayaran di satu dasbor.",
-      "lead": "CashPilot memasang layanan berbagi bandwidth, DePIN, mining, GPU, dan penyimpanan di komputer, server rumahan, dan Raspberry Pi Anda. CashPilot dapat memisahkan aplikasi-aplikasi ini dari jaringan rumah Anda, sehingga aplikasi itu menjangkau internet dan tidak menjangkau apa pun selain itu. CashPilot membaca saldo Anda dari setiap penyedia dan menyimpan riwayatnya di satu tempat, di mesin Anda sendiri.",
+      "title": "Manfaatkan perangkat Anda yang menganggur.",
+      "titleAccent": "Lihat semua pembayaran di satu dasbor.",
+      "lead": "CashPilot memasang aplikasi berbagi bandwidth, DePIN, mining, GPU, dan penyimpanan di komputer yang sudah Anda miliki, lalu mencatat berapa yang dibayarkan setiap aplikasi kepada Anda.",
+      "claims": {
+        "machines": "Semua mesin Anda dalam satu tampilan",
+        "fence": "Dapat menjauhkan aplikasi dari jaringan rumah Anda",
+        "history": "Riwayat Anda tetap di mesin Anda"
+      },
       "download": "Unduh",
       "selfhost": "Self-host dengan Docker",
       "expect": "CashPilot tidak membayar Anda. Yang membayar adalah penyedianya. Penghasilan bergantung pada negara, koneksi, dan perangkat Anda.",
