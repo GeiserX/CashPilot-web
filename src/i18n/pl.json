@@ -37,8 +37,14 @@
     "description": "Darmowe oprogramowanie open source, które uruchamia usługi udostępniania łącza, DePIN, kopania kryptowalut, GPU i przestrzeni dyskowej na twoich własnych maszynach i pokazuje wszystkie wypłaty w jednym panelu. Może odgrodzić te aplikacje od twojej sieci domowej, tak by miały dostęp do internetu i do niczego więcej.",
     "hero": {
       "pill": "Darmowe i open source, GPL-3.0",
-      "title": "Zaprzęgnij nieużywany sprzęt do pracy. Wszystkie wypłaty w jednym panelu.",
-      "lead": "CashPilot konfiguruje usługi udostępniania łącza, DePIN, kopania kryptowalut, GPU i przestrzeni dyskowej na twoich komputerach, serwerach domowych i Raspberry Pi. Może odgrodzić te aplikacje od twojej sieci domowej, tak by miały dostęp do internetu i do niczego więcej. Odczytuje twoje saldo u każdego dostawcy i przechowuje historię w jednym miejscu, na twojej własnej maszynie.",
+      "title": "Zaprzęgnij nieużywany sprzęt do pracy.",
+      "titleAccent": "Wszystkie wypłaty w jednym panelu.",
+      "lead": "CashPilot konfiguruje aplikacje do udostępniania łącza, DePIN, kopania kryptowalut, GPU i przestrzeni dyskowej na komputerach, które już masz, i śledzi, ile płaci ci każda z nich.",
+      "claims": {
+        "machines": "Wszystkie twoje maszyny w jednym widoku",
+        "fence": "Może odgrodzić aplikacje od twojej sieci domowej",
+        "history": "Historia zostaje na twojej maszynie"
+      },
       "download": "Pobierz",
       "selfhost": "Własny serwer z Dockerem",
       "expect": "CashPilot ci nie płaci. Płacą dostawcy. Zarobki zależą od twojego kraju, łącza i sprzętu.",

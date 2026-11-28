@@ -104,37 +104,53 @@ const faqVars = {
 ---
 <Base t={t} route="/" title={t("home.title")} description={t("home.description")}>
   <section class="hero">
-    <div class="container hero__inner">
-      <p class="pill"><Icon name="check" />{t("home.hero.pill")}</p>
-      <h1 class="hero__title">{t("home.hero.title")}</h1>
-      <p class="hero__lead">{t("home.hero.lead")}</p>
-      <div class="hero__actions">
-        <a class="btn btn--primary" href={t.href("/download/")}><Icon name="download" />{t("home.hero.download")}</a>
-        <a class="btn btn--ghost" href={t.href("/download/docker/")}><PlatformIcon name="docker" />{t("home.hero.selfhost")}</a>
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <p class="hero__pill"><Icon name="check" />{t("home.hero.pill")}</p>
+        <h1 class="hero__title"><span class="hero__title-main">{t("home.hero.title")}</span> <span class="hero__title-accent">{t("home.hero.titleAccent")}</span></h1>
+        <p class="hero__lead">{t("home.hero.lead")}</p>
+        <div class="hero__buttons">
+          <a class="btn btn--primary" href={t.href("/download/")}><Icon name="download" />{t("home.hero.download")}</a>
+          <a class="btn btn--ghost" href={t.href("/download/docker/")}><PlatformIcon name="docker" />{t("home.hero.selfhost")}</a>
+        </div>
+        <p class="hero__expect"><Icon name="info" /><span>{t("home.hero.expect")}</span></p>
+        <div class="hero__proof">
+          <p class="hero__note">{t("home.stats.note", { date: t.date(data.fetchedAt) })}</p>
+          <dl class="hero__stats" aria-label={t("home.stats.label")}>
+            <div class="hero__stat hero__stat--lead">
+              <dt>{t("home.stats.services")}</dt>
+              <dd class="num">{t.num(live.length)}</dd>
+            </div>
+            <div class="hero__stat">
+              <dt>{t("home.stats.pulls")}</dt>
+              <dd class="num">{t.num(data.pulls.ui)}</dd>
+            </div>
+            <div class="hero__stat">
+              <dt>{t("home.stats.stars")}</dt>
+              <dd class="num">{t.num(data.stars.web)}</dd>
+            </div>
+          </dl>
+        </div>
       </div>
-      <p class="hero__expect">{t("home.hero.expect")}</p>
-      <div class="stats-line">
-        <dl class="stats" aria-label={t("home.stats.label")}>
-          <div>
-            <dt>{t("home.stats.stars")}</dt>
-            <dd class="num">{t.num(data.stars.web)}</dd>
-          </div>
-          <div>
-            <dt>{t("home.stats.pulls")}</dt>
-            <dd class="num">{t.num(data.pulls.ui)}</dd>
-          </div>
-          <div>
-            <dt>{t("home.stats.services")}</dt>
-            <dd class="num">{t.num(live.length)}</dd>
-          </div>
-        </dl>
-        <p class="stats__note">{t("home.stats.note", { date: t.date(data.fetchedAt) })}</p>
+      <div class="hero__product">
+        <div class="hero__stage">
+          <WindowFrame
+            src={heroImg}
+            alt={t("home.hero.imageAlt")}
+            title="localhost:8080"
+            eager
+            sizes="(min-width: 1160px) 1056px, (min-width: 901px) calc((100vw - 4rem - 29rem) * 1.8), calc(100vw - 2.2rem)"
+            class="hero__desktop"
+          />
+        </div>
+        <ul class="hero__claims">
+          <li><span class="hero__disc"><Icon name="devices" /></span><span>{t("home.hero.claims.machines")}</span></li>
+          <li><span class="hero__disc"><Icon name="shield" /></span><span>{t("home.hero.claims.fence")}</span></li>
+          <li><span class="hero__disc"><Icon name="clock" /></span><span>{t("home.hero.claims.history")}</span></li>
+        </ul>
+        <PhoneFrame src={heroMobileImg} alt={t("home.hero.imageAltMobile")} eager class="hero__phone" />
       </div>
-    </div>
-    <div class="container hero__shot">
-      <div class="hero__glow" aria-hidden="true"></div>
-      <WindowFrame src={heroImg} alt={t("home.hero.imageAlt")} title="localhost:8080" eager class="hero__desktop" />
-      <PhoneFrame src={heroMobileImg} alt={t("home.hero.imageAltMobile")} eager class="hero__phone" />
     </div>
   </section>
 
@@ -436,121 +452,228 @@ const faqVars = {
 </Base>
 
 <style>
-  /* Hero */
+  /* Hero: the words on the left, the real dashboard on the right, and three
+     short claims under the window. On a phone the claims move up under the
+     lead and the phone screenshot follows the numbers. */
   .hero {
     position: relative;
-    padding-top: clamp(2.25rem, 5vw, 4rem);
     overflow: hidden;
+    padding-block: clamp(2.25rem, 5vw, 4.5rem) clamp(2.5rem, 5vw, 4rem);
   }
-  .hero__inner {
-    display: flex;
-    flex-direction: column;
+  .hero__glow {
+    position: absolute;
+    inset: 6% -10% auto 42%;
+    height: 75%;
+    background:
+      radial-gradient(45% 55% at 30% 45%, rgb(251 113 133 / 0.2), transparent 70%),
+      radial-gradient(40% 50% at 70% 35%, rgb(255 152 0 / 0.12), transparent 70%);
+    filter: blur(30px);
+    pointer-events: none;
+  }
+  :global([dir="rtl"]) .hero__glow {
+    inset: 6% 42% auto -10%;
+  }
+  .hero__grid {
+    position: relative;
+    display: grid;
+    /* 31rem keeps a long German or Russian title to five or six lines, so the
+       buttons stay in the first screen at 1440. */
+    grid-template-columns: minmax(0, 31rem) minmax(0, 1fr);
+    gap: clamp(2.5rem, 5vw, 4.5rem);
     align-items: center;
-    text-align: center;
   }
-  .pill {
+
+  /* Copy column */
+  .hero__pill {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
     padding: 0.35rem 0.85rem;
     border: 1px solid var(--accent-line);
-    border-radius: 999px;
+    /* A full pill on one line; a rounded box if a long translation wraps. */
+    border-radius: 1.1rem;
     background: var(--accent-soft);
     color: var(--text);
     font-size: 0.875rem;
     font-weight: 500;
+    line-height: 1.4;
   }
-  .pill :global(.icon) {
+  .hero__pill :global(.icon) {
+    flex: none;
     width: 1rem;
     height: 1rem;
     color: var(--accent);
   }
   .hero__title {
     margin-top: 1.25rem;
-    max-width: 34ch;
-    font-size: clamp(2.25rem, 4.2vw, 3.3rem);
-    line-height: 1.06;
+    font-size: clamp(2.25rem, 3.6vw, 3.25rem);
+    line-height: 1.05;
     letter-spacing: -0.035em;
+    text-wrap: balance;
+    overflow-wrap: break-word;
+  }
+  /* Thai, Hindi and Vietnamese stack marks above and below the letters; at
+     1.05 a mark under one line touches the tall letters of the next. */
+  :global(html[data-font="system"]) .hero__title {
+    line-height: 1.25;
+  }
+  .hero__title-main {
+    display: block;
+  }
+  .hero__title-accent {
+    display: inline-block;
+    margin-top: 0.1em;
+    /* Fallback for a browser without background-clip: text (7.6:1). */
+    color: var(--accent);
+    background: linear-gradient(95deg, #fb7185 10%, #fdba74 95%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
   }
   .hero__lead {
-    margin-top: 1.2rem;
-    max-width: 42rem;
+    margin-top: 1.25rem;
+    max-width: 30rem;
     color: var(--muted);
-    font-size: clamp(1.0625rem, 1.5vw, 1.1875rem);
+    font-size: clamp(1.0625rem, 1.35vw, 1.1875rem);
+    line-height: 1.55;
+    text-wrap: pretty;
   }
-  .hero__actions {
+  .hero__buttons {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
     gap: 0.75rem;
     margin-top: 1.75rem;
   }
+  /* .btn is nowrap site-wide; here a long translation ("Развернуть у себя через
+     Docker") wraps inside the button instead of running off a 320 px screen. */
+  .hero__buttons .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
   .hero__expect {
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
     margin-top: 1rem;
-    max-width: 52rem;
-    color: var(--faint);
-    font-size: 0.9375rem;
-  }
-  .stats-line {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: center;
-    gap: 0.25rem 1.25rem;
-    margin-top: 0.75rem;
-    font-size: 0.9375rem;
-  }
-  .stats {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.25rem 1.25rem;
-    margin: 0;
-  }
-  .stats div {
-    display: flex;
-    flex-direction: row-reverse;
-    align-items: baseline;
-    gap: 0.35rem;
-  }
-  .stats dt {
+    max-width: 28rem;
     color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.5;
   }
-  .stats dd {
-    margin: 0;
-    font-weight: 700;
-    color: var(--text);
+  .hero__expect :global(.icon) {
+    flex: none;
+    width: 1.05rem;
+    height: 1.05rem;
+    margin-top: 0.1rem;
+    color: var(--accent);
   }
-  .stats__note {
+
+  /* Proof: a rule, the source line under it, then the numbers, so the column
+     ends on the figures and the date stays visible on touch screens. */
+  .hero__proof {
+    margin-top: 1.75rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+  .hero__note {
     color: var(--faint);
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+  .hero__stats {
+    display: flex;
+    margin: 0.9rem 0 0;
+  }
+  .hero__stat {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 0.15rem;
+    padding-inline: 1.1rem;
+  }
+  .hero__stat:first-child {
+    padding-inline-start: 0;
+  }
+  .hero__stat + .hero__stat {
+    border-inline-start: 1px solid var(--border);
+  }
+  .hero__stats dd {
+    margin: 0;
+    color: var(--text);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+  .hero__stat--lead dd {
+    color: var(--accent);
+  }
+  .hero__stats dt {
+    color: var(--muted);
     font-size: 0.8125rem;
   }
-  .hero__shot {
+
+  /* Product column: the window starts level with the pill and runs past the
+     edge of the page. */
+  .hero__product {
+    --hero-bleed: 2;
     position: relative;
-    margin-top: clamp(2rem, 4vw, 2.75rem);
+    align-self: start;
+    min-width: 0;
   }
-  .hero__glow {
-    position: absolute;
-    inset: -10% 5% auto;
-    height: 70%;
-    background:
-      radial-gradient(50% 60% at 30% 40%, rgb(251 113 133 / 0.22), transparent 70%),
-      radial-gradient(45% 55% at 75% 35%, rgb(255 152 0 / 0.14), transparent 70%);
-    filter: blur(30px);
-    pointer-events: none;
+  .hero__stage {
+    width: calc(100% * var(--hero-bleed));
   }
-  .hero__shot :global(.hero__phone) {
+  .hero__stage :global(.window) {
+    position: relative;
+    mask-image: linear-gradient(to bottom, #000 88%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 88%, transparent 100%);
+  }
+  .hero__product :global(.hero__phone) {
     display: none;
   }
-  .hero__shot :global(.window) {
-    position: relative;
-    mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+
+  /* Claims under the window. */
+  .hero__claims {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 1.25rem 0 0;
+    padding: 0;
+    list-style: none;
   }
+  .hero__claims li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    color: var(--text);
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.4;
+  }
+  .hero__disc {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    margin-top: -0.2rem;
+    border: 1px solid var(--accent-line);
+    border-radius: 50%;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .hero__disc :global(.icon) {
+    width: 16px;
+    height: 16px;
+  }
+
   /* The one effect on the site: the hero window fades in and rises 8 px. */
   @media (prefers-reduced-motion: no-preference) {
-    .hero__shot :global(.window),
-    .hero__shot :global(.phone) {
+    .hero__stage :global(.window),
+    .hero__product :global(.phone) {
       animation: rise 200ms ease-out both;
     }
   }
@@ -563,6 +686,159 @@ const faqVars = {
       opacity: 1;
       transform: none;
     }
+  }
+
+  /* Small laptops: a narrower copy column; the claims stack under the window. */
+  @media (max-width: 1100px) {
+    .hero__grid {
+      grid-template-columns: minmax(0, 26rem) minmax(0, 1fr);
+      gap: 3rem;
+    }
+    .hero__product {
+      --hero-bleed: 1.8;
+    }
+    .hero__claims {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.7rem;
+    }
+    .hero__claims li {
+      align-items: center;
+    }
+    .hero__disc {
+      margin-top: 0;
+    }
+  }
+
+  /* Tablet: one column, the whole window fits the page. */
+  @media (max-width: 900px) {
+    .hero__grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2.5rem;
+    }
+    .hero__copy {
+      max-width: 38rem;
+    }
+    .hero__product {
+      --hero-bleed: 1;
+    }
+    .hero__claims {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+    .hero__claims li {
+      align-items: flex-start;
+    }
+    .hero__disc {
+      margin-top: -0.2rem;
+    }
+  }
+
+  /* Phone: the claims come up under the lead, so they are in the first screen.
+     The list holds no links, so the focus order does not change. */
+  @media (max-width: 640px) {
+    .hero__grid {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+    }
+    .hero__copy,
+    .hero__product {
+      display: contents;
+    }
+    .hero__pill {
+      order: 1;
+      align-self: flex-start;
+      font-size: 0.8125rem;
+    }
+    .hero__title {
+      order: 2;
+    }
+    .hero__lead {
+      order: 3;
+      margin-top: 1rem;
+    }
+    .hero__claims {
+      order: 4;
+      position: relative;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.55rem;
+      margin-top: 1.15rem;
+    }
+    .hero__buttons {
+      order: 5;
+      margin-top: 1.4rem;
+    }
+    .hero__expect {
+      order: 6;
+    }
+    .hero__proof {
+      order: 7;
+      margin-top: 1.5rem;
+    }
+    .hero__stage {
+      display: none;
+    }
+    /* A thin rail joins the three discs, so the list reads as one unit. */
+    .hero__claims::before {
+      content: "";
+      position: absolute;
+      inset-block: 15px;
+      inset-inline-start: 14.5px;
+      border-inline-start: 1px solid var(--accent-line);
+    }
+    .hero__claims li {
+      position: relative;
+      align-items: center;
+      font-size: 0.9375rem;
+    }
+    .hero__disc {
+      margin-top: 0;
+      background: var(--bg);
+      box-shadow: inset 0 0 0 30px var(--accent-soft);
+    }
+    .hero__buttons .btn {
+      flex: 1 1 100%;
+    }
+    .hero__product :global(.hero__phone) {
+      order: 8;
+      display: block;
+      align-self: center;
+      width: 100%;
+      max-width: 260px;
+      margin-top: 2.25rem;
+      mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+    }
+  }
+
+  /* Small phones: the three figures stay on one line while they fit, and wrap
+     cleanly when a long translation does not. No dividers here: a figure that
+     wraps to the next line would start with a stray rule. */
+  @media (max-width: 520px) {
+    .hero__stats {
+      flex-wrap: wrap;
+      gap: 0.9rem 1.6rem;
+    }
+    .hero__stat,
+    .hero__stat:first-child {
+      padding-inline: 0;
+    }
+    .hero__stat + .hero__stat {
+      border-inline-start: 0;
+    }
+    .hero__stats dd {
+      font-size: 1.3rem;
+    }
+  }
+
+  /* The CTA at the bottom of the page reuses this button row. */
+  .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
   }
 
   /* Platforms */
@@ -912,22 +1188,6 @@ const faqVars = {
     }
   }
   @media (max-width: 640px) {
-    .hero__shot :global(.hero__desktop) {
-      display: none;
-    }
-    .hero__shot :global(.hero__phone) {
-      display: block;
-      margin-inline: auto;
-      max-width: 280px;
-    }
-    .hero__shot {
-      display: flex;
-      justify-content: center;
-    }
-    .hero__shot :global(.phone) {
-      mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
-      -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
-    }
     /* Services: one card per service, the name and Sign up on the first line
        and four facts in two columns below. */
     .services-table {

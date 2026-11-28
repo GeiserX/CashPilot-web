@@ -37,8 +37,14 @@
     "description": "Gratis opensourcesoftware die diensten voor bandbreedte delen, DePIN, mining, GPU en opslag op je eigen machines draait en elke uitbetaling in één dashboard toont. CashPilot kan deze apps afschermen van je thuisnetwerk, zodat ze het internet bereiken en verder niets.",
     "hero": {
       "pill": "Gratis en open source, GPL-3.0",
-      "title": "Zet je ongebruikte hardware aan het werk. Bekijk elke uitbetaling in één dashboard.",
-      "lead": "CashPilot richt diensten voor bandbreedte delen, DePIN, mining, GPU en opslag in op je computers, thuisservers en Raspberry Pi. Het kan deze apps afschermen van je thuisnetwerk, zodat ze het internet bereiken en verder niets. Het leest je saldo bij elke aanbieder uit en bewaart de geschiedenis op één plek, op je eigen machine.",
+      "title": "Zet je ongebruikte hardware aan het werk.",
+      "titleAccent": "Bekijk elke uitbetaling in één dashboard.",
+      "lead": "CashPilot richt apps voor bandbreedte delen, DePIN, mining, GPU en opslag in op de computers die je al hebt, en houdt bij wat elke app je uitbetaalt.",
+      "claims": {
+        "machines": "Al je machines in één overzicht",
+        "fence": "Kan apps buiten je thuisnetwerk houden",
+        "history": "Je geschiedenis blijft op je eigen machine"
+      },
       "download": "Downloaden",
       "selfhost": "Zelf hosten met Docker",
       "expect": "CashPilot betaalt je niet. Dat doen de aanbieders. Je inkomsten hangen af van je land, je verbinding en je hardware.",

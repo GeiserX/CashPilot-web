@@ -37,8 +37,14 @@
     "description": "Bant genişliği paylaşımı, DePIN, madencilik, GPU ve depolama hizmetlerini kendi makinelerinizde çalıştıran ve tüm ödemeleri tek bir panelde gösteren ücretsiz, açık kaynaklı yazılım. Bu uygulamaları ev ağınızdan yalıtabilir; böylece internete erişirler ve başka hiçbir yere erişemezler.",
     "hero": {
       "pill": "Ücretsiz ve açık kaynak, GPL-3.0",
-      "title": "Boşta duran donanımınızı değerlendirin. Tüm ödemeleri tek bir panelde görün.",
-      "lead": "CashPilot; bant genişliği paylaşımı, DePIN, madencilik, GPU ve depolama hizmetlerini bilgisayarlarınıza, ev sunucularınıza ve Raspberry Pi'nize kurar. Bu uygulamaları ev ağınızdan yalıtabilir; böylece internete erişirler ve başka hiçbir yere erişemezler. Her sağlayıcıdaki bakiyenizi okur ve geçmişi tek bir yerde, kendi makinenizde saklar.",
+      "title": "Boşta duran donanımınızı değerlendirin.",
+      "titleAccent": "Tüm ödemeleri tek bir panelde görün.",
+      "lead": "CashPilot; bant genişliği paylaşımı, DePIN, madencilik, GPU ve depolama uygulamalarını zaten sahip olduğunuz bilgisayarlara kurar ve her birinin size ne kadar ödediğini takip eder.",
+      "claims": {
+        "machines": "Tüm makineleriniz tek bir görünümde",
+        "fence": "Uygulamaları ev ağınızdan uzak tutabilir",
+        "history": "Geçmişiniz kendi makinenizde kalır"
+      },
       "download": "İndir",
       "selfhost": "Docker ile kendiniz barındırın",
       "expect": "CashPilot size ödeme yapmaz. Ödemeyi sağlayıcılar yapar. Kazanç; ülkenize, bağlantınıza ve donanımınıza bağlıdır.",
