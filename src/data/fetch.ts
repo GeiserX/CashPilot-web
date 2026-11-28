@@ -30,6 +30,10 @@ export interface Service {
   bonusReferee: string | null;
   bonusReferrer: string | null;
   residentialIp: boolean | null;
+  /** Whether a VPS or datacenter IP earns. The catalog's vps_ip, else the opposite of residential_ip. */
+  vpsIp?: boolean | null;
+  /** The service needs a GPU. */
+  gpu?: boolean;
   devicesPerIp: number | null;
   paymentMethods: string[];
   minimumPayout: string | null;
@@ -139,6 +143,13 @@ export function toService(d: any): Service {
     bonusReferee: str(r.bonus?.referee),
     bonusReferrer: str(r.bonus?.referrer),
     residentialIp: typeof req.residential_ip === "boolean" ? req.residential_ip : null,
+    vpsIp:
+      typeof req.vps_ip === "boolean"
+        ? req.vps_ip
+        : typeof req.residential_ip === "boolean"
+          ? !req.residential_ip
+          : null,
+    gpu: req.gpu === true,
     devicesPerIp: num(req.devices_per_ip),
     paymentMethods: Array.isArray(pay.methods) ? pay.methods.map(String) : [],
     minimumPayout: str(pay.minimum_payout),

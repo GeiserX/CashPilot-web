@@ -6,7 +6,7 @@ import { startServer } from "./serve";
 
 const server = startServer(0);
 const base = `http://localhost:${server.port}`;
-const routes = process.env.ROUTES?.split(",") ?? ["/", "/download/", "/download/windows/", "/download/macos/", "/download/linux/", "/download/docker/", "/download/android/", "/referrals/", "/hardware/", "/privacy/", "/disclaimer/", "/nope/"];
+const routes = process.env.ROUTES?.split(",") ?? ["/", "/download/", "/download/windows/", "/download/macos/", "/download/linux/", "/download/docker/", "/download/android/", "/referrals/", "/hardware/", "/vps/", "/privacy/", "/disclaimer/", "/nope/"];
 const widths = [320, 360, 375, 390, 414, 768, 1024, 1440];
 const browser = await chromium.launch();
 const bad: string[] = [];

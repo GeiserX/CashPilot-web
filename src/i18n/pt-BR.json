@@ -524,6 +524,32 @@
       "p1": "A shop link shows next to a device only when the shop pays the project a commission on what you buy. Each one says \"Paid link\". The commission does not change your price, and it does not change what this page says."
     }
   },
+  "vps": {
+    "title": "CashPilot on a VPS",
+    "metaTitle": "Run CashPilot on a VPS",
+    "description": "Which earners accept a VPS, how to count its rent against what it earns, and what to check in the host's terms.",
+    "lead": "A VPS is a virtual server that you rent by the month. It can run the CashPilot worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
+    "rentAt": "Rent at:",
+    "rent": {
+      "title": "Count the rent",
+      "p1": "A VPS costs a fixed fee each month, and it can easily earn less than that. CashPilot promises no earnings, and nothing on this page is a typical result.",
+      "p2": "Enter the fee as the machine's rent in its row on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then takes the rent off what the machine earned and shows the net."
+    },
+    "services": {
+      "title": "Services that accept a VPS",
+      "lead": "On {date}, the CashPilot catalog lists {count} services that earn on a datacenter IP and need no GPU. The other services need a home connection, a GPU or an app that does not run in Docker.",
+      "link": "Sign up",
+      "guide": "Guide"
+    },
+    "terms": {
+      "title": "Read the host's terms",
+      "p1": "Many hosts forbid mining on a VPS. Contabo, for example, says in its docs that its VPS plans do not allow cryptocurrency mining. Read your host's terms before you deploy a miner, because the host can suspend the server."
+    },
+    "how": {
+      "title": "How we choose host links",
+      "p1": "A host link shows here only when the host pays the project a commission on what you rent. Each one says \"Paid link\". The commission does not change your price, and it does not change what this page says."
+    }
+  },
   "referrals": {
     "title": "Links de indicação",
     "metaTitle": "Links de indicação do CashPilot e como funcionam",
@@ -632,7 +658,8 @@
     "contact": "Contato",
     "legal": "Confira a lei local e os termos do seu provedor de internet. Não é aconselhamento financeiro.",
     "credit": "Feito pelos colaboradores do CashPilot. Software livre sob a GPL-3.0-or-later.",
-    "hardware": "Hardware"
+    "hardware": "Hardware",
+    "vps": "VPS hosting"
   },
   "categories": {
     "bandwidth": "Compartilhamento de banda",

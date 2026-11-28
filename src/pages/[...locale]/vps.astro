@@ -1,0 +1,83 @@
+---
+import Base from "../../layouts/Base.astro";
+import Disclosure from "../../components/Disclosure.astro";
+import PaidLinks from "../../components/PaidLinks.astro";
+import { localeFromPath, localeParams, useT } from "../../i18n";
+import { getData, isReferral, runsOnVps } from "../../data";
+import { docs } from "../../lib/links";
+
+export const getStaticPaths = () => localeParams();
+const t = useT(localeFromPath(Astro.params.locale));
+const data = await getData();
+// Read from the catalog at build time, so the list follows each service's
+// requirements without an edit here.
+const services = data.services.filter(runsOnVps);
+const vars = { runningCostsUrl: docs.runningCosts };
+---
+<Base t={t} route="/vps/" title={t("vps.metaTitle")} description={t("vps.description")}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{t("vps.title")}</h1>
+      <p>{t("vps.lead")}</p>
+    </div>
+  </section>
+  <div class="container page-body">
+    <div class="prose">
+      <section aria-labelledby="h-rent">
+        <h2 id="h-rent">{t("vps.rent.title")}</h2>
+        <p>{t("vps.rent.p1")}</p>
+        <p set:html={t("vps.rent.p2", vars)} />
+        <PaidLinks t={t} shops={["netcup", "contabo"]} lead="vps.rentAt" />
+      </section>
+      <section aria-labelledby="h-services">
+        <h2 id="h-services">{t("vps.services.title")}</h2>
+        <p>{t("vps.services.lead", { count: t.num(services.length), date: t.date(data.fetchedAt) })}</p>
+        <ul class="vps__list">
+          {
+            services.map((s) => (
+              <li>
+                <span class="vps__name">{s.name}</span>
+                {" "}
+                {s.signupUrl && isReferral(s) && <a href={s.signupUrl} rel="sponsored noopener">{t("vps.services.link")}</a>}
+                {" "}
+                <a href={docs.guide(s.slug)}>{t("vps.services.guide")}</a>
+              </li>
+            ))
+          }
+        </ul>
+        <Disclosure t={t} />
+      </section>
+      <section aria-labelledby="h-terms">
+        <h2 id="h-terms">{t("vps.terms.title")}</h2>
+        <p>{t("vps.terms.p1")}</p>
+      </section>
+      <section aria-labelledby="h-how">
+        <h2 id="h-how">{t("vps.how.title")}</h2>
+        <p>{t("vps.how.p1")}</p>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page-body {
+    padding-bottom: var(--section);
+  }
+  .page-body section:first-child h2 {
+    margin-top: 0.5rem;
+  }
+  .vps__list {
+    display: grid;
+    gap: 0.5rem;
+    margin: 1rem 0;
+    padding-inline-start: 1.2rem;
+    color: var(--muted);
+  }
+  .vps__list a {
+    margin-inline-start: 0.5rem;
+  }
+  .vps__name {
+    color: var(--text);
+    font-weight: 600;
+  }
+</style>
