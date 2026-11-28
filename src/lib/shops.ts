@@ -24,6 +24,15 @@ export const shops = {
   // Contabo affiliate programme through CJ: a fixed sum on the first order.
   // https://contabo.com/en/affiliate-program/
   contabo: { name: "Contabo", url: null },
+  // Exchanges. Each one holds a CASP authorisation under MiCA. The project has
+  // no affiliate code with any of them yet. An exchange link always shows with
+  // the crypto risk warning on /cash-out/.
+  // Kraken affiliate programme: up to 50% revenue share. https://www.kraken.com/affiliate
+  kraken: { name: "Kraken", url: null },
+  // Bit2Me referral: a share of the friend's trades for 3 years. https://bit2me.com/es/referidos
+  bit2me: { name: "Bit2Me", url: null },
+  // Crypto.com EEA affiliate programme, through Impact. https://crypto.com/eea/affiliate
+  cryptocom: { name: "Crypto.com", url: null },
 } satisfies Record<string, Shop>;
 
 export type ShopId = keyof typeof shops;
