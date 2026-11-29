@@ -1,11 +1,13 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Disclosure from "../../components/Disclosure.astro";
-import PaidLinks from "../../components/PaidLinks.astro";
+import ShopLink from "../../components/ShopLink.astro";
 import TypedCode from "../../components/TypedCode.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isReferral, runsOnVps } from "../../data";
 import { docs } from "../../lib/links";
+import { checked, hosts } from "../../lib/hosts";
+import { shops } from "../../lib/shops";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
@@ -28,7 +30,35 @@ const vars = { runningCostsUrl: docs.runningCosts };
         <h2 id="h-rent">{t("vps.rent.title")}</h2>
         <p>{t("vps.rent.p1")}</p>
         <p set:html={t("vps.rent.p2", vars)} />
-        <PaidLinks t={t} shops={["netcup", "contabo"]} lead="vps.rentAt" />
+      </section>
+      <section aria-labelledby="h-hosts">
+        <h2 id="h-hosts">{t("vps.hosts.title")}</h2>
+        <p>{t("vps.hosts.lead", { date: t.date(`${checked}T00:00:00Z`) })}</p>
+        <div class="table-wrap vps__hosts" tabindex="0" role="region" aria-label={t("vps.hosts.title")}>
+          <table>
+            <caption class="visually-hidden">{t("vps.hosts.title")}</caption>
+            <thead>
+              <tr>
+                <th scope="col">{t("vps.hosts.host")}</th>
+                <th scope="col">{t("vps.hosts.from")}</th>
+                <th scope="col">{t("vps.hosts.termsCol")}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {
+                hosts.map((h) => (
+                  <tr>
+                    <th scope="row">
+                      <ShopLink t={t} shop={shops[h.shop]} />
+                    </th>
+                    <td dir="ltr">{t(h.per === "year" ? "vps.hosts.perYear" : "vps.hosts.perMonth", { price: h.price })}</td>
+                    <td>{t(`vps.hosts.terms.${h.terms}`)}</td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
       </section>
       <section aria-labelledby="h-services">
         <h2 id="h-services">{t("vps.services.title")}</h2>
@@ -77,6 +107,17 @@ const vars = { runningCostsUrl: docs.runningCosts };
   }
   .vps__list a {
     margin-inline-start: 0.5rem;
+  }
+  .vps__hosts {
+    margin: 1rem 0;
+  }
+  .vps__hosts th,
+  .vps__hosts td {
+    padding: 0.7rem 0.9rem;
+    font-size: 0.9375rem;
+  }
+  .vps__hosts td {
+    color: var(--muted);
   }
   .vps__name {
     color: var(--text);
