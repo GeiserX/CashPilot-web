@@ -552,8 +552,8 @@
         "yearly": "Paid a year ahead",
         "contabo": "Before VAT, for the first 24 months",
         "hostinger": "Paid 24 months ahead, then $11.99 a month",
-        "netcup": "Before VAT, with a 12-month contract",
-        "vultr": "Billed by use, with no contract. This plan is offered only in New Jersey. Elsewhere, the cheapest plan costs $5.00 a month."
+        "netcup": "Before VAT, with a 24-month contract",
+        "vultr": "Billed by use, with no contract. This plan is offered only in New Jersey. In most other locations, the cheapest plan costs $5.00 a month."
       }
     },
     "services": {
