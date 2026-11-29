@@ -37,6 +37,11 @@ export interface Service {
   devicesPerIp: number | null;
   /** The catalog's note on the requirements, such as a lower datacenter rate. */
   note?: string | null;
+  /** The catalog's expected earnings per month, in USD (earnings.monthly_low/high). */
+  earningsLow?: number | null;
+  earningsHigh?: number | null;
+  /** The currency the service pays in (payment.currency), such as DPR. */
+  payCurrency?: string | null;
   paymentMethods: string[];
   minimumPayout: string | null;
   docker: boolean;
@@ -154,6 +159,10 @@ export function toService(d: any): Service {
     gpu: req.gpu === true,
     devicesPerIp: num(req.devices_per_ip),
     note: str(req.note),
+    // Only a USD range is comparable with a price in dollars.
+    earningsLow: d.earnings?.currency === "USD" ? num(d.earnings.monthly_low) : null,
+    earningsHigh: d.earnings?.currency === "USD" ? num(d.earnings.monthly_high) : null,
+    payCurrency: str(pay.currency),
     paymentMethods: Array.isArray(pay.methods) ? pay.methods.map(String) : [],
     minimumPayout: str(pay.minimum_payout),
     docker: Boolean(d.docker?.image),
