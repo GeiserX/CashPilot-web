@@ -56,7 +56,7 @@ export const shops = {
   minisforum: { name: "MINISFORUM", plain: "https://store.minisforum.com/", url: null },
   // Raspberry Pi: the maker's list of approved resellers in each country. No
   // affiliate programme, so it stays a plain link.
-  raspberrypi: { name: "Raspberry Pi resellers", plain: "https://www.raspberrypi.com/resellers/", url: null },
+  raspberrypi: { name: "Raspberry Pi", plain: "https://www.raspberrypi.com/resellers/", url: null },
   // WeatherXM: weather stations from the network itself. https://weatherxm.com/affiliates/
   weatherxm: { name: "WeatherXM", plain: "https://weatherxm.com/company/partners/", url: null },
 } satisfies Record<string, Shop>;
