@@ -11,10 +11,12 @@
 //   list trades the token: Bybit EU (api.bybit.eu), KuCoin EU (api.kucoin.eu)
 //   and OKX (eea.okx.com).
 // - Any other venue counts when it is on the token's first page of venues on
-//   CoinGecko: Bit2Me, Bitvavo, Coinbase, Crypto.com and Kraken, whose EU
-//   customers use that same market.
-// - Gate, BingX and tothemoon are in the register too, but their EU branches
-//   run separate sites whose market lists we could not read, so none is listed.
+//   CoinGecko: Bit2Me, Bitstamp, Bitvavo, Bullish, Coinbase, Crypto.com and
+//   Kraken, whose EU customers use that same market. Bitstamp and Bullish are
+//   on BTC's first page only, not on GRASS's, KAS's, SC's or STORJ's.
+// - Gate, BingX, Kanga, tothemoon, Webot and WhiteBIT are in the register too,
+//   but their EU branches run separate sites whose market lists we could not
+//   read, so none is listed.
 // The lists are not complete. Update `checked` with every edit.
 import type { ShopId } from "./shops";
 
@@ -38,14 +40,18 @@ export interface Token {
 }
 
 export const tokens: Token[] = [
-  { symbol: "BTC", authorised: ["bit2me", "bitvavo", "bybiteu", "coinbase", "cryptocom", "kraken", "kucoineu", "okx"], other: [] },
+  {
+    symbol: "BTC",
+    authorised: ["bit2me", "bitstamp", "bitvavo", "bullish", "bybiteu", "coinbase", "cryptocom", "kraken", "kucoineu", "okx"],
+    other: [],
+  },
   {
     symbol: "GRASS",
     authorised: ["bit2me", "bitvavo", "bybiteu", "cryptocom", "kraken", "kucoineu", "okx"],
     other: [],
     note: "grass",
   },
-  // Bybit EU and KuCoin EU do not trade KAS, SC or STORJ, though their global sites do.
+  // Bybit EU and KuCoin EU do not trade KAS, SC or STORJ.
   { symbol: "KAS", authorised: ["bit2me", "bitvavo", "kraken"], other: [] },
   { symbol: "MYST", authorised: [], other: ["MEXC", "QuickSwap", "Uniswap (Ethereum)", "Uniswap (Polygon)"] },
   { symbol: "SC", authorised: ["bit2me", "cryptocom", "kraken"], other: [] },
