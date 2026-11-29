@@ -597,19 +597,20 @@
       "authorised": "Venues with a MiCA authorisation",
       "none": "None found"
     },
-    "noVenue": "On its first page of venues, {symbol} has no venue with a MiCA authorisation, only these: {venues}. Each one is a decentralised exchange or a venue with no EU authorisation, and that carries more risk.",
+    "noVenue": "On its first page of venues, {symbol} has only these: {venues}. None of them holds a MiCA authorisation. A venue without one, or without a notification under MiCA, may not legally offer crypto services to EU customers. A decentralised exchange has no operator that answers to a regulator, so you carry more risk there.",
     "notes": {
       "storj": "For older STORJ balances. Storj now pays in USDC.",
-      "xmr": "We found no venue with a MiCA authorisation that offers XMR to EU customers. Kraken delisted it in the EEA in 2024. From 10 July 2027, the EU anti-money-laundering regulation bars these venues from handling it."
+      "xmr": "We found no venue with a MiCA authorisation that offers XMR to EU customers. Kraken delisted it in the EEA in 2024. From 10 July 2027, the EU anti-money-laundering regulation bars these venues from handling it.",
+      "grass": "For GRASS tokens. Grass pays its Stage 2 rewards in USDC instead: claim them on the Grass dashboard by 22 January 2027."
     },
-    "checked": "Checked on {date}, from the first page of venues for each token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
+    "checked": "Checked on {date}. Every venue in the table holds a CASP authorisation in ESMA's interim MiCA register, in the version of {registerDate} on <a href=\"{registerUrl}\">ESMA's MiCA page</a>. Bybit EU, KuCoin EU and OKX are listed where their EU market lists the token. The other venues are listed from the first page of venues for the token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
     "elsewhere": {
       "title": "Outside the EU",
       "p1": "We have not checked venues outside the EU yet. Use the checks above and your regulator's register to choose one."
     },
     "how": {
       "title": "How we choose venue links",
-      "p1": "A venue link shows only when the venue pays the project a commission. Each one says \"Paid link\". Venues show in alphabetical order, and the commission does not change the order or what this page says."
+      "p1": "Every venue links to its own site, and venues show in alphabetical order. When the project has an affiliate code with a venue, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change which venues are listed, the order or what this page says."
     }
   },
   "referrals": {
