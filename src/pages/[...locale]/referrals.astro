@@ -8,7 +8,7 @@ import { getData, isLive, isReferral } from "../../data";
 import { docs } from "../../lib/links";
 import { CATEGORY_ORDER, categoryIcon } from "../../lib/catalog";
 import { catalogText } from "../../lib/catalog-text";
-import { allLinked } from "../../lib/shops";
+import { allLinked, notices } from "../../lib/shops";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
@@ -118,6 +118,7 @@ const shops = allLinked();
               </li>
             ))}
           </ul>
+          {notices(shops).map((key) => <p class="ref__count">{t(key)}</p>)}
         </section>
       )
     }
