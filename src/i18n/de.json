@@ -573,14 +573,25 @@
   "cashOut": {
     "title": "Cash out your tokens",
     "metaTitle": "Where to sell the tokens you earn",
-    "description": "Where to sell the tokens that CashPilot users earn, at EU venues authorised under MiCA, and which tokens have none.",
-    "lead": "Some earners pay in their own token or in Bitcoin. This page covers {tokens}, and lists where you can sell each one in the EU. MiCA is the EU law for crypto-asset services. Since 1 July 2026, a firm needs a MiCA authorisation, or must be a bank or other licensed financial firm that notified its regulator under MiCA, to offer crypto services in the EU.",
+    "description": "What to check before you sell the tokens that CashPilot users earn, wherever you live, and which venues with a MiCA authorisation sell them in the EU.",
+    "lead": "Some earners pay in their own token or in Bitcoin. This page covers {tokens}: what to check before you sell one, wherever you live, and which venues sell each one in the EU.",
     "risk": {
       "title": "Risk warning",
-      "text": "The price of a token can fall fast, and you can lose all of its value. A token with few buyers can be hard to sell at the price you see. A MiCA authorisation covers the venue. It does not protect you from a drop in the price of the token. This page is not financial or tax advice."
+      "text": "The price of a token can fall fast, and you can lose all of its value. A token with few buyers can be hard to sell at the price you see. A licence covers the venue. It does not protect you from a drop in the price of the token. This page is not financial or tax advice."
+    },
+    "anywhere": {
+      "title": "Before you sell, wherever you live",
+      "licensed": "Use a venue that your country licenses for crypto services. Your financial regulator keeps a public register of them.",
+      "network": "Check that the venue lists the token on the network that you send it on. A token sent on the wrong network can be lost.",
+      "small": "Send a small amount first, and send the rest after it arrives.",
+      "tax": "In many countries a sale of a token is taxable. CashPilot can <a href=\"{incomeExportUrl}\">export what you earned</a> for your tax records."
+    },
+    "eu": {
+      "title": "In the EU",
+      "lead": "MiCA is the EU law for crypto-asset services. Since 1 July 2026, a firm needs a MiCA authorisation, or must be a bank or other licensed financial firm that notified its regulator under MiCA, to offer crypto services in the EU. The table lists the venues with a MiCA authorisation that sell each token."
     },
     "table": {
-      "caption": "Where each token can be sold",
+      "caption": "Where each token can be sold in the EU",
       "token": "Token",
       "authorised": "Venues with a MiCA authorisation",
       "none": "None found"
@@ -591,6 +602,10 @@
       "xmr": "We found no venue with a MiCA authorisation that offers XMR to EU customers. Kraken delisted it in the EEA in 2024. From 10 July 2027, the EU anti-money-laundering regulation bars these venues from handling it."
     },
     "checked": "Checked on {date}, from the first page of venues for each token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
+    "elsewhere": {
+      "title": "Outside the EU",
+      "p1": "We have not checked venues outside the EU yet. Use the checks above and your regulator's register to choose one."
+    },
     "how": {
       "title": "How we choose venue links",
       "p1": "A venue link shows only when the venue pays the project a commission. Each one says \"Paid link\". Venues show in alphabetical order, and the commission does not change the order or what this page says."

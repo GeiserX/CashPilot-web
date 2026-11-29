@@ -43,6 +43,7 @@ export function downloadsFor(desktopTag: string, androidTag: string) {
 export const docs = {
   home: `${DOCS}/`,
   gettingStarted: `${DOCS}/getting-started/`,
+  incomeExport: `${DOCS}/income-export/`,
   appStores: `${DOCS}/app-stores/`,
   unraid: `${DOCS}/app-stores/#unraid-community-applications`,
   truenas: `${DOCS}/app-stores/#truenas-scale`,
