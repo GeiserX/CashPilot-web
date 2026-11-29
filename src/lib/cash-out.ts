@@ -2,58 +2,56 @@
 //
 // Since 1 July 2026, a firm needs a MiCA authorisation (Art. 63), or must be a
 // bank or other licensed financial firm that notified its regulator (Art. 60),
-// to offer crypto services in the EU. Every venue listed here holds a CASP
-// authorisation in ESMA's interim MiCA register, checked on 2026-11-29. Each
-// token's venues come from its first page of venues on CoinGecko, read the same
-// day. A venue missing from the register is never listed. The lists are not
-// complete: CoinGecko shows more venues for most tokens. Update `checked` with
-// every edit.
+// to offer crypto services in the EU. Every venue listed here is a firm with a
+// CASP authorisation in ESMA's interim MiCA register, in the version ESMA
+// published on `registerDate` (CASPS.csv on its MiCA page), read on `checked`.
+//
+// One rule decides whether a venue lists a token, the same for every token:
+// - A venue whose EU branch publishes its own market list counts when that
+//   list trades the token: Bybit EU (api.bybit.eu), KuCoin EU (api.kucoin.eu)
+//   and OKX (eea.okx.com).
+// - Any other venue counts when it is on the token's first page of venues on
+//   CoinGecko: Bit2Me, Bitvavo, Coinbase, Crypto.com and Kraken, whose EU
+//   customers use that same market.
+// - Gate, BingX and tothemoon are in the register too, but their EU branches
+//   run separate sites whose market lists we could not read, so none is listed.
+// The lists are not complete. Update `checked` with every edit.
 import type { ShopId } from "./shops";
 
 export const checked = "2026-11-29";
-
-export interface Venue {
-  name: string;
-  /** The affiliate slot in shops.ts, for a venue with an affiliate programme. */
-  shop?: ShopId;
-}
+/** The "Last update" date of ESMA's interim MiCA register that was read. */
+export const registerDate = "2026-11-27";
+export const registerUrl =
+  "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica";
 
 export interface Token {
   symbol: string;
-  /** Venues with a MiCA authorisation, in alphabetical order. */
-  authorised: Venue[];
+  /** Venues with a MiCA authorisation, as shops.ts entries. The page sorts them by name. */
+  authorised: ShopId[];
   /**
    * For a token with no authorised venue: the venues on its first page, which
    * are decentralised exchanges or have no MiCA authorisation. Empty otherwise.
    */
   other: string[];
   /** A note under the token, as a key under cashOut.notes. */
-  note?: "storj" | "xmr";
+  note?: "grass" | "storj" | "xmr";
 }
 
 export const tokens: Token[] = [
+  { symbol: "BTC", authorised: ["bit2me", "bitvavo", "bybiteu", "coinbase", "cryptocom", "kraken", "kucoineu", "okx"], other: [] },
   {
-    symbol: "BTC",
-    authorised: [
-      { name: "Bit2Me", shop: "bit2me" },
-      { name: "Bitvavo" },
-      { name: "Bybit EU" },
-      { name: "Crypto.com", shop: "cryptocom" },
-      { name: "Kraken", shop: "kraken" },
-    ],
+    symbol: "GRASS",
+    authorised: ["bit2me", "bitvavo", "bybiteu", "cryptocom", "kraken", "kucoineu", "okx"],
     other: [],
+    note: "grass",
   },
-  { symbol: "GRASS", authorised: [{ name: "Bit2Me", shop: "bit2me" }, { name: "Bitvavo" }, { name: "Bybit EU" }], other: [] },
-  { symbol: "KAS", authorised: [{ name: "Bit2Me", shop: "bit2me" }, { name: "Bitvavo" }, { name: "Kraken", shop: "kraken" }], other: [] },
+  // Bybit EU and KuCoin EU do not trade KAS, SC or STORJ, though their global sites do.
+  { symbol: "KAS", authorised: ["bit2me", "bitvavo", "kraken"], other: [] },
   { symbol: "MYST", authorised: [], other: ["MEXC", "QuickSwap", "Uniswap (Ethereum)", "Uniswap (Polygon)"] },
-  { symbol: "SC", authorised: [{ name: "Bit2Me", shop: "bit2me" }], other: [] },
-  {
-    symbol: "STORJ",
-    authorised: [{ name: "Bit2Me", shop: "bit2me" }, { name: "Crypto.com", shop: "cryptocom" }, { name: "Kraken", shop: "kraken" }],
-    other: [],
-    note: "storj",
-  },
-  // Kraken delisted XMR in the EEA in 2024, and AMLR (Regulation (EU) 2024/1624)
-  // Art. 79 bars these venues from it from 10 July 2027.
+  { symbol: "SC", authorised: ["bit2me", "cryptocom", "kraken"], other: [] },
+  { symbol: "STORJ", authorised: ["bit2me", "cryptocom", "kraken"], other: [], note: "storj" },
+  // Kraken and KuCoin are on XMR's first page, but Kraken delisted XMR in the
+  // EEA in 2024 and KuCoin EU does not trade it. AMLR (Regulation (EU)
+  // 2024/1624) Art. 79 bars these venues from it from 10 July 2027.
   { symbol: "XMR", authorised: [], other: [], note: "xmr" },
 ];

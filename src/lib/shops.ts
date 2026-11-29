@@ -67,11 +67,16 @@ export const shops = {
   racknerd: { name: "RackNerd", plain: "https://www.racknerd.com/kvm-vps", url: null },
   vultr: { name: "Vultr", plain: "https://www.vultr.com/pricing/", url: null },
   // Exchanges for /cash-out/. The money-surfaces lane owns their programmes.
-  // The page shows a venue's name, and links it only once `url` is set, always
-  // under the crypto risk warning.
-  kraken: { name: "Kraken", plain: "https://www.kraken.com/", url: null },
+  // Every venue links plainly to the site in its ESMA register entry, always
+  // under the crypto risk warning; a paid link joins it once `url` is set.
   bit2me: { name: "Bit2Me", plain: "https://bit2me.com/", url: null },
+  bitvavo: { name: "Bitvavo", plain: "https://bitvavo.com/", url: null },
+  bybiteu: { name: "Bybit EU", plain: "https://www.bybit.eu/", url: null },
+  coinbase: { name: "Coinbase", plain: "https://www.coinbase.com/", url: null },
   cryptocom: { name: "Crypto.com", plain: "https://crypto.com/", url: null },
+  kraken: { name: "Kraken", plain: "https://www.kraken.com/", url: null },
+  kucoineu: { name: "KuCoin EU", plain: "https://www.kucoin.eu/", url: null },
+  okx: { name: "OKX", plain: "https://www.okx.com/", url: null },
 } satisfies Record<string, Shop>;
 
 export type ShopId = keyof typeof shops;

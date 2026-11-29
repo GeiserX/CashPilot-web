@@ -1,16 +1,16 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
-import { checked, tokens } from "../../lib/cash-out";
-import { shops } from "../../lib/shops";
+import ShopLink from "../../components/ShopLink.astro";
+import { checked, registerDate, registerUrl, tokens } from "../../lib/cash-out";
+import { forPage } from "../../lib/shops";
 import { docs } from "../../lib/links";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
 const noVenue = tokens.filter((tk) => tk.authorised.length === 0 && tk.other.length > 0);
 const covered = tokens.map((tk) => tk.symbol).join(", ");
-// A venue's link, only when the project has an affiliate code with it.
-const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
+const day = (d: string) => t.date(`${d}T00:00:00Z`);
 ---
 <Base t={t} route="/cash-out/" title={t("cashOut.metaTitle")} description={t("cashOut.description")}>
   <section class="page-hero">
@@ -57,21 +57,13 @@ const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
                 <th scope="row" dir="ltr">{tk.symbol}</th>
                 <td>
                   {tk.authorised.length === 0 && <span class="co__none">{t("cashOut.table.none")}</span>}
-                  {tk.authorised.map((v, i) => {
-                    const url = linkOf(v.shop);
-                    return (
-                      <>
-                        {i > 0 && ", "}
-                        {url ? (
-                          <>
-                            <a href={url} rel="sponsored noopener">{v.name}</a> <span class="co__paid">({t("paid.label")})</span>
-                          </>
-                        ) : (
-                          v.name
-                        )}
-                      </>
-                    );
-                  })}
+                  {/* Every venue links plainly; a paid link joins it, labelled, once a code exists. */}
+                  {forPage(tk.authorised).map((shop, i) => (
+                    <>
+                      {i > 0 && ", "}
+                      <ShopLink t={t} shop={shop} />
+                    </>
+                  ))}
                   {tk.note && <span class="co__note">{t(`cashOut.notes.${tk.note}`)}</span>}
                 </td>
               </tr>
@@ -83,7 +75,7 @@ const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
 
     <div class="prose">
       {noVenue.map((tk) => <p>{t("cashOut.noVenue", { symbol: tk.symbol, venues: tk.other.join(", ") })}</p>)}
-      <p>{t("cashOut.checked", { date: t.date(`${checked}T00:00:00Z`) })}</p>
+      <p set:html={t("cashOut.checked", { date: day(checked), registerDate: day(registerDate), registerUrl })} />
       <section aria-labelledby="h-elsewhere">
         <h2 id="h-elsewhere">{t("cashOut.elsewhere.title")}</h2>
         <p>{t("cashOut.elsewhere.p1")}</p>
@@ -123,8 +115,7 @@ const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
   .co__table td {
     color: var(--muted);
   }
-  .co__none,
-  .co__paid {
+  .co__none {
     color: var(--faint);
   }
   .co__note {
