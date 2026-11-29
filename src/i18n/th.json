@@ -494,7 +494,7 @@
     "check": {
       "title": "Check the numbers before you buy",
       "p1": "Most devices never pay for themselves. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Before you buy, enter the device's wall draw and your electricity price in the <a href=\"{runningCostsUrl}\">Running costs</a> block on the Fleet page. It shows what each machine earned, what it cost and the electricity price at which it breaks even."
+      "p2": "Before you buy, estimate the device's electricity cost. Multiply its wall draw in watts by 730 hours, divide by 1,000 and multiply by your price per kWh. For example, a 10 W device uses 7.3 kWh a month, which costs 2.19 at 0.30 a kWh. Compare that cost with what you expect the device to earn, and treat a seller's earnings figures as the best case. Once the device runs, enter its wall draw in the <a href=\"{runningCostsUrl}\">Running costs</a> block on the Fleet page. Fleet then sets that cost against what the device really earned, and shows the electricity price at which it breaks even."
     },
     "items": {
       "own": {
@@ -511,7 +511,7 @@
       },
       "bitaxe": {
         "title": "Bitaxe and other small Bitcoin miners",
-        "text": "Solo mining with a small miner is a lottery. A miner at 1.2 TH/s has about a 1 in 16,000 chance a year to find a block. That figure uses the network difficulty of 27 November 2026 (145.09 T). Most owners never find one. A pool pays small, steady amounts instead. CashPilot reads <a href=\"{miningDevicesUrl}\">Bitaxe and other AxeOS miners</a> on your network."
+        "text": "Solo mining with a small miner is a lottery. A miner at 1.2 TH/s has about a 1 in 16,000 chance a year to find a block. That figure divides the miner's hashes in a year by the hashes that one block needs (the difficulty × 2³²). It uses the network difficulty that <a href=\"https://mempool.space/mining\">mempool.space</a> showed on 27 November 2026 (145.09 T). Most owners never find one. A pool pays small, steady amounts instead. CashPilot reads <a href=\"{miningDevicesUrl}\">Bitaxe and other AxeOS miners</a> on your network."
       },
       "deeper": {
         "title": "Deeper Connect",
@@ -526,7 +526,7 @@
     "deeperDisclosure": "If you buy through this link, Deeper pays the project a commission. It does not raise your price.",
     "how": {
       "title": "How we choose shop links",
-      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. Both open the same page. A link to a service in the CashPilot catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
     }
   },
   "referrals": {
@@ -657,6 +657,7 @@
   },
   "paid": {
     "label": "Paid link",
-    "direct": "direct link"
+    "direct": "direct link",
+    "amazonNotice": "As an Amazon Associate I earn from qualifying purchases."
   }
 }

@@ -4,7 +4,7 @@
 // its paid link shows first with a "Paid link" label, and the plain link stays
 // beside it, so a visitor can always buy without the code.
 import type { Translator } from "../i18n";
-import { forPage, type ShopId, type ShopLink } from "../lib/shops";
+import { forPage, notices, type ShopId, type ShopLink } from "../lib/shops";
 
 interface Props {
   t: Translator;
@@ -14,6 +14,8 @@ interface Props {
 }
 const { t, shops, lead = "hardware.buyAt" } = Astro.props;
 const list = forPage(shops);
+// A programme's required statement, for example Amazon's, shows once its link is paid.
+const required = notices(list);
 ---
 {
   list.length > 0 && (
@@ -37,8 +39,13 @@ const list = forPage(shops);
     </p>
   )
 }
+{required.map((key) => <p class="paid-links__notice">{t(key)}</p>)}
 
 <style>
+  .paid-links__notice {
+    color: var(--faint);
+    font-size: 0.875rem;
+  }
   .paid-links__label {
     color: var(--faint);
     font-size: 0.875rem;

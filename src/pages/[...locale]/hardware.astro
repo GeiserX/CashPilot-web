@@ -24,11 +24,12 @@ const items: { key: string; shops: (ShopId | ShopLink)[] }[] = [
   { key: "own", shops: [] },
   { key: "pi", shops: [{ id: "amazon", plain: "https://www.amazon.com/s?k=raspberry+pi+5" }] },
   { key: "minipc", shops: [{ id: "amazon", plain: "https://www.amazon.com/s?k=n100+mini+pc" }, "minisforum"] },
-  { key: "bitaxe", shops: ["freshminers", "heliumdeploy"] },
+  { key: "bitaxe", shops: ["heliumdeploy"] },
 ];
 // Devices for other networks. CashPilot does not run or read them.
-const devices: (ShopId | ShopLink)[] = ["crypship", "heliumdeploy", "hexaspot", "weatherxm"];
-// Deeper Connect is a catalog service, so its link and code come from the catalog.
+const devices: (ShopId | ShopLink)[] = ["crypship", "freshminers", "heliumdeploy", "hexaspot", "weatherxm"];
+// Deeper Connect is a catalog service, so its link and code come from the
+// catalog. A provider link always carries the code, so there is no plain one.
 const deeper = data.services.find((s) => s.slug === "deeper-network" && isLive(s) && isReferral(s));
 ---
 <Base t={t} route="/hardware/" title={t("hardware.metaTitle")} description={t("hardware.description")}>
@@ -61,12 +62,6 @@ const deeper = data.services.find((s) => s.slug === "deeper-network" && isLive(s
             <p>{t("hardware.items.deeper.text")}</p>
             <p>
               <a href={deeper.signupUrl} rel="sponsored noopener">{t("hardware.deeperLink")}</a> ({t("paid.label")})
-              {deeper.website && (
-                <>
-                  {" "}
-                  (<a href={deeper.website} rel="noopener">{t("paid.direct")}</a>)
-                </>
-              )}
             </p>
             <TypedCode t={t} service={deeper} idPrefix="hw" />
             <Disclosure t={t} text={t("hardware.deeperDisclosure")} />
