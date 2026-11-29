@@ -18,6 +18,7 @@
       "vpsIp": null,
       "gpu": false,
       "devicesPerIp": null,
+      "note": "Needs an ETCHash miner pointed at 2Miners",
       "paymentMethods": [
         "crypto"
       ],
@@ -42,6 +43,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -69,6 +71,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -98,6 +101,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -124,6 +128,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "paypal"
       ],
@@ -151,6 +156,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -178,6 +184,7 @@
       "vpsIp": true,
       "gpu": true,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -204,6 +211,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -230,6 +238,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -254,6 +263,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -282,6 +292,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": 1,
+      "note": null,
       "paymentMethods": [
         "crypto",
         "paypal",
@@ -312,6 +323,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "paypal",
         "amazon_giftcard",
@@ -344,6 +356,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": 1,
+      "note": null,
       "paymentMethods": [
         "paypal"
       ],
@@ -370,6 +383,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -396,6 +410,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -426,6 +441,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -452,6 +468,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -478,6 +495,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -508,6 +526,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -532,6 +551,7 @@
       "vpsIp": null,
       "gpu": false,
       "devicesPerIp": null,
+      "note": "Needs a Kaspa miner pointed at HeroMiners",
       "paymentMethods": [
         "crypto"
       ],
@@ -556,6 +576,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": 1,
+      "note": null,
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -587,6 +608,7 @@
       "vpsIp": true,
       "gpu": true,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -613,6 +635,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": 1,
+      "note": null,
       "paymentMethods": [
         "paypal",
         "crypto",
@@ -646,6 +669,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -674,6 +698,7 @@
       "vpsIp": null,
       "gpu": true,
       "devicesPerIp": null,
+      "note": "Linux amd64, an NVIDIA GPU from Volta (sm_70) or newer, and NVIDIA Container Toolkit",
       "paymentMethods": [
         "crypto"
       ],
@@ -698,6 +723,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": 1,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -729,6 +755,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -757,6 +784,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -783,6 +811,7 @@
       "vpsIp": null,
       "gpu": false,
       "devicesPerIp": null,
+      "note": "Android needs a SIM with mobile data; the desktop and browser clients publish no IP requirement.",
       "paymentMethods": [
         "crypto"
       ],
@@ -812,6 +841,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -839,6 +869,7 @@
       "vpsIp": true,
       "gpu": true,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -865,6 +896,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": "Needs a Bitcoin ASIC miner (a Bitaxe, an Antminer) pointed at mine.ocean.xyz:3334",
       "paymentMethods": [
         "crypto"
       ],
@@ -889,6 +921,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -919,6 +952,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "paypal"
       ],
@@ -948,6 +982,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -975,6 +1010,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -1006,6 +1042,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1033,6 +1070,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1061,6 +1099,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1090,6 +1129,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -1119,6 +1159,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": "Proxyrack documents a 500-device limit per ACCOUNT and no per-IP limit. Datacentre IPs are accepted but reclassified to a lower rate.",
       "paymentMethods": [
         "paypal",
         "giftcard",
@@ -1150,6 +1191,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": "Repocket documents a five-device limit per ACCOUNT but publishes no per-IP device limit. The '2 devices per IP' figure repeated on review sites has no provider source, so CashPilot does not assert it.",
       "paymentMethods": [
         "giftcard",
         "crypto"
@@ -1181,6 +1223,7 @@
       "vpsIp": false,
       "gpu": true,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "paypal",
         "giftcard"
@@ -1208,6 +1251,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1234,6 +1278,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": "A stable public address with ports 9981 (TCP, consensus) and 9984 (TCP and UDP, renter contracts) forwarded. Datacenter/VPS hosting is common on Sia. The wallet needs Siacoin before the node can take contracts.",
       "paymentMethods": [
         "crypto"
       ],
@@ -1263,6 +1308,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -1293,6 +1339,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": 1,
+      "note": "Traffic through one public IP is split between the devices sharing it, so a second device on the same connection adds nothing.",
       "paymentMethods": [
         "crypto"
       ],
@@ -1320,6 +1367,7 @@
       "vpsIp": true,
       "gpu": true,
       "devicesPerIp": null,
+      "note": "Linux amd64, an NVIDIA GPU and the NVIDIA Container Toolkit",
       "paymentMethods": [
         "crypto"
       ],
@@ -1344,6 +1392,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": "Storj nodes on the same /24 subnet share data allocation, reducing per-node earnings.",
       "paymentMethods": [
         "crypto"
       ],
@@ -1372,6 +1421,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": "Needs a Monero miner (XMRig) pointed at pool.supportxmr.com",
       "paymentMethods": [
         "crypto"
       ],
@@ -1396,6 +1446,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": 1,
+      "note": "One Beacon earns per internet connection. Datacentre machines earn only on hosting providers Teneo has enabled, at half the Fragments and with no points or referral bonus. VPN connections never earn.",
       "paymentMethods": [
         "crypto"
       ],
@@ -1426,6 +1477,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1454,6 +1506,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1482,6 +1535,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": 0,
+      "note": "Traffmonetizer ToS requires residential IP, but VPS nodes are accepted in practice.",
       "paymentMethods": [
         "crypto",
         "bank"
@@ -1512,6 +1566,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1536,6 +1591,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1563,6 +1619,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1592,6 +1649,7 @@
       "vpsIp": true,
       "gpu": true,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "wise",
         "paypal",
@@ -1620,6 +1678,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1649,6 +1708,7 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1677,6 +1737,7 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
+      "note": null,
       "paymentMethods": [
         "crypto"
       ],

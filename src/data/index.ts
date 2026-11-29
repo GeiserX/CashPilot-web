@@ -54,8 +54,7 @@ export const isReferral = (s: Service) =>
 
 /**
  * A service a VPS can run: deployable as a container, no GPU, and the catalog
- * says a datacenter IP earns. The offline snapshot predates `vpsIp`, so it
- * falls back to the opposite of `residentialIp`, as the catalog schema does.
+ * says a datacenter IP earns. Without vps_ip, `vpsIp` is already the opposite
+ * of residential_ip (toService), as the catalog schema says.
  */
-export const runsOnVps = (s: Service) =>
-  isLive(s) && s.docker && !s.gpu && (s.vpsIp ?? (s.residentialIp === null ? null : !s.residentialIp)) === true;
+export const runsOnVps = (s: Service) => isLive(s) && s.docker && !s.gpu && s.vpsIp === true;
