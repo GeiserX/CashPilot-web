@@ -1,24 +1,37 @@
 ---
-// Links to the shops that sell a device, each marked "Paid link". A shop with
-// no affiliate link yet is left out, and with none the block renders nothing.
+// Links to the shops that sell a device, in alphabetical order. Each shop
+// links to its own page. Once the project has an affiliate code with a shop,
+// its paid link shows first with a "Paid link" label, and the plain link stays
+// beside it, so a visitor can always buy without the code.
 import type { Translator } from "../i18n";
-import { linked, type ShopId } from "../lib/shops";
+import { forPage, type ShopId, type ShopLink } from "../lib/shops";
 
 interface Props {
   t: Translator;
-  shops: readonly ShopId[];
+  shops: readonly (ShopId | ShopLink)[];
+  /** The key of the words before the list. */
+  lead?: string;
 }
-const { t, shops } = Astro.props;
-const list = linked(shops);
+const { t, shops, lead = "hardware.buyAt" } = Astro.props;
+const list = forPage(shops);
 ---
 {
   list.length > 0 && (
     <p class="paid-links">
-      {t("hardware.buyAt")}{" "}
+      {t(lead)}{" "}
       {list.map((s, i) => (
         <>
           {i > 0 && ", "}
-          <a href={s.url} rel="sponsored noopener">{s.name}</a> <span class="paid-links__label">({t("paid.label")})</span>
+          {s.url ? (
+            <>
+              <a href={s.url} rel="sponsored noopener">{s.name}</a> <span class="paid-links__label">({t("paid.label")})</span>{" "}
+              <span class="paid-links__label">
+                (<a href={s.plain} rel="noopener">{t("paid.direct")}</a>)
+              </span>
+            </>
+          ) : (
+            <a href={s.plain} rel="noopener">{s.name}</a>
+          )}
         </>
       ))}
     </p>

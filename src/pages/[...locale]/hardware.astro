@@ -6,7 +6,7 @@ import TypedCode from "../../components/TypedCode.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isLive, isReferral } from "../../data";
 import { docs } from "../../lib/links";
-import type { ShopId } from "../../lib/shops";
+import type { ShopId, ShopLink } from "../../lib/shops";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
@@ -17,14 +17,17 @@ const vars = {
   armUrl: docs.arm,
   miningDevicesUrl: docs.miningDevices,
 };
-// The shops that may sell each device, in the order they show once each has
-// an affiliate link. Commission never sets this order.
-const items: { key: string; shops: ShopId[] }[] = [
+// The devices, from the cheapest way in to the least likely to pay back, and
+// the shops that sell each one. PaidLinks sorts the shops by name, so a
+// commission never sets their order.
+const items: { key: string; shops: (ShopId | ShopLink)[] }[] = [
   { key: "own", shops: [] },
-  { key: "pi", shops: ["amazonEs"] },
-  { key: "minipc", shops: ["amazonEs"] },
-  { key: "bitaxe", shops: ["heliumdeploy", "freshminers"] },
+  { key: "pi", shops: [{ id: "amazon", plain: "https://www.amazon.com/s?k=raspberry+pi+5" }] },
+  { key: "minipc", shops: [{ id: "amazon", plain: "https://www.amazon.com/s?k=n100+mini+pc" }, "minisforum"] },
+  { key: "bitaxe", shops: ["freshminers", "heliumdeploy"] },
 ];
+// Devices for other networks. CashPilot does not run or read them.
+const devices: (ShopId | ShopLink)[] = ["crypship", "heliumdeploy", "hexaspot", "weatherxm"];
 // Deeper Connect is a catalog service, so its link and code come from the catalog.
 const deeper = data.services.find((s) => s.slug === "deeper-network" && isLive(s) && isReferral(s));
 ---
@@ -58,12 +61,23 @@ const deeper = data.services.find((s) => s.slug === "deeper-network" && isLive(s
             <p>{t("hardware.items.deeper.text")}</p>
             <p>
               <a href={deeper.signupUrl} rel="sponsored noopener">{t("hardware.deeperLink")}</a> ({t("paid.label")})
+              {deeper.website && (
+                <>
+                  {" "}
+                  (<a href={deeper.website} rel="noopener">{t("paid.direct")}</a>)
+                </>
+              )}
             </p>
             <TypedCode t={t} service={deeper} idPrefix="hw" />
             <Disclosure t={t} text={t("hardware.deeperDisclosure")} />
           </section>
         )
       }
+      <section aria-labelledby="h-devices">
+        <h2 id="h-devices">{t("hardware.items.devices.title")}</h2>
+        <p>{t("hardware.items.devices.text")}</p>
+        <PaidLinks t={t} shops={devices} />
+      </section>
       <section aria-labelledby="h-how">
         <h2 id="h-how">{t("hardware.how.title")}</h2>
         <p>{t("hardware.how.p1")}</p>

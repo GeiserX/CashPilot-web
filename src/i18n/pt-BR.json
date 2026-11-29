@@ -516,13 +516,17 @@
       "deeper": {
         "title": "Deeper Connect",
         "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first."
+      },
+      "devices": {
+        "title": "Devices for other networks",
+        "text": "Some networks pay for a device that you put outdoors or in a window, such as a WeatherXM weather station or a GEODNET satellite base station. CashPilot does not run or read these devices. We have no measured payback for them. Their rewards depend on where you put the device and on how many others are near it. They come in each network's own token, and its price can fall."
       }
     },
     "deeperLink": "Deeper Connect shop",
     "deeperDisclosure": "If you buy through this link, Deeper pays the project a commission. It does not raise your price.",
     "how": {
       "title": "How we choose shop links",
-      "p1": "A shop link shows next to a device only when the shop pays the project a commission on what you buy. Each one says \"Paid link\". The commission does not change your price, and it does not change what this page says."
+      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
     }
   },
   "referrals": {
@@ -652,6 +656,7 @@
     "stripe": "Stripe"
   },
   "paid": {
-    "label": "Paid link"
+    "label": "Paid link",
+    "direct": "direct link"
   }
 }
