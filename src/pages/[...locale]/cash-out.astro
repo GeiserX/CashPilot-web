@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { checked, tokens } from "../../lib/cash-out";
 import { shops } from "../../lib/shops";
+import { docs } from "../../lib/links";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
@@ -23,6 +24,22 @@ const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
       <h2 id="h-risk">{t("cashOut.risk.title")}</h2>
       <p>{t("cashOut.risk.text")}</p>
     </section>
+
+    <div class="prose">
+      <section aria-labelledby="h-anywhere">
+        <h2 id="h-anywhere">{t("cashOut.anywhere.title")}</h2>
+        <ol>
+          <li>{t("cashOut.anywhere.licensed")}</li>
+          <li>{t("cashOut.anywhere.network")}</li>
+          <li>{t("cashOut.anywhere.small")}</li>
+          <li set:html={t("cashOut.anywhere.tax", { incomeExportUrl: docs.incomeExport })} />
+        </ol>
+      </section>
+      <section aria-labelledby="h-eu">
+        <h2 id="h-eu">{t("cashOut.eu.title")}</h2>
+        <p>{t("cashOut.eu.lead")}</p>
+      </section>
+    </div>
 
     <div class="table-wrap co__table" tabindex="0" role="region" aria-label={t("cashOut.table.caption")}>
       <table>
@@ -67,6 +84,10 @@ const linkOf = (shop?: keyof typeof shops) => (shop ? shops[shop].url : null);
     <div class="prose">
       {noVenue.map((tk) => <p>{t("cashOut.noVenue", { symbol: tk.symbol, venues: tk.other.join(", ") })}</p>)}
       <p>{t("cashOut.checked", { date: t.date(`${checked}T00:00:00Z`) })}</p>
+      <section aria-labelledby="h-elsewhere">
+        <h2 id="h-elsewhere">{t("cashOut.elsewhere.title")}</h2>
+        <p>{t("cashOut.elsewhere.p1")}</p>
+      </section>
       <section aria-labelledby="h-how">
         <h2 id="h-how">{t("cashOut.how.title")}</h2>
         <p>{t("cashOut.how.p1")}</p>
