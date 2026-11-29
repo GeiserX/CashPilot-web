@@ -66,7 +66,14 @@ export const shops = {
   // docs/NEW-EARNING-2026-11.md.
   contabo: { name: "Contabo", plain: "https://contabo.com/en/vps/", url: null },
   digitalocean: { name: "DigitalOcean", plain: "https://www.digitalocean.com/pricing/droplets", url: null },
-  hostinger: { name: "Hostinger", plain: "https://www.hostinger.com/vps-hosting", url: null },
+  // Hostinger referral (cashpilot-referrals docs/programmes.md): the new
+  // customer gets 20% off the first purchase. On /vps-hosting the
+  // REFERRALCODE parameter sets the rr_referralcode cookie (checked 2026-11-29).
+  hostinger: {
+    name: "Hostinger",
+    plain: "https://www.hostinger.com/vps-hosting",
+    url: "https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB",
+  },
   netcup: { name: "netcup", plain: "https://www.netcup.com/en/server/vps", url: null },
   racknerd: { name: "RackNerd", plain: "https://www.racknerd.com/kvm-vps", url: null },
   vultr: { name: "Vultr", plain: "https://www.vultr.com/pricing/", url: null },
