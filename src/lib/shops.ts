@@ -13,15 +13,42 @@ export interface Shop {
   plain: string;
   /** The affiliate link, or null while the project has no code with this shop. */
   url: string | null;
+  /**
+   * Puts the code in `url` on another page of the same shop, so a deeper link
+   * (a search for the device) and its paid link open the same page. A shop
+   * without it is linked at its front page only.
+   */
+  onPage?: (url: string, page: string) => string;
+  /** The i18n key of a statement the shop's programme requires next to its paid links. */
+  notice?: string;
 }
+
+/** Copies the `name` query parameter of a paid link onto another page. */
+const withParam =
+  (name: string) =>
+  (url: string, page: string): string => {
+    const code = new URL(url).searchParams.get(name);
+    if (!code) throw new Error(`shops.ts: ${url} has no ${name}= parameter`);
+    const out = new URL(page);
+    out.searchParams.set(name, code);
+    return out.href;
+  };
 
 export const shops = {
   // Amazon Associates. One tag per marketplace, or Amazon's own geo-routing,
-  // is the affiliates lane's choice. The plain link is amazon.com.
-  amazon: { name: "Amazon", plain: "https://www.amazon.com/", url: null },
+  // is the affiliates lane's choice. The plain link is amazon.com. The url is
+  // a link with the tag (https://www.amazon.com/?tag=<tag>); each search link
+  // then gets the same tag. The programme requires its statement on the page.
+  amazon: {
+    name: "Amazon",
+    plain: "https://www.amazon.com/",
+    url: null,
+    onPage: withParam("tag"),
+    notice: "paid.amazonNotice",
+  },
   // Crypship: GEODNET, WeatherXM, Wingbits and other network devices. https://crypship.io/affiliate/
   crypship: { name: "Crypship", plain: "https://crypship.io/", url: null },
-  // FreshMiners: Bitaxe and other small miners. https://freshminers.com/affiliates/
+  // FreshMiners: GEODNET, Hivemapper, NATIX, Wingbits and other network devices. https://freshminers.com/affiliates/
   freshminers: { name: "FreshMiners", plain: "https://freshminers.com/", url: null },
   // HeliumDeploy: Bitaxe miners and network devices. https://heliumdeploy.com/pages/become-an-affiliate
   heliumdeploy: { name: "HeliumDeploy", plain: "https://heliumdeploy.com/", url: null },
@@ -55,12 +82,26 @@ export interface ShopLink {
   plain?: string;
 }
 
-/** The shops for one place on a page, sorted by name. Commission never sets the order. */
+/**
+ * The shops for one place on a page, sorted by name. Commission never sets the
+ * order. A deeper plain link gets a paid link to the same page, so the build
+ * fails for a shop that cannot put its code on another page.
+ */
 export const forPage = (links: readonly (ShopId | ShopLink)[]): Shop[] =>
   links
     .map((l) => (typeof l === "string" ? { id: l } : l))
-    .map(({ id, plain }) => ({ ...shops[id], plain: plain ?? shops[id].plain }))
+    .map(({ id, plain }): Shop => {
+      const shop: Shop = shops[id];
+      if (!plain) return shop;
+      if (!shop.onPage) throw new Error(`shops.ts: ${id} links its front page only, so it takes no deeper link`);
+      return { ...shop, plain, url: shop.url && shop.onPage(shop.url, plain) };
+    })
     .sort((a, b) => a.name.localeCompare(b.name, "en"));
 
+/** The statements that the shown paid links require, once each. */
+export const notices = (list: readonly Shop[]): string[] => [
+  ...new Set(list.flatMap((s) => (s.url && s.notice ? [s.notice] : []))),
+];
+
 /** Every shop with an affiliate link, for the /referrals/ page. */
-export const allLinked = (): Shop[] => Object.values(shops).filter((s) => s.url !== null);
+export const allLinked = (): Shop[] => Object.values(shops).filter((s: Shop) => s.url !== null);
