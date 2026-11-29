@@ -16,6 +16,9 @@
       "bonusReferrer": null,
       "residentialIp": null,
       "devicesPerIp": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "ETC",
       "paymentMethods": [
         "crypto"
       ],
@@ -38,6 +41,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 50,
+      "payCurrency": "ANYONE",
       "paymentMethods": [
         "crypto"
       ],
@@ -63,6 +69,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -90,6 +99,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "BMESH",
       "paymentMethods": [
         "crypto"
       ],
@@ -114,6 +126,9 @@
       "bonusReferrer": "20% of referral traffic earnings",
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal"
       ],
@@ -139,6 +154,9 @@
       "bonusReferrer": "50% of their profit for life",
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -164,6 +182,9 @@
       "bonusReferrer": "15% (standard tier) of the platform fees paid by the hosts and renters you refer, on every rental; the code never expires; paid in the rental's currency (CLORE, BTC or USD)",
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 490,
+      "payCurrency": "CLORE",
       "paymentMethods": [
         "crypto"
       ],
@@ -188,6 +209,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "DAWN",
       "paymentMethods": [
         "crypto"
       ],
@@ -212,6 +236,9 @@
       "bonusReferrer": "Commission on the device sale",
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 30,
+      "payCurrency": "DPR",
       "paymentMethods": [
         "crypto"
       ],
@@ -234,6 +261,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -260,6 +290,9 @@
       "bonusReferrer": "10% of their earnings for life",
       "residentialIp": true,
       "devicesPerIp": 1,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "paypal",
@@ -288,6 +321,9 @@
       "bonusReferrer": "10% of their earnings for life, paid on top of theirs",
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "amazon_giftcard",
@@ -318,6 +354,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": 1,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "EUR",
       "paymentMethods": [
         "paypal"
       ],
@@ -342,6 +381,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 100,
+      "payCurrency": "FLUX",
       "paymentMethods": [
         "crypto"
       ],
@@ -366,6 +408,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -394,6 +439,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 50,
+      "payCurrency": "GLM",
       "paymentMethods": [
         "crypto"
       ],
@@ -418,6 +466,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "GRADIENT",
       "paymentMethods": [
         "crypto"
       ],
@@ -442,6 +493,9 @@
       "bonusReferrer": "20% of direct referrals' uptime points, 10% at the second level, 5% at the third",
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 10,
+      "payCurrency": "GRASS",
       "paymentMethods": [
         "crypto"
       ],
@@ -470,6 +524,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 8,
+      "payCurrency": "HNT",
       "paymentMethods": [
         "crypto"
       ],
@@ -492,6 +549,9 @@
       "bonusReferrer": null,
       "residentialIp": null,
       "devicesPerIp": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "KAS",
       "paymentMethods": [
         "crypto"
       ],
@@ -514,6 +574,9 @@
       "bonusReferrer": "Up to 25% of each referred friend's earnings in Honeygain mode",
       "residentialIp": true,
       "devicesPerIp": 1,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -543,6 +606,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 500,
+      "payCurrency": "IO",
       "paymentMethods": [
         "crypto"
       ],
@@ -567,6 +633,9 @@
       "bonusReferrer": "$1 on each of their first three payouts, up to $3, if each comes within its 1-3 week window",
       "residentialIp": true,
       "devicesPerIp": 1,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "crypto",
@@ -598,6 +667,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "KOII",
       "paymentMethods": [
         "crypto"
       ],
@@ -624,6 +696,9 @@
       "bonusReferrer": "20% of Kryptex's pool income from referred users",
       "residentialIp": null,
       "devicesPerIp": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "PRL",
       "paymentMethods": [
         "crypto"
       ],
@@ -646,6 +721,9 @@
       "bonusReferrer": "5 MYST per friend whose node earns 5 MYST (residential IPs only)",
       "residentialIp": false,
       "devicesPerIp": 1,
+      "earningsLow": 0,
+      "earningsHigh": 10,
+      "payCurrency": "MYST",
       "paymentMethods": [
         "crypto"
       ],
@@ -675,6 +753,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "N3",
       "paymentMethods": [
         "crypto"
       ],
@@ -701,6 +782,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "NC",
       "paymentMethods": [
         "crypto"
       ],
@@ -725,6 +809,9 @@
       "bonusReferrer": null,
       "residentialIp": null,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "NODR",
       "paymentMethods": [
         "crypto"
       ],
@@ -752,6 +839,9 @@
       "bonusReferrer": "A NODL reward for each new active user who joins through the invite (Nodle does not publish the amount)",
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "NODL",
       "paymentMethods": [
         "crypto"
       ],
@@ -777,6 +867,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 100,
+      "payCurrency": "NOS",
       "paymentMethods": [
         "crypto"
       ],
@@ -801,6 +894,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "BTC",
       "paymentMethods": [
         "crypto"
       ],
@@ -823,6 +919,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -851,6 +950,9 @@
       "bonusReferrer": "20% of their bandwidth earnings (limited-time Packeter bonus)",
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal"
       ],
@@ -878,6 +980,9 @@
       "bonusReferrer": "10% of their earnings for life",
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -903,6 +1008,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -932,6 +1040,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 30,
+      "payCurrency": "PRE",
       "paymentMethods": [
         "crypto"
       ],
@@ -957,6 +1068,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -983,6 +1097,9 @@
       "bonusReferrer": "15% of every deposit a referred buyer makes, as credit for your own proxy sessions",
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 15,
+      "payCurrency": "USDC",
       "paymentMethods": [
         "crypto"
       ],
@@ -1010,6 +1127,9 @@
       "bonusReferrer": "15% of their earnings for life",
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -1037,6 +1157,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "giftcard",
@@ -1066,6 +1189,9 @@
       "bonusReferrer": "$2 once the referee has earned $7, then 5% of their earnings for life",
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "giftcard",
         "crypto"
@@ -1095,6 +1221,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 100,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "giftcard"
@@ -1120,6 +1249,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 30,
+      "payCurrency": "DVPN",
       "paymentMethods": [
         "crypto"
       ],
@@ -1144,6 +1276,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 2,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1171,6 +1306,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -1199,6 +1337,9 @@
       "bonusReferrer": "10% of their earnings",
       "residentialIp": true,
       "devicesPerIp": 1,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1224,6 +1365,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 75,
+      "payCurrency": "PRL",
       "paymentMethods": [
         "crypto"
       ],
@@ -1246,6 +1390,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 15,
+      "payCurrency": "USDC",
       "paymentMethods": [
         "crypto"
       ],
@@ -1272,6 +1419,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "XMR",
       "paymentMethods": [
         "crypto"
       ],
@@ -1294,6 +1444,9 @@
       "bonusReferrer": "8% of each referred friend's Fragments and 2% of their referrals' Fragments, once the friend signs up within 7 days and earns 480 Fragments",
       "residentialIp": true,
       "devicesPerIp": 1,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USDC",
       "paymentMethods": [
         "crypto"
       ],
@@ -1322,6 +1475,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 10,
+      "payCurrency": "TFUEL",
       "paymentMethods": [
         "crypto"
       ],
@@ -1348,6 +1504,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 30,
+      "payCurrency": "TNT",
       "paymentMethods": [
         "crypto"
       ],
@@ -1374,6 +1533,9 @@
       "bonusReferrer": "10% of every payout they request",
       "residentialIp": false,
       "devicesPerIp": 0,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "bank"
@@ -1402,6 +1564,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 8,
+      "payCurrency": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1424,6 +1589,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "UPT",
       "paymentMethods": [
         "crypto"
       ],
@@ -1449,6 +1617,9 @@
       "bonusReferrer": "3 GiB a day of free UR data per friend, up to 20 friends (data, not money)",
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1476,6 +1647,9 @@
       "bonusReferrer": "3% of what referred renters spend, for the life of their account, as referral credits; up to 75% can be cashed out from a dedicated referral account",
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 300,
+      "payCurrency": "USD",
       "paymentMethods": [
         "wise",
         "paypal",
@@ -1502,6 +1676,9 @@
       "bonusReferrer": "10% of their traffic earnings once they reach the payout minimum, for as many friends as you refer",
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 10,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1529,6 +1706,9 @@
       "bonusReferrer": null,
       "residentialIp": true,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1555,6 +1735,9 @@
       "bonusReferrer": null,
       "residentialIp": false,
       "devicesPerIp": null,
+      "earningsLow": 0,
+      "earningsHigh": 8,
+      "payCurrency": "XMR",
       "paymentMethods": [
         "crypto"
       ],

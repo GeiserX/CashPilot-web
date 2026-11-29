@@ -22,15 +22,26 @@ const vars = {
 // commission never sets their order.
 const items: { key: string; shops: (ShopId | ShopLink)[] }[] = [
   { key: "own", shops: [] },
-  { key: "pi", shops: [{ id: "amazon", plain: "https://www.amazon.com/s?k=raspberry+pi+5" }] },
+  { key: "pi", shops: [{ id: "amazon", plain: "https://www.amazon.com/s?k=raspberry+pi+5" }, "raspberrypi"] },
   { key: "minipc", shops: [{ id: "amazon", plain: "https://www.amazon.com/s?k=n100+mini+pc" }, "minisforum"] },
   { key: "bitaxe", shops: ["heliumdeploy"] },
 ];
 // Devices for other networks. CashPilot does not run or read them.
-const devices: (ShopId | ShopLink)[] = ["crypship", "freshminers", "heliumdeploy", "hexaspot", "weatherxm"];
+const devices: (ShopId | ShopLink)[] = ["crypship", "freshminers", "heliumdeploy", "weatherxm"];
 // Deeper Connect is a catalog service, so its link and code come from the
 // catalog. A provider link always carries the code, so there is no plain one.
 const deeper = data.services.find((s) => s.slug === "deeper-network" && isLive(s) && isReferral(s));
+// Its expected earnings come from the catalog. A missing figure fails the
+// build rather than drop the caveat.
+const usd = (n: number | null | undefined) => {
+  if (n == null) throw new Error("hardware: the catalog has no deeper-network earnings figure");
+  return `$${t.num(n)}`;
+};
+const deeperVars = deeper && {
+  low: usd(deeper.earningsLow),
+  high: usd(deeper.earningsHigh),
+  token: deeper.payCurrency ?? "DPR",
+};
 ---
 <Base t={t} route="/hardware/" title={t("hardware.metaTitle")} description={t("hardware.description")}>
   <section class="page-hero">
@@ -59,7 +70,7 @@ const deeper = data.services.find((s) => s.slug === "deeper-network" && isLive(s
         deeper && (
           <section aria-labelledby="h-deeper">
             <h2 id="h-deeper">{t("hardware.items.deeper.title")}</h2>
-            <p>{t("hardware.items.deeper.text")}</p>
+            <p>{t("hardware.items.deeper.text", deeperVars || {})}</p>
             <p>
               <a href={deeper.signupUrl} rel="sponsored noopener">{t("hardware.deeperLink")}</a> ({t("paid.label")})
             </p>

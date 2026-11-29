@@ -46,18 +46,19 @@ export const shops = {
     onPage: withParam("tag"),
     notice: "paid.amazonNotice",
   },
-  // Crypship: GEODNET, WeatherXM, Wingbits and other network devices. https://crypship.io/affiliate/
+  // Crypship: GEODNET, Wingbits and other network devices. https://crypship.io/affiliate/
   crypship: { name: "Crypship", plain: "https://crypship.io/", url: null },
   // FreshMiners: GEODNET, Hivemapper, NATIX, Wingbits and other network devices. https://freshminers.com/affiliates/
   freshminers: { name: "FreshMiners", plain: "https://freshminers.com/", url: null },
   // HeliumDeploy: Bitaxe miners and network devices. https://heliumdeploy.com/pages/become-an-affiliate
   heliumdeploy: { name: "HeliumDeploy", plain: "https://heliumdeploy.com/", url: null },
-  // Hexaspot: GEODNET stations. https://hexaspot.com/pages/geodnet
-  hexaspot: { name: "Hexaspot", plain: "https://hexaspot.com/", url: null },
   // MINISFORUM: mini PCs from the maker. https://store.minisforum.com/pages/affiliate
   minisforum: { name: "MINISFORUM", plain: "https://store.minisforum.com/", url: null },
+  // Raspberry Pi: the maker's list of approved resellers in each country. No
+  // affiliate programme, so it stays a plain link.
+  raspberrypi: { name: "Raspberry Pi resellers", plain: "https://www.raspberrypi.com/resellers/", url: null },
   // WeatherXM: weather stations from the network itself. https://weatherxm.com/affiliates/
-  weatherxm: { name: "WeatherXM", plain: "https://weatherxm.com/shop/", url: null },
+  weatherxm: { name: "WeatherXM", plain: "https://weatherxm.com/company/partners/", url: null },
 } satisfies Record<string, Shop>;
 
 export type ShopId = keyof typeof shops;
@@ -66,6 +67,19 @@ export type ShopId = keyof typeof shops;
 export interface ShopLink {
   id: ShopId;
   plain?: string;
+}
+
+// A paid link must open the same page as the plain link beside it. A shop
+// with onPage is checked where a page links deeper; every other paid link must
+// keep its plain link's origin and path, so the build fails here otherwise.
+// This also covers the /referrals/ list.
+const samePage = (a: string, b: string) => {
+  const [x, y] = [new URL(a), new URL(b)];
+  return x.origin === y.origin && x.pathname === y.pathname;
+};
+for (const [id, shop] of Object.entries(shops) as [string, Shop][]) {
+  if (shop.url && !samePage(shop.url, shop.plain))
+    throw new Error(`shops.ts: ${id}'s url opens another page than its plain link ${shop.plain}`);
 }
 
 /**
