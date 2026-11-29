@@ -15,6 +15,7 @@ export interface CatalogText {
 const ENGLISH: Record<CatalogField, (s: Service) => string | null> = {
   "referral.bonus.referee": (s) => s.bonusReferee,
   "payment.minimum_payout": (s) => s.minimumPayout,
+  "requirements.note": (s) => s.note ?? null,
 };
 
 export function catalogText(data: SiteData, t: Translator, s: Service, field: CatalogField): CatalogText | null {

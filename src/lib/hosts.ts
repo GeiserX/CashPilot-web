@@ -16,12 +16,15 @@ export interface Host {
   price: string;
   per: "month" | "year";
   /** A key under vps.hosts.terms. */
-  terms: "byUse" | "yearly" | "contabo" | "hostinger" | "netcup";
+  terms: "byUse" | "vultr" | "yearly" | "contabo" | "hostinger" | "netcup";
 }
 
 export const hosts: Host[] = [
-  // Regular Performance, "Starting at $2.50/month"; billed by the hour.
-  { shop: "vultr", price: "$2.50", per: "month", terms: "byUse" },
+  // vc2-1c-0.5gb, the cheapest plan with an IPv4 address in the public
+  // https://api.vultr.com/v2/plans, offered only in New Jersey (ewr). The
+  // $2.50 plan is IPv6-only. Elsewhere the cheapest is vc2-1c-1gb at $5.00.
+  // Billed by the hour.
+  { shop: "vultr", price: "$3.50", per: "month", terms: "vultr" },
   // 512 MiB, 1 vCPU; billed by the second, 60 s minimum.
   { shop: "digitalocean", price: "$4.00", per: "month", terms: "byUse" },
   // 512 MB, 1 vCore, paid by the year.
@@ -30,6 +33,7 @@ export const hosts: Host[] = [
   { shop: "contabo", price: "€4.40", per: "month", terms: "contabo" },
   // KVM 1, $6.49 a month on a 24-month prepay, renews at $11.99.
   { shop: "hostinger", price: "$6.49", per: "month", terms: "hostinger" },
-  // VPS 500 G12.5, 12-month contract.
-  { shop: "netcup", price: "€8.26", per: "month", terms: "netcup" },
+  // VPS 500 G12.5, 12-month contract: €8.26 with Germany's 19% VAT, so
+  // €6.94 before VAT, the same basis as Contabo.
+  { shop: "netcup", price: "€6.94", per: "month", terms: "netcup" },
 ];

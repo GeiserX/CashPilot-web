@@ -35,6 +35,8 @@ export interface Service {
   /** The service needs a GPU. */
   gpu?: boolean;
   devicesPerIp: number | null;
+  /** The catalog's note on the requirements, such as a lower datacenter rate. */
+  note?: string | null;
   paymentMethods: string[];
   minimumPayout: string | null;
   docker: boolean;
@@ -61,7 +63,7 @@ export interface Release {
 export type CatalogI18n = Record<string, Record<string, string>>;
 
 /** The catalog fields the site shows, as YAML paths inside a service file. */
-export const CATALOG_I18N_FIELDS = ["referral.bonus.referee", "payment.minimum_payout"] as const;
+export const CATALOG_I18N_FIELDS = ["referral.bonus.referee", "payment.minimum_payout", "requirements.note"] as const;
 export type CatalogField = (typeof CATALOG_I18N_FIELDS)[number];
 
 export interface SiteData {
@@ -151,6 +153,7 @@ export function toService(d: any): Service {
           : null,
     gpu: req.gpu === true,
     devicesPerIp: num(req.devices_per_ip),
+    note: str(req.note),
     paymentMethods: Array.isArray(pay.methods) ? pay.methods.map(String) : [],
     minimumPayout: str(pay.minimum_payout),
     docker: Boolean(d.docker?.image),
