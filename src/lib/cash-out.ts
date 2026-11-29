@@ -7,9 +7,10 @@
 // published on `registerDate` (CASPS.csv on its MiCA page), read on `checked`.
 //
 // One rule decides whether a venue lists a token, the same for every token:
-// - A venue whose EU branch publishes its own market list counts when that
-//   list trades the token: Bybit EU (api.bybit.eu), KuCoin EU (api.kucoin.eu)
-//   and OKX (eea.okx.com).
+// - A venue that publishes a market list for EU customers counts when that
+//   list trades the token: Bybit EU (api.bybit.eu) and KuCoin EU
+//   (api.kucoin.eu) publish their own, and OKX's EEA site (eea.okx.com)
+//   returns the same list as its global site.
 // - Any other venue counts when it is on the token's first page of venues on
 //   CoinGecko: Bit2Me, Bitstamp, Bitvavo, Bullish, Coinbase, Crypto.com and
 //   Kraken, whose EU customers use that same market. Bitstamp and Bullish are
