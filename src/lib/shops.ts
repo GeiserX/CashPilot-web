@@ -31,13 +31,14 @@ export const shops = {
   minisforum: { name: "MINISFORUM", plain: "https://store.minisforum.com/", url: null },
   // WeatherXM: weather stations from the network itself. https://weatherxm.com/affiliates/
   weatherxm: { name: "WeatherXM", plain: "https://weatherxm.com/shop/", url: null },
-  // Hosts for the VPS page.
-  // Contabo affiliate programme through CJ: a fixed sum on the first order.
-  // https://contabo.com/en/affiliate-program/
+  // Hosts for the VPS page. The affiliate terms are in cashpilot-referrals
+  // docs/NEW-EARNING-2026-11.md.
   contabo: { name: "Contabo", plain: "https://contabo.com/en/vps/", url: null },
-  // netcup affiliate programme: 10% of the referee's revenue while both stay
-  // customers. https://www.netcup.com/en/helpcenter/documentation/general/affiliate-program
+  digitalocean: { name: "DigitalOcean", plain: "https://www.digitalocean.com/pricing/droplets", url: null },
+  hostinger: { name: "Hostinger", plain: "https://www.hostinger.com/vps-hosting", url: null },
   netcup: { name: "netcup", plain: "https://www.netcup.com/en/server/vps", url: null },
+  racknerd: { name: "RackNerd", plain: "https://www.racknerd.com/kvm-vps", url: null },
+  vultr: { name: "Vultr", plain: "https://www.vultr.com/pricing/", url: null },
 } satisfies Record<string, Shop>;
 
 export type ShopId = keyof typeof shops;

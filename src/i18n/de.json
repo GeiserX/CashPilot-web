@@ -534,11 +534,26 @@
     "metaTitle": "Run CashPilot on a VPS",
     "description": "Which earners accept a VPS, how to count its rent against what it earns, and what to check in the host's terms.",
     "lead": "A VPS is a virtual server that you rent by the month. It can run the CashPilot worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
-    "rentAt": "Rent at:",
     "rent": {
       "title": "Count the rent",
       "p1": "A VPS costs a fixed fee each month, and it can easily earn less than that. CashPilot promises no earnings, and nothing on this page is a typical result.",
       "p2": "Enter the fee as the machine's rent in its row on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then takes the rent off what the machine earned and shows the net."
+    },
+    "hosts": {
+      "title": "Hosts and their cheapest plans",
+      "lead": "This table shows the cheapest plan that each host listed on {date}. Hosts that bill by use come first, because a VPS that earns less than its rent costs you least when you can stop it at once. The others follow by price. Prices depend on your country, taxes and the length of the term, and they change often, so check the host's page before you rent.",
+      "host": "Host",
+      "from": "From",
+      "termsCol": "Terms",
+      "perMonth": "{price} a month",
+      "perYear": "{price} a year",
+      "terms": {
+        "byUse": "Billed by use, with no contract",
+        "yearly": "Paid a year ahead",
+        "contabo": "Before VAT, for the first 24 months",
+        "hostinger": "Paid 24 months ahead, then $11.99 a month",
+        "netcup": "With a 12-month contract"
+      }
     },
     "services": {
       "title": "Services that accept a VPS",
@@ -552,7 +567,7 @@
     },
     "how": {
       "title": "How we choose host links",
-      "p1": "A host link shows here only when the host pays the project a commission on what you rent. Each one says \"Paid link\". The commission does not change your price, and it does not change what this page says."
+      "p1": "Each host link goes to the host's own page. The order comes from billing and price, as the table says. When the project has an affiliate code with a host, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
     }
   },
   "referrals": {

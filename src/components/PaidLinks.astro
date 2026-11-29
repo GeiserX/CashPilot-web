@@ -3,12 +3,13 @@
 // links to its own page. Once the project has an affiliate code with a shop,
 // its paid link shows first with a "Paid link" label, and the plain link stays
 // beside it, so a visitor can always buy without the code.
+import ShopLink from "./ShopLink.astro";
 import type { Translator } from "../i18n";
-import { forPage, type ShopId, type ShopLink } from "../lib/shops";
+import { forPage, type ShopId, type ShopLink as ShopRef } from "../lib/shops";
 
 interface Props {
   t: Translator;
-  shops: readonly (ShopId | ShopLink)[];
+  shops: readonly (ShopId | ShopRef)[];
   /** The key of the words before the list. */
   lead?: string;
 }
@@ -22,25 +23,9 @@ const list = forPage(shops);
       {list.map((s, i) => (
         <>
           {i > 0 && ", "}
-          {s.url ? (
-            <>
-              <a href={s.url} rel="sponsored noopener">{s.name}</a> <span class="paid-links__label">({t("paid.label")})</span>{" "}
-              <span class="paid-links__label">
-                (<a href={s.plain} rel="noopener">{t("paid.direct")}</a>)
-              </span>
-            </>
-          ) : (
-            <a href={s.plain} rel="noopener">{s.name}</a>
-          )}
+          <ShopLink t={t} shop={s} />
         </>
       ))}
     </p>
   )
 }
-
-<style>
-  .paid-links__label {
-    color: var(--faint);
-    font-size: 0.875rem;
-  }
-</style>
