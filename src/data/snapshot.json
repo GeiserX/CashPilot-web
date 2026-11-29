@@ -19,6 +19,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": "Needs an ETCHash miner pointed at 2Miners",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "ETC",
       "paymentMethods": [
         "crypto"
       ],
@@ -44,6 +47,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 50,
+      "payCurrency": "ANYONE",
       "paymentMethods": [
         "crypto"
       ],
@@ -72,6 +78,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -102,6 +111,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "BMESH",
       "paymentMethods": [
         "crypto"
       ],
@@ -129,6 +141,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal"
       ],
@@ -157,6 +172,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -185,6 +203,9 @@
       "gpu": true,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 490,
+      "payCurrency": "CLORE",
       "paymentMethods": [
         "crypto"
       ],
@@ -212,6 +233,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "DAWN",
       "paymentMethods": [
         "crypto"
       ],
@@ -239,6 +263,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 30,
+      "payCurrency": "DPR",
       "paymentMethods": [
         "crypto"
       ],
@@ -264,6 +291,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -293,6 +323,9 @@
       "gpu": false,
       "devicesPerIp": 1,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "paypal",
@@ -324,6 +357,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "amazon_giftcard",
@@ -357,6 +393,9 @@
       "gpu": false,
       "devicesPerIp": 1,
       "note": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "EUR",
       "paymentMethods": [
         "paypal"
       ],
@@ -384,6 +423,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 100,
+      "payCurrency": "FLUX",
       "paymentMethods": [
         "crypto"
       ],
@@ -411,6 +453,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -442,6 +487,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 50,
+      "payCurrency": "GLM",
       "paymentMethods": [
         "crypto"
       ],
@@ -469,6 +517,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "GRADIENT",
       "paymentMethods": [
         "crypto"
       ],
@@ -496,6 +547,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 10,
+      "payCurrency": "GRASS",
       "paymentMethods": [
         "crypto"
       ],
@@ -527,6 +581,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 8,
+      "payCurrency": "HNT",
       "paymentMethods": [
         "crypto"
       ],
@@ -552,6 +609,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": "Needs a Kaspa miner pointed at HeroMiners",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "KAS",
       "paymentMethods": [
         "crypto"
       ],
@@ -577,6 +637,9 @@
       "gpu": false,
       "devicesPerIp": 1,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -609,6 +672,9 @@
       "gpu": true,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 500,
+      "payCurrency": "IO",
       "paymentMethods": [
         "crypto"
       ],
@@ -636,6 +702,9 @@
       "gpu": false,
       "devicesPerIp": 1,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "crypto",
@@ -670,6 +739,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "KOII",
       "paymentMethods": [
         "crypto"
       ],
@@ -699,6 +771,9 @@
       "gpu": true,
       "devicesPerIp": null,
       "note": "Linux amd64, an NVIDIA GPU from Volta (sm_70) or newer, and NVIDIA Container Toolkit",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "PRL",
       "paymentMethods": [
         "crypto"
       ],
@@ -724,6 +799,9 @@
       "gpu": false,
       "devicesPerIp": 1,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 10,
+      "payCurrency": "MYST",
       "paymentMethods": [
         "crypto"
       ],
@@ -756,6 +834,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "N3",
       "paymentMethods": [
         "crypto"
       ],
@@ -785,6 +866,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "NC",
       "paymentMethods": [
         "crypto"
       ],
@@ -812,6 +896,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": "Android needs a SIM with mobile data; the desktop and browser clients publish no IP requirement.",
+      "earningsLow": 0,
+      "earningsHigh": 0,
+      "payCurrency": "NODR",
       "paymentMethods": [
         "crypto"
       ],
@@ -842,6 +929,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "NODL",
       "paymentMethods": [
         "crypto"
       ],
@@ -870,6 +960,9 @@
       "gpu": true,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 100,
+      "payCurrency": "NOS",
       "paymentMethods": [
         "crypto"
       ],
@@ -897,6 +990,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": "Needs a Bitcoin ASIC miner (a Bitaxe, an Antminer) pointed at mine.ocean.xyz:3334",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "BTC",
       "paymentMethods": [
         "crypto"
       ],
@@ -922,6 +1018,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -953,6 +1052,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal"
       ],
@@ -983,6 +1085,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -1011,6 +1116,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -1043,6 +1151,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 30,
+      "payCurrency": "PRE",
       "paymentMethods": [
         "crypto"
       ],
@@ -1071,6 +1182,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1100,6 +1214,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 15,
+      "payCurrency": "USDC",
       "paymentMethods": [
         "crypto"
       ],
@@ -1130,6 +1247,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -1160,6 +1280,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": "Proxyrack documents a 500-device limit per ACCOUNT and no per-IP limit. Datacentre IPs are accepted but reclassified to a lower rate.",
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "giftcard",
@@ -1192,6 +1315,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": "Repocket documents a five-device limit per ACCOUNT but publishes no per-IP device limit. The '2 devices per IP' figure repeated on review sites has no provider source, so CashPilot does not assert it.",
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "giftcard",
         "crypto"
@@ -1224,6 +1350,9 @@
       "gpu": true,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 100,
+      "payCurrency": "USD",
       "paymentMethods": [
         "paypal",
         "giftcard"
@@ -1252,6 +1381,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 30,
+      "payCurrency": "DVPN",
       "paymentMethods": [
         "crypto"
       ],
@@ -1279,6 +1411,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": "A stable public address with ports 9981 (TCP, consensus) and 9984 (TCP and UDP, renter contracts) forwarded. Datacenter/VPS hosting is common on Sia. The wallet needs Siacoin before the node can take contracts.",
+      "earningsLow": 0,
+      "earningsHigh": 2,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1309,6 +1444,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -1340,6 +1478,9 @@
       "gpu": false,
       "devicesPerIp": 1,
       "note": "Traffic through one public IP is split between the devices sharing it, so a second device on the same connection adds nothing.",
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1368,6 +1509,9 @@
       "gpu": true,
       "devicesPerIp": null,
       "note": "Linux amd64, an NVIDIA GPU and the NVIDIA Container Toolkit",
+      "earningsLow": 0,
+      "earningsHigh": 75,
+      "payCurrency": "PRL",
       "paymentMethods": [
         "crypto"
       ],
@@ -1393,6 +1537,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": "Storj nodes on the same /24 subnet share data allocation, reducing per-node earnings.",
+      "earningsLow": 0,
+      "earningsHigh": 15,
+      "payCurrency": "USDC",
       "paymentMethods": [
         "crypto"
       ],
@@ -1422,6 +1569,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": "Needs a Monero miner (XMRig) pointed at pool.supportxmr.com",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "XMR",
       "paymentMethods": [
         "crypto"
       ],
@@ -1447,6 +1597,9 @@
       "gpu": false,
       "devicesPerIp": 1,
       "note": "One Beacon earns per internet connection. Datacentre machines earn only on hosting providers Teneo has enabled, at half the Fragments and with no points or referral bonus. VPN connections never earn.",
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USDC",
       "paymentMethods": [
         "crypto"
       ],
@@ -1478,6 +1631,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 10,
+      "payCurrency": "TFUEL",
       "paymentMethods": [
         "crypto"
       ],
@@ -1507,6 +1663,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 30,
+      "payCurrency": "TNT",
       "paymentMethods": [
         "crypto"
       ],
@@ -1536,6 +1695,9 @@
       "gpu": false,
       "devicesPerIp": 0,
       "note": "Traffmonetizer ToS requires residential IP, but VPS nodes are accepted in practice.",
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto",
         "bank"
@@ -1567,6 +1729,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 8,
+      "payCurrency": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1592,6 +1757,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "UPT",
       "paymentMethods": [
         "crypto"
       ],
@@ -1620,6 +1788,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 5,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1650,6 +1821,9 @@
       "gpu": true,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 300,
+      "payCurrency": "USD",
       "paymentMethods": [
         "wise",
         "paypal",
@@ -1679,6 +1853,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 10,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1709,6 +1886,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 4,
+      "payCurrency": "USD",
       "paymentMethods": [
         "crypto"
       ],
@@ -1738,6 +1918,9 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 8,
+      "payCurrency": "XMR",
       "paymentMethods": [
         "crypto"
       ],
