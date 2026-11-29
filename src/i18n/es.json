@@ -533,7 +533,7 @@
     "title": "CashPilot on a VPS",
     "metaTitle": "Run CashPilot on a VPS",
     "description": "Which earners accept a VPS, how to count its rent against what it earns, and what to check in the host's terms.",
-    "lead": "A VPS is a virtual server that you rent by the month. It can run the CashPilot worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
+    "lead": "A VPS is a virtual server that you rent from a host. It can run the CashPilot worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
     "rent": {
       "title": "Count the rent",
       "p1": "A VPS costs a fixed fee each month, and it can easily earn less than that. CashPilot promises no earnings, and nothing on this page is a typical result.",
@@ -552,12 +552,13 @@
         "yearly": "Paid a year ahead",
         "contabo": "Before VAT, for the first 24 months",
         "hostinger": "Paid 24 months ahead, then $11.99 a month",
-        "netcup": "With a 12-month contract"
+        "netcup": "Before VAT, with a 12-month contract",
+        "vultr": "Billed by use, with no contract. This plan is offered only in New Jersey. Elsewhere, the cheapest plan costs $5.00 a month."
       }
     },
     "services": {
       "title": "Services that accept a VPS",
-      "lead": "On {date}, the CashPilot catalog lists {count} services that earn on a datacenter IP and need no GPU. The other services need a home connection, a GPU or an app that does not run in Docker.",
+      "lead": "On {date}, the CashPilot catalog lists {count} services that earn on a datacenter IP and need no GPU. A note under a service comes from the catalog. The other services need a home connection, a GPU or an app that does not run in Docker.",
       "link": "Sign up",
       "guide": "Guide"
     },

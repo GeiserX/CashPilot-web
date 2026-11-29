@@ -5,6 +5,7 @@ import ShopLink from "../../components/ShopLink.astro";
 import TypedCode from "../../components/TypedCode.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isReferral, runsOnVps } from "../../data";
+import { catalogText } from "../../lib/catalog-text";
 import { docs } from "../../lib/links";
 import { checked, hosts } from "../../lib/hosts";
 import { shops } from "../../lib/shops";
@@ -51,7 +52,11 @@ const vars = { runningCostsUrl: docs.runningCosts };
                     <th scope="row">
                       <ShopLink t={t} shop={shops[h.shop]} />
                     </th>
-                    <td dir="ltr">{t(h.per === "year" ? "vps.hosts.perYear" : "vps.hosts.perMonth", { price: h.price })}</td>
+                    <td
+                      set:html={t(h.per === "year" ? "vps.hosts.perYear" : "vps.hosts.perMonth", {
+                        price: `<span dir="ltr">${h.price}</span>`,
+                      })}
+                    />
                     <td>{t(`vps.hosts.terms.${h.terms}`)}</td>
                   </tr>
                 ))
@@ -73,6 +78,10 @@ const vars = { runningCostsUrl: docs.runningCosts };
                 {" "}
                 <a href={docs.guide(s.slug)}>{t("vps.services.guide")}</a>
                 <TypedCode t={t} service={s} idPrefix="vps" compact />
+                {(() => {
+                  const note = catalogText(data, t, s, "requirements.note");
+                  return note && <span class="vps__note" lang={note.lang}>{note.text}</span>;
+                })()}
               </li>
             ))
           }
@@ -118,6 +127,10 @@ const vars = { runningCostsUrl: docs.runningCosts };
   }
   .vps__hosts td {
     color: var(--muted);
+  }
+  .vps__note {
+    display: block;
+    font-size: 0.875rem;
   }
   .vps__name {
     color: var(--text);
