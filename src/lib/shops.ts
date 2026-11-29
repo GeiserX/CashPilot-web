@@ -34,6 +34,9 @@ const withParam =
     return out.href;
   };
 
+/** What every exchange entry shares: the crypto risk warning beside a paid link. */
+const exchange = { notice: "cashOut.risk.text" } as const;
+
 export const shops = {
   // Amazon Associates. One tag per marketplace, or Amazon's own geo-routing,
   // is the affiliates lane's choice. The plain link is amazon.com. The url is
@@ -69,15 +72,19 @@ export const shops = {
   vultr: { name: "Vultr", plain: "https://www.vultr.com/pricing/", url: null },
   // Exchanges for /cash-out/. The money-surfaces lane owns their programmes.
   // Every venue links plainly to the site in its ESMA register entry, always
-  // under the crypto risk warning; a paid link joins it once `url` is set.
-  bit2me: { name: "Bit2Me", plain: "https://bit2me.com/", url: null },
-  bitvavo: { name: "Bitvavo", plain: "https://bitvavo.com/", url: null },
-  bybiteu: { name: "Bybit EU", plain: "https://www.bybit.eu/", url: null },
-  coinbase: { name: "Coinbase", plain: "https://www.coinbase.com/", url: null },
-  cryptocom: { name: "Crypto.com", plain: "https://crypto.com/", url: null },
-  kraken: { name: "Kraken", plain: "https://www.kraken.com/", url: null },
-  kucoineu: { name: "KuCoin EU", plain: "https://www.kucoin.eu/", url: null },
-  okx: { name: "OKX", plain: "https://www.okx.com/", url: null },
+  // under the crypto risk warning; a paid link joins it once `url` is set, and
+  // /referrals/ then shows the same warning. Bullish links bullish.com, since
+  // the register's /home-de/ page is gone.
+  bit2me: { name: "Bit2Me", plain: "https://bit2me.com/", url: null, ...exchange },
+  bitstamp: { name: "Bitstamp", plain: "https://www.bitstamp.net/", url: null, ...exchange },
+  bitvavo: { name: "Bitvavo", plain: "https://bitvavo.com/", url: null, ...exchange },
+  bullish: { name: "Bullish", plain: "https://bullish.com/", url: null, ...exchange },
+  bybiteu: { name: "Bybit EU", plain: "https://www.bybit.eu/", url: null, ...exchange },
+  coinbase: { name: "Coinbase", plain: "https://www.coinbase.com/", url: null, ...exchange },
+  cryptocom: { name: "Crypto.com", plain: "https://crypto.com/", url: null, ...exchange },
+  kraken: { name: "Kraken", plain: "https://www.kraken.com/", url: null, ...exchange },
+  kucoineu: { name: "KuCoin EU", plain: "https://www.kucoin.eu/", url: null, ...exchange },
+  okx: { name: "OKX", plain: "https://www.okx.com/", url: null, ...exchange },
 } satisfies Record<string, Shop>;
 
 export type ShopId = keyof typeof shops;
