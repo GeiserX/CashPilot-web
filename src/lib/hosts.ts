@@ -22,8 +22,9 @@ export interface Host {
 export const hosts: Host[] = [
   // vc2-1c-0.5gb, the cheapest plan with an IPv4 address in the public
   // https://api.vultr.com/v2/plans, offered only in New Jersey (ewr). The
-  // $2.50 plan is IPv6-only. Elsewhere the cheapest is vc2-1c-1gb at $5.00.
-  // Billed by the hour.
+  // $2.50 plan is IPv6-only. In most other locations the cheapest is
+  // vc2-1c-1gb at $5.00; Honolulu and Milan do not offer it (checked against
+  // the API on 2026-11-29). Billed by the hour.
   { shop: "vultr", price: "$3.50", per: "month", terms: "vultr" },
   // 512 MiB, 1 vCPU; billed by the second, 60 s minimum.
   { shop: "digitalocean", price: "$4.00", per: "month", terms: "byUse" },
@@ -33,7 +34,7 @@ export const hosts: Host[] = [
   { shop: "contabo", price: "€4.40", per: "month", terms: "contabo" },
   // KVM 1, $6.49 a month on a 24-month prepay, renews at $11.99.
   { shop: "hostinger", price: "$6.49", per: "month", terms: "hostinger" },
-  // VPS 500 G12.5, 12-month contract: €8.26 with Germany's 19% VAT, so
-  // €6.94 before VAT, the same basis as Contabo.
-  { shop: "netcup", price: "€6.94", per: "month", terms: "netcup" },
+  // VPS 500 G12.5, 24-month contract: €5.40 plus €0.50 for the IPv4
+  // address, before VAT, the same basis and term as Contabo.
+  { shop: "netcup", price: "€5.90", per: "month", terms: "netcup" },
 ];
