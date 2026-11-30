@@ -22,12 +22,12 @@ const vars = {
 // commission never sets their order.
 const items: { key: string; shops: (ShopId | ShopLink)[] }[] = [
   { key: "own", shops: [] },
-  { key: "pi", shops: [{ id: "amazon", plain: "https://www.amazon.com/s?k=raspberry+pi+5" }, "raspberrypi"] },
+  { key: "pi", shops: [{ id: "amazon", plain: "https://www.amazon.com/s?k=raspberry+pi+5" }, "raspberrypi", "seeedstudio"] },
   { key: "minipc", shops: [{ id: "amazon", plain: "https://www.amazon.com/s?k=n100+mini+pc" }, "minisforum"] },
   { key: "bitaxe", shops: ["heliumdeploy"] },
 ];
 // Devices for other networks. CashPilot does not run or read them.
-const devices: (ShopId | ShopLink)[] = ["crypship", "freshminers", "heliumdeploy", "weatherxm"];
+const devices: (ShopId | ShopLink)[] = ["crypship", "freshminers", "heliumdeploy", "seeedstudio", "weatherxm"];
 // Deeper Connect is a catalog service, so its link and code come from the
 // catalog. A provider link always carries the code, so there is no plain one.
 const deeper = data.services.find((s) => s.slug === "deeper-network" && isLive(s) && isReferral(s));

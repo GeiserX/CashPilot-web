@@ -19,7 +19,7 @@ const groups = CATEGORY_ORDER.map((key) => ({
   key,
   services: referrals.filter((s) => s.category === key),
 })).filter((g) => g.services.length > 0);
-// Shops with an affiliate link (src/lib/shops.ts). None yet, so none show.
+// Shops with an affiliate link (src/lib/shops.ts).
 const shops = allLinked();
 ---
 <Base t={t} route="/referrals/" title={t("referrals.metaTitle")} description={t("referrals.description")}>
