@@ -42,6 +42,10 @@ export interface Service {
   earningsHigh?: number | null;
   /** The currency the service pays in (payment.currency), such as DPR. */
   payCurrency?: string | null;
+  /** Non-monetary payout verification verdict from rating.verdicts.payout_record. */
+  payoutRecord?: "good" | "fair" | "poor" | "unknown" | null;
+  /** ISO date when the catalog rating was last reviewed (rating.reviewed_on). */
+  ratingReviewedOn?: string | null;
   paymentMethods: string[];
   minimumPayout: string | null;
   docker: boolean;
@@ -136,6 +140,12 @@ export function toService(d: any): Service {
   const r = d.referral ?? {};
   const req = d.requirements ?? {};
   const pay = d.payment ?? {};
+  const rating = d.rating ?? {};
+  const rawRecord = rating.verdicts?.payout_record;
+  const payoutRecord =
+    rawRecord === "good" || rawRecord === "fair" || rawRecord === "poor" || rawRecord === "unknown"
+      ? rawRecord
+      : null;
   return {
     slug: String(d.slug),
     name: String(d.name),
@@ -163,6 +173,8 @@ export function toService(d: any): Service {
     earningsLow: d.earnings?.currency === "USD" ? num(d.earnings.monthly_low) : null,
     earningsHigh: d.earnings?.currency === "USD" ? num(d.earnings.monthly_high) : null,
     payCurrency: str(pay.currency),
+    payoutRecord,
+    ratingReviewedOn: str(rating.reviewed_on),
     paymentMethods: Array.isArray(pay.methods) ? pay.methods.map(String) : [],
     minimumPayout: str(pay.minimum_payout),
     docker: Boolean(d.docker?.image),

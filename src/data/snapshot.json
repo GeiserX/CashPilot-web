@@ -27,7 +27,9 @@
       ],
       "minimumPayout": "0.1 ETC (adjustable)",
       "docker": false,
-      "platforms": []
+      "platforms": [],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-25"
     },
     {
       "slug": "anyone-protocol",
@@ -58,7 +60,9 @@
       "platforms": [
         "docker",
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "bitping",
@@ -91,7 +95,9 @@
         "windows",
         "macos",
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "blockmesh",
@@ -121,7 +127,9 @@
       "docker": false,
       "platforms": [
         "browser-extension"
-      ]
+      ],
+      "payoutRecord": null,
+      "ratingReviewedOn": null
     },
     {
       "slug": "bytebenefit",
@@ -152,7 +160,9 @@
       "platforms": [
         "windows",
         "android"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "bytelixir",
@@ -183,7 +193,9 @@
       "platforms": [
         "windows",
         "android"
-      ]
+      ],
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "clore-ai",
@@ -213,7 +225,9 @@
       "docker": false,
       "platforms": [
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-27"
     },
     {
       "slug": "dawn",
@@ -243,7 +257,9 @@
       "docker": false,
       "platforms": [
         "browser-extension"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "deeper-network",
@@ -271,7 +287,9 @@
       ],
       "minimumPayout": null,
       "docker": false,
-      "platforms": []
+      "platforms": [],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "earncc",
@@ -303,7 +321,9 @@
         "windows",
         "macos",
         "linux"
-      ]
+      ],
+      "payoutRecord": null,
+      "ratingReviewedOn": null
     },
     {
       "slug": "earnfm",
@@ -337,7 +357,9 @@
       "platforms": [
         "docker",
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "earnapp",
@@ -373,7 +395,9 @@
         "macos",
         "linux",
         "android"
-      ]
+      ],
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "ebesucher",
@@ -403,7 +427,9 @@
       "docker": false,
       "platforms": [
         "browser-extension"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "flux",
@@ -433,7 +459,9 @@
       "docker": false,
       "platforms": [
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "gaganode",
@@ -467,7 +495,9 @@
         "macos",
         "linux",
         "android"
-      ]
+      ],
+      "payoutRecord": null,
+      "ratingReviewedOn": null
     },
     {
       "slug": "golem",
@@ -497,7 +527,9 @@
       "docker": false,
       "platforms": [
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "gradient",
@@ -527,7 +559,9 @@
       "docker": false,
       "platforms": [
         "browser-extension"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "grass",
@@ -561,7 +595,9 @@
         "macos",
         "android",
         "ios"
-      ]
+      ],
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "helium",
@@ -589,7 +625,9 @@
       ],
       "minimumPayout": null,
       "docker": false,
-      "platforms": []
+      "platforms": [],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "herominers-kas",
@@ -617,7 +655,9 @@
       ],
       "minimumPayout": "1 KAS (adjustable)",
       "docker": false,
-      "platforms": []
+      "platforms": [],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-25"
     },
     {
       "slug": "honeygain",
@@ -652,7 +692,9 @@
         "macos",
         "linux",
         "android"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "ionet",
@@ -682,7 +724,9 @@
       "docker": false,
       "platforms": [
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "iproyal",
@@ -719,7 +763,9 @@
         "linux",
         "android",
         "ios"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "koii",
@@ -751,7 +797,9 @@
         "windows",
         "macos",
         "linux"
-      ]
+      ],
+      "payoutRecord": null,
+      "ratingReviewedOn": null
     },
     {
       "slug": "kryptex-pearl",
@@ -779,7 +827,9 @@
       ],
       "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
       "docker": true,
-      "platforms": []
+      "platforms": [],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-25"
     },
     {
       "slug": "mysterium",
@@ -814,7 +864,9 @@
         "linux",
         "android",
         "browser-extension"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "network3",
@@ -846,7 +898,9 @@
         "windows",
         "macos",
         "linux"
-      ]
+      ],
+      "payoutRecord": null,
+      "ratingReviewedOn": null
     },
     {
       "slug": "nodepay",
@@ -876,7 +930,9 @@
       "docker": false,
       "platforms": [
         "browser-extension"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "noderr",
@@ -909,7 +965,9 @@
         "windows",
         "macos",
         "browser-extension"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "nodle",
@@ -940,7 +998,9 @@
       "platforms": [
         "ios",
         "android"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "nosana",
@@ -970,7 +1030,9 @@
       "docker": false,
       "platforms": [
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "ocean",
@@ -998,7 +1060,9 @@
       ],
       "minimumPayout": "0.01048576 BTC",
       "docker": false,
-      "platforms": []
+      "platforms": [],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-25"
     },
     {
       "slug": "packetshare",
@@ -1032,7 +1096,9 @@
         "windows",
         "macos",
         "linux"
-      ]
+      ],
+      "payoutRecord": null,
+      "ratingReviewedOn": null
     },
     {
       "slug": "packetstream",
@@ -1065,7 +1131,9 @@
         "windows",
         "linux",
         "android"
-      ]
+      ],
+      "payoutRecord": "fair",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "passiveapp",
@@ -1096,7 +1164,9 @@
       "docker": false,
       "platforms": [
         "windows"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "peer2profit",
@@ -1131,7 +1201,9 @@
         "macos",
         "linux",
         "android"
-      ]
+      ],
+      "payoutRecord": null,
+      "ratingReviewedOn": null
     },
     {
       "slug": "presearch",
@@ -1162,7 +1234,9 @@
       "platforms": [
         "docker",
         "linux"
-      ]
+      ],
+      "payoutRecord": null,
+      "ratingReviewedOn": null
     },
     {
       "slug": "proxybase",
@@ -1194,7 +1268,9 @@
         "docker",
         "windows",
         "linux"
-      ]
+      ],
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "proxybase-xyz",
@@ -1227,7 +1303,9 @@
         "linux",
         "macos",
         "windows"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "proxylite",
@@ -1260,7 +1338,9 @@
         "docker",
         "windows",
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "proxyrack",
@@ -1295,7 +1375,9 @@
         "windows",
         "macos",
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "repocket",
@@ -1330,7 +1412,9 @@
         "macos",
         "linux",
         "android"
-      ]
+      ],
+      "payoutRecord": "poor",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "salad",
@@ -1361,7 +1445,9 @@
       "docker": false,
       "platforms": [
         "windows"
-      ]
+      ],
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "sentinel-dvpn",
@@ -1391,7 +1477,9 @@
       "docker": false,
       "platforms": [
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "sia-hostd",
@@ -1424,7 +1512,9 @@
         "linux",
         "windows",
         "macos"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "speedshare",
@@ -1458,7 +1548,9 @@
         "windows",
         "macos",
         "linux"
-      ]
+      ],
+      "payoutRecord": null,
+      "ratingReviewedOn": null
     },
     {
       "slug": "spide",
@@ -1489,7 +1581,9 @@
       "platforms": [
         "windows",
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "srbminer-multi",
@@ -1517,7 +1611,9 @@
       ],
       "minimumPayout": "1 PRL (HeroMiners)",
       "docker": true,
-      "platforms": []
+      "platforms": [],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-26"
     },
     {
       "slug": "storj",
@@ -1549,7 +1645,9 @@
         "docker",
         "windows",
         "linux"
-      ]
+      ],
+      "payoutRecord": "fair",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "supportxmr",
@@ -1577,7 +1675,9 @@
       ],
       "minimumPayout": "0.1 XMR (automatic), 0.01 XMR on request",
       "docker": false,
-      "platforms": []
+      "platforms": [],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-25"
     },
     {
       "slug": "teneo",
@@ -1611,7 +1711,9 @@
         "linux",
         "android",
         "ios"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-27"
     },
     {
       "slug": "theta-edge",
@@ -1643,7 +1745,9 @@
         "windows",
         "macos",
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "titan",
@@ -1675,7 +1779,9 @@
         "windows",
         "macos",
         "android"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "traffmonetizer",
@@ -1709,7 +1815,9 @@
         "windows",
         "macos",
         "android"
-      ]
+      ],
+      "payoutRecord": "poor",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "unmineable",
@@ -1737,7 +1845,9 @@
       ],
       "minimumPayout": "Set per coin by unMineable (0.03 XMR on 2026-11-26)",
       "docker": true,
-      "platforms": []
+      "platforms": [],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-26"
     },
     {
       "slug": "uprock",
@@ -1768,7 +1878,9 @@
       "platforms": [
         "browser-extension",
         "android"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "urnetwork",
@@ -1801,7 +1913,9 @@
         "windows",
         "macos",
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "vast-ai",
@@ -1833,7 +1947,9 @@
       "docker": false,
       "platforms": [
         "linux"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-04"
     },
     {
       "slug": "wipter",
@@ -1866,7 +1982,9 @@
         "macos",
         "linux",
         "android"
-      ]
+      ],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-13"
     },
     {
       "slug": "wizardgain",
@@ -1898,7 +2016,9 @@
         "docker",
         "windows",
         "linux"
-      ]
+      ],
+      "payoutRecord": null,
+      "ratingReviewedOn": null
     },
     {
       "slug": "xmrig",
@@ -1926,7 +2046,9 @@
       ],
       "minimumPayout": "0.003 XMR (MoneroOcean, after you lower it)",
       "docker": true,
-      "platforms": []
+      "platforms": [],
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-11-25"
     }
   ],
   "catalogI18n": {},

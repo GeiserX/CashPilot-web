@@ -1,0 +1,265 @@
+---
+import Base from "../../layouts/Base.astro";
+import Disclosure from "../../components/Disclosure.astro";
+import { localeFromPath, localeParams, useT } from "../../i18n";
+import { getData, isLive, isReferral, type Service } from "../../data";
+import { docs, repo } from "../../lib/links";
+
+export const getStaticPaths = () => localeParams();
+const t = useT(localeFromPath(Astro.params.locale));
+const data = await getData();
+
+type StatusKey = "good" | "fair" | "poor" | "unknown";
+const statusOf = (s: Service): StatusKey => s.payoutRecord ?? "unknown";
+const STATUS_RANK: Record<StatusKey, number> = { good: 0, fair: 1, poor: 2, unknown: 3 };
+
+const services = data.services
+  .filter(isLive)
+  .sort((a, b) => STATUS_RANK[statusOf(a)] - STATUS_RANK[statusOf(b)] || a.name.localeCompare(b.name, "en"));
+
+const counts = {
+  good: services.filter((s) => statusOf(s) === "good").length,
+  fair: services.filter((s) => statusOf(s) === "fair").length,
+  poor: services.filter((s) => statusOf(s) === "poor").length,
+  unknown: services.filter((s) => statusOf(s) === "unknown").length,
+};
+
+const assetLabel = (s: Service): string => {
+  const methods = s.paymentMethods.map((m) => t(`payment.${m}`)).join(", ");
+  if (s.payCurrency && methods) return `${s.payCurrency} (${methods})`;
+  return s.payCurrency || methods || t("common.notStated");
+};
+
+const checkedDate = (s: Service): string => {
+  if (s.ratingReviewedOn) return t.date(`${s.ratingReviewedOn}T00:00:00Z`);
+  return t.date(data.fetchedAt);
+};
+---
+<Base t={t} route="/pulse/" title={t("pulse.metaTitle")} description={t("pulse.description")}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{t("pulse.title")}</h1>
+      <p>{t("pulse.lead")}</p>
+    </div>
+  </section>
+  <div class="container page-body">
+    <div class="prose">
+      <section aria-labelledby="h-scope">
+        <h2 id="h-scope">{t("pulse.scope.title")}</h2>
+        <p>{t("pulse.scope.p1")}</p>
+        <p set:html={t("pulse.scope.p2", { discussionsUrl: repo.discussions, ratingsUrl: docs.ratings })} />
+      </section>
+    </div>
+
+    <ul class="pulse__summary" aria-label={t("pulse.summary.label")}>
+      <li class="pulse__stat card">
+        <span class="pulse__stat-num">{t.num(counts.good)}</span>
+        <span class="pulse__stat-label">{t("pulse.status.good")}</span>
+      </li>
+      <li class="pulse__stat card">
+        <span class="pulse__stat-num">{t.num(counts.fair)}</span>
+        <span class="pulse__stat-label">{t("pulse.status.fair")}</span>
+      </li>
+      <li class="pulse__stat card">
+        <span class="pulse__stat-num">{t.num(counts.poor)}</span>
+        <span class="pulse__stat-label">{t("pulse.status.poor")}</span>
+      </li>
+      <li class="pulse__stat card">
+        <span class="pulse__stat-num">{t.num(counts.unknown)}</span>
+        <span class="pulse__stat-label">{t("pulse.status.unknown")}</span>
+      </li>
+    </ul>
+
+    <div class="table-wrap pulse__table" tabindex="0" role="region" aria-label={t("pulse.table.caption")}>
+      <table>
+        <caption class="visually-hidden">{t("pulse.table.caption")}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{t("pulse.table.provider")}</th>
+            <th scope="col">{t("pulse.table.status")}</th>
+            <th scope="col">{t("pulse.table.asset")}</th>
+            <th scope="col">{t("pulse.table.checked")}</th>
+            <th scope="col">{t("pulse.table.links")}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            services.map((s) => {
+              const st = statusOf(s);
+              const ref = isReferral(s);
+              return (
+                <tr id={`pulse-${s.slug}`}>
+                  <th scope="row">
+                    <span class="pulse__name">{s.name}</span>
+                    <span class="pulse__cat">{t(`categories.${s.category}`)}</span>
+                  </th>
+                  <td data-label={t("pulse.table.status")}>
+                    <span class={`pulse__badge pulse__badge--${st}`}>{t(`pulse.status.${st}`)}</span>
+                  </td>
+                  <td data-label={t("pulse.table.asset")}>{assetLabel(s)}</td>
+                  <td data-label={t("pulse.table.checked")}>{checkedDate(s)}</td>
+                  <td class="pulse__links" data-label={t("pulse.table.links")}>
+                    {ref && s.signupUrl ? (
+                      <>
+                        <a href={s.signupUrl} rel="sponsored noopener">{t("pulse.table.signUp")}</a>{" "}
+                        <span class="pulse__label">({t("paid.label")})</span>
+                        {s.website && (
+                          <>
+                            {" "}
+                            <span class="pulse__label">
+                              (<a href={s.website} rel="noopener">{t("paid.direct")}</a>)
+                            </span>
+                          </>
+                        )}
+                      </>
+                    ) : s.website ? (
+                      <a href={s.website} rel="noopener">{t("pulse.table.website")}</a>
+                    ) : null}
+                    {" "}
+                    <a href={docs.guide(s.slug)}>{t("pulse.table.guide")}</a>
+                  </td>
+                </tr>
+              );
+            })
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <div class="prose">
+      <Disclosure t={t} />
+      <section aria-labelledby="h-report">
+        <h2 id="h-report">{t("pulse.report.title")}</h2>
+        <p set:html={t("pulse.report.p1", { discussionsUrl: repo.discussions })} />
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page-body {
+    padding-bottom: var(--section);
+  }
+  .page-body .prose:first-child section:first-child h2 {
+    margin-top: 0.5rem;
+  }
+  .pulse__summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 1.75rem 0 0;
+    padding: 0;
+    list-style: none;
+    max-width: 52rem;
+  }
+  .pulse__stat {
+    display: grid;
+    gap: 0.2rem;
+    padding: 0.9rem 1rem;
+  }
+  .pulse__stat-num {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text);
+    font-variant-numeric: tabular-nums;
+  }
+  .pulse__stat-label {
+    font-size: 0.875rem;
+    color: var(--muted);
+  }
+  .pulse__table {
+    margin-top: 1.5rem;
+  }
+  .pulse__table th,
+  .pulse__table td {
+    padding: 0.75rem 0.9rem;
+    font-size: 0.9375rem;
+  }
+  .pulse__table td {
+    color: var(--muted);
+  }
+  .pulse__name {
+    display: block;
+    color: var(--text);
+    font-weight: 600;
+  }
+  .pulse__cat {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: var(--faint);
+  }
+  .pulse__badge {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    border: 1px solid var(--border-strong);
+    color: var(--text);
+    white-space: nowrap;
+  }
+  .pulse__badge--good {
+    border-color: #22c55e;
+  }
+  .pulse__badge--fair {
+    border-color: #eab308;
+  }
+  .pulse__badge--poor {
+    border-color: #f43f5e;
+  }
+  .pulse__badge--unknown {
+    color: var(--muted);
+  }
+  .pulse__label {
+    color: var(--faint);
+    font-size: 0.875rem;
+  }
+  .pulse__links {
+    min-width: 14rem;
+  }
+  @media (max-width: 760px) {
+    .pulse__summary {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .pulse__table {
+      border: 0;
+      background: none;
+      overflow: visible;
+    }
+    .pulse__table thead {
+      display: none;
+    }
+    .pulse__table table,
+    .pulse__table tbody,
+    .pulse__table tr,
+    .pulse__table th,
+    .pulse__table td {
+      display: block;
+    }
+    .pulse__table tr {
+      margin-bottom: 0.6rem;
+      padding: 0.85rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+    .pulse__table tbody th,
+    .pulse__table td {
+      padding: 0;
+      border: 0;
+      min-width: 0;
+    }
+    .pulse__table td {
+      margin-top: 0.35rem;
+      font-size: 0.875rem;
+    }
+    .pulse__table td[data-label]::before {
+      content: attr(data-label) ": ";
+      color: var(--faint);
+    }
+    .pulse__links {
+      margin-top: 0.5rem !important;
+    }
+  }
+</style>

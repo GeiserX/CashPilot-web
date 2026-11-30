@@ -723,7 +723,10 @@
     "credit": "Do những người đóng góp cho CashPilot xây dựng. Phần mềm tự do theo giấy phép GPL-3.0-or-later.",
     "hardware": "Hardware",
     "vps": "VPS hosting",
-    "cashOut": "Cash out"
+    "cashOut": "Cash out",
+    "pulse": "Provider Pulse",
+    "secureSetup": "Secure setup",
+    "trademark": "Trademark"
   },
   "categories": {
     "bandwidth": "Chia sẻ băng thông",
@@ -745,5 +748,70 @@
     "label": "Paid link",
     "direct": "direct link",
     "amazonNotice": "As an Amazon Associate I earn from qualifying purchases."
+  },
+  "secureSetup": {
+    "title": "Secure your setup",
+    "metaTitle": "Hardware wallets and privacy for CashPilot",
+    "description": "How to store crypto payouts on a hardware wallet, keep provider accounts separate, and avoid VPN bans on earner machines.",
+    "lead": "Keep your earned crypto off exchanges, use separate credentials for every provider, and fence earner machines off from your home network.",
+    "vpnWarning": {
+      "title": "Do not run a VPN on earner machines",
+      "text": "Do not install or enable a VPN on any device that runs bandwidth or DePIN earners. Most providers forbid VPN and datacenter traffic in their terms and will ban the account or forfeit unpaid balances. Use a VPN only on your personal devices, never on the box running earners."
+    },
+    "wallets": {
+      "title": "Hardware wallets",
+      "p1": "Several earners pay directly in crypto or tokens. Leaving those balances on a provider dashboard or an exchange exposes you to account freezes, platform shutdowns and theft.",
+      "p2": "A hardware wallet keeps your recovery phrase and signing keys offline on a dedicated device. Buy directly from the manufacturer rather than a third-party marketplace, and verify the tamper seal and firmware before sending funds.",
+      "links": "Hardware wallets:"
+    },
+    "privacy": {
+      "title": "Account hygiene and privacy",
+      "p1": "Give each earning provider its own email alias and a unique password from a password manager. That limits the fallout if one provider suffers a breach or sends unwanted mail.",
+      "p2": "Keep your personal browsing and mail separate from earner accounts, and remember not to route earner traffic through a VPN.",
+      "links": "Privacy tools:"
+    },
+    "network": {
+      "title": "Isolate your earner machines",
+      "p1": "Earner containers run third-party binaries on your connection. Fence them off from your home LAN so they can reach the internet and nothing else: <a href=\"{homeSecurityUrl}\">home network security guide</a>."
+    },
+    "how": {
+      "title": "How we choose links",
+      "p1": "Tools and hardware wallets appear in alphabetical order. When the project has an affiliate code with a vendor, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+    }
+  },
+  "pulse": {
+    "title": "Provider Pulse",
+    "metaTitle": "Provider Pulse: does it still pay?",
+    "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilot catalog.",
+    "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilot catalog. No private earnings figures or dollar amounts are published here.",
+    "scope": {
+      "title": "What this table shows",
+      "p1": "Each row shows only whether payouts have been verified, what asset or method the provider pays in, and when its catalog entry was last reviewed. Earnings vary widely by country and connection and are never stated as typical.",
+      "p2": "Status verdicts follow the published <a href=\"{ratingsUrl}\">rating method</a>. Have a recent payout confirmation or a missed payout to report? Share it in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+    },
+    "summary": {
+      "label": "Payout status summary"
+    },
+    "status": {
+      "good": "Verified paying",
+      "fair": "Delays reported",
+      "poor": "Issues reported",
+      "unknown": "Unverified"
+    },
+    "table": {
+      "caption": "Payout verification status for live CashPilot providers",
+      "provider": "Provider",
+      "status": "Payout status",
+      "asset": "Payout asset / method",
+      "checked": "Last reviewed",
+      "links": "Links",
+      "signUp": "Sign up",
+      "website": "Website",
+      "guide": "Guide"
+    },
+    "report": {
+      "title": "Report a payout status change",
+      "p1": "If a provider stops paying, changes its payout asset, or pays out reliably, open a thread in <a href=\"{discussionsUrl}\">GitHub Discussions</a> so the catalog entry can be reviewed and updated."
+    }
   }
 }

@@ -1,0 +1,71 @@
+---
+import Base from "../../layouts/Base.astro";
+import PaidLinks from "../../components/PaidLinks.astro";
+import { localeFromPath, localeParams, useT } from "../../i18n";
+import { docs } from "../../lib/links";
+import type { ShopId } from "../../lib/shops";
+
+export const getStaticPaths = () => localeParams();
+const t = useT(localeFromPath(Astro.params.locale));
+
+// Alphabetical order is enforced by PaidLinks; a commission never changes it.
+const wallets: ShopId[] = ["bitbox", "ledger", "trezor"];
+const privacyTools: ShopId[] = ["proton"];
+---
+<Base t={t} route="/secure-setup/" title={t("secureSetup.metaTitle")} description={t("secureSetup.description")}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{t("secureSetup.title")}</h1>
+      <p>{t("secureSetup.lead")}</p>
+    </div>
+  </section>
+  <div class="container page-body">
+    <section class="ss__warn card" aria-labelledby="h-vpn-warning">
+      <h2 id="h-vpn-warning">{t("secureSetup.vpnWarning.title")}</h2>
+      <p>{t("secureSetup.vpnWarning.text")}</p>
+    </section>
+
+    <div class="prose">
+      <section aria-labelledby="h-wallets">
+        <h2 id="h-wallets">{t("secureSetup.wallets.title")}</h2>
+        <p>{t("secureSetup.wallets.p1")}</p>
+        <p>{t("secureSetup.wallets.p2")}</p>
+        <PaidLinks t={t} shops={wallets} lead="secureSetup.wallets.links" />
+      </section>
+
+      <section aria-labelledby="h-privacy">
+        <h2 id="h-privacy">{t("secureSetup.privacy.title")}</h2>
+        <p>{t("secureSetup.privacy.p1")}</p>
+        <p>{t("secureSetup.privacy.p2")}</p>
+        <PaidLinks t={t} shops={privacyTools} lead="secureSetup.privacy.links" />
+      </section>
+
+      <section aria-labelledby="h-network">
+        <h2 id="h-network">{t("secureSetup.network.title")}</h2>
+        <p set:html={t("secureSetup.network.p1", { homeSecurityUrl: docs.homeSecurity })} />
+      </section>
+
+      <section aria-labelledby="h-how">
+        <h2 id="h-how">{t("secureSetup.how.title")}</h2>
+        <p>{t("secureSetup.how.p1")}</p>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page-body {
+    padding-bottom: var(--section);
+  }
+  .ss__warn {
+    max-width: 44rem;
+    border-inline-start: 3px solid var(--accent);
+  }
+  .ss__warn h2 {
+    font-size: 1.25rem;
+  }
+  .ss__warn p {
+    margin-top: 0.5rem;
+    color: var(--text);
+  }
+</style>

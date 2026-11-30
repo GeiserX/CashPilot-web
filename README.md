@@ -73,6 +73,7 @@ A sibling release workflow can send a `release` repository dispatch (`event_type
 - No personal data about anyone. Credit "CashPilot contributors".
 - No trackers, cookies, newsletters or third-party requests.
 
-## License
+## License & Trademark
 
-[GPL-3.0-or-later](LICENSE). CashPilot contributors.
+- Code: [GPL-3.0-or-later](LICENSE). CashPilot contributors.
+- Name and logo: [TRADEMARK.md](TRADEMARK.md).
