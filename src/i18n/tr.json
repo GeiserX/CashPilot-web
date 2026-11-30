@@ -486,131 +486,131 @@
     }
   },
   "hardware": {
-    "title": "Hardware for CashPilot",
-    "metaTitle": "Hardware that runs CashPilot",
-    "description": "Which hardware runs CashPilot and its earners, and how to check whether a new device can pay for itself.",
-    "lead": "You do not need new hardware. A machine that is on all day anyway is the cheapest place to run earners. Buy a device only when the numbers work for you.",
-    "buyAt": "Buy at:",
+    "title": "CashPilot için donanım",
+    "metaTitle": "CashPilot çalıştıran donanım",
+    "description": "CashPilot ve kazanç uygulamalarını hangi donanımın çalıştırdığı ve yeni bir cihazın kendini amorti edip edemeyeceğini nasıl kontrol edeceğiniz.",
+    "lead": "Yeni donanıma ihtiyacınız yok. Zaten gün boyu açık olan bir makine, kazanç uygulamalarını çalıştırmak için en ucuz yerdir. Bir cihazı yalnızca rakamlar sizin için tutarsa satın alın.",
+    "buyAt": "Satın alın:",
     "check": {
-      "title": "Check the numbers before you buy",
-      "p1": "Most devices never pay for themselves. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Before you buy, estimate the device's electricity cost. Multiply its wall draw in watts by 730 hours, divide by 1,000 and multiply by your price per kWh. For example, a 10 W device uses 7.3 kWh a month, which costs 2.19 at 0.30 a kWh. Compare that cost with what you expect the device to earn, and treat a seller's earnings figures as the best case. Once the device runs, enter its wall draw in its row of the Boxes table on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then sets that cost against what the device really earned, and shows the electricity price at which it breaks even."
+      "title": "Satın almadan önce rakamları kontrol edin",
+      "p1": "Çoğu cihaz kendini hiçbir zaman amorti etmez. CashPilot hiçbir kazanç vaat etmez ve bu sayfadaki hiçbir şey tipik bir sonuç değildir.",
+      "p2": "Satın almadan önce cihazın elektrik maliyetini tahmin edin. Prizden çektiği gücü watt cinsinden 730 saatle çarpın, 1.000'e bölün ve kWh başına fiyatınızla çarpın. Örneğin 10 W'lık bir cihaz ayda 7,3 kWh kullanır; bu da kWh başına 0,30 fiyatla 2,19 tutar. Bu maliyeti cihazın kazanmasını beklediğiniz tutarla karşılaştırın ve satıcının kazanç rakamlarını en iyi durum olarak görün. Cihaz çalışmaya başlayınca, prizden çektiği gücü Filo sayfasındaki Makineler tablosunda cihazın satırına girin. <a href=\"{runningCostsUrl}\">Çalıştırma maliyetleri</a> bölümü bu maliyeti cihazın gerçekte kazandığı tutarla karşılaştırır ve cihazın başa baş noktasına geldiği elektrik fiyatını gösterir."
     },
     "items": {
       "own": {
-        "title": "A computer you already own",
-        "text": "An old laptop, a desktop or a NAS that is on anyway costs you only the extra power the earners use. That is usually the best deal. Fence the earners off from your home network first: <a href=\"{homeSecurityUrl}\">how</a>."
+        "title": "Zaten sahip olduğunuz bir bilgisayar",
+        "text": "Zaten açık olan eski bir dizüstü bilgisayar, masaüstü bilgisayar veya NAS size yalnızca kazanç uygulamalarının kullandığı ek elektriğe mal olur. Bu genellikle en iyi seçenektir. Önce kazanç uygulamalarını ev ağınızdan bir bariyerle ayırın: <a href=\"{homeSecurityUrl}\">nasıl yapılır</a>."
       },
       "pi": {
-        "title": "Raspberry Pi and other ARM boards",
-        "text": "A small ARM board draws little power and runs the CashPilot worker. Not every earner has an image for ARM. Check the <a href=\"{armUrl}\">list of services on ARM</a> before you buy."
+        "title": "Raspberry Pi ve diğer ARM kartları",
+        "text": "Küçük bir ARM kartı az güç çeker ve CashPilot worker'ını çalıştırır. Her kazanç uygulamasının ARM için bir imajı yoktur. Satın almadan önce <a href=\"{armUrl}\">ARM'de çalışan hizmetlerin listesine</a> bakın."
       },
       "minipc": {
-        "title": "A mini PC with an x86 processor",
-        "text": "A small mini PC, for example one with an Intel N100 processor, runs every service that CashPilot deploys, except the ones that need a GPU. Measure its draw at the wall: it depends on the model, the power supply and the disks."
+        "title": "x86 işlemcili bir mini PC",
+        "text": "Küçük bir mini PC, örneğin Intel N100 işlemcili bir model, GPU gerektirenler dışında CashPilot'un dağıttığı her hizmeti çalıştırır. Prizden çektiği gücü ölçün: bu; modele, güç kaynağına ve disklere bağlıdır."
       },
       "bitaxe": {
-        "title": "Bitaxe and other small Bitcoin miners",
-        "text": "Solo mining with a small miner is a lottery. A miner at 1.2 TH/s has about a 1 in 16,000 chance a year to find a block. That figure divides the miner's hashes in a year by the hashes that one block needs (the difficulty × 2³²). It uses the network difficulty that <a href=\"https://mempool.space/mining\">mempool.space</a> showed on 27 November 2026 (145.09 T). Most owners never find one. A pool pays small, steady amounts instead. CashPilot reads <a href=\"{miningDevicesUrl}\">Bitaxe and other AxeOS miners</a> on your network."
+        "title": "Bitaxe ve diğer küçük Bitcoin madencileri",
+        "text": "Küçük bir madenciyle solo madencilik bir piyangodur. 1,2 TH/s hızındaki bir madencinin bir yılda blok bulma şansı yaklaşık 16.000'de 1'dir. Bu rakam, madencinin bir yıldaki hash sayısını bir bloğun gerektirdiği hash sayısına (zorluk × 2³²) bölerek elde edilir. <a href=\"https://mempool.space/mining\">mempool.space</a> sitesinin 27 Kasım 2026'da gösterdiği ağ zorluğunu (145,09 T) kullanır. Sahiplerin çoğu hiçbir zaman blok bulamaz. Bunun yerine bir havuz küçük ve düzenli tutarlar öder. CashPilot, ağınızdaki <a href=\"{miningDevicesUrl}\">Bitaxe ve diğer AxeOS madencilerini</a> okur."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first, for about $200 to $500. CashPilot does not run or read it. The CashPilot catalog expects it to earn {low} to {high} a month, paid in {token}, a token whose price can fall. The rewards also depend on a credit score that grows slowly. It may never pay for itself."
+        "text": "Deeper Connect, Deeper Network üzerinde kazanç sağlayan bir yönlendiricidir. Önce cihazı yaklaşık $200 ile $500 arasında bir fiyata satın alırsınız. CashPilot onu çalıştırmaz ve okumaz. CashPilot katalogu, cihazın ayda {low} ile {high} arası kazanmasını bekliyor; ödeme, fiyatı düşebilen bir token olan {token} ile yapılır. Ödüller ayrıca yavaş artan bir kredi puanına da bağlıdır. Cihaz kendini hiçbir zaman amorti etmeyebilir."
       },
       "devices": {
-        "title": "Devices for other networks",
-        "text": "Some networks pay for a device that you put outdoors or in a window, such as a WeatherXM weather station or a GEODNET satellite base station. CashPilot does not run or read these devices. We have no measured payback for them. Their rewards depend on where you put the device and on how many others are near it. They come in each network's own token, and its price can fall."
+        "title": "Diğer ağlar için cihazlar",
+        "text": "Bazı ağlar, dışarıya veya pencereye koyduğunuz bir cihaz için ödeme yapar; örneğin bir WeatherXM hava istasyonu veya bir GEODNET uydu baz istasyonu. CashPilot bu cihazları çalıştırmaz ve okumaz. Bunlar için ölçülmüş bir amorti süremiz yok. Ödülleri, cihazı nereye koyduğunuza ve yakınında kaç başka cihaz olduğuna bağlıdır. Ödüller her ağın kendi token'ı ile gelir ve bu token'ın fiyatı düşebilir."
       }
     },
-    "deeperLink": "Deeper Connect shop",
-    "deeperDisclosure": "If you buy through this link, Deeper pays the project a commission. It does not raise your price.",
+    "deeperLink": "Deeper Connect mağazası",
+    "deeperDisclosure": "Bu bağlantı üzerinden satın alırsanız Deeper projeye komisyon öder. Bu, ödediğiniz fiyatı artırmaz.",
     "how": {
-      "title": "How we choose shop links",
-      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. Both open the same page. A link to a service in the CashPilot catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
+      "title": "Mağaza bağlantılarını nasıl seçiyoruz",
+      "p1": "Her mağaza bağlantısı mağazanın kendi sayfasına gider ve mağazalar alfabetik sırayla gösterilir. Projenin bir mağazayla ortaklık kodu varsa o mağazanın bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz doğrudan bir bağlantı bulunur. İkisi de aynı sayfayı açar. CashPilot katalogundaki bir hizmete, örneğin Deeper Network'e giden bağlantı her zaman projenin referans kodunu taşır. Komisyon; ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
     }
   },
   "vps": {
-    "title": "CashPilot on a VPS",
-    "metaTitle": "Run CashPilot on a VPS",
-    "description": "Which earners accept a VPS, how to count its rent against what it earns, and what to check in the host's terms.",
-    "lead": "A VPS is a virtual server that you rent from a host. It can run the CashPilot worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
+    "title": "VPS üzerinde CashPilot",
+    "metaTitle": "CashPilot'u bir VPS üzerinde çalıştırın",
+    "description": "Hangi kazanç uygulamalarının VPS kabul ettiği, kirasını kazancıyla nasıl karşılaştıracağınız ve barındırma firmasının koşullarında neleri kontrol etmeniz gerektiği.",
+    "lead": "VPS, bir barındırma firmasından kiraladığınız sanal bir sunucudur. CashPilot worker'ını çalıştırabilir. Bant genişliği kazanç uygulamalarının çoğu barındırma IP'lerini reddeder, bu yüzden VPS üzerinde yalnızca bazı hizmetler kazanç sağlar.",
     "rent": {
-      "title": "Count the rent",
-      "p1": "A VPS costs a fixed fee each month, and it can easily earn less than that. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Enter the fee as the machine's rent in its row on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then takes the rent off what the machine earned and shows the net."
+      "title": "Kirayı hesaba katın",
+      "p1": "Bir VPS her ay sabit bir ücrete mal olur ve kolayca bundan daha az kazanabilir. CashPilot hiçbir kazanç vaat etmez ve bu sayfadaki hiçbir şey tipik bir sonuç değildir.",
+      "p2": "Ücreti, Filo sayfasında makinenin satırına kira olarak girin. <a href=\"{runningCostsUrl}\">Çalıştırma maliyetleri</a> bölümü kirayı makinenin kazancından düşer ve net tutarı gösterir."
     },
     "hosts": {
-      "title": "Hosts and their cheapest plans",
-      "lead": "This table shows the cheapest plan that each host listed on {date}. Hosts that bill by use come first, because a VPS that earns less than its rent costs you least when you can stop it at once. The others follow by price. Prices depend on your country, taxes and the length of the term, and they change often, so check the host's page before you rent.",
-      "host": "Host",
-      "from": "From",
-      "termsCol": "Terms",
-      "perMonth": "{price} a month",
-      "perYear": "{price} a year",
+      "title": "Barındırma firmaları ve en ucuz planları",
+      "lead": "Bu tablo, her barındırma firmasının {date} tarihinde listelediği en ucuz planı gösterir. Kullanıma göre ücretlendiren firmalar önce gelir, çünkü kirasından az kazanan bir VPS, onu hemen durdurabildiğinizde size en az maliyeti çıkarır. Diğerleri fiyata göre sıralanır. Fiyatlar ülkenize, vergilere ve sözleşme süresine bağlıdır ve sık değişir; bu yüzden kiralamadan önce firmanın sayfasını kontrol edin.",
+      "host": "Firma",
+      "from": "Başlangıç",
+      "termsCol": "Koşullar",
+      "perMonth": "Aylık {price}",
+      "perYear": "Yıllık {price}",
       "terms": {
-        "byUse": "Billed by use, with no contract",
-        "yearly": "Paid a year ahead",
-        "contabo": "Before VAT, for the first 24 months. A monthly contract adds a one-time setup fee.",
-        "hostinger": "Paid 24 months ahead, then $11.99 a month",
-        "netcup": "Before VAT, with a 24-month contract",
-        "vultr": "Billed by use, with no contract. This plan is offered only in New Jersey. In most other locations, the cheapest plan costs $5.00 a month."
+        "byUse": "Kullanıma göre ücretlendirilir, sözleşme yok",
+        "yearly": "Bir yıl peşin ödenir",
+        "contabo": "KDV hariç, ilk 24 ay için. Aylık sözleşmede bir defaya mahsus kurulum ücreti eklenir.",
+        "hostinger": "24 ay peşin ödenir, ardından ayda $11.99",
+        "netcup": "KDV hariç, 24 aylık sözleşmeyle",
+        "vultr": "Kullanıma göre faturalandırılır, sözleşme yoktur. Bu plan yalnızca New Jersey'de sunulur. Diğer çoğu konumda en ucuz plan ayda $5.00'dır."
       }
     },
     "services": {
-      "title": "Services that accept a VPS",
-      "lead": "On {date}, the CashPilot catalog lists {count} services that earn on a datacenter IP and need no GPU. A note under a service comes from the catalog. The other services need a home connection, a GPU or an app that does not run in Docker.",
-      "link": "Sign up",
-      "guide": "Guide"
+      "title": "VPS kabul eden hizmetler",
+      "lead": "{date} itibarıyla CashPilot kataloğu, veri merkezi IP'sinde kazanç sağlayan ve GPU gerektirmeyen {count} hizmet listeliyor. Bir hizmetin altındaki not katalogdan gelir. Diğer hizmetler bir ev bağlantısı, GPU ya da Docker'da çalışmayan bir uygulama gerektirir.",
+      "link": "Kaydol",
+      "guide": "Rehber"
     },
     "terms": {
-      "title": "Read the host's terms",
-      "p1": "Many hosts forbid mining on a VPS. Contabo, for example, says in its docs that its VPS plans do not allow cryptocurrency mining. Read your host's terms before you deploy a miner, because the host can suspend the server."
+      "title": "Barındırma firmasının koşullarını okuyun",
+      "p1": "Birçok barındırma firması VPS üzerinde madenciliği yasaklar. Örneğin Contabo, belgelerinde VPS planlarının kripto para madenciliğine izin vermediğini belirtir. Bir madenci dağıtmadan önce barındırma firmanızın koşullarını okuyun, çünkü firma sunucuyu askıya alabilir."
     },
     "how": {
-      "title": "How we choose host links",
-      "p1": "Each host link goes to the host's own page. The order comes from billing and price, as the table says. When the project has an affiliate code with a host, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Barındırma firması bağlantılarını nasıl seçiyoruz",
+      "p1": "Her barındırma firması bağlantısı, firmanın kendi sayfasına gider. Sıralama, tabloda belirtildiği gibi faturalandırma ve fiyata göre belirlenir. Projenin bir barındırma firmasıyla ortaklık kodu olduğunda, bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz bir doğrudan bağlantı bulunur. Komisyon; fiyatınızı, sıralamayı veya bu sayfanın söylediklerini değiştirmez."
     }
   },
   "cashOut": {
-    "title": "Cash out your tokens",
-    "metaTitle": "Where to sell the tokens you earn",
-    "description": "What to check before you sell the tokens that CashPilot users earn, wherever you live, and which venues with a MiCA authorisation sell them in the EU.",
-    "lead": "Some earners pay in their own token or in Bitcoin. This page covers {tokens}: what to check before you sell one, wherever you live, and which venues sell each one in the EU.",
+    "title": "Token'larınızı satarak para çekin",
+    "metaTitle": "Kazandığınız token'ları nerede satabilirsiniz",
+    "description": "Nerede yaşarsanız yaşayın, CashPilot kullanıcılarının kazandığı token'ları satmadan önce neleri kontrol etmeniz gerektiği ve AB'de bunları MiCA yetkisine sahip hangi platformların sattığı.",
+    "lead": "Bazı kazanç uygulamaları kendi token'larıyla veya Bitcoin ile ödeme yapar. Bu sayfa {tokens} konusunu ele alır: nerede yaşarsanız yaşayın birini satmadan önce neleri kontrol etmeniz gerektiği ve AB'de her birini hangi platformların sattığı.",
     "risk": {
-      "title": "Risk warning",
-      "text": "The price of a token can fall fast, and you can lose all of its value. A token with few buyers can be hard to sell at the price you see. A licence covers the venue. It does not protect you from a drop in the price of the token. This page is not financial or tax advice."
+      "title": "Risk uyarısı",
+      "text": "Bir token'ın fiyatı hızla düşebilir ve tüm değerini kaybedebilirsiniz. Alıcısı az olan bir token'ı gördüğünüz fiyattan satmak zor olabilir. Lisans platformu kapsar. Sizi token'ın fiyatındaki bir düşüşe karşı korumaz. Bu sayfa finansal veya vergi tavsiyesi değildir."
     },
     "anywhere": {
-      "title": "Before you sell, wherever you live",
-      "licensed": "Use a venue that your country licenses for crypto services. Your financial regulator keeps a public register of them.",
-      "network": "Check that the venue lists the token on the network that you send it on. A token sent on the wrong network can be lost.",
-      "small": "Send a small amount first, and send the rest after it arrives.",
-      "tax": "In many countries a sale of a token is taxable. CashPilot can <a href=\"{incomeExportUrl}\">export what you earned</a> for your tax records."
+      "title": "Satmadan önce, nerede yaşarsanız yaşayın",
+      "licensed": "Ülkenizin kripto hizmetleri için lisans verdiği bir platform kullanın. Finansal düzenleyici kurumunuz bunların herkese açık bir sicilini tutar.",
+      "network": "Platformun, token'ı göndereceğiniz ağda listelediğini kontrol edin. Yanlış ağda gönderilen bir token kaybolabilir.",
+      "small": "Önce küçük bir miktar gönderin, o ulaştıktan sonra kalanını gönderin.",
+      "tax": "Birçok ülkede token satışı vergiye tabidir. CashPilot, vergi kayıtlarınız için <a href=\"{incomeExportUrl}\">kazandıklarınızı dışa aktarabilir</a>."
     },
     "eu": {
-      "title": "In the EU",
-      "lead": "MiCA is the EU law for crypto-asset services. Since 1 July 2026, a firm needs a MiCA authorisation, or must be a bank or other licensed financial firm that notified its regulator under MiCA, to offer crypto services in the EU. The table lists the venues with a MiCA authorisation that sell each token."
+      "title": "AB'de",
+      "lead": "MiCA, kripto varlık hizmetlerine ilişkin AB yasasıdır. 1 Temmuz 2026'dan bu yana, AB'de kripto hizmetleri sunmak için bir firmanın MiCA yetkisine sahip olması ya da MiCA kapsamında düzenleyici kurumuna bildirimde bulunmuş bir banka veya başka bir lisanslı finans firması olması gerekir. Tablo, her token'ı satan ve MiCA yetkisine sahip platformları listeler."
     },
     "table": {
-      "caption": "Where each token can be sold in the EU",
+      "caption": "Her token'ın AB'de satılabileceği yerler",
       "token": "Token",
-      "authorised": "Venues with a MiCA authorisation",
-      "none": "None found"
+      "authorised": "MiCA yetkisine sahip platformlar",
+      "none": "Bulunamadı"
     },
-    "noVenue": "On its first page of venues, {symbol} has only these: {venues}. None of them holds a MiCA authorisation. A venue without one, or without a notification under MiCA, may not legally offer crypto services to EU customers. A decentralised exchange has no operator that answers to a regulator, so you carry more risk there.",
+    "noVenue": "{symbol} için platformların ilk sayfasında yalnızca şunlar var: {venues}. Bunların hiçbiri MiCA yetkisine sahip değil. Bu yetkisi veya MiCA kapsamında bildirimi olmayan bir platform, AB'deki müşterilere yasal olarak kripto hizmetleri sunamayabilir. Merkeziyetsiz bir borsanın bir düzenleyici kuruma hesap veren bir işletmecisi yoktur, bu yüzden orada daha fazla risk taşırsınız.",
     "notes": {
-      "storj": "For older STORJ balances. Storj now pays in USDC.",
-      "xmr": "We found no venue with a MiCA authorisation that offers XMR to EU customers. Kraken delisted it in the EEA in 2024. From 10 July 2027, the EU anti-money-laundering regulation bars these venues from handling it.",
-      "grass": "For GRASS tokens. Grass pays its Stage 2 rewards in USDC instead: claim them on the Grass dashboard by 22 January 2027."
+      "storj": "Eski STORJ bakiyeleri için. Storj artık USDC ile ödeme yapıyor.",
+      "xmr": "AB müşterilerine XMR sunan, MiCA yetkisine sahip bir platform bulamadık. Kraken, 2024'te XMR'yi AEA'da listeden çıkardı. 10 Temmuz 2027'den itibaren AB kara para aklamayla mücadele düzenlemesi bu platformların XMR ile işlem yapmasını yasaklıyor.",
+      "grass": "GRASS token'ları için. Grass, Stage 2 ödüllerini bunun yerine USDC ile ödüyor: bunları 22 Ocak 2027'ye kadar Grass panosunda talep edin."
     },
-    "checked": "Checked on {date}. Every venue in the table holds a CASP authorisation in ESMA's interim MiCA register, in the version of {registerDate} on <a href=\"{registerUrl}\">ESMA's MiCA page</a>. Bybit EU and KuCoin EU are listed where their own EU market list has the token. OKX is listed where its EEA site has the token. That site shows the same list as OKX's global site. The other venues are listed from the first page of venues for the token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
+    "checked": "{date} tarihinde kontrol edildi. Tablodaki her platform, ESMA'nın geçici MiCA sicilinin <a href=\"{registerUrl}\">ESMA'nın MiCA sayfasındaki</a> {registerDate} sürümünde CASP yetkisine sahiptir. Bybit EU ve KuCoin EU, kendi AB piyasa listelerinde token bulunduğunda listelenir. OKX, AEA sitesinde token bulunduğunda listelenir. Bu site, OKX'in küresel sitesiyle aynı listeyi gösterir. Diğer platformlar, CoinGecko'da token için platformların ilk sayfasından listelenir. Listeler eksiksiz değildir. Bir token göndermeden önce platformu kontrol edin ve platformun belirttiği yatırma ağını kullanın.",
     "elsewhere": {
-      "title": "Outside the EU",
-      "p1": "We have not checked venues outside the EU yet. Use the checks above and your regulator's register to choose one."
+      "title": "AB dışında",
+      "p1": "AB dışındaki platformları henüz kontrol etmedik. Birini seçmek için yukarıdaki kontrolleri ve düzenleyici kurumunuzun sicilini kullanın."
     },
     "how": {
-      "title": "How we choose venue links",
-      "p1": "Every venue links to its own site, and venues show in alphabetical order. When the project has an affiliate code with a venue, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change which venues are listed, the order or what this page says."
+      "title": "Platform bağlantılarını nasıl seçiyoruz",
+      "p1": "Her platform kendi sitesine bağlantı verir ve platformlar alfabetik sırayla gösterilir. Projenin bir platformla ortaklık kodu olduğunda, bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz bir doğrudan bağlantı bulunur. Komisyon; hangi platformların listelendiğini, sıralamayı veya bu sayfanın söylediklerini değiştirmez."
     }
   },
   "referrals": {
@@ -634,8 +634,8 @@
     "toc": "Bir gruba git",
     "tocCount": "{count} referans bağlantılı",
     "caption": "{group}: referans bağlantıları ve her birinin sağladıkları",
-    "shopsTitle": "Shops",
-    "shopsLead": "These shops pay the project a commission on what you buy through their links. The commission does not change your price."
+    "shopsTitle": "Mağazalar",
+    "shopsLead": "Bu mağazalar, bağlantıları üzerinden satın aldıklarınız için projeye komisyon öder. Komisyon fiyatınızı değiştirmez."
   },
   "privacy": {
     "title": "Gizlilik",
@@ -721,12 +721,12 @@
     "contact": "İletişim",
     "legal": "Yerel yasaları ve internet sağlayıcınızın koşullarını kontrol edin. Finansal tavsiye değildir.",
     "credit": "CashPilot'a katkıda bulunanlar tarafından geliştirilmiştir. GPL-3.0-or-later lisanslı özgür yazılım.",
-    "hardware": "Hardware",
-    "vps": "VPS hosting",
-    "cashOut": "Cash out",
-    "pulse": "Provider Pulse",
-    "secureSetup": "Secure setup",
-    "trademark": "Trademark"
+    "hardware": "Donanım",
+    "vps": "VPS barındırma",
+    "cashOut": "Para çekme",
+    "pulse": "Sağlayıcı Nabzı",
+    "secureSetup": "Güvenli kurulum",
+    "trademark": "Ticari marka"
   },
   "categories": {
     "bandwidth": "Bant genişliği paylaşımı",
@@ -745,73 +745,73 @@
     "stripe": "Stripe"
   },
   "paid": {
-    "label": "Paid link",
-    "direct": "direct link",
-    "amazonNotice": "As an Amazon Associate I earn from qualifying purchases."
+    "label": "Ücretli bağlantı",
+    "direct": "doğrudan bağlantı",
+    "amazonNotice": "Bir Amazon Ortağı olarak, uygun satın alımlardan kazanç elde ediyorum."
   },
   "secureSetup": {
-    "title": "Secure your setup",
-    "metaTitle": "Hardware wallets and privacy for CashPilot",
-    "description": "How to store crypto payouts on a hardware wallet, keep provider accounts separate, and avoid VPN bans on earner machines.",
-    "lead": "Keep your earned crypto off exchanges, use separate credentials for every provider, and fence earner machines off from your home network.",
+    "title": "Kurulumunuzu güvenceye alın",
+    "metaTitle": "CashPilot için donanım cüzdanları ve gizlilik",
+    "description": "Kripto ödemelerini bir donanım cüzdanında saklama, sağlayıcı hesaplarını ayrı tutma ve kazanç uygulaması çalıştıran makinelerde VPN yasaklarından kaçınma.",
+    "lead": "Kazandığınız kriptoyu borsalarda tutmayın, her sağlayıcı için ayrı kimlik bilgileri kullanın ve kazanç uygulaması çalıştıran makineleri bir bariyerle ev ağınızdan ayırın.",
     "vpnWarning": {
-      "title": "Do not run a VPN on earner machines",
-      "text": "Do not install or enable a VPN on any device that runs bandwidth or DePIN earners. Most providers forbid VPN and datacenter traffic in their terms and will ban the account or forfeit unpaid balances. Use a VPN only on your personal devices, never on the box running earners."
+      "title": "Kazanç uygulaması çalıştıran makinelerde VPN kullanmayın",
+      "text": "Bant genişliği veya DePIN kazanç uygulamaları çalıştıran hiçbir cihaza VPN kurmayın veya etkinleştirmeyin. Çoğu sağlayıcı koşullarında VPN ve veri merkezi trafiğini yasaklar; hesabı yasaklar veya ödenmemiş bakiyelere el koyar. VPN'i yalnızca kişisel cihazlarınızda kullanın, kazanç uygulamalarını çalıştıran makinede asla kullanmayın."
     },
     "wallets": {
-      "title": "Hardware wallets",
-      "p1": "Several earners pay directly in crypto or tokens. Leaving those balances on a provider dashboard or an exchange exposes you to account freezes, platform shutdowns and theft.",
-      "p2": "A hardware wallet keeps your recovery phrase and signing keys offline on a dedicated device. Buy directly from the manufacturer rather than a third-party marketplace, and verify the tamper seal and firmware before sending funds.",
-      "links": "Hardware wallets:"
+      "title": "Donanım cüzdanları",
+      "p1": "Bazı kazanç uygulamaları doğrudan kripto veya token ile ödeme yapar. Bu bakiyeleri bir sağlayıcı panosunda veya bir borsada bırakmak sizi hesap dondurma, platform kapanması ve hırsızlık risklerine açık hâle getirir.",
+      "p2": "Donanım cüzdanı, kurtarma ifadenizi ve imzalama anahtarlarınızı özel bir cihazda çevrimdışı tutar. Üçüncü taraf pazar yerleri yerine doğrudan üreticiden satın alın ve para göndermeden önce koruma mührünü ve yazılımı (firmware) doğrulayın.",
+      "links": "Donanım cüzdanları:"
     },
     "privacy": {
-      "title": "Account hygiene and privacy",
-      "p1": "Give each earning provider its own email alias and a unique password from a password manager. That limits the fallout if one provider suffers a breach or sends unwanted mail.",
-      "p2": "Keep your personal browsing and mail separate from earner accounts, and remember not to route earner traffic through a VPN.",
-      "links": "Privacy tools:"
+      "title": "Hesap hijyeni ve gizlilik",
+      "p1": "Her kazanç sağlayıcısına kendi e-posta takma adını ve bir parola yöneticisinden alınmış benzersiz bir parola verin. Böylece bir sağlayıcı veri ihlali yaşarsa veya istenmeyen e-posta gönderirse zarar sınırlı kalır.",
+      "p2": "Kişisel tarama ve e-postanızı kazanç uygulaması hesaplarından ayrı tutun ve kazanç uygulaması trafiğini bir VPN üzerinden yönlendirmemeyi unutmayın.",
+      "links": "Gizlilik araçları:"
     },
     "network": {
-      "title": "Isolate your earner machines",
-      "p1": "Earner containers run third-party binaries on your connection. Fence them off from your home LAN so they can reach the internet and nothing else: <a href=\"{homeSecurityUrl}\">home network security guide</a>."
+      "title": "Kazanç uygulaması çalıştıran makinelerinizi yalıtın",
+      "p1": "Kazanç uygulaması konteynerleri, bağlantınız üzerinde üçüncü taraf programlar çalıştırır. İnternete erişebilmeleri ve başka hiçbir yere erişememeleri için onları bir bariyerle ev LAN'ınızdan ayırın: <a href=\"{homeSecurityUrl}\">ev ağı güvenliği rehberi</a>."
     },
     "how": {
-      "title": "How we choose links",
-      "p1": "Tools and hardware wallets appear in alphabetical order. When the project has an affiliate code with a vendor, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Bağlantıları nasıl seçiyoruz",
+      "p1": "Araçlar ve donanım cüzdanları alfabetik sırayla listelenir. Projenin bir satıcıyla ortaklık kodu olduğunda, bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodu içermeyen doğrudan bir bağlantı bulunur. Komisyon, ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
     }
   },
   "pulse": {
-    "title": "Provider Pulse",
-    "metaTitle": "Provider Pulse: does it still pay?",
-    "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilot catalog.",
-    "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilot catalog. No private earnings figures or dollar amounts are published here.",
+    "title": "Sağlayıcı Nabzı",
+    "metaTitle": "Sağlayıcı Nabzı: hâlâ ödüyor mu?",
+    "description": "CashPilot kataloğundaki her etkin sağlayıcı için ödeme doğrulama durumu, ödeme varlıkları ve inceleme tarihleri.",
+    "lead": "Bir sağlayıcı hâlâ ödüyor mu? Bu sayfa, CashPilot kataloğundaki ödeme doğrulama durumunu, ödeme varlık türlerini ve inceleme tarihlerini gösterir. Burada hiçbir özel kazanç rakamı veya dolar tutarı yayımlanmaz.",
     "scope": {
-      "title": "What this table shows",
-      "p1": "Each row shows only whether payouts have been verified, what asset or method the provider pays in, and when its catalog entry was last reviewed. Earnings vary widely by country and connection and are never stated as typical.",
-      "p2": "Status verdicts follow the published <a href=\"{ratingsUrl}\">rating method</a>. Have a recent payout confirmation or a missed payout to report? Share it in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+      "title": "Bu tablo neyi gösteriyor",
+      "p1": "Her satır yalnızca ödemelerin doğrulanıp doğrulanmadığını, sağlayıcının hangi varlık veya yöntemle ödeme yaptığını ve katalog kaydının en son ne zaman incelendiğini gösterir. Kazanç ülkeye ve bağlantıya göre büyük ölçüde değişir ve asla tipik olarak belirtilmez.",
+      "p2": "Durum kararları yayımlanmış <a href=\"{ratingsUrl}\">derecelendirme yöntemine</a> göre verilir. Bildirmek istediğiniz yakın tarihli bir ödeme onayı veya gecikmiş bir ödeme mi var? <a href=\"{discussionsUrl}\">GitHub Discussions</a> üzerinden paylaşın."
     },
     "summary": {
-      "label": "Payout status summary"
+      "label": "Ödeme durumu özeti"
     },
     "status": {
-      "good": "Verified paying",
-      "fair": "Delays reported",
-      "poor": "Issues reported",
-      "unknown": "Unverified"
+      "good": "Ödediği doğrulandı",
+      "fair": "Gecikme bildirildi",
+      "poor": "Sorun bildirildi",
+      "unknown": "Doğrulanmadı"
     },
     "table": {
-      "caption": "Payout verification status for live CashPilot providers",
-      "provider": "Provider",
-      "status": "Payout status",
-      "asset": "Payout asset / method",
-      "checked": "Last reviewed",
-      "links": "Links",
-      "signUp": "Sign up",
-      "website": "Website",
-      "guide": "Guide"
+      "caption": "Etkin CashPilot sağlayıcıları için ödeme doğrulama durumu",
+      "provider": "Sağlayıcı",
+      "status": "Ödeme durumu",
+      "asset": "Ödeme varlığı / yöntemi",
+      "checked": "Son inceleme",
+      "links": "Bağlantılar",
+      "signUp": "Kaydol",
+      "website": "Web sitesi",
+      "guide": "Rehber"
     },
     "report": {
-      "title": "Report a payout status change",
-      "p1": "If a provider stops paying, changes its payout asset, or pays out reliably, open a thread in <a href=\"{discussionsUrl}\">GitHub Discussions</a> so the catalog entry can be reviewed and updated."
+      "title": "Ödeme durumu değişikliğini bildirin",
+      "p1": "Bir sağlayıcı ödeme yapmayı bırakırsa, ödeme varlığını değiştirirse veya güvenilir şekilde ödeme yapıyorsa, katalog girdisinin incelenip güncellenebilmesi için <a href=\"{discussionsUrl}\">GitHub Discussions</a> üzerinde bir konu açın."
     }
   }
 }

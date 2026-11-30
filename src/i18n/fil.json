@@ -486,131 +486,131 @@
     }
   },
   "hardware": {
-    "title": "Hardware for CashPilot",
-    "metaTitle": "Hardware that runs CashPilot",
-    "description": "Which hardware runs CashPilot and its earners, and how to check whether a new device can pay for itself.",
-    "lead": "You do not need new hardware. A machine that is on all day anyway is the cheapest place to run earners. Buy a device only when the numbers work for you.",
-    "buyAt": "Buy at:",
+    "title": "Hardware para sa CashPilot",
+    "metaTitle": "Hardware na nagpapatakbo ng CashPilot",
+    "description": "Aling hardware ang nagpapatakbo ng CashPilot at ng mga earner app nito, at paano tingnan kung kaya ng isang bagong device na bayaran ang sarili nito.",
+    "lead": "Hindi mo kailangan ng bagong hardware. Ang makinang bukas na buong araw ang pinakamurang lugar para patakbuhin ang mga earner app. Bumili lang ng device kapag pumapasok sa iyo ang kuwenta.",
+    "buyAt": "Bilhin sa:",
     "check": {
-      "title": "Check the numbers before you buy",
-      "p1": "Most devices never pay for themselves. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Before you buy, estimate the device's electricity cost. Multiply its wall draw in watts by 730 hours, divide by 1,000 and multiply by your price per kWh. For example, a 10 W device uses 7.3 kWh a month, which costs 2.19 at 0.30 a kWh. Compare that cost with what you expect the device to earn, and treat a seller's earnings figures as the best case. Once the device runs, enter its wall draw in its row of the Boxes table on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then sets that cost against what the device really earned, and shows the electricity price at which it breaks even."
+      "title": "Kuwentahin muna bago bumili",
+      "p1": "Karamihan sa mga device ay hindi kailanman nababayaran ang sarili nila. Walang ipinapangakong kita ang CashPilot, at walang anuman sa page na ito ang karaniwang resulta.",
+      "p2": "Bago bumili, tantiyahin ang gastos sa kuryente ng device. I-multiply ang konsumo nito sa saksakan (sa watts) sa 730 oras, i-divide sa 1,000 at i-multiply sa presyo mo kada kWh. Halimbawa, ang device na 10 W ay gumagamit ng 7.3 kWh kada buwan, na nagkakahalaga ng 2.19 sa 0.30 kada kWh. Ikumpara ang gastos na iyon sa inaasahan mong kikitain ng device, at ituring na pinakamagandang posibleng resulta ang mga numero ng kita mula sa nagbebenta. Kapag tumatakbo na ang device, ilagay ang konsumo nito sa saksakan sa hanay nito sa talahanayan ng mga makina sa page ng fleet. Pagkatapos, itatapat ng block na <a href=\"{runningCostsUrl}\">Gastos sa pagpapatakbo</a> ang gastos na iyon sa totoong kinita ng device, at ipapakita ang presyo ng kuryente kung saan ito break-even."
     },
     "items": {
       "own": {
-        "title": "A computer you already own",
-        "text": "An old laptop, a desktop or a NAS that is on anyway costs you only the extra power the earners use. That is usually the best deal. Fence the earners off from your home network first: <a href=\"{homeSecurityUrl}\">how</a>."
+        "title": "Computer na pag-aari mo na",
+        "text": "Ang lumang laptop, desktop o NAS na bukas naman talaga ay ang dagdag na kuryenteng ginagamit lang ng mga earner app ang gastos mo. Kadalasan, iyon ang pinakamagandang deal. Lagyan muna ng bakod ang mga earner app para mahiwalay sa home network mo: <a href=\"{homeSecurityUrl}\">paano</a>."
       },
       "pi": {
-        "title": "Raspberry Pi and other ARM boards",
-        "text": "A small ARM board draws little power and runs the CashPilot worker. Not every earner has an image for ARM. Check the <a href=\"{armUrl}\">list of services on ARM</a> before you buy."
+        "title": "Raspberry Pi at iba pang ARM board",
+        "text": "Kaunti lang ang kuryenteng kinokonsumo ng maliit na ARM board at kaya nitong patakbuhin ang CashPilot worker. Hindi lahat ng earner app ay may image para sa ARM. Tingnan ang <a href=\"{armUrl}\">listahan ng mga serbisyo sa ARM</a> bago bumili."
       },
       "minipc": {
-        "title": "A mini PC with an x86 processor",
-        "text": "A small mini PC, for example one with an Intel N100 processor, runs every service that CashPilot deploys, except the ones that need a GPU. Measure its draw at the wall: it depends on the model, the power supply and the disks."
+        "title": "Mini PC na may x86 processor",
+        "text": "Ang maliit na mini PC, halimbawa ang may Intel N100 processor, ay kayang patakbuhin ang bawat serbisyong dine-deploy ng CashPilot, maliban sa mga nangangailangan ng GPU. Sukatin ang konsumo nito sa saksakan: nakadepende ito sa modelo, sa power supply at sa mga disk."
       },
       "bitaxe": {
-        "title": "Bitaxe and other small Bitcoin miners",
-        "text": "Solo mining with a small miner is a lottery. A miner at 1.2 TH/s has about a 1 in 16,000 chance a year to find a block. That figure divides the miner's hashes in a year by the hashes that one block needs (the difficulty × 2³²). It uses the network difficulty that <a href=\"https://mempool.space/mining\">mempool.space</a> showed on 27 November 2026 (145.09 T). Most owners never find one. A pool pays small, steady amounts instead. CashPilot reads <a href=\"{miningDevicesUrl}\">Bitaxe and other AxeOS miners</a> on your network."
+        "title": "Bitaxe at iba pang maliliit na Bitcoin miner",
+        "text": "Parang lotto ang solo mining gamit ang maliit na miner. Ang miner na 1.2 TH/s ay may humigit-kumulang 1 sa 16,000 na tsansa kada taon na makahanap ng block. Kinukuha ang numerong iyon sa pag-divide ng mga hash ng miner sa isang taon sa mga hash na kailangan ng isang block (ang difficulty × 2³²). Ginagamit nito ang network difficulty na ipinakita ng <a href=\"https://mempool.space/mining\">mempool.space</a> noong 27 Nobyembre 2026 (145.09 T). Karamihan sa mga may-ari ay hindi kailanman nakakahanap ng isa. Sa halip, ang pool ay nagbabayad ng maliliit at tuloy-tuloy na halaga. Binabasa ng CashPilot ang <a href=\"{miningDevicesUrl}\">Bitaxe at iba pang AxeOS miner</a> sa network mo."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first, for about $200 to $500. CashPilot does not run or read it. The CashPilot catalog expects it to earn {low} to {high} a month, paid in {token}, a token whose price can fall. The rewards also depend on a credit score that grows slowly. It may never pay for itself."
+        "text": "Ang Deeper Connect ay router na kumikita sa Deeper Network. Bibilhin mo muna ang device, sa humigit-kumulang $200 hanggang $500. Hindi ito pinapatakbo o binabasa ng CashPilot. Inaasahan ng katalogo ng CashPilot na kikita ito ng {low} hanggang {high} kada buwan, na binabayaran sa {token}, isang token na puwedeng bumaba ang presyo. Nakadepende rin ang rewards sa isang credit score na mabagal tumaas. Posibleng hindi nito kailanman mabayaran ang sarili nito."
       },
       "devices": {
-        "title": "Devices for other networks",
-        "text": "Some networks pay for a device that you put outdoors or in a window, such as a WeatherXM weather station or a GEODNET satellite base station. CashPilot does not run or read these devices. We have no measured payback for them. Their rewards depend on where you put the device and on how many others are near it. They come in each network's own token, and its price can fall."
+        "title": "Mga device para sa ibang network",
+        "text": "May ilang network na nagbabayad para sa device na inilalagay mo sa labas o sa bintana, gaya ng WeatherXM weather station o GEODNET satellite base station. Hindi pinapatakbo o binabasa ng CashPilot ang mga device na ito. Wala kaming nasukat na payback para sa mga ito. Nakadepende ang rewards nila sa kung saan mo inilagay ang device at sa kung ilan pang iba ang malapit dito. Binabayaran ang mga ito sa sariling token ng bawat network, at puwedeng bumaba ang presyo nito."
       }
     },
-    "deeperLink": "Deeper Connect shop",
-    "deeperDisclosure": "If you buy through this link, Deeper pays the project a commission. It does not raise your price.",
+    "deeperLink": "Shop ng Deeper Connect",
+    "deeperDisclosure": "Kung bibili ka sa link na ito, magbabayad ang Deeper ng komisyon sa proyekto. Hindi nito tinataasan ang presyo mo.",
     "how": {
-      "title": "How we choose shop links",
-      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. Both open the same page. A link to a service in the CashPilot catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
+      "title": "Paano namin pinipili ang mga shop link",
+      "p1": "Bawat shop link ay papunta sa sariling page ng shop, at nakaayos ang mga shop ayon sa alpabeto. Kapag may affiliate code ang proyekto sa isang shop, nakasulat sa link nito ang \"Bayad na link\", at may direktang link na walang code sa tabi nito. Pareho silang nagbubukas ng parehong page. Ang link papunta sa isang serbisyo sa katalogo ng CashPilot, gaya ng Deeper Network, ay laging may referral code ng proyekto. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod o ang sinasabi ng page na ito."
     }
   },
   "vps": {
-    "title": "CashPilot on a VPS",
-    "metaTitle": "Run CashPilot on a VPS",
-    "description": "Which earners accept a VPS, how to count its rent against what it earns, and what to check in the host's terms.",
-    "lead": "A VPS is a virtual server that you rent from a host. It can run the CashPilot worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
+    "title": "CashPilot sa isang VPS",
+    "metaTitle": "Patakbuhin ang CashPilot sa isang VPS",
+    "description": "Aling mga earner app ang tumatanggap ng VPS, paano ikumpara ang upa nito sa kinikita nito, at ano ang dapat tingnan sa terms ng host.",
+    "lead": "Ang VPS ay virtual server na inuupahan mo mula sa isang host. Kaya nitong patakbuhin ang CashPilot worker. Karamihan sa mga bandwidth earner app ay tumatanggi sa datacenter IP, kaya ilang serbisyo lang ang kumikita sa isang VPS.",
     "rent": {
-      "title": "Count the rent",
-      "p1": "A VPS costs a fixed fee each month, and it can easily earn less than that. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Enter the fee as the machine's rent in its row on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then takes the rent off what the machine earned and shows the net."
+      "title": "Kuwentahin ang upa",
+      "p1": "May nakapirming bayad ang VPS kada buwan, at madali itong kumita nang mas mababa roon. Walang ipinapangakong kita ang CashPilot, at walang anuman sa page na ito ang karaniwang resulta.",
+      "p2": "Ilagay ang bayad bilang upa ng makina sa hanay nito sa page ng fleet. Pagkatapos, ibabawas ng block na <a href=\"{runningCostsUrl}\">Gastos sa pagpapatakbo</a> ang upa sa kinita ng makina at ipapakita ang net."
     },
     "hosts": {
-      "title": "Hosts and their cheapest plans",
-      "lead": "This table shows the cheapest plan that each host listed on {date}. Hosts that bill by use come first, because a VPS that earns less than its rent costs you least when you can stop it at once. The others follow by price. Prices depend on your country, taxes and the length of the term, and they change often, so check the host's page before you rent.",
+      "title": "Mga host at ang pinakamura nilang plan",
+      "lead": "Ipinapakita ng talahanayang ito ang pinakamurang plan na inilista ng bawat host noong {date}. Nauuna ang mga host na naniningil ayon sa paggamit, dahil ang VPS na kumikita nang mas mababa sa upa nito ay pinakakaunti ang gastos sa iyo kapag kaya mo itong ihinto agad. Sumusunod ang iba ayon sa presyo. Nakadepende ang mga presyo sa bansa mo, sa buwis at sa haba ng term, at madalas itong magbago, kaya tingnan ang page ng host bago umupa.",
       "host": "Host",
-      "from": "From",
+      "from": "Mula",
       "termsCol": "Terms",
-      "perMonth": "{price} a month",
-      "perYear": "{price} a year",
+      "perMonth": "{price} kada buwan",
+      "perYear": "{price} kada taon",
       "terms": {
-        "byUse": "Billed by use, with no contract",
-        "yearly": "Paid a year ahead",
-        "contabo": "Before VAT, for the first 24 months. A monthly contract adds a one-time setup fee.",
-        "hostinger": "Paid 24 months ahead, then $11.99 a month",
-        "netcup": "Before VAT, with a 24-month contract",
-        "vultr": "Billed by use, with no contract. This plan is offered only in New Jersey. In most other locations, the cheapest plan costs $5.00 a month."
+        "byUse": "Singil ayon sa paggamit, walang kontrata",
+        "yearly": "Bayad nang isang taon nang maaga",
+        "contabo": "Bago ang VAT, para sa unang 24 na buwan. May dagdag na one-time setup fee ang buwanang kontrata.",
+        "hostinger": "Bayad nang maaga para sa 24 na buwan, pagkatapos ay $11.99 kada buwan",
+        "netcup": "Bago ang VAT, may 24 na buwang kontrata",
+        "vultr": "Sinisingil ayon sa paggamit, walang kontrata. Sa New Jersey lang inaalok ang plan na ito. Sa karamihan ng ibang lokasyon, $5.00 kada buwan ang pinakamurang plan."
       }
     },
     "services": {
-      "title": "Services that accept a VPS",
-      "lead": "On {date}, the CashPilot catalog lists {count} services that earn on a datacenter IP and need no GPU. A note under a service comes from the catalog. The other services need a home connection, a GPU or an app that does not run in Docker.",
-      "link": "Sign up",
-      "guide": "Guide"
+      "title": "Mga serbisyong tumatanggap ng VPS",
+      "lead": "Noong {date}, may {count} serbisyo sa katalogo ng CashPilot na kumikita sa datacenter IP at hindi nangangailangan ng GPU. Galing sa katalogo ang tala sa ilalim ng isang serbisyo. Ang ibang serbisyo ay nangangailangan ng koneksyon sa bahay, ng GPU, o ng app na hindi tumatakbo sa Docker.",
+      "link": "Mag-sign up",
+      "guide": "Gabay"
     },
     "terms": {
-      "title": "Read the host's terms",
-      "p1": "Many hosts forbid mining on a VPS. Contabo, for example, says in its docs that its VPS plans do not allow cryptocurrency mining. Read your host's terms before you deploy a miner, because the host can suspend the server."
+      "title": "Basahin ang terms ng host",
+      "p1": "Maraming host ang nagbabawal ng mining sa VPS. Halimbawa, sinasabi ng Contabo sa docs nito na hindi pinapayagan ng mga VPS plan nito ang cryptocurrency mining. Basahin ang terms ng host mo bago ka mag-deploy ng miner, dahil puwedeng i-suspend ng host ang server."
     },
     "how": {
-      "title": "How we choose host links",
-      "p1": "Each host link goes to the host's own page. The order comes from billing and price, as the table says. When the project has an affiliate code with a host, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Paano namin pinipili ang mga link ng host",
+      "p1": "Papunta sa sariling page ng host ang bawat link ng host. Batay sa billing at presyo ang pagkakasunod-sunod, gaya ng sinasabi ng table. Kapag may affiliate code ang project sa isang host, may nakasulat na \"Paid link\" sa link nito, at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   },
   "cashOut": {
-    "title": "Cash out your tokens",
-    "metaTitle": "Where to sell the tokens you earn",
-    "description": "What to check before you sell the tokens that CashPilot users earn, wherever you live, and which venues with a MiCA authorisation sell them in the EU.",
-    "lead": "Some earners pay in their own token or in Bitcoin. This page covers {tokens}: what to check before you sell one, wherever you live, and which venues sell each one in the EU.",
+    "title": "Mag-cash out ng mga token mo",
+    "metaTitle": "Saan ibebenta ang mga token na kinikita mo",
+    "description": "Ano ang dapat suriin bago mo ibenta ang mga token na kinikita ng mga user ng CashPilot, saan ka man nakatira, at aling mga venue na may MiCA authorisation ang nagbebenta ng mga ito sa EU.",
+    "lead": "May ilang earner app na nagbabayad gamit ang sarili nilang token o Bitcoin. Saklaw ng page na ito ang {tokens}: ano ang dapat suriin bago ka magbenta ng isa, saan ka man nakatira, at aling mga venue ang nagbebenta ng bawat isa sa EU.",
     "risk": {
-      "title": "Risk warning",
-      "text": "The price of a token can fall fast, and you can lose all of its value. A token with few buyers can be hard to sell at the price you see. A licence covers the venue. It does not protect you from a drop in the price of the token. This page is not financial or tax advice."
+      "title": "Babala sa panganib",
+      "text": "Puwedeng bumagsak nang mabilis ang presyo ng isang token, at puwedeng mawala ang buong halaga nito. Ang token na kaunti ang bumibili ay puwedeng mahirap ibenta sa presyong nakikita mo. Sakop ng lisensya ang venue. Hindi ka nito pinoprotektahan sa pagbaba ng presyo ng token. Hindi financial o tax advice ang page na ito."
     },
     "anywhere": {
-      "title": "Before you sell, wherever you live",
-      "licensed": "Use a venue that your country licenses for crypto services. Your financial regulator keeps a public register of them.",
-      "network": "Check that the venue lists the token on the network that you send it on. A token sent on the wrong network can be lost.",
-      "small": "Send a small amount first, and send the rest after it arrives.",
-      "tax": "In many countries a sale of a token is taxable. CashPilot can <a href=\"{incomeExportUrl}\">export what you earned</a> for your tax records."
+      "title": "Bago ka magbenta, saan ka man nakatira",
+      "licensed": "Gumamit ng venue na may lisensya mula sa bansa mo para sa crypto services. May pampublikong rehistro ng mga ito ang financial regulator mo.",
+      "network": "Tiyaking nakalista sa venue ang token sa network na gagamitin mo sa pagpapadala nito. Puwedeng mawala ang token na naipadala sa maling network.",
+      "small": "Magpadala muna ng maliit na halaga, at ipadala ang natitira kapag dumating na ito.",
+      "tax": "Sa maraming bansa, may buwis ang pagbebenta ng token. Kaya ng CashPilot na <a href=\"{incomeExportUrl}\">i-export ang kinita mo</a> para sa mga tax record mo."
     },
     "eu": {
-      "title": "In the EU",
-      "lead": "MiCA is the EU law for crypto-asset services. Since 1 July 2026, a firm needs a MiCA authorisation, or must be a bank or other licensed financial firm that notified its regulator under MiCA, to offer crypto services in the EU. The table lists the venues with a MiCA authorisation that sell each token."
+      "title": "Sa EU",
+      "lead": "Ang MiCA ang batas ng EU para sa mga crypto-asset service. Mula 1 Hulyo 2026, kailangan ng isang kumpanya ng MiCA authorisation, o dapat itong bangko o ibang lisensyadong financial firm na nag-notify sa regulator nito sa ilalim ng MiCA, para makapag-alok ng crypto services sa EU. Nakalista sa table ang mga venue na may MiCA authorisation na nagbebenta ng bawat token."
     },
     "table": {
-      "caption": "Where each token can be sold in the EU",
+      "caption": "Kung saan maibebenta ang bawat token sa EU",
       "token": "Token",
-      "authorised": "Venues with a MiCA authorisation",
-      "none": "None found"
+      "authorised": "Mga venue na may MiCA authorisation",
+      "none": "Walang nakita"
     },
-    "noVenue": "On its first page of venues, {symbol} has only these: {venues}. None of them holds a MiCA authorisation. A venue without one, or without a notification under MiCA, may not legally offer crypto services to EU customers. A decentralised exchange has no operator that answers to a regulator, so you carry more risk there.",
+    "noVenue": "Sa unang page ng mga venue nito, ito lang ang mayroon ang {symbol}: {venues}. Wala sa mga ito ang may MiCA authorisation. Ang venue na walang ganito, o walang notification sa ilalim ng MiCA, ay maaaring hindi legal na makapag-alok ng crypto services sa mga customer sa EU. Walang operator na sumasagot sa regulator ang isang decentralised exchange, kaya mas malaki ang panganib mo roon.",
     "notes": {
-      "storj": "For older STORJ balances. Storj now pays in USDC.",
-      "xmr": "We found no venue with a MiCA authorisation that offers XMR to EU customers. Kraken delisted it in the EEA in 2024. From 10 July 2027, the EU anti-money-laundering regulation bars these venues from handling it.",
-      "grass": "For GRASS tokens. Grass pays its Stage 2 rewards in USDC instead: claim them on the Grass dashboard by 22 January 2027."
+      "storj": "Para sa mas lumang balanse sa STORJ. Sa USDC na nagbabayad ang Storj ngayon.",
+      "xmr": "Wala kaming nakitang venue na may MiCA authorisation na nag-aalok ng XMR sa mga customer sa EU. Tinanggal ito ng Kraken sa listahan nito sa EEA noong 2024. Simula 10 Hulyo 2027, ipinagbabawal ng anti-money-laundering regulation ng EU sa mga venue na ito ang paghawak dito.",
+      "grass": "Para sa mga GRASS token. Sa USDC naman binabayaran ng Grass ang mga Stage 2 reward nito: i-claim ang mga ito sa Grass dashboard hanggang 22 Enero 2027."
     },
-    "checked": "Checked on {date}. Every venue in the table holds a CASP authorisation in ESMA's interim MiCA register, in the version of {registerDate} on <a href=\"{registerUrl}\">ESMA's MiCA page</a>. Bybit EU and KuCoin EU are listed where their own EU market list has the token. OKX is listed where its EEA site has the token. That site shows the same list as OKX's global site. The other venues are listed from the first page of venues for the token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
+    "checked": "Sinuri noong {date}. Bawat venue sa table ay may CASP authorisation sa interim MiCA register ng ESMA, sa bersyon ng {registerDate} sa <a href=\"{registerUrl}\">MiCA page ng ESMA</a>. Nakalista ang Bybit EU at KuCoin EU kung saan nasa sarili nilang EU market list ang token. Nakalista ang OKX kung saan nasa EEA site nito ang token. Pareho ang listahang ipinapakita ng site na iyon at ng global site ng OKX. Ang ibang venue ay nakalista mula sa unang page ng mga venue para sa token sa CoinGecko. Hindi kumpleto ang mga listahan. Suriin ang venue bago ka magpadala ng token, at gamitin ang deposit network na sinasabi ng venue.",
     "elsewhere": {
-      "title": "Outside the EU",
-      "p1": "We have not checked venues outside the EU yet. Use the checks above and your regulator's register to choose one."
+      "title": "Sa labas ng EU",
+      "p1": "Hindi pa namin nasusuri ang mga venue sa labas ng EU. Gamitin ang mga pagsusuri sa itaas at ang rehistro ng regulator mo para pumili ng isa."
     },
     "how": {
-      "title": "How we choose venue links",
-      "p1": "Every venue links to its own site, and venues show in alphabetical order. When the project has an affiliate code with a venue, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change which venues are listed, the order or what this page says."
+      "title": "Paano namin pinipili ang mga link ng venue",
+      "p1": "Bawat venue ay naka-link sa sarili nitong site, at nakaayos ang mga venue ayon sa alpabeto. Kapag may affiliate code ang project sa isang venue, may nakasulat na \"Paid link\" sa link nito, at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon kung aling mga venue ang nakalista, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   },
   "referrals": {
@@ -634,8 +634,8 @@
     "toc": "Pumunta sa isang grupo",
     "tocCount": "{count} na may referral link",
     "caption": "{group}: mga referral link at ang ibinibigay ng bawat isa",
-    "shopsTitle": "Shops",
-    "shopsLead": "These shops pay the project a commission on what you buy through their links. The commission does not change your price."
+    "shopsTitle": "Mga shop",
+    "shopsLead": "Nagbabayad ang mga shop na ito ng komisyon sa project para sa binibili mo sa pamamagitan ng mga link nila. Hindi binabago ng komisyon ang presyo mo."
   },
   "privacy": {
     "title": "Privacy",
@@ -723,9 +723,9 @@
     "credit": "Gawa ng mga contributor ng CashPilot. Free software sa ilalim ng GPL-3.0-or-later.",
     "hardware": "Hardware",
     "vps": "VPS hosting",
-    "cashOut": "Cash out",
+    "cashOut": "Mag-cash out",
     "pulse": "Provider Pulse",
-    "secureSetup": "Secure setup",
+    "secureSetup": "Ligtas na setup",
     "trademark": "Trademark"
   },
   "categories": {
@@ -745,73 +745,73 @@
     "stripe": "Stripe"
   },
   "paid": {
-    "label": "Paid link",
-    "direct": "direct link",
-    "amazonNotice": "As an Amazon Associate I earn from qualifying purchases."
+    "label": "Bayad na link",
+    "direct": "direktang link",
+    "amazonNotice": "Bilang Amazon Associate, kumikita ako mula sa mga kwalipikadong pagbili."
   },
   "secureSetup": {
-    "title": "Secure your setup",
-    "metaTitle": "Hardware wallets and privacy for CashPilot",
-    "description": "How to store crypto payouts on a hardware wallet, keep provider accounts separate, and avoid VPN bans on earner machines.",
-    "lead": "Keep your earned crypto off exchanges, use separate credentials for every provider, and fence earner machines off from your home network.",
+    "title": "I-secure ang setup mo",
+    "metaTitle": "Mga hardware wallet at privacy para sa CashPilot",
+    "description": "Paano itago ang mga crypto payout sa isang hardware wallet, paghiwalayin ang mga account mo sa bawat provider, at iwasang ma-ban dahil sa VPN sa mga makinang may earner app.",
+    "lead": "Ilayo sa mga exchange ang crypto na kinita mo, gumamit ng hiwalay na credentials para sa bawat provider, at lagyan ng bakod ang mga makinang may earner app para hiwalay sila sa home network mo.",
     "vpnWarning": {
-      "title": "Do not run a VPN on earner machines",
-      "text": "Do not install or enable a VPN on any device that runs bandwidth or DePIN earners. Most providers forbid VPN and datacenter traffic in their terms and will ban the account or forfeit unpaid balances. Use a VPN only on your personal devices, never on the box running earners."
+      "title": "Huwag gumamit ng VPN sa mga makinang may earner app",
+      "text": "Huwag mag-install o mag-enable ng VPN sa anumang device na nagpapatakbo ng mga bandwidth o DePIN earner app. Ipinagbabawal ng karamihan ng provider sa kanilang terms ang VPN at datacenter traffic, at iba-ban nila ang account o kukumpiskahin ang mga hindi pa nababayarang balanse. Gumamit lang ng VPN sa mga personal mong device, hindi kailanman sa makinang nagpapatakbo ng mga earner app."
     },
     "wallets": {
-      "title": "Hardware wallets",
-      "p1": "Several earners pay directly in crypto or tokens. Leaving those balances on a provider dashboard or an exchange exposes you to account freezes, platform shutdowns and theft.",
-      "p2": "A hardware wallet keeps your recovery phrase and signing keys offline on a dedicated device. Buy directly from the manufacturer rather than a third-party marketplace, and verify the tamper seal and firmware before sending funds.",
-      "links": "Hardware wallets:"
+      "title": "Mga hardware wallet",
+      "p1": "May ilang earner app na direktang nagbabayad sa crypto o token. Kapag iniwan mo ang mga balanseng iyon sa dashboard ng provider o sa isang exchange, nanganganib kang ma-freeze ang account, magsara ang platform, o manakawan.",
+      "p2": "Itinatago ng hardware wallet nang offline ang recovery phrase at signing keys mo sa isang nakalaang device. Bumili nang direkta sa manufacturer sa halip na sa third-party marketplace, at suriin ang tamper seal at firmware bago magpadala ng pondo.",
+      "links": "Mga hardware wallet:"
     },
     "privacy": {
-      "title": "Account hygiene and privacy",
-      "p1": "Give each earning provider its own email alias and a unique password from a password manager. That limits the fallout if one provider suffers a breach or sends unwanted mail.",
-      "p2": "Keep your personal browsing and mail separate from earner accounts, and remember not to route earner traffic through a VPN.",
-      "links": "Privacy tools:"
+      "title": "Kalinisan ng account at privacy",
+      "p1": "Bigyan ang bawat earning provider ng sarili nitong email alias at natatanging password mula sa isang password manager. Nililimitahan nito ang pinsala kung ma-breach ang isang provider o magpadala ito ng hindi gustong mail.",
+      "p2": "Ihiwalay ang personal mong pag-browse at mail sa mga account ng earner app, at tandaang huwag idaan sa VPN ang traffic ng earner app.",
+      "links": "Mga privacy tool:"
     },
     "network": {
-      "title": "Isolate your earner machines",
-      "p1": "Earner containers run third-party binaries on your connection. Fence them off from your home LAN so they can reach the internet and nothing else: <a href=\"{homeSecurityUrl}\">home network security guide</a>."
+      "title": "Ihiwalay ang mga makinang may earner app",
+      "p1": "Nagpapatakbo ang mga earner container ng third-party binaries sa koneksyon mo. Lagyan sila ng bakod para hiwalay sila sa home LAN mo, at internet lang ang maabot nila at wala nang iba: <a href=\"{homeSecurityUrl}\">gabay sa seguridad ng home network</a>."
     },
     "how": {
-      "title": "How we choose links",
-      "p1": "Tools and hardware wallets appear in alphabetical order. When the project has an affiliate code with a vendor, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Paano namin pinipili ang mga link",
+      "p1": "Nakaayos ayon sa alpabeto ang mga tool at hardware wallet. Kapag may affiliate code ang proyekto sa isang vendor, nakasulat na \"Bayad na link\" sa link nito, at may katabi itong direktang link na walang code. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng pahinang ito."
     }
   },
   "pulse": {
     "title": "Provider Pulse",
-    "metaTitle": "Provider Pulse: does it still pay?",
-    "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilot catalog.",
-    "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilot catalog. No private earnings figures or dollar amounts are published here.",
+    "metaTitle": "Provider Pulse: nagbabayad pa ba?",
+    "description": "Status ng beripikasyon ng payout, mga payout asset, at mga petsa ng review para sa bawat live na provider sa katalogo ng CashPilot.",
+    "lead": "Nagbabayad pa ba ang isang provider? Ipinapakita ng pahinang ito ang status ng beripikasyon ng payout, mga uri ng payout asset, at mga petsa ng review mula sa katalogo ng CashPilot. Walang pribadong numero ng kita o halaga sa dolyar na inilalathala rito.",
     "scope": {
-      "title": "What this table shows",
-      "p1": "Each row shows only whether payouts have been verified, what asset or method the provider pays in, and when its catalog entry was last reviewed. Earnings vary widely by country and connection and are never stated as typical.",
-      "p2": "Status verdicts follow the published <a href=\"{ratingsUrl}\">rating method</a>. Have a recent payout confirmation or a missed payout to report? Share it in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+      "title": "Ano ang ipinapakita ng table na ito",
+      "p1": "Ipinapakita lang ng bawat row kung na-verify na ang mga payout, kung anong asset o paraan ang ibinabayad ng provider, at kung kailan huling na-review ang entry nito sa katalogo. Malaki ang pagkakaiba ng kita depende sa bansa at koneksyon, at hindi ito kailanman inilalahad bilang karaniwan.",
+      "p2": "Sinusunod ng mga hatol sa status ang nakalathalang <a href=\"{ratingsUrl}\">paraan ng rating</a>. May bagong kumpirmasyon ng payout o hindi natanggap na payout na gusto mong i-report? Ibahagi ito sa <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     },
     "summary": {
-      "label": "Payout status summary"
+      "label": "Buod ng status ng payout"
     },
     "status": {
-      "good": "Verified paying",
-      "fair": "Delays reported",
-      "poor": "Issues reported",
-      "unknown": "Unverified"
+      "good": "Beripikadong nagbabayad",
+      "fair": "May naiulat na pagkaantala",
+      "poor": "May naiulat na problema",
+      "unknown": "Hindi pa beripikado"
     },
     "table": {
-      "caption": "Payout verification status for live CashPilot providers",
+      "caption": "Status ng beripikasyon ng payout para sa mga live na provider ng CashPilot",
       "provider": "Provider",
-      "status": "Payout status",
-      "asset": "Payout asset / method",
-      "checked": "Last reviewed",
-      "links": "Links",
-      "signUp": "Sign up",
+      "status": "Status ng payout",
+      "asset": "Asset / paraan ng payout",
+      "checked": "Huling sinuri",
+      "links": "Mga link",
+      "signUp": "Mag-sign up",
       "website": "Website",
-      "guide": "Guide"
+      "guide": "Gabay"
     },
     "report": {
-      "title": "Report a payout status change",
-      "p1": "If a provider stops paying, changes its payout asset, or pays out reliably, open a thread in <a href=\"{discussionsUrl}\">GitHub Discussions</a> so the catalog entry can be reviewed and updated."
+      "title": "Mag-ulat ng pagbabago sa status ng payout",
+      "p1": "Kung huminto sa pagbabayad ang isang provider, nagpalit ng asset ng payout nito, o maaasahang nagbabayad, magbukas ng thread sa <a href=\"{discussionsUrl}\">GitHub Discussions</a> para masuri at ma-update ang entry nito sa katalogo."
     }
   }
 }
