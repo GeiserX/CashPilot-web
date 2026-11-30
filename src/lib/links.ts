@@ -54,6 +54,7 @@ export const docs = {
   runningCosts: `${DOCS}/fleet/#running-costs`,
   miningDevices: `${DOCS}/mining-devices/`,
   fleet: `${DOCS}/fleet/`,
+  proxies: `${DOCS}/proxies/`,
   guides: `${DOCS}/guides/`,
   guide: (slug: string) => `${DOCS}/guides/${slug}/`,
   ratings: `${DOCS}/ratings/`,

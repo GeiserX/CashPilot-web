@@ -1,0 +1,73 @@
+---
+import Base from "../../layouts/Base.astro";
+import PaidLinks from "../../components/PaidLinks.astro";
+import { localeFromPath, localeParams, useT } from "../../i18n";
+import { docs } from "../../lib/links";
+import type { ShopId } from "../../lib/shops";
+
+export const getStaticPaths = () => localeParams();
+const t = useT(localeFromPath(Astro.params.locale));
+
+// Alphabetical order is enforced by PaidLinks; a commission never changes it.
+const providers: ShopId[] = ["decodo", "iproyal", "proxycheap", "webshare"];
+const vars = { proxiesDocUrl: docs.proxies };
+---
+<Base t={t} route="/proxies/" title={t("proxies.metaTitle")} description={t("proxies.description")}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{t("proxies.title")}</h1>
+      <p>{t("proxies.lead")}</p>
+    </div>
+  </section>
+  <div class="container page-body">
+    <section class="px__warn card" aria-labelledby="h-tos-warning">
+      <h2 id="h-tos-warning">{t("proxies.warning.title")}</h2>
+      <p>{t("proxies.warning.text")}</p>
+    </section>
+
+    <div class="prose">
+      <section aria-labelledby="h-tos">
+        <h2 id="h-tos">{t("proxies.tos.title")}</h2>
+        <p>{t("proxies.tos.p1")}</p>
+        <p>{t("proxies.tos.p2")}</p>
+        <p>{t("proxies.tos.p3")}</p>
+      </section>
+
+      <section aria-labelledby="h-cost">
+        <h2 id="h-cost">{t("proxies.cost.title")}</h2>
+        <p>{t("proxies.cost.p1")}</p>
+        <p>{t("proxies.cost.p2")}</p>
+        <p set:html={t("proxies.cost.p3", vars)} />
+      </section>
+
+      <section aria-labelledby="h-providers">
+        <h2 id="h-providers">{t("proxies.providers.title")}</h2>
+        <p>{t("proxies.providers.p1")}</p>
+        <p>{t("proxies.providers.p2")}</p>
+        <PaidLinks t={t} shops={providers} lead="proxies.providers.links" />
+      </section>
+
+      <section aria-labelledby="h-how">
+        <h2 id="h-how">{t("proxies.how.title")}</h2>
+        <p>{t("proxies.how.p1")}</p>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page-body {
+    padding-bottom: var(--section);
+  }
+  .px__warn {
+    max-width: 44rem;
+    border-inline-start: 3px solid var(--accent);
+  }
+  .px__warn h2 {
+    font-size: 1.25rem;
+  }
+  .px__warn p {
+    margin-top: 0.5rem;
+    color: var(--text);
+  }
+</style>

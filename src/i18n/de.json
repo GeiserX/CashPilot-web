@@ -726,7 +726,8 @@
     "cashOut": "Cash out",
     "pulse": "Provider Pulse",
     "secureSetup": "Secure setup",
-    "trademark": "Trademark"
+    "trademark": "Trademark",
+    "proxies": "Proxies"
   },
   "categories": {
     "bandwidth": "Bandbreiten-Sharing",
@@ -812,6 +813,38 @@
     "report": {
       "title": "Report a payout status change",
       "p1": "If a provider stops paying, changes its payout asset, or pays out reliably, open a thread in <a href=\"{discussionsUrl}\">GitHub Discussions</a> so the catalog entry can be reviewed and updated."
+    }
+  },
+  "proxies": {
+    "title": "Proxies for CashPilot",
+    "metaTitle": "Residential and ISP proxies for CashPilot",
+    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
+    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "warning": {
+      "title": "Many bandwidth apps prohibit proxies",
+      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+    },
+    "tos": {
+      "title": "Which apps prohibit proxies or carry ban risk",
+      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
+      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
+      "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
+    },
+    "cost": {
+      "title": "Cost and ban tradeoffs",
+      "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
+      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
+      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+    },
+    "providers": {
+      "title": "Residential and ISP proxy providers",
+      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
+      "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
+      "links": "Proxy providers:"
+    },
+    "how": {
+      "title": "How we choose provider links",
+      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
     }
   }
 }
