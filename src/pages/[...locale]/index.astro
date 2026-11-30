@@ -140,7 +140,7 @@ const faqVars = {
             alt={t("home.hero.imageAlt")}
             title="localhost:8080"
             eager
-            sizes="(min-width: 1160px) 1056px, (min-width: 901px) calc((100vw - 4rem - 29rem) * 1.8), calc(100vw - 2.2rem)"
+            sizes="(min-width: 1160px) 1096px, calc(100vw - 2.2rem)"
             class="hero__desktop"
           />
         </div>
@@ -452,45 +452,47 @@ const faqVars = {
 </Base>
 
 <style>
-  /* Hero: the words on the left, the real dashboard on the right, and three
-     short claims under the window. On a phone the claims move up under the
-     lead and the phone screenshot follows the numbers. */
+  /* Option 1: Tight Centered Hero — centered copy stack above the full
+     unclipped dashboard inside .container, preserving the shorter lead,
+     split title, and three claims. */
   .hero {
     position: relative;
     overflow: hidden;
-    padding-block: clamp(2.25rem, 5vw, 4.5rem) clamp(2.5rem, 5vw, 4rem);
+    padding-block: clamp(2.25rem, 4.5vw, 3.75rem) clamp(2.5rem, 5vw, 4rem);
   }
   .hero__glow {
     position: absolute;
-    inset: 6% -10% auto 42%;
-    height: 75%;
+    inset: 38% 8% auto;
+    height: 55%;
     background:
-      radial-gradient(45% 55% at 30% 45%, rgb(251 113 133 / 0.2), transparent 70%),
-      radial-gradient(40% 50% at 70% 35%, rgb(255 152 0 / 0.12), transparent 70%);
-    filter: blur(30px);
+      radial-gradient(50% 60% at 32% 45%, rgb(251 113 133 / 0.22), transparent 70%),
+      radial-gradient(45% 55% at 72% 40%, rgb(255 152 0 / 0.14), transparent 70%);
+    filter: blur(34px);
     pointer-events: none;
-  }
-  :global([dir="rtl"]) .hero__glow {
-    inset: 6% 42% auto -10%;
   }
   .hero__grid {
     position: relative;
-    display: grid;
-    /* 31rem keeps a long German or Russian title to five or six lines, so the
-       buttons stay in the first screen at 1440. */
-    grid-template-columns: minmax(0, 31rem) minmax(0, 1fr);
-    gap: clamp(2.5rem, 5vw, 4.5rem);
+    display: flex;
+    flex-direction: column;
     align-items: center;
+    gap: clamp(2rem, 3.5vw, 2.75rem);
   }
 
-  /* Copy column */
+  /* Centered copy stack */
+  .hero__copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 52rem;
+    width: 100%;
+  }
   .hero__pill {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
     padding: 0.35rem 0.85rem;
     border: 1px solid var(--accent-line);
-    /* A full pill on one line; a rounded box if a long translation wraps. */
     border-radius: 1.1rem;
     background: var(--accent-soft);
     color: var(--text);
@@ -505,15 +507,13 @@ const faqVars = {
     color: var(--accent);
   }
   .hero__title {
-    margin-top: 1.25rem;
-    font-size: clamp(2.25rem, 3.6vw, 3.25rem);
-    line-height: 1.05;
+    margin-top: 1.2rem;
+    font-size: clamp(2.2rem, 4.2vw, 3.3rem);
+    line-height: 1.06;
     letter-spacing: -0.035em;
     text-wrap: balance;
     overflow-wrap: break-word;
   }
-  /* Thai, Hindi and Vietnamese stack marks above and below the letters; at
-     1.05 a mark under one line touches the tall letters of the next. */
   :global(html[data-font="system"]) .hero__title {
     line-height: 1.25;
   }
@@ -523,7 +523,7 @@ const faqVars = {
   .hero__title-accent {
     display: inline-block;
     margin-top: 0.1em;
-    /* Fallback for a browser without background-clip: text (7.6:1). */
+    max-width: 16ch;
     color: var(--accent);
     background: linear-gradient(95deg, #fb7185 10%, #fdba74 95%);
     -webkit-background-clip: text;
@@ -531,32 +531,32 @@ const faqVars = {
     -webkit-text-fill-color: transparent;
   }
   .hero__lead {
-    margin-top: 1.25rem;
-    max-width: 30rem;
+    margin-top: 1.15rem;
+    max-width: 40rem;
     color: var(--muted);
-    font-size: clamp(1.0625rem, 1.35vw, 1.1875rem);
+    font-size: clamp(1rem, 1.4vw, 1.15rem);
     line-height: 1.55;
     text-wrap: pretty;
   }
   .hero__buttons {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 0.75rem;
-    margin-top: 1.75rem;
+    margin-top: 1.6rem;
   }
-  /* .btn is nowrap site-wide; here a long translation ("Развернуть у себя через
-     Docker") wraps inside the button instead of running off a 320 px screen. */
   .hero__buttons .btn {
     max-width: 100%;
     white-space: normal;
     text-align: center;
   }
   .hero__expect {
-    display: flex;
+    display: inline-flex;
     gap: 0.5rem;
     align-items: flex-start;
+    justify-content: center;
     margin-top: 1rem;
-    max-width: 28rem;
+    max-width: 48rem;
     color: var(--muted);
     font-size: 0.875rem;
     line-height: 1.5;
@@ -565,35 +565,44 @@ const faqVars = {
     flex: none;
     width: 1.05rem;
     height: 1.05rem;
-    margin-top: 0.1rem;
+    margin-top: 0.15rem;
     color: var(--accent);
   }
 
-  /* Proof: a rule, the source line under it, then the numbers, so the column
-     ends on the figures and the date stays visible on touch screens. */
+  /* Centered inline proof strip */
   .hero__proof {
-    margin-top: 1.75rem;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 0.55rem;
+    width: min(100%, 40rem);
+    margin-top: 1.4rem;
     padding-top: 1rem;
     border-top: 1px solid var(--border);
   }
   .hero__note {
     color: var(--faint);
-    font-size: 0.75rem;
+    font-size: 0.78rem;
     line-height: 1.4;
   }
   .hero__stats {
     display: flex;
-    margin: 0.9rem 0 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
   }
   .hero__stat {
     display: flex;
-    flex-direction: column-reverse;
-    justify-content: flex-end;
-    gap: 0.15rem;
-    padding-inline: 1.1rem;
+    flex-direction: row-reverse;
+    align-items: baseline;
+    gap: 0.45rem;
+    padding-inline: 1.15rem;
   }
   .hero__stat:first-child {
     padding-inline-start: 0;
+  }
+  .hero__stat:last-child {
+    padding-inline-end: 0;
   }
   .hero__stat + .hero__stat {
     border-inline-start: 1px solid var(--border);
@@ -601,7 +610,7 @@ const faqVars = {
   .hero__stats dd {
     margin: 0;
     color: var(--text);
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     font-weight: 700;
     line-height: 1.1;
     letter-spacing: -0.02em;
@@ -612,35 +621,35 @@ const faqVars = {
   }
   .hero__stats dt {
     color: var(--muted);
-    font-size: 0.8125rem;
+    font-size: 0.875rem;
   }
 
-  /* Product column: the window starts level with the pill and runs past the
-     edge of the page. */
+  /* Full-width unclipped dashboard inside .container */
   .hero__product {
-    --hero-bleed: 2;
     position: relative;
-    align-self: start;
+    width: 100%;
     min-width: 0;
   }
   .hero__stage {
-    width: calc(100% * var(--hero-bleed));
+    width: 100%;
   }
   .hero__stage :global(.window) {
     position: relative;
-    mask-image: linear-gradient(to bottom, #000 88%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to bottom, #000 88%, transparent 100%);
+    border-color: rgb(255 255 255 / 0.12);
+    box-shadow:
+      0 1px 0 rgb(255 255 255 / 0.06) inset,
+      0 28px 70px -18px rgb(0 0 0 / 0.85);
   }
   .hero__product :global(.hero__phone) {
     display: none;
   }
 
-  /* Claims under the window. */
+  /* Claims neatly aligned under the window */
   .hero__claims {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.25rem;
-    margin: 1.25rem 0 0;
+    margin: 1.5rem 0 0;
     padding: 0;
     list-style: none;
   }
@@ -657,17 +666,17 @@ const faqVars = {
     display: grid;
     flex: none;
     place-items: center;
-    width: 30px;
-    height: 30px;
-    margin-top: -0.2rem;
+    width: 28px;
+    height: 28px;
+    margin-top: -0.15rem;
     border: 1px solid var(--accent-line);
     border-radius: 50%;
     background: var(--accent-soft);
     color: var(--accent);
   }
   .hero__disc :global(.icon) {
-    width: 16px;
-    height: 16px;
+    width: 15px;
+    height: 15px;
   }
 
   /* The one effect on the site: the hero window fades in and rises 8 px. */
@@ -688,63 +697,16 @@ const faqVars = {
     }
   }
 
-  /* Small laptops: a narrower copy column; the claims stack under the window. */
-  @media (max-width: 1100px) {
-    .hero__grid {
-      grid-template-columns: minmax(0, 26rem) minmax(0, 1fr);
-      gap: 3rem;
-    }
-    .hero__product {
-      --hero-bleed: 1.8;
-    }
-    .hero__claims {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 0.7rem;
-    }
-    .hero__claims li {
-      align-items: center;
-    }
-    .hero__disc {
-      margin-top: 0;
-    }
-  }
-
-  /* Tablet: one column, the whole window fits the page. */
-  @media (max-width: 900px) {
-    .hero__grid {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 2.5rem;
-    }
-    .hero__copy {
-      max-width: 38rem;
-    }
-    .hero__product {
-      --hero-bleed: 1;
-    }
-    .hero__claims {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.25rem;
-    }
-    .hero__claims li {
-      align-items: flex-start;
-    }
-    .hero__disc {
-      margin-top: -0.2rem;
-    }
-  }
-
-  /* Phone: the claims come up under the lead, so they are in the first screen.
-     The list holds no links, so the focus order does not change. */
+  /* Phone: left-aligned stack, claims move under lead, phone frame follows stats */
   @media (max-width: 640px) {
     .hero__grid {
-      display: flex;
-      flex-direction: column;
       align-items: stretch;
       gap: 0;
     }
     .hero__copy,
     .hero__product {
       display: contents;
+      text-align: start;
     }
     .hero__pill {
       order: 1;
@@ -753,10 +715,15 @@ const faqVars = {
     }
     .hero__title {
       order: 2;
+      text-align: start;
+    }
+    .hero__title-accent {
+      max-width: none;
     }
     .hero__lead {
       order: 3;
       margin-top: 1rem;
+      text-align: start;
     }
     .hero__claims {
       order: 4;
@@ -767,24 +734,48 @@ const faqVars = {
     }
     .hero__buttons {
       order: 5;
+      justify-content: flex-start;
       margin-top: 1.4rem;
     }
     .hero__expect {
       order: 6;
+      justify-content: flex-start;
+      text-align: start;
     }
     .hero__proof {
       order: 7;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+      width: 100%;
       margin-top: 1.5rem;
+    }
+    .hero__stats {
+      justify-content: flex-start;
+      gap: 0.9rem 1.6rem;
+    }
+    .hero__stat,
+    .hero__stat:first-child,
+    .hero__stat:last-child {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      gap: 0.15rem;
+      padding-inline: 0;
+    }
+    .hero__stat + .hero__stat {
+      border-inline-start: 0;
+    }
+    .hero__stats dd {
+      font-size: 1.3rem;
     }
     .hero__stage {
       display: none;
     }
-    /* A thin rail joins the three discs, so the list reads as one unit. */
     .hero__claims::before {
       content: "";
       position: absolute;
-      inset-block: 15px;
-      inset-inline-start: 14.5px;
+      inset-block: 14px;
+      inset-inline-start: 13.5px;
       border-inline-start: 1px solid var(--accent-line);
     }
     .hero__claims li {
@@ -806,29 +797,9 @@ const faqVars = {
       align-self: center;
       width: 100%;
       max-width: 260px;
-      margin-top: 2.25rem;
+      margin-top: 2rem;
       mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
       -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
-    }
-  }
-
-  /* Small phones: the three figures stay on one line while they fit, and wrap
-     cleanly when a long translation does not. No dividers here: a figure that
-     wraps to the next line would start with a stray rule. */
-  @media (max-width: 520px) {
-    .hero__stats {
-      flex-wrap: wrap;
-      gap: 0.9rem 1.6rem;
-    }
-    .hero__stat,
-    .hero__stat:first-child {
-      padding-inline: 0;
-    }
-    .hero__stat + .hero__stat {
-      border-inline-start: 0;
-    }
-    .hero__stats dd {
-      font-size: 1.3rem;
     }
   }
 
