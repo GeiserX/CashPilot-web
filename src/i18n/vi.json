@@ -486,131 +486,131 @@
     }
   },
   "hardware": {
-    "title": "Hardware for CashPilot",
-    "metaTitle": "Hardware that runs CashPilot",
-    "description": "Which hardware runs CashPilot and its earners, and how to check whether a new device can pay for itself.",
-    "lead": "You do not need new hardware. A machine that is on all day anyway is the cheapest place to run earners. Buy a device only when the numbers work for you.",
-    "buyAt": "Buy at:",
+    "title": "Phần cứng cho CashPilot",
+    "metaTitle": "Phần cứng chạy CashPilot",
+    "description": "Phần cứng nào chạy được CashPilot và các ứng dụng kiếm tiền của nó, và cách kiểm tra xem một thiết bị mới có thể tự hoàn vốn hay không.",
+    "lead": "Bạn không cần phần cứng mới. Một máy vốn đã bật cả ngày là nơi rẻ nhất để chạy các ứng dụng kiếm tiền. Chỉ mua thiết bị khi các con số có lợi cho bạn.",
+    "buyAt": "Mua tại:",
     "check": {
-      "title": "Check the numbers before you buy",
-      "p1": "Most devices never pay for themselves. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Before you buy, estimate the device's electricity cost. Multiply its wall draw in watts by 730 hours, divide by 1,000 and multiply by your price per kWh. For example, a 10 W device uses 7.3 kWh a month, which costs 2.19 at 0.30 a kWh. Compare that cost with what you expect the device to earn, and treat a seller's earnings figures as the best case. Once the device runs, enter its wall draw in its row of the Boxes table on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then sets that cost against what the device really earned, and shows the electricity price at which it breaks even."
+      "title": "Kiểm tra các con số trước khi mua",
+      "p1": "Hầu hết các thiết bị không bao giờ tự hoàn vốn. CashPilot không hứa hẹn bất kỳ khoản thu nhập nào, và không có gì trên trang này là kết quả điển hình.",
+      "p2": "Trước khi mua, hãy ước tính chi phí điện của thiết bị. Nhân công suất tiêu thụ đo tại ổ cắm (tính bằng watt) với 730 giờ, chia cho 1.000 rồi nhân với giá mỗi kWh của bạn. Ví dụ, một thiết bị 10 W dùng 7,3 kWh mỗi tháng, tốn 2,19 với giá 0,30 mỗi kWh. Hãy so sánh chi phí đó với số tiền bạn dự kiến thiết bị kiếm được, và coi các số liệu thu nhập của người bán là trường hợp tốt nhất. Khi thiết bị đã chạy, hãy nhập công suất tiêu thụ tại ổ cắm của nó vào hàng của nó trong bảng Máy trên trang Đội máy. Khi đó, khối <a href=\"{runningCostsUrl}\">Chi phí vận hành</a> sẽ đặt chi phí đó cạnh số tiền thiết bị thực sự kiếm được, và cho biết mức giá điện mà tại đó thiết bị hòa vốn."
     },
     "items": {
       "own": {
-        "title": "A computer you already own",
-        "text": "An old laptop, a desktop or a NAS that is on anyway costs you only the extra power the earners use. That is usually the best deal. Fence the earners off from your home network first: <a href=\"{homeSecurityUrl}\">how</a>."
+        "title": "Máy tính bạn đã có sẵn",
+        "text": "Một chiếc laptop cũ, máy tính để bàn hoặc NAS vốn đã bật sẵn chỉ khiến bạn tốn thêm phần điện mà các ứng dụng kiếm tiền sử dụng. Đó thường là lựa chọn có lợi nhất. Trước tiên, hãy dựng hàng rào ngăn các ứng dụng kiếm tiền với mạng gia đình của bạn: <a href=\"{homeSecurityUrl}\">cách làm</a>."
       },
       "pi": {
-        "title": "Raspberry Pi and other ARM boards",
-        "text": "A small ARM board draws little power and runs the CashPilot worker. Not every earner has an image for ARM. Check the <a href=\"{armUrl}\">list of services on ARM</a> before you buy."
+        "title": "Raspberry Pi và các bo mạch ARM khác",
+        "text": "Một bo mạch ARM nhỏ tiêu thụ ít điện và chạy được worker CashPilot. Không phải ứng dụng kiếm tiền nào cũng có image cho ARM. Hãy xem <a href=\"{armUrl}\">danh sách dịch vụ trên ARM</a> trước khi mua."
       },
       "minipc": {
-        "title": "A mini PC with an x86 processor",
-        "text": "A small mini PC, for example one with an Intel N100 processor, runs every service that CashPilot deploys, except the ones that need a GPU. Measure its draw at the wall: it depends on the model, the power supply and the disks."
+        "title": "Mini PC với bộ xử lý x86",
+        "text": "Một mini PC nhỏ, ví dụ loại dùng bộ xử lý Intel N100, chạy được mọi dịch vụ mà CashPilot triển khai, trừ những dịch vụ cần GPU. Hãy đo công suất tiêu thụ tại ổ cắm: nó phụ thuộc vào mẫu máy, bộ nguồn và ổ đĩa."
       },
       "bitaxe": {
-        "title": "Bitaxe and other small Bitcoin miners",
-        "text": "Solo mining with a small miner is a lottery. A miner at 1.2 TH/s has about a 1 in 16,000 chance a year to find a block. That figure divides the miner's hashes in a year by the hashes that one block needs (the difficulty × 2³²). It uses the network difficulty that <a href=\"https://mempool.space/mining\">mempool.space</a> showed on 27 November 2026 (145.09 T). Most owners never find one. A pool pays small, steady amounts instead. CashPilot reads <a href=\"{miningDevicesUrl}\">Bitaxe and other AxeOS miners</a> on your network."
+        "title": "Bitaxe và các máy đào Bitcoin nhỏ khác",
+        "text": "Đào coin solo bằng một máy đào nhỏ giống như xổ số. Một máy đào 1,2 TH/s có khoảng 1 trên 16.000 cơ hội mỗi năm để tìm được một khối. Con số đó được tính bằng cách chia số hash của máy đào trong một năm cho số hash mà một khối cần (độ khó × 2³²). Nó dùng độ khó của mạng mà <a href=\"https://mempool.space/mining\">mempool.space</a> hiển thị ngày 27 tháng 11 năm 2026 (145,09 T). Hầu hết chủ máy không bao giờ tìm được khối nào. Thay vào đó, một pool trả các khoản nhỏ và đều đặn. CashPilot đọc dữ liệu từ <a href=\"{miningDevicesUrl}\">Bitaxe và các máy đào AxeOS khác</a> trong mạng của bạn."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first, for about $200 to $500. CashPilot does not run or read it. The CashPilot catalog expects it to earn {low} to {high} a month, paid in {token}, a token whose price can fall. The rewards also depend on a credit score that grows slowly. It may never pay for itself."
+        "text": "Deeper Connect là một bộ định tuyến kiếm tiền trên Deeper Network. Bạn phải mua thiết bị trước, với giá khoảng $200 đến $500. CashPilot không chạy hay đọc dữ liệu từ nó. Danh mục CashPilot dự kiến nó kiếm được {low} đến {high} mỗi tháng, trả bằng {token}, một token có thể giảm giá. Phần thưởng còn phụ thuộc vào điểm tín dụng tăng chậm. Thiết bị có thể không bao giờ tự hoàn vốn."
       },
       "devices": {
-        "title": "Devices for other networks",
-        "text": "Some networks pay for a device that you put outdoors or in a window, such as a WeatherXM weather station or a GEODNET satellite base station. CashPilot does not run or read these devices. We have no measured payback for them. Their rewards depend on where you put the device and on how many others are near it. They come in each network's own token, and its price can fall."
+        "title": "Thiết bị cho các mạng khác",
+        "text": "Một số mạng trả tiền cho thiết bị bạn đặt ngoài trời hoặc ở cửa sổ, chẳng hạn trạm thời tiết WeatherXM hoặc trạm gốc vệ tinh GEODNET. CashPilot không chạy hay đọc dữ liệu từ các thiết bị này. Chúng tôi không có số liệu hoàn vốn đo được cho chúng. Phần thưởng của chúng phụ thuộc vào nơi bạn đặt thiết bị và số lượng thiết bị khác ở gần. Phần thưởng được trả bằng token riêng của từng mạng, và giá token có thể giảm."
       }
     },
-    "deeperLink": "Deeper Connect shop",
-    "deeperDisclosure": "If you buy through this link, Deeper pays the project a commission. It does not raise your price.",
+    "deeperLink": "Cửa hàng Deeper Connect",
+    "deeperDisclosure": "Nếu bạn mua qua liên kết này, Deeper sẽ trả hoa hồng cho dự án. Điều đó không làm tăng giá bạn phải trả.",
     "how": {
-      "title": "How we choose shop links",
-      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. Both open the same page. A link to a service in the CashPilot catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
+      "title": "Cách chúng tôi chọn liên kết cửa hàng",
+      "p1": "Mỗi liên kết cửa hàng dẫn đến trang riêng của cửa hàng đó, và các cửa hàng được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một cửa hàng, liên kết đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Cả hai đều mở cùng một trang. Liên kết đến một dịch vụ trong danh mục CashPilot, chẳng hạn Deeper Network, luôn kèm mã giới thiệu của dự án. Hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
     }
   },
   "vps": {
-    "title": "CashPilot on a VPS",
-    "metaTitle": "Run CashPilot on a VPS",
-    "description": "Which earners accept a VPS, how to count its rent against what it earns, and what to check in the host's terms.",
-    "lead": "A VPS is a virtual server that you rent from a host. It can run the CashPilot worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
+    "title": "CashPilot trên VPS",
+    "metaTitle": "Chạy CashPilot trên VPS",
+    "description": "Những ứng dụng kiếm tiền nào chấp nhận VPS, cách so tiền thuê với số tiền nó kiếm được, và những gì cần kiểm tra trong điều khoản của nhà cung cấp hosting.",
+    "lead": "VPS là một máy chủ ảo mà bạn thuê từ một nhà cung cấp hosting. Nó có thể chạy worker CashPilot. Hầu hết các ứng dụng kiếm tiền băng thông từ chối IP máy chủ, nên chỉ một số dịch vụ kiếm được tiền trên VPS.",
     "rent": {
-      "title": "Count the rent",
-      "p1": "A VPS costs a fixed fee each month, and it can easily earn less than that. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Enter the fee as the machine's rent in its row on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then takes the rent off what the machine earned and shows the net."
+      "title": "Tính tiền thuê",
+      "p1": "VPS tốn một khoản phí cố định mỗi tháng, và rất dễ kiếm được ít hơn số đó. CashPilot không hứa hẹn bất kỳ khoản thu nhập nào, và không có gì trên trang này là kết quả điển hình.",
+      "p2": "Nhập khoản phí làm tiền thuê của máy trong hàng của nó trên trang Đội máy. Khi đó, khối <a href=\"{runningCostsUrl}\">Chi phí vận hành</a> sẽ trừ tiền thuê khỏi số tiền máy kiếm được và hiển thị phần thực nhận."
     },
     "hosts": {
-      "title": "Hosts and their cheapest plans",
-      "lead": "This table shows the cheapest plan that each host listed on {date}. Hosts that bill by use come first, because a VPS that earns less than its rent costs you least when you can stop it at once. The others follow by price. Prices depend on your country, taxes and the length of the term, and they change often, so check the host's page before you rent.",
-      "host": "Host",
-      "from": "From",
-      "termsCol": "Terms",
-      "perMonth": "{price} a month",
-      "perYear": "{price} a year",
+      "title": "Nhà cung cấp hosting và gói rẻ nhất của họ",
+      "lead": "Bảng này hiển thị gói rẻ nhất mà mỗi nhà cung cấp hosting niêm yết vào {date}. Các nhà cung cấp tính phí theo mức sử dụng được xếp trước, vì một VPS kiếm ít hơn tiền thuê sẽ khiến bạn tốn ít nhất khi bạn có thể dừng nó ngay lập tức. Các nhà cung cấp còn lại được xếp theo giá. Giá phụ thuộc vào quốc gia của bạn, thuế và thời hạn thuê, và thay đổi thường xuyên, vì vậy hãy kiểm tra trang của nhà cung cấp trước khi thuê.",
+      "host": "Nhà cung cấp hosting",
+      "from": "Từ",
+      "termsCol": "Điều khoản",
+      "perMonth": "{price} mỗi tháng",
+      "perYear": "{price} mỗi năm",
       "terms": {
-        "byUse": "Billed by use, with no contract",
-        "yearly": "Paid a year ahead",
-        "contabo": "Before VAT, for the first 24 months. A monthly contract adds a one-time setup fee.",
-        "hostinger": "Paid 24 months ahead, then $11.99 a month",
-        "netcup": "Before VAT, with a 24-month contract",
-        "vultr": "Billed by use, with no contract. This plan is offered only in New Jersey. In most other locations, the cheapest plan costs $5.00 a month."
+        "byUse": "Tính phí theo mức sử dụng, không hợp đồng",
+        "yearly": "Trả trước một năm",
+        "contabo": "Chưa gồm VAT, áp dụng cho 24 tháng đầu. Hợp đồng theo tháng có thêm phí thiết lập một lần.",
+        "hostinger": "Trả trước 24 tháng, sau đó $11.99 mỗi tháng",
+        "netcup": "Chưa gồm VAT, với hợp đồng 24 tháng",
+        "vultr": "Tính phí theo mức sử dụng, không cần hợp đồng. Gói này chỉ có ở New Jersey. Ở hầu hết các địa điểm khác, gói rẻ nhất có giá $5.00 mỗi tháng."
       }
     },
     "services": {
-      "title": "Services that accept a VPS",
-      "lead": "On {date}, the CashPilot catalog lists {count} services that earn on a datacenter IP and need no GPU. A note under a service comes from the catalog. The other services need a home connection, a GPU or an app that does not run in Docker.",
-      "link": "Sign up",
-      "guide": "Guide"
+      "title": "Các dịch vụ chấp nhận VPS",
+      "lead": "Vào {date}, danh mục CashPilot liệt kê {count} dịch vụ kiếm tiền được trên IP trung tâm dữ liệu và không cần GPU. Ghi chú dưới một dịch vụ được lấy từ danh mục. Các dịch vụ khác cần kết nối internet gia đình, GPU hoặc một ứng dụng không chạy được trong Docker.",
+      "link": "Đăng ký",
+      "guide": "Hướng dẫn"
     },
     "terms": {
-      "title": "Read the host's terms",
-      "p1": "Many hosts forbid mining on a VPS. Contabo, for example, says in its docs that its VPS plans do not allow cryptocurrency mining. Read your host's terms before you deploy a miner, because the host can suspend the server."
+      "title": "Đọc điều khoản của nhà cung cấp hosting",
+      "p1": "Nhiều nhà cung cấp hosting cấm đào coin trên VPS. Ví dụ, Contabo nêu trong tài liệu của mình rằng các gói VPS của họ không cho phép đào tiền mã hóa. Hãy đọc điều khoản của nhà cung cấp hosting trước khi triển khai một trình đào coin, vì họ có thể đình chỉ máy chủ."
     },
     "how": {
-      "title": "How we choose host links",
-      "p1": "Each host link goes to the host's own page. The order comes from billing and price, as the table says. When the project has an affiliate code with a host, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Cách chúng tôi chọn liên kết nhà cung cấp hosting",
+      "p1": "Mỗi liên kết dẫn đến trang riêng của nhà cung cấp hosting đó. Thứ tự dựa trên cách tính phí và giá, như bảng đã nêu. Khi dự án có mã affiliate với một nhà cung cấp hosting, liên kết đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Hoa hồng không thay đổi giá bạn trả, thứ tự hay nội dung của trang này."
     }
   },
   "cashOut": {
-    "title": "Cash out your tokens",
-    "metaTitle": "Where to sell the tokens you earn",
-    "description": "What to check before you sell the tokens that CashPilot users earn, wherever you live, and which venues with a MiCA authorisation sell them in the EU.",
-    "lead": "Some earners pay in their own token or in Bitcoin. This page covers {tokens}: what to check before you sell one, wherever you live, and which venues sell each one in the EU.",
+    "title": "Rút tiền từ token của bạn",
+    "metaTitle": "Nơi bán token bạn kiếm được",
+    "description": "Những điều cần kiểm tra trước khi bán token mà người dùng CashPilot kiếm được, dù bạn sống ở đâu, và những sàn có giấy phép MiCA nào bán chúng tại EU.",
+    "lead": "Một số ứng dụng kiếm tiền trả bằng token riêng hoặc bằng Bitcoin. Trang này đề cập đến {tokens}: những điều cần kiểm tra trước khi bán, dù bạn sống ở đâu, và những sàn nào bán từng token tại EU.",
     "risk": {
-      "title": "Risk warning",
-      "text": "The price of a token can fall fast, and you can lose all of its value. A token with few buyers can be hard to sell at the price you see. A licence covers the venue. It does not protect you from a drop in the price of the token. This page is not financial or tax advice."
+      "title": "Cảnh báo rủi ro",
+      "text": "Giá của một token có thể giảm nhanh, và bạn có thể mất toàn bộ giá trị của nó. Một token có ít người mua có thể khó bán được ở mức giá bạn thấy. Giấy phép chỉ áp dụng cho sàn giao dịch. Nó không bảo vệ bạn khỏi việc giá token giảm. Trang này không phải là tư vấn tài chính hay thuế."
     },
     "anywhere": {
-      "title": "Before you sell, wherever you live",
-      "licensed": "Use a venue that your country licenses for crypto services. Your financial regulator keeps a public register of them.",
-      "network": "Check that the venue lists the token on the network that you send it on. A token sent on the wrong network can be lost.",
-      "small": "Send a small amount first, and send the rest after it arrives.",
-      "tax": "In many countries a sale of a token is taxable. CashPilot can <a href=\"{incomeExportUrl}\">export what you earned</a> for your tax records."
+      "title": "Trước khi bán, dù bạn sống ở đâu",
+      "licensed": "Hãy dùng một sàn được quốc gia của bạn cấp phép cung cấp dịch vụ tiền mã hóa. Cơ quan quản lý tài chính của bạn có một sổ đăng ký công khai các sàn này.",
+      "network": "Kiểm tra xem sàn có niêm yết token trên mạng lưới mà bạn dùng để gửi không. Token gửi sai mạng lưới có thể bị mất.",
+      "small": "Gửi một lượng nhỏ trước, và gửi phần còn lại sau khi lượng đó đã đến nơi.",
+      "tax": "Ở nhiều quốc gia, việc bán token phải chịu thuế. CashPilot có thể <a href=\"{incomeExportUrl}\">xuất dữ liệu những gì bạn kiếm được</a> cho hồ sơ thuế của bạn."
     },
     "eu": {
-      "title": "In the EU",
-      "lead": "MiCA is the EU law for crypto-asset services. Since 1 July 2026, a firm needs a MiCA authorisation, or must be a bank or other licensed financial firm that notified its regulator under MiCA, to offer crypto services in the EU. The table lists the venues with a MiCA authorisation that sell each token."
+      "title": "Tại EU",
+      "lead": "MiCA là luật của EU về dịch vụ tài sản mã hóa. Kể từ ngày 1 tháng 7 năm 2026, một công ty cần có giấy phép MiCA, hoặc phải là ngân hàng hay công ty tài chính được cấp phép khác đã thông báo cho cơ quan quản lý của mình theo MiCA, thì mới được cung cấp dịch vụ tiền mã hóa tại EU. Bảng liệt kê các sàn có giấy phép MiCA bán từng token."
     },
     "table": {
-      "caption": "Where each token can be sold in the EU",
+      "caption": "Nơi có thể bán từng token tại EU",
       "token": "Token",
-      "authorised": "Venues with a MiCA authorisation",
-      "none": "None found"
+      "authorised": "Sàn có giấy phép MiCA",
+      "none": "Không tìm thấy"
     },
-    "noVenue": "On its first page of venues, {symbol} has only these: {venues}. None of them holds a MiCA authorisation. A venue without one, or without a notification under MiCA, may not legally offer crypto services to EU customers. A decentralised exchange has no operator that answers to a regulator, so you carry more risk there.",
+    "noVenue": "Trên trang sàn giao dịch đầu tiên của mình, {symbol} chỉ có các sàn sau: {venues}. Không sàn nào trong số đó có giấy phép MiCA. Một sàn không có giấy phép này, hoặc không có thông báo theo MiCA, có thể không được phép hợp pháp cung cấp dịch vụ tiền mã hóa cho khách hàng EU. Sàn phi tập trung không có đơn vị vận hành chịu trách nhiệm trước cơ quan quản lý, vì vậy bạn chịu nhiều rủi ro hơn ở đó.",
     "notes": {
-      "storj": "For older STORJ balances. Storj now pays in USDC.",
-      "xmr": "We found no venue with a MiCA authorisation that offers XMR to EU customers. Kraken delisted it in the EEA in 2024. From 10 July 2027, the EU anti-money-laundering regulation bars these venues from handling it.",
-      "grass": "For GRASS tokens. Grass pays its Stage 2 rewards in USDC instead: claim them on the Grass dashboard by 22 January 2027."
+      "storj": "Dành cho số dư STORJ cũ. Storj hiện trả bằng USDC.",
+      "xmr": "Chúng tôi không tìm thấy sàn nào có giấy phép MiCA cung cấp XMR cho khách hàng EU. Kraken đã hủy niêm yết XMR tại EEA vào năm 2024. Từ ngày 10 tháng 7 năm 2027, quy định chống rửa tiền của EU cấm các sàn này xử lý XMR.",
+      "grass": "Dành cho token GRASS. Grass trả phần thưởng Giai đoạn 2 bằng USDC: hãy nhận thưởng trên bảng điều khiển Grass chậm nhất vào ngày 22 tháng 1 năm 2027."
     },
-    "checked": "Checked on {date}. Every venue in the table holds a CASP authorisation in ESMA's interim MiCA register, in the version of {registerDate} on <a href=\"{registerUrl}\">ESMA's MiCA page</a>. Bybit EU and KuCoin EU are listed where their own EU market list has the token. OKX is listed where its EEA site has the token. That site shows the same list as OKX's global site. The other venues are listed from the first page of venues for the token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
+    "checked": "Kiểm tra vào {date}. Mọi sàn trong bảng đều có giấy phép CASP trong sổ đăng ký MiCA tạm thời của ESMA, phiên bản ngày {registerDate} trên <a href=\"{registerUrl}\">trang MiCA của ESMA</a>. Bybit EU và KuCoin EU được liệt kê khi danh sách thị trường EU của chính họ có token đó. OKX được liệt kê khi trang EEA của họ có token đó. Trang này hiển thị cùng danh sách với trang toàn cầu của OKX. Các sàn khác được liệt kê từ trang sàn giao dịch đầu tiên của token trên CoinGecko. Các danh sách này chưa đầy đủ. Hãy kiểm tra sàn trước khi gửi token, và dùng mạng lưới nạp tiền mà sàn chỉ định.",
     "elsewhere": {
-      "title": "Outside the EU",
-      "p1": "We have not checked venues outside the EU yet. Use the checks above and your regulator's register to choose one."
+      "title": "Ngoài EU",
+      "p1": "Chúng tôi chưa kiểm tra các sàn ngoài EU. Hãy dùng các bước kiểm tra ở trên và sổ đăng ký của cơ quan quản lý để chọn một sàn."
     },
     "how": {
-      "title": "How we choose venue links",
-      "p1": "Every venue links to its own site, and venues show in alphabetical order. When the project has an affiliate code with a venue, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change which venues are listed, the order or what this page says."
+      "title": "Cách chúng tôi chọn liên kết sàn giao dịch",
+      "p1": "Mỗi sàn đều liên kết đến trang riêng của mình, và các sàn được hiển thị theo thứ tự bảng chữ cái. Khi dự án có mã affiliate với một sàn, liên kết của sàn đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Hoa hồng không thay đổi việc sàn nào được liệt kê, thứ tự hay nội dung của trang này."
     }
   },
   "referrals": {
@@ -634,8 +634,8 @@
     "toc": "Chuyển đến một nhóm",
     "tocCount": "{count} có liên kết giới thiệu",
     "caption": "{group}: các liên kết giới thiệu và mỗi liên kết mang lại gì",
-    "shopsTitle": "Shops",
-    "shopsLead": "These shops pay the project a commission on what you buy through their links. The commission does not change your price."
+    "shopsTitle": "Cửa hàng",
+    "shopsLead": "Các cửa hàng này trả cho dự án một khoản hoa hồng trên những gì bạn mua qua liên kết của họ. Hoa hồng không thay đổi giá bạn trả."
   },
   "privacy": {
     "title": "Quyền riêng tư",
@@ -721,12 +721,12 @@
     "contact": "Liên hệ",
     "legal": "Hãy kiểm tra luật địa phương và điều khoản của nhà mạng. Không phải tư vấn tài chính.",
     "credit": "Do những người đóng góp cho CashPilot xây dựng. Phần mềm tự do theo giấy phép GPL-3.0-or-later.",
-    "hardware": "Hardware",
-    "vps": "VPS hosting",
-    "cashOut": "Cash out",
+    "hardware": "Phần cứng",
+    "vps": "Thuê VPS",
+    "cashOut": "Rút tiền",
     "pulse": "Provider Pulse",
-    "secureSetup": "Secure setup",
-    "trademark": "Trademark",
+    "secureSetup": "Thiết lập an toàn",
+    "trademark": "Nhãn hiệu",
     "proxies": "Proxies"
   },
   "categories": {
@@ -746,73 +746,73 @@
     "stripe": "Stripe"
   },
   "paid": {
-    "label": "Paid link",
-    "direct": "direct link",
-    "amazonNotice": "As an Amazon Associate I earn from qualifying purchases."
+    "label": "Liên kết trả phí",
+    "direct": "liên kết trực tiếp",
+    "amazonNotice": "Là thành viên Amazon Associate, tôi kiếm tiền từ các giao dịch mua đủ điều kiện."
   },
   "secureSetup": {
-    "title": "Secure your setup",
-    "metaTitle": "Hardware wallets and privacy for CashPilot",
-    "description": "How to store crypto payouts on a hardware wallet, keep provider accounts separate, and avoid VPN bans on earner machines.",
-    "lead": "Keep your earned crypto off exchanges, use separate credentials for every provider, and fence earner machines off from your home network.",
+    "title": "Bảo mật thiết lập của bạn",
+    "metaTitle": "Ví phần cứng và quyền riêng tư cho CashPilot",
+    "description": "Cách lưu khoản thanh toán bằng crypto trên ví phần cứng, tách riêng tài khoản của từng nhà cung cấp và tránh bị cấm vì VPN trên máy chạy ứng dụng kiếm tiền.",
+    "lead": "Giữ crypto bạn kiếm được ngoài sàn giao dịch, dùng thông tin đăng nhập riêng cho mỗi nhà cung cấp, và dựng hàng rào ngăn máy chạy ứng dụng kiếm tiền với mạng gia đình của bạn.",
     "vpnWarning": {
-      "title": "Do not run a VPN on earner machines",
-      "text": "Do not install or enable a VPN on any device that runs bandwidth or DePIN earners. Most providers forbid VPN and datacenter traffic in their terms and will ban the account or forfeit unpaid balances. Use a VPN only on your personal devices, never on the box running earners."
+      "title": "Không chạy VPN trên máy chạy ứng dụng kiếm tiền",
+      "text": "Không cài đặt hoặc bật VPN trên bất kỳ thiết bị nào chạy ứng dụng kiếm tiền băng thông hoặc DePIN. Hầu hết nhà cung cấp cấm lưu lượng VPN và trung tâm dữ liệu trong điều khoản của họ và sẽ cấm tài khoản hoặc tịch thu số dư chưa thanh toán. Chỉ dùng VPN trên thiết bị cá nhân của bạn, không bao giờ dùng trên máy chạy ứng dụng kiếm tiền."
     },
     "wallets": {
-      "title": "Hardware wallets",
-      "p1": "Several earners pay directly in crypto or tokens. Leaving those balances on a provider dashboard or an exchange exposes you to account freezes, platform shutdowns and theft.",
-      "p2": "A hardware wallet keeps your recovery phrase and signing keys offline on a dedicated device. Buy directly from the manufacturer rather than a third-party marketplace, and verify the tamper seal and firmware before sending funds.",
-      "links": "Hardware wallets:"
+      "title": "Ví phần cứng",
+      "p1": "Một số ứng dụng kiếm tiền trả thẳng bằng crypto hoặc token. Để số dư đó trên bảng điều khiển của nhà cung cấp hoặc trên sàn giao dịch khiến bạn có nguy cơ bị đóng băng tài khoản, nền tảng ngừng hoạt động và bị đánh cắp.",
+      "p2": "Ví phần cứng giữ cụm từ khôi phục và khóa ký của bạn ngoại tuyến trên một thiết bị chuyên dụng. Hãy mua trực tiếp từ nhà sản xuất thay vì từ sàn thương mại của bên thứ ba, và kiểm tra tem niêm phong cùng firmware trước khi chuyển tiền vào.",
+      "links": "Ví phần cứng:"
     },
     "privacy": {
-      "title": "Account hygiene and privacy",
-      "p1": "Give each earning provider its own email alias and a unique password from a password manager. That limits the fallout if one provider suffers a breach or sends unwanted mail.",
-      "p2": "Keep your personal browsing and mail separate from earner accounts, and remember not to route earner traffic through a VPN.",
-      "links": "Privacy tools:"
+      "title": "Vệ sinh tài khoản và quyền riêng tư",
+      "p1": "Cấp cho mỗi nhà cung cấp một bí danh email riêng và một mật khẩu duy nhất từ trình quản lý mật khẩu. Điều đó hạn chế thiệt hại nếu một nhà cung cấp bị rò rỉ dữ liệu hoặc gửi thư không mong muốn.",
+      "p2": "Tách riêng việc duyệt web và email cá nhân khỏi các tài khoản ứng dụng kiếm tiền, và nhớ không định tuyến lưu lượng của ứng dụng kiếm tiền qua VPN.",
+      "links": "Công cụ quyền riêng tư:"
     },
     "network": {
-      "title": "Isolate your earner machines",
-      "p1": "Earner containers run third-party binaries on your connection. Fence them off from your home LAN so they can reach the internet and nothing else: <a href=\"{homeSecurityUrl}\">home network security guide</a>."
+      "title": "Cách ly máy chạy ứng dụng kiếm tiền",
+      "p1": "Container của ứng dụng kiếm tiền chạy mã nhị phân của bên thứ ba trên kết nối của bạn. Hãy dựng hàng rào ngăn chúng với mạng LAN gia đình để chúng chỉ truy cập được internet và không gì khác: <a href=\"{homeSecurityUrl}\">hướng dẫn bảo mật mạng gia đình</a>."
     },
     "how": {
-      "title": "How we choose links",
-      "p1": "Tools and hardware wallets appear in alphabetical order. When the project has an affiliate code with a vendor, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Cách chúng tôi chọn liên kết",
+      "p1": "Công cụ và ví phần cứng được xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một nhà bán, liên kết đó ghi \"Liên kết trả phí\", và một liên kết trực tiếp không có mã nằm ngay bên cạnh. Hoa hồng không thay đổi giá bạn trả, thứ tự hay nội dung của trang này."
     }
   },
   "pulse": {
     "title": "Provider Pulse",
-    "metaTitle": "Provider Pulse: does it still pay?",
-    "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilot catalog.",
-    "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilot catalog. No private earnings figures or dollar amounts are published here.",
+    "metaTitle": "Provider Pulse: còn trả tiền không?",
+    "description": "Trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá của mọi nhà cung cấp đang hoạt động trong danh mục CashPilot.",
+    "lead": "Nhà cung cấp còn trả tiền không? Trang này hiển thị trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá từ danh mục CashPilot. Không công bố số liệu thu nhập riêng tư hay số tiền đô la nào ở đây.",
     "scope": {
-      "title": "What this table shows",
-      "p1": "Each row shows only whether payouts have been verified, what asset or method the provider pays in, and when its catalog entry was last reviewed. Earnings vary widely by country and connection and are never stated as typical.",
-      "p2": "Status verdicts follow the published <a href=\"{ratingsUrl}\">rating method</a>. Have a recent payout confirmation or a missed payout to report? Share it in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+      "title": "Bảng này hiển thị gì",
+      "p1": "Mỗi hàng chỉ cho biết khoản thanh toán đã được xác minh hay chưa, nhà cung cấp trả bằng tài sản hoặc phương thức nào, và mục danh mục của họ được đánh giá lần cuối khi nào. Thu nhập chênh lệch rất nhiều theo quốc gia và kết nối, và không bao giờ được nêu như mức điển hình.",
+      "p2": "Kết luận trạng thái tuân theo <a href=\"{ratingsUrl}\">phương pháp xếp hạng</a> đã công bố. Bạn có xác nhận thanh toán gần đây hoặc một khoản thanh toán bị lỡ cần báo cáo? Hãy chia sẻ trong <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     },
     "summary": {
-      "label": "Payout status summary"
+      "label": "Tóm tắt trạng thái thanh toán"
     },
     "status": {
-      "good": "Verified paying",
-      "fair": "Delays reported",
-      "poor": "Issues reported",
-      "unknown": "Unverified"
+      "good": "Đã xác minh có trả tiền",
+      "fair": "Có báo cáo chậm trễ",
+      "poor": "Có báo cáo sự cố",
+      "unknown": "Chưa xác minh"
     },
     "table": {
-      "caption": "Payout verification status for live CashPilot providers",
-      "provider": "Provider",
-      "status": "Payout status",
-      "asset": "Payout asset / method",
-      "checked": "Last reviewed",
-      "links": "Links",
-      "signUp": "Sign up",
-      "website": "Website",
-      "guide": "Guide"
+      "caption": "Trạng thái xác minh thanh toán của các nhà cung cấp CashPilot đang hoạt động",
+      "provider": "Nhà cung cấp",
+      "status": "Trạng thái thanh toán",
+      "asset": "Tài sản / phương thức thanh toán",
+      "checked": "Lần xem xét gần nhất",
+      "links": "Liên kết",
+      "signUp": "Đăng ký",
+      "website": "Trang web",
+      "guide": "Hướng dẫn"
     },
     "report": {
-      "title": "Report a payout status change",
-      "p1": "If a provider stops paying, changes its payout asset, or pays out reliably, open a thread in <a href=\"{discussionsUrl}\">GitHub Discussions</a> so the catalog entry can be reviewed and updated."
+      "title": "Báo cáo thay đổi trạng thái thanh toán",
+      "p1": "Nếu một nhà cung cấp ngừng thanh toán, thay đổi tài sản dùng để thanh toán, hoặc thanh toán ổn định, hãy mở một chủ đề trong <a href=\"{discussionsUrl}\">GitHub Discussions</a> để mục trong danh mục có thể được xem xét và cập nhật."
     }
   },
   "proxies": {

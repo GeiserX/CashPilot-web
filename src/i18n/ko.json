@@ -486,131 +486,131 @@
     }
   },
   "hardware": {
-    "title": "Hardware for CashPilot",
-    "metaTitle": "Hardware that runs CashPilot",
-    "description": "Which hardware runs CashPilot and its earners, and how to check whether a new device can pay for itself.",
-    "lead": "You do not need new hardware. A machine that is on all day anyway is the cheapest place to run earners. Buy a device only when the numbers work for you.",
-    "buyAt": "Buy at:",
+    "title": "CashPilot용 하드웨어",
+    "metaTitle": "CashPilot을 실행하는 하드웨어",
+    "description": "CashPilot과 수익 앱을 실행할 수 있는 하드웨어와, 새 기기가 구매 비용을 회수할 수 있는지 확인하는 방법을 안내합니다.",
+    "lead": "새 하드웨어는 필요하지 않습니다. 어차피 하루 종일 켜 두는 머신이 수익 앱을 실행하기에 가장 저렴한 곳입니다. 계산이 맞을 때만 기기를 구매하십시오.",
+    "buyAt": "구매처:",
     "check": {
-      "title": "Check the numbers before you buy",
-      "p1": "Most devices never pay for themselves. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Before you buy, estimate the device's electricity cost. Multiply its wall draw in watts by 730 hours, divide by 1,000 and multiply by your price per kWh. For example, a 10 W device uses 7.3 kWh a month, which costs 2.19 at 0.30 a kWh. Compare that cost with what you expect the device to earn, and treat a seller's earnings figures as the best case. Once the device runs, enter its wall draw in its row of the Boxes table on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then sets that cost against what the device really earned, and shows the electricity price at which it breaks even."
+      "title": "구매 전에 계산해 보십시오",
+      "p1": "대부분의 기기는 구매 비용을 끝내 회수하지 못합니다. CashPilot은 어떤 수익도 약속하지 않으며, 이 페이지의 어떤 내용도 일반적인 결과가 아닙니다.",
+      "p2": "구매 전에 기기의 전기 요금을 추산하십시오. 콘센트에서 측정한 소비 전력(W)에 730시간을 곱하고 1,000으로 나눈 뒤 kWh당 요금을 곱합니다. 예를 들어 10 W 기기는 한 달에 7.3 kWh를 사용하며, kWh당 0.30이면 2.19가 듭니다. 이 비용을 기기가 벌 것으로 예상하는 금액과 비교하고, 판매자가 제시하는 수익 수치는 최상의 경우로 간주하십시오. 기기가 작동하기 시작하면 플릿 페이지의 머신 표에서 해당 기기의 행에 콘센트 소비 전력을 입력하십시오. 그러면 <a href=\"{runningCostsUrl}\">운영 비용</a> 블록이 그 비용을 기기의 실제 수익과 비교하고, 손익분기가 되는 전기 요금을 보여 줍니다."
     },
     "items": {
       "own": {
-        "title": "A computer you already own",
-        "text": "An old laptop, a desktop or a NAS that is on anyway costs you only the extra power the earners use. That is usually the best deal. Fence the earners off from your home network first: <a href=\"{homeSecurityUrl}\">how</a>."
+        "title": "이미 가지고 있는 컴퓨터",
+        "text": "어차피 켜 두는 오래된 노트북, 데스크톱 또는 NAS는 수익 앱이 추가로 쓰는 전력만큼만 비용이 듭니다. 대개 이것이 가장 이득입니다. 먼저 수익 앱을 홈 네트워크와 차단벽으로 분리하십시오: <a href=\"{homeSecurityUrl}\">방법</a>."
       },
       "pi": {
-        "title": "Raspberry Pi and other ARM boards",
-        "text": "A small ARM board draws little power and runs the CashPilot worker. Not every earner has an image for ARM. Check the <a href=\"{armUrl}\">list of services on ARM</a> before you buy."
+        "title": "Raspberry Pi 및 기타 ARM 보드",
+        "text": "소형 ARM 보드는 전력을 적게 소비하며 CashPilot 워커를 실행할 수 있습니다. 모든 수익 앱에 ARM용 이미지가 있는 것은 아닙니다. 구매 전에 <a href=\"{armUrl}\">ARM에서 실행되는 서비스 목록</a>을 확인하십시오."
       },
       "minipc": {
-        "title": "A mini PC with an x86 processor",
-        "text": "A small mini PC, for example one with an Intel N100 processor, runs every service that CashPilot deploys, except the ones that need a GPU. Measure its draw at the wall: it depends on the model, the power supply and the disks."
+        "title": "x86 프로세서를 탑재한 미니 PC",
+        "text": "Intel N100 프로세서를 탑재한 제품 같은 소형 미니 PC는 GPU가 필요한 서비스를 제외하고 CashPilot이 배포하는 모든 서비스를 실행합니다. 소비 전력은 콘센트에서 측정하십시오. 모델, 전원 공급 장치, 디스크에 따라 다릅니다."
       },
       "bitaxe": {
-        "title": "Bitaxe and other small Bitcoin miners",
-        "text": "Solo mining with a small miner is a lottery. A miner at 1.2 TH/s has about a 1 in 16,000 chance a year to find a block. That figure divides the miner's hashes in a year by the hashes that one block needs (the difficulty × 2³²). It uses the network difficulty that <a href=\"https://mempool.space/mining\">mempool.space</a> showed on 27 November 2026 (145.09 T). Most owners never find one. A pool pays small, steady amounts instead. CashPilot reads <a href=\"{miningDevicesUrl}\">Bitaxe and other AxeOS miners</a> on your network."
+        "title": "Bitaxe 및 기타 소형 Bitcoin 채굴기",
+        "text": "소형 채굴기로 하는 솔로 채굴은 복권과 같습니다. 1.2 TH/s 채굴기가 1년 안에 블록을 찾을 확률은 약 16,000분의 1입니다. 이 수치는 채굴기가 1년 동안 계산하는 해시 수를 블록 하나에 필요한 해시 수(난이도 × 2³²)로 나눈 값입니다. <a href=\"https://mempool.space/mining\">mempool.space</a>가 2026년 11월 27일에 표시한 네트워크 난이도(145.09 T)를 사용했습니다. 대부분의 소유자는 끝내 블록을 찾지 못합니다. 반면 풀은 적지만 꾸준한 금액을 지급합니다. CashPilot은 네트워크에 있는 <a href=\"{miningDevicesUrl}\">Bitaxe 및 기타 AxeOS 채굴기</a>를 읽습니다."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first, for about $200 to $500. CashPilot does not run or read it. The CashPilot catalog expects it to earn {low} to {high} a month, paid in {token}, a token whose price can fall. The rewards also depend on a credit score that grows slowly. It may never pay for itself."
+        "text": "Deeper Connect는 Deeper Network에서 수익을 내는 라우터입니다. 먼저 약 $200~$500에 기기를 구매해야 합니다. CashPilot은 이 기기를 실행하거나 읽지 않습니다. CashPilot 카탈로그는 이 기기가 한 달에 {low}~{high}를 벌 것으로 예상하며, 지급은 가격이 하락할 수 있는 토큰인 {token}으로 이루어집니다. 보상은 천천히 올라가는 신용 점수에도 좌우됩니다. 구매 비용을 끝내 회수하지 못할 수도 있습니다."
       },
       "devices": {
-        "title": "Devices for other networks",
-        "text": "Some networks pay for a device that you put outdoors or in a window, such as a WeatherXM weather station or a GEODNET satellite base station. CashPilot does not run or read these devices. We have no measured payback for them. Their rewards depend on where you put the device and on how many others are near it. They come in each network's own token, and its price can fall."
+        "title": "다른 네트워크용 기기",
+        "text": "일부 네트워크는 WeatherXM 기상 관측소나 GEODNET 위성 기준국처럼 실외나 창가에 설치하는 기기에 보상을 지급합니다. CashPilot은 이러한 기기를 실행하거나 읽지 않습니다. 이 기기들의 회수 기간을 측정한 자료는 없습니다. 보상은 기기를 설치한 위치와 주변에 있는 다른 기기의 수에 따라 달라집니다. 보상은 각 네트워크의 자체 토큰으로 지급되며, 그 가격은 하락할 수 있습니다."
       }
     },
-    "deeperLink": "Deeper Connect shop",
-    "deeperDisclosure": "If you buy through this link, Deeper pays the project a commission. It does not raise your price.",
+    "deeperLink": "Deeper Connect 스토어",
+    "deeperDisclosure": "이 링크를 통해 구매하면 Deeper가 프로젝트에 수수료를 지급합니다. 구매 가격은 오르지 않습니다.",
     "how": {
-      "title": "How we choose shop links",
-      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. Both open the same page. A link to a service in the CashPilot catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
+      "title": "스토어 링크 선정 방식",
+      "p1": "각 스토어 링크는 해당 스토어의 자체 페이지로 연결되며, 스토어는 알파벳순으로 표시됩니다. 프로젝트가 스토어의 제휴 코드를 가지고 있으면 해당 링크에 \"유료 링크\"라고 표시되고, 코드가 없는 직접 링크가 옆에 함께 제공됩니다. 두 링크 모두 같은 페이지를 엽니다. Deeper Network처럼 CashPilot 카탈로그에 있는 서비스로 가는 링크에는 항상 프로젝트의 추천 코드가 포함됩니다. 수수료는 구매 가격, 표시 순서, 이 페이지의 내용에 영향을 주지 않습니다."
     }
   },
   "vps": {
-    "title": "CashPilot on a VPS",
-    "metaTitle": "Run CashPilot on a VPS",
-    "description": "Which earners accept a VPS, how to count its rent against what it earns, and what to check in the host's terms.",
-    "lead": "A VPS is a virtual server that you rent from a host. It can run the CashPilot worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
+    "title": "VPS에서 CashPilot 사용",
+    "metaTitle": "VPS에서 CashPilot 실행",
+    "description": "VPS를 허용하는 수익 앱, 임대료를 수익과 비교하는 방법, 호스팅 업체 약관에서 확인할 사항을 안내합니다.",
+    "lead": "VPS는 호스팅 업체에서 임대하는 가상 서버입니다. CashPilot 워커를 실행할 수 있습니다. 대부분의 대역폭 수익 앱은 데이터센터 IP를 거부하므로, VPS에서 수익을 내는 서비스는 일부뿐입니다.",
     "rent": {
-      "title": "Count the rent",
-      "p1": "A VPS costs a fixed fee each month, and it can easily earn less than that. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Enter the fee as the machine's rent in its row on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then takes the rent off what the machine earned and shows the net."
+      "title": "임대료 계산",
+      "p1": "VPS는 매달 고정 요금이 들며, 수익이 그보다 적은 경우도 흔합니다. CashPilot은 어떤 수익도 약속하지 않으며, 이 페이지의 어떤 내용도 일반적인 결과가 아닙니다.",
+      "p2": "플릿 페이지에서 해당 머신의 행에 요금을 임대료로 입력하십시오. 그러면 <a href=\"{runningCostsUrl}\">운영 비용</a> 블록이 머신의 수익에서 임대료를 빼고 순수익을 보여 줍니다."
     },
     "hosts": {
-      "title": "Hosts and their cheapest plans",
-      "lead": "This table shows the cheapest plan that each host listed on {date}. Hosts that bill by use come first, because a VPS that earns less than its rent costs you least when you can stop it at once. The others follow by price. Prices depend on your country, taxes and the length of the term, and they change often, so check the host's page before you rent.",
-      "host": "Host",
-      "from": "From",
-      "termsCol": "Terms",
-      "perMonth": "{price} a month",
-      "perYear": "{price} a year",
+      "title": "호스팅 업체와 최저가 요금제",
+      "lead": "이 표는 각 호스팅 업체가 {date}에 게시한 최저가 요금제를 보여 줍니다. 수익이 임대료보다 적은 VPS는 즉시 중지할 수 있을 때 손실이 가장 적으므로, 사용량 기준으로 청구하는 업체를 먼저 표시합니다. 나머지는 가격순으로 표시합니다. 가격은 국가, 세금, 계약 기간에 따라 다르고 자주 바뀌므로, 임대하기 전에 호스팅 업체의 페이지를 확인하십시오.",
+      "host": "호스팅 업체",
+      "from": "최저가",
+      "termsCol": "조건",
+      "perMonth": "월 {price}",
+      "perYear": "연 {price}",
       "terms": {
-        "byUse": "Billed by use, with no contract",
-        "yearly": "Paid a year ahead",
-        "contabo": "Before VAT, for the first 24 months. A monthly contract adds a one-time setup fee.",
-        "hostinger": "Paid 24 months ahead, then $11.99 a month",
-        "netcup": "Before VAT, with a 24-month contract",
-        "vultr": "Billed by use, with no contract. This plan is offered only in New Jersey. In most other locations, the cheapest plan costs $5.00 a month."
+        "byUse": "사용량 기준 청구, 약정 없음",
+        "yearly": "1년 선불",
+        "contabo": "부가세 별도, 첫 24개월 기준입니다. 월 단위 계약은 일회성 설정비가 추가됩니다.",
+        "hostinger": "24개월 선불, 이후 월 $11.99",
+        "netcup": "부가세 별도, 24개월 계약 기준",
+        "vultr": "사용한 만큼 청구되며 계약이 없습니다. 이 요금제는 뉴저지에서만 제공됩니다. 그 밖의 대부분 지역에서는 가장 저렴한 요금제가 월 $5.00입니다."
       }
     },
     "services": {
-      "title": "Services that accept a VPS",
-      "lead": "On {date}, the CashPilot catalog lists {count} services that earn on a datacenter IP and need no GPU. A note under a service comes from the catalog. The other services need a home connection, a GPU or an app that does not run in Docker.",
-      "link": "Sign up",
-      "guide": "Guide"
+      "title": "VPS를 허용하는 서비스",
+      "lead": "{date} 기준, CashPilot 카탈로그에는 데이터센터 IP로 수익을 내며 GPU가 필요 없는 서비스가 {count}개 있습니다. 서비스 아래의 메모는 카탈로그에서 가져온 것입니다. 나머지 서비스는 가정용 회선, GPU 또는 Docker에서 실행되지 않는 앱이 필요합니다.",
+      "link": "가입",
+      "guide": "가이드"
     },
     "terms": {
-      "title": "Read the host's terms",
-      "p1": "Many hosts forbid mining on a VPS. Contabo, for example, says in its docs that its VPS plans do not allow cryptocurrency mining. Read your host's terms before you deploy a miner, because the host can suspend the server."
+      "title": "호스팅 업체 약관 확인",
+      "p1": "많은 호스팅 업체가 VPS에서의 채굴을 금지합니다. 예를 들어 Contabo는 문서에서 자사 VPS 요금제는 암호화폐 채굴을 허용하지 않는다고 밝히고 있습니다. 호스팅 업체가 서버를 정지할 수 있으므로, 채굴기를 배포하기 전에 호스팅 업체의 약관을 읽으십시오."
     },
     "how": {
-      "title": "How we choose host links",
-      "p1": "Each host link goes to the host's own page. The order comes from billing and price, as the table says. When the project has an affiliate code with a host, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "호스팅 업체 링크 선정 방식",
+      "p1": "각 호스팅 업체 링크는 해당 업체의 자체 페이지로 연결됩니다. 순서는 표에 나와 있듯이 청구 방식과 가격에 따라 정해집니다. 프로젝트가 호스팅 업체의 제휴 코드를 가지고 있으면 해당 링크에 \"유료 링크\"라고 표시되며, 그 옆에 코드가 없는 직접 링크가 있습니다. 수수료는 사용자가 내는 가격, 순서, 이 페이지의 내용에 영향을 주지 않습니다."
     }
   },
   "cashOut": {
-    "title": "Cash out your tokens",
-    "metaTitle": "Where to sell the tokens you earn",
-    "description": "What to check before you sell the tokens that CashPilot users earn, wherever you live, and which venues with a MiCA authorisation sell them in the EU.",
-    "lead": "Some earners pay in their own token or in Bitcoin. This page covers {tokens}: what to check before you sell one, wherever you live, and which venues sell each one in the EU.",
+    "title": "토큰 출금",
+    "metaTitle": "획득한 토큰을 판매할 곳",
+    "description": "거주 지역과 관계없이 CashPilot 사용자가 얻는 토큰을 판매하기 전에 확인할 사항과, EU에서 해당 토큰을 판매하는 MiCA 인가 거래소.",
+    "lead": "일부 수익 앱은 자체 토큰이나 Bitcoin으로 지급합니다. 이 페이지에서는 {tokens}에 대해 다룹니다. 거주 지역과 관계없이 판매 전에 확인할 사항과, EU에서 각 토큰을 판매하는 거래소를 안내합니다.",
     "risk": {
-      "title": "Risk warning",
-      "text": "The price of a token can fall fast, and you can lose all of its value. A token with few buyers can be hard to sell at the price you see. A licence covers the venue. It does not protect you from a drop in the price of the token. This page is not financial or tax advice."
+      "title": "위험 경고",
+      "text": "토큰 가격은 빠르게 떨어질 수 있으며, 가치 전부를 잃을 수 있습니다. 매수자가 적은 토큰은 표시된 가격에 팔기 어려울 수 있습니다. 라이선스는 거래소에 적용되는 것입니다. 토큰 가격 하락으로부터 사용자를 보호하지 않습니다. 이 페이지는 금융 또는 세무 조언이 아닙니다."
     },
     "anywhere": {
-      "title": "Before you sell, wherever you live",
-      "licensed": "Use a venue that your country licenses for crypto services. Your financial regulator keeps a public register of them.",
-      "network": "Check that the venue lists the token on the network that you send it on. A token sent on the wrong network can be lost.",
-      "small": "Send a small amount first, and send the rest after it arrives.",
-      "tax": "In many countries a sale of a token is taxable. CashPilot can <a href=\"{incomeExportUrl}\">export what you earned</a> for your tax records."
+      "title": "판매하기 전에: 모든 지역 공통",
+      "licensed": "거주 국가에서 암호화폐 서비스 라이선스를 받은 거래소를 이용하십시오. 해당 국가의 금융 규제 기관이 이러한 거래소의 공개 명부를 관리합니다.",
+      "network": "토큰을 보내는 네트워크에서 거래소가 해당 토큰을 지원하는지 확인하십시오. 잘못된 네트워크로 보낸 토큰은 잃을 수 있습니다.",
+      "small": "먼저 소액을 보내고, 도착한 뒤에 나머지를 보내십시오.",
+      "tax": "많은 국가에서 토큰 판매는 과세 대상입니다. CashPilot은 세금 기록용으로 <a href=\"{incomeExportUrl}\">수익을 내보낼</a> 수 있습니다."
     },
     "eu": {
-      "title": "In the EU",
-      "lead": "MiCA is the EU law for crypto-asset services. Since 1 July 2026, a firm needs a MiCA authorisation, or must be a bank or other licensed financial firm that notified its regulator under MiCA, to offer crypto services in the EU. The table lists the venues with a MiCA authorisation that sell each token."
+      "title": "EU에서",
+      "lead": "MiCA는 암호자산 서비스에 관한 EU 법률입니다. 2026년 7월 1일부터 EU에서 암호화폐 서비스를 제공하려면 MiCA 인가를 받거나, MiCA에 따라 규제 기관에 신고한 은행 또는 기타 인가 금융 회사여야 합니다. 표에는 각 토큰을 판매하는 MiCA 인가 거래소가 나와 있습니다."
     },
     "table": {
-      "caption": "Where each token can be sold in the EU",
-      "token": "Token",
-      "authorised": "Venues with a MiCA authorisation",
-      "none": "None found"
+      "caption": "EU에서 각 토큰을 판매할 수 있는 곳",
+      "token": "토큰",
+      "authorised": "MiCA 인가 거래소",
+      "none": "찾지 못함"
     },
-    "noVenue": "On its first page of venues, {symbol} has only these: {venues}. None of them holds a MiCA authorisation. A venue without one, or without a notification under MiCA, may not legally offer crypto services to EU customers. A decentralised exchange has no operator that answers to a regulator, so you carry more risk there.",
+    "noVenue": "{symbol}의 첫 번째 거래소 페이지에는 다음 거래소만 있습니다: {venues}. 이 중 MiCA 인가를 보유한 곳은 없습니다. MiCA 인가나 MiCA에 따른 신고가 없는 거래소는 EU 고객에게 암호화폐 서비스를 합법적으로 제공하지 못할 수 있습니다. 탈중앙화 거래소에는 규제 기관에 책임을 지는 운영자가 없으므로, 그곳에서는 더 큰 위험을 감수하게 됩니다.",
     "notes": {
-      "storj": "For older STORJ balances. Storj now pays in USDC.",
-      "xmr": "We found no venue with a MiCA authorisation that offers XMR to EU customers. Kraken delisted it in the EEA in 2024. From 10 July 2027, the EU anti-money-laundering regulation bars these venues from handling it.",
-      "grass": "For GRASS tokens. Grass pays its Stage 2 rewards in USDC instead: claim them on the Grass dashboard by 22 January 2027."
+      "storj": "이전 STORJ 잔액용입니다. Storj는 현재 USDC로 지급합니다.",
+      "xmr": "EU 고객에게 XMR을 제공하는 MiCA 인가 거래소를 찾지 못했습니다. Kraken은 2024년에 EEA에서 XMR을 상장 폐지했습니다. 2027년 7월 10일부터 EU 자금세탁방지 규정에 따라 이러한 거래소는 XMR을 취급할 수 없습니다.",
+      "grass": "GRASS 토큰용입니다. Grass는 Stage 2 보상을 대신 USDC로 지급합니다. 2027년 1월 22일까지 Grass 대시보드에서 수령하십시오."
     },
-    "checked": "Checked on {date}. Every venue in the table holds a CASP authorisation in ESMA's interim MiCA register, in the version of {registerDate} on <a href=\"{registerUrl}\">ESMA's MiCA page</a>. Bybit EU and KuCoin EU are listed where their own EU market list has the token. OKX is listed where its EEA site has the token. That site shows the same list as OKX's global site. The other venues are listed from the first page of venues for the token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
+    "checked": "{date}에 확인했습니다. 표의 모든 거래소는 <a href=\"{registerUrl}\">ESMA의 MiCA 페이지</a>에 게시된 {registerDate} 버전의 ESMA 임시 MiCA 명부에서 CASP 인가를 보유하고 있습니다. Bybit EU와 KuCoin EU는 자체 EU 마켓 목록에 해당 토큰이 있는 경우에 표시됩니다. OKX는 EEA 사이트에 해당 토큰이 있는 경우에 표시됩니다. 이 사이트는 OKX 글로벌 사이트와 같은 목록을 보여 줍니다. 나머지 거래소는 CoinGecko에서 해당 토큰의 첫 번째 거래소 페이지를 기준으로 표시됩니다. 목록은 완전하지 않습니다. 토큰을 보내기 전에 거래소를 확인하고, 거래소가 지정한 입금 네트워크를 사용하십시오.",
     "elsewhere": {
-      "title": "Outside the EU",
-      "p1": "We have not checked venues outside the EU yet. Use the checks above and your regulator's register to choose one."
+      "title": "EU 외 지역",
+      "p1": "아직 EU 외 지역의 거래소는 확인하지 않았습니다. 위의 확인 사항과 해당 국가 규제 기관의 명부를 참고해 거래소를 선택하십시오."
     },
     "how": {
-      "title": "How we choose venue links",
-      "p1": "Every venue links to its own site, and venues show in alphabetical order. When the project has an affiliate code with a venue, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change which venues are listed, the order or what this page says."
+      "title": "거래소 링크 선정 방식",
+      "p1": "모든 거래소는 자체 사이트로 연결되며, 알파벳순으로 표시됩니다. 프로젝트가 거래소의 제휴 코드를 가지고 있으면 해당 링크에 \"유료 링크\"라고 표시되며, 그 옆에 코드가 없는 직접 링크가 있습니다. 수수료는 어떤 거래소가 표시되는지, 순서, 이 페이지의 내용에 영향을 주지 않습니다."
     }
   },
   "referrals": {
@@ -634,8 +634,8 @@
     "toc": "그룹으로 이동",
     "tocCount": "추천 링크 {count}개",
     "caption": "{group}: 추천 링크와 각 링크의 혜택",
-    "shopsTitle": "Shops",
-    "shopsLead": "These shops pay the project a commission on what you buy through their links. The commission does not change your price."
+    "shopsTitle": "상점",
+    "shopsLead": "이 상점들은 해당 링크를 통해 구매한 금액에 대해 프로젝트에 수수료를 지급합니다. 수수료는 사용자가 내는 가격에 영향을 주지 않습니다."
   },
   "privacy": {
     "title": "개인정보 보호",
@@ -721,12 +721,12 @@
     "contact": "문의",
     "legal": "현지 법률과 인터넷 서비스 제공업체의 약관을 확인하세요. 금융 자문이 아닙니다.",
     "credit": "CashPilot 기여자들이 만들었습니다. GPL-3.0-or-later 라이선스의 자유 소프트웨어입니다.",
-    "hardware": "Hardware",
-    "vps": "VPS hosting",
-    "cashOut": "Cash out",
+    "hardware": "하드웨어",
+    "vps": "VPS 호스팅",
+    "cashOut": "출금",
     "pulse": "Provider Pulse",
-    "secureSetup": "Secure setup",
-    "trademark": "Trademark",
+    "secureSetup": "보안 설정",
+    "trademark": "상표",
     "proxies": "Proxies"
   },
   "categories": {
@@ -746,73 +746,73 @@
     "stripe": "Stripe"
   },
   "paid": {
-    "label": "Paid link",
-    "direct": "direct link",
-    "amazonNotice": "As an Amazon Associate I earn from qualifying purchases."
+    "label": "유료 링크",
+    "direct": "직접 링크",
+    "amazonNotice": "Amazon 어소시에이트로서 저는 적격 구매로부터 수익을 얻습니다."
   },
   "secureSetup": {
-    "title": "Secure your setup",
-    "metaTitle": "Hardware wallets and privacy for CashPilot",
-    "description": "How to store crypto payouts on a hardware wallet, keep provider accounts separate, and avoid VPN bans on earner machines.",
-    "lead": "Keep your earned crypto off exchanges, use separate credentials for every provider, and fence earner machines off from your home network.",
+    "title": "설정 보안 강화",
+    "metaTitle": "CashPilot을 위한 하드웨어 지갑과 개인정보 보호",
+    "description": "암호화폐 지급을 하드웨어 지갑에 보관하고, 제공업체 계정을 분리하며, 수익 앱 머신에서 VPN으로 인한 차단을 피하는 방법입니다.",
+    "lead": "번 암호화폐는 거래소에 두지 말고, 제공업체마다 별도의 자격 증명을 사용하며, 수익 앱 머신은 차단벽으로 홈 네트워크와 분리하세요.",
     "vpnWarning": {
-      "title": "Do not run a VPN on earner machines",
-      "text": "Do not install or enable a VPN on any device that runs bandwidth or DePIN earners. Most providers forbid VPN and datacenter traffic in their terms and will ban the account or forfeit unpaid balances. Use a VPN only on your personal devices, never on the box running earners."
+      "title": "수익 앱 머신에서 VPN을 실행하지 마세요",
+      "text": "대역폭 또는 DePIN 수익 앱을 실행하는 기기에는 VPN을 설치하거나 켜지 마세요. 대부분의 제공업체는 약관에서 VPN 및 데이터센터 트래픽을 금지하며, 계정을 차단하거나 미지급 잔액을 몰수합니다. VPN은 개인 기기에서만 사용하고, 수익 앱을 실행하는 머신에서는 절대 사용하지 마세요."
     },
     "wallets": {
-      "title": "Hardware wallets",
-      "p1": "Several earners pay directly in crypto or tokens. Leaving those balances on a provider dashboard or an exchange exposes you to account freezes, platform shutdowns and theft.",
-      "p2": "A hardware wallet keeps your recovery phrase and signing keys offline on a dedicated device. Buy directly from the manufacturer rather than a third-party marketplace, and verify the tamper seal and firmware before sending funds.",
-      "links": "Hardware wallets:"
+      "title": "하드웨어 지갑",
+      "p1": "여러 수익 앱이 암호화폐나 토큰으로 직접 지급합니다. 이 잔액을 제공업체 대시보드나 거래소에 그대로 두면 계정 동결, 플랫폼 폐쇄, 도난의 위험에 노출됩니다.",
+      "p2": "하드웨어 지갑은 시드 문구와 서명 키를 전용 기기에 오프라인으로 보관합니다. 서드파티 마켓플레이스가 아닌 제조사에서 직접 구입하고, 자금을 보내기 전에 변조 방지 씰과 펌웨어를 확인하세요.",
+      "links": "하드웨어 지갑:"
     },
     "privacy": {
-      "title": "Account hygiene and privacy",
-      "p1": "Give each earning provider its own email alias and a unique password from a password manager. That limits the fallout if one provider suffers a breach or sends unwanted mail.",
-      "p2": "Keep your personal browsing and mail separate from earner accounts, and remember not to route earner traffic through a VPN.",
-      "links": "Privacy tools:"
+      "title": "계정 관리와 개인정보 보호",
+      "p1": "수익을 주는 제공업체마다 별도의 이메일 별칭과 비밀번호 관리자로 만든 고유한 비밀번호를 사용하세요. 그러면 한 제공업체에서 유출 사고가 나거나 원치 않는 메일을 보내더라도 피해가 제한됩니다.",
+      "p2": "개인 브라우징과 메일은 수익 앱 계정과 분리하고, 수익 앱 트래픽을 VPN으로 보내지 않아야 한다는 점을 기억하세요.",
+      "links": "개인정보 보호 도구:"
     },
     "network": {
-      "title": "Isolate your earner machines",
-      "p1": "Earner containers run third-party binaries on your connection. Fence them off from your home LAN so they can reach the internet and nothing else: <a href=\"{homeSecurityUrl}\">home network security guide</a>."
+      "title": "수익 앱 머신 격리",
+      "p1": "수익 앱 컨테이너는 사용자의 인터넷 연결에서 서드파티 바이너리를 실행합니다. 차단벽으로 홈 LAN과 분리하여 인터넷에만 접근하고 그 외에는 아무것도 접근하지 못하게 하세요: <a href=\"{homeSecurityUrl}\">홈 네트워크 보안 가이드</a>."
     },
     "how": {
-      "title": "How we choose links",
-      "p1": "Tools and hardware wallets appear in alphabetical order. When the project has an affiliate code with a vendor, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "링크 선정 방식",
+      "p1": "도구와 하드웨어 지갑은 알파벳순으로 표시됩니다. 프로젝트가 판매업체의 제휴 코드를 가지고 있으면 해당 링크에 \"유료 링크\"라고 표시되며, 코드가 없는 직접 링크가 그 옆에 함께 있습니다. 수수료는 사용자가 내는 가격, 표시 순서, 이 페이지의 내용에 영향을 주지 않습니다."
     }
   },
   "pulse": {
     "title": "Provider Pulse",
-    "metaTitle": "Provider Pulse: does it still pay?",
-    "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilot catalog.",
-    "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilot catalog. No private earnings figures or dollar amounts are published here.",
+    "metaTitle": "Provider Pulse: 아직 지급하나요?",
+    "description": "CashPilot 카탈로그에 있는 운영 중인 모든 제공업체의 지급 검증 상태, 지급 자산, 검토 날짜입니다.",
+    "lead": "제공업체가 아직 지급하고 있을까요? 이 페이지는 CashPilot 카탈로그의 지급 검증 상태, 지급 자산 유형, 검토 날짜를 보여 줍니다. 개인 수익 수치나 금액은 여기에 공개하지 않습니다.",
     "scope": {
-      "title": "What this table shows",
-      "p1": "Each row shows only whether payouts have been verified, what asset or method the provider pays in, and when its catalog entry was last reviewed. Earnings vary widely by country and connection and are never stated as typical.",
-      "p2": "Status verdicts follow the published <a href=\"{ratingsUrl}\">rating method</a>. Have a recent payout confirmation or a missed payout to report? Share it in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+      "title": "이 표에 표시되는 내용",
+      "p1": "각 행에는 지급이 검증되었는지, 제공업체가 어떤 자산이나 방식으로 지급하는지, 카탈로그 항목이 마지막으로 검토된 날짜만 표시됩니다. 수익은 국가와 연결 환경에 따라 크게 다르며, 일반적인 수치로 제시하지 않습니다.",
+      "p2": "상태 판정은 공개된 <a href=\"{ratingsUrl}\">등급 산정 방법</a>을 따릅니다. 최근 지급 확인이나 누락된 지급을 알리고 싶으신가요? <a href=\"{discussionsUrl}\">GitHub Discussions</a>에 공유해 주세요."
     },
     "summary": {
-      "label": "Payout status summary"
+      "label": "지급 상태 요약"
     },
     "status": {
-      "good": "Verified paying",
-      "fair": "Delays reported",
-      "poor": "Issues reported",
-      "unknown": "Unverified"
+      "good": "지급 검증됨",
+      "fair": "지연 보고됨",
+      "poor": "문제 보고됨",
+      "unknown": "미검증"
     },
     "table": {
-      "caption": "Payout verification status for live CashPilot providers",
-      "provider": "Provider",
-      "status": "Payout status",
-      "asset": "Payout asset / method",
-      "checked": "Last reviewed",
-      "links": "Links",
-      "signUp": "Sign up",
-      "website": "Website",
-      "guide": "Guide"
+      "caption": "운영 중인 CashPilot 제공업체의 지급 검증 상태",
+      "provider": "제공업체",
+      "status": "지급 상태",
+      "asset": "지급 자산 / 방식",
+      "checked": "마지막 검토",
+      "links": "링크",
+      "signUp": "가입",
+      "website": "웹사이트",
+      "guide": "가이드"
     },
     "report": {
-      "title": "Report a payout status change",
-      "p1": "If a provider stops paying, changes its payout asset, or pays out reliably, open a thread in <a href=\"{discussionsUrl}\">GitHub Discussions</a> so the catalog entry can be reviewed and updated."
+      "title": "지급 상태 변경 신고",
+      "p1": "제공업체가 지급을 중단하거나, 지급 자산을 변경하거나, 안정적으로 지급하는 경우 <a href=\"{discussionsUrl}\">GitHub Discussions</a>에 스레드를 열어 주십시오. 그러면 카탈로그 항목을 검토하고 업데이트할 수 있습니다."
     }
   },
   "proxies": {

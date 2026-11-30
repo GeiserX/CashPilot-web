@@ -486,131 +486,131 @@
     }
   },
   "hardware": {
-    "title": "Hardware for CashPilot",
-    "metaTitle": "Hardware that runs CashPilot",
-    "description": "Which hardware runs CashPilot and its earners, and how to check whether a new device can pay for itself.",
-    "lead": "You do not need new hardware. A machine that is on all day anyway is the cheapest place to run earners. Buy a device only when the numbers work for you.",
-    "buyAt": "Buy at:",
+    "title": "Hardware para o CashPilot",
+    "metaTitle": "Hardware que roda o CashPilot",
+    "description": "Qual hardware roda o CashPilot e os apps de renda, e como verificar se um novo dispositivo pode se pagar.",
+    "lead": "Você não precisa de hardware novo. Uma máquina que já fica ligada o dia todo é o lugar mais barato para rodar apps de renda. Compre um dispositivo só quando as contas fecharem para você.",
+    "buyAt": "Comprar em:",
     "check": {
-      "title": "Check the numbers before you buy",
-      "p1": "Most devices never pay for themselves. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Before you buy, estimate the device's electricity cost. Multiply its wall draw in watts by 730 hours, divide by 1,000 and multiply by your price per kWh. For example, a 10 W device uses 7.3 kWh a month, which costs 2.19 at 0.30 a kWh. Compare that cost with what you expect the device to earn, and treat a seller's earnings figures as the best case. Once the device runs, enter its wall draw in its row of the Boxes table on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then sets that cost against what the device really earned, and shows the electricity price at which it breaks even."
+      "title": "Faça as contas antes de comprar",
+      "p1": "A maioria dos dispositivos nunca se paga. O CashPilot não promete nenhum ganho, e nada nesta página é um resultado típico.",
+      "p2": "Antes de comprar, estime o custo de energia elétrica do dispositivo. Multiplique o consumo na tomada em watts por 730 horas, divida por 1.000 e multiplique pelo seu preço por kWh. Por exemplo, um dispositivo de 10 W consome 7,3 kWh por mês, o que custa 2,19 a 0,30 por kWh. Compare esse custo com o que você espera que o dispositivo ganhe, e trate os números de ganhos do vendedor como o melhor cenário. Quando o dispositivo estiver rodando, informe o consumo na tomada na linha dele da tabela Máquinas, na página Frota. O bloco <a href=\"{runningCostsUrl}\">Custos de operação</a> então compara esse custo com o que o dispositivo realmente ganhou e mostra o preço da energia a partir do qual ele empata."
     },
     "items": {
       "own": {
-        "title": "A computer you already own",
-        "text": "An old laptop, a desktop or a NAS that is on anyway costs you only the extra power the earners use. That is usually the best deal. Fence the earners off from your home network first: <a href=\"{homeSecurityUrl}\">how</a>."
+        "title": "Um computador que você já tem",
+        "text": "Um notebook antigo, um desktop ou um NAS que já fica ligado custa a você só a energia extra que os apps de renda consomem. Normalmente esse é o melhor negócio. Antes, isole os apps de renda da sua rede doméstica com uma barreira: <a href=\"{homeSecurityUrl}\">como fazer</a>."
       },
       "pi": {
-        "title": "Raspberry Pi and other ARM boards",
-        "text": "A small ARM board draws little power and runs the CashPilot worker. Not every earner has an image for ARM. Check the <a href=\"{armUrl}\">list of services on ARM</a> before you buy."
+        "title": "Raspberry Pi e outras placas ARM",
+        "text": "Uma pequena placa ARM consome pouca energia e roda o worker do CashPilot. Nem todo app de renda tem imagem para ARM. Consulte a <a href=\"{armUrl}\">lista de serviços em ARM</a> antes de comprar."
       },
       "minipc": {
-        "title": "A mini PC with an x86 processor",
-        "text": "A small mini PC, for example one with an Intel N100 processor, runs every service that CashPilot deploys, except the ones that need a GPU. Measure its draw at the wall: it depends on the model, the power supply and the disks."
+        "title": "Um mini PC com processador x86",
+        "text": "Um mini PC pequeno, por exemplo com processador Intel N100, roda todos os serviços que o CashPilot implanta, exceto os que precisam de GPU. Meça o consumo dele na tomada: ele depende do modelo, da fonte e dos discos."
       },
       "bitaxe": {
-        "title": "Bitaxe and other small Bitcoin miners",
-        "text": "Solo mining with a small miner is a lottery. A miner at 1.2 TH/s has about a 1 in 16,000 chance a year to find a block. That figure divides the miner's hashes in a year by the hashes that one block needs (the difficulty × 2³²). It uses the network difficulty that <a href=\"https://mempool.space/mining\">mempool.space</a> showed on 27 November 2026 (145.09 T). Most owners never find one. A pool pays small, steady amounts instead. CashPilot reads <a href=\"{miningDevicesUrl}\">Bitaxe and other AxeOS miners</a> on your network."
+        "title": "Bitaxe e outros pequenos mineradores de Bitcoin",
+        "text": "Minerar solo com um minerador pequeno é uma loteria. Um minerador de 1,2 TH/s tem cerca de 1 chance em 16.000 por ano de encontrar um bloco. Esse número divide os hashes do minerador em um ano pelos hashes que um bloco exige (a dificuldade × 2³²). Ele usa a dificuldade da rede que o <a href=\"https://mempool.space/mining\">mempool.space</a> mostrava em 27 de novembro de 2026 (145,09 T). A maioria dos donos nunca encontra um. Uma pool, em vez disso, paga valores pequenos e constantes. O CashPilot lê <a href=\"{miningDevicesUrl}\">Bitaxe e outros mineradores AxeOS</a> na sua rede."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first, for about $200 to $500. CashPilot does not run or read it. The CashPilot catalog expects it to earn {low} to {high} a month, paid in {token}, a token whose price can fall. The rewards also depend on a credit score that grows slowly. It may never pay for itself."
+        "text": "O Deeper Connect é um roteador que ganha na Deeper Network. Primeiro você compra o dispositivo, por cerca de US$ 200 a US$ 500. O CashPilot não o executa nem o lê. O catálogo do CashPilot estima que ele ganhe de {low} a {high} por mês, pagos em {token}, um token cujo preço pode cair. As recompensas também dependem de uma pontuação de crédito que cresce devagar. Ele pode nunca se pagar."
       },
       "devices": {
-        "title": "Devices for other networks",
-        "text": "Some networks pay for a device that you put outdoors or in a window, such as a WeatherXM weather station or a GEODNET satellite base station. CashPilot does not run or read these devices. We have no measured payback for them. Their rewards depend on where you put the device and on how many others are near it. They come in each network's own token, and its price can fall."
+        "title": "Dispositivos para outras redes",
+        "text": "Algumas redes pagam por um dispositivo que você coloca ao ar livre ou numa janela, como uma estação meteorológica WeatherXM ou uma estação base de satélite GEODNET. O CashPilot não executa nem lê esses dispositivos. Não temos retorno medido para eles. As recompensas dependem de onde você coloca o dispositivo e de quantos outros há por perto. Elas vêm no token próprio de cada rede, e o preço dele pode cair."
       }
     },
-    "deeperLink": "Deeper Connect shop",
-    "deeperDisclosure": "If you buy through this link, Deeper pays the project a commission. It does not raise your price.",
+    "deeperLink": "Loja da Deeper Connect",
+    "deeperDisclosure": "Se você comprar por este link, a Deeper paga uma comissão ao projeto. Isso não aumenta o seu preço.",
     "how": {
-      "title": "How we choose shop links",
-      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. Both open the same page. A link to a service in the CashPilot catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
+      "title": "Como escolhemos os links de lojas",
+      "p1": "Cada link de loja leva à página da própria loja, e as lojas aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com uma loja, o link dela diz \"Link pago\", e ao lado fica um link direto sem o código. Os dois abrem a mesma página. Um link para um serviço do catálogo do CashPilot, como a Deeper Network, sempre leva o código de indicação do projeto. A comissão não muda o seu preço, a ordem nem o que esta página diz."
     }
   },
   "vps": {
-    "title": "CashPilot on a VPS",
-    "metaTitle": "Run CashPilot on a VPS",
-    "description": "Which earners accept a VPS, how to count its rent against what it earns, and what to check in the host's terms.",
-    "lead": "A VPS is a virtual server that you rent from a host. It can run the CashPilot worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
+    "title": "CashPilot em uma VPS",
+    "metaTitle": "Rode o CashPilot em uma VPS",
+    "description": "Quais apps de renda aceitam uma VPS, como comparar o aluguel com o que ela ganha e o que verificar nos termos do host.",
+    "lead": "Uma VPS é um servidor virtual que você aluga de um host. Ela pode rodar o worker do CashPilot. A maioria dos apps de renda de largura de banda recusa IPs de datacenter, então só alguns serviços ganham em uma VPS.",
     "rent": {
-      "title": "Count the rent",
-      "p1": "A VPS costs a fixed fee each month, and it can easily earn less than that. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p2": "Enter the fee as the machine's rent in its row on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then takes the rent off what the machine earned and shows the net."
+      "title": "Considere o aluguel",
+      "p1": "Uma VPS custa uma taxa fixa por mês, e ela pode facilmente ganhar menos do que isso. O CashPilot não promete nenhum ganho, e nada nesta página é um resultado típico.",
+      "p2": "Informe a taxa como o aluguel da máquina na linha dela da página Frota. O bloco <a href=\"{runningCostsUrl}\">Custos de operação</a> então desconta o aluguel do que a máquina ganhou e mostra o valor líquido."
     },
     "hosts": {
-      "title": "Hosts and their cheapest plans",
-      "lead": "This table shows the cheapest plan that each host listed on {date}. Hosts that bill by use come first, because a VPS that earns less than its rent costs you least when you can stop it at once. The others follow by price. Prices depend on your country, taxes and the length of the term, and they change often, so check the host's page before you rent.",
+      "title": "Hosts e seus planos mais baratos",
+      "lead": "Esta tabela mostra o plano mais barato que cada host oferecia em {date}. Os hosts que cobram por uso vêm primeiro, porque uma VPS que ganha menos que o aluguel custa menos quando você pode desligá-la na hora. Os outros seguem por preço. Os preços dependem do seu país, dos impostos e da duração do contrato, e mudam com frequência, então confira a página do host antes de alugar.",
       "host": "Host",
-      "from": "From",
-      "termsCol": "Terms",
-      "perMonth": "{price} a month",
-      "perYear": "{price} a year",
+      "from": "A partir de",
+      "termsCol": "Condições",
+      "perMonth": "{price} por mês",
+      "perYear": "{price} por ano",
       "terms": {
-        "byUse": "Billed by use, with no contract",
-        "yearly": "Paid a year ahead",
-        "contabo": "Before VAT, for the first 24 months. A monthly contract adds a one-time setup fee.",
-        "hostinger": "Paid 24 months ahead, then $11.99 a month",
-        "netcup": "Before VAT, with a 24-month contract",
-        "vultr": "Billed by use, with no contract. This plan is offered only in New Jersey. In most other locations, the cheapest plan costs $5.00 a month."
+        "byUse": "Cobrado por uso, sem contrato",
+        "yearly": "Pago um ano adiantado",
+        "contabo": "Sem IVA, nos primeiros 24 meses. Um contrato mensal acrescenta uma taxa de configuração única.",
+        "hostinger": "Pago com 24 meses de antecedência, depois $11.99 por mês",
+        "netcup": "Sem IVA, com contrato de 24 meses",
+        "vultr": "Cobrado pelo uso, sem contrato. Este plano é oferecido apenas em New Jersey. Na maioria dos outros locais, o plano mais barato custa $5.00 por mês."
       }
     },
     "services": {
-      "title": "Services that accept a VPS",
-      "lead": "On {date}, the CashPilot catalog lists {count} services that earn on a datacenter IP and need no GPU. A note under a service comes from the catalog. The other services need a home connection, a GPU or an app that does not run in Docker.",
-      "link": "Sign up",
-      "guide": "Guide"
+      "title": "Serviços que aceitam uma VPS",
+      "lead": "Em {date}, o catálogo do CashPilot lista {count} serviços que geram ganhos em um IP de hospedagem e não precisam de GPU. Uma observação abaixo de um serviço vem do catálogo. Os outros serviços precisam de uma conexão residencial, de uma GPU ou de um app que não roda no Docker.",
+      "link": "Cadastrar-se",
+      "guide": "Guia"
     },
     "terms": {
-      "title": "Read the host's terms",
-      "p1": "Many hosts forbid mining on a VPS. Contabo, for example, says in its docs that its VPS plans do not allow cryptocurrency mining. Read your host's terms before you deploy a miner, because the host can suspend the server."
+      "title": "Leia os termos da hospedagem",
+      "p1": "Muitas hospedagens proíbem mineração em uma VPS. A Contabo, por exemplo, diz na sua documentação que os planos de VPS dela não permitem mineração de criptomoedas. Leia os termos da sua hospedagem antes de implantar um minerador, porque a hospedagem pode suspender o servidor."
     },
     "how": {
-      "title": "How we choose host links",
-      "p1": "Each host link goes to the host's own page. The order comes from billing and price, as the table says. When the project has an affiliate code with a host, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Como escolhemos os links de hospedagens",
+      "p1": "Cada link de hospedagem leva à página da própria hospedagem. A ordem vem da forma de cobrança e do preço, como a tabela indica. Quando o projeto tem um código de afiliado com uma hospedagem, o link dela diz \"Link pago\", e um link direto sem o código fica ao lado. A comissão não muda o seu preço, a ordem nem o que esta página diz."
     }
   },
   "cashOut": {
-    "title": "Cash out your tokens",
-    "metaTitle": "Where to sell the tokens you earn",
-    "description": "What to check before you sell the tokens that CashPilot users earn, wherever you live, and which venues with a MiCA authorisation sell them in the EU.",
-    "lead": "Some earners pay in their own token or in Bitcoin. This page covers {tokens}: what to check before you sell one, wherever you live, and which venues sell each one in the EU.",
+    "title": "Saque seus tokens",
+    "metaTitle": "Onde vender os tokens que você ganha",
+    "description": "O que verificar antes de vender os tokens que os usuários do CashPilot ganham, onde quer que você more, e quais plataformas com autorização MiCA os vendem na UE.",
+    "lead": "Alguns apps de renda pagam no próprio token ou em Bitcoin. Esta página trata de {tokens}: o que verificar antes de vender um deles, onde quer que você more, e quais plataformas vendem cada um na UE.",
     "risk": {
-      "title": "Risk warning",
-      "text": "The price of a token can fall fast, and you can lose all of its value. A token with few buyers can be hard to sell at the price you see. A licence covers the venue. It does not protect you from a drop in the price of the token. This page is not financial or tax advice."
+      "title": "Aviso de risco",
+      "text": "O preço de um token pode cair rápido, e você pode perder todo o valor dele. Um token com poucos compradores pode ser difícil de vender pelo preço que você vê. Uma licença cobre a plataforma. Ela não protege você de uma queda no preço do token. Esta página não é aconselhamento financeiro nem tributário."
     },
     "anywhere": {
-      "title": "Before you sell, wherever you live",
-      "licensed": "Use a venue that your country licenses for crypto services. Your financial regulator keeps a public register of them.",
-      "network": "Check that the venue lists the token on the network that you send it on. A token sent on the wrong network can be lost.",
-      "small": "Send a small amount first, and send the rest after it arrives.",
-      "tax": "In many countries a sale of a token is taxable. CashPilot can <a href=\"{incomeExportUrl}\">export what you earned</a> for your tax records."
+      "title": "Antes de vender, onde quer que você more",
+      "licensed": "Use uma plataforma licenciada pelo seu país para serviços de criptoativos. O regulador financeiro do seu país mantém um registro público delas.",
+      "network": "Verifique se a plataforma lista o token na rede pela qual você o envia. Um token enviado pela rede errada pode ser perdido.",
+      "small": "Envie primeiro uma quantia pequena e envie o restante depois que ela chegar.",
+      "tax": "Em muitos países, a venda de um token é tributável. O CashPilot pode <a href=\"{incomeExportUrl}\">exportar o que você ganhou</a> para os seus registros fiscais."
     },
     "eu": {
-      "title": "In the EU",
-      "lead": "MiCA is the EU law for crypto-asset services. Since 1 July 2026, a firm needs a MiCA authorisation, or must be a bank or other licensed financial firm that notified its regulator under MiCA, to offer crypto services in the EU. The table lists the venues with a MiCA authorisation that sell each token."
+      "title": "Na UE",
+      "lead": "O MiCA é a lei da UE para serviços de criptoativos. Desde 1º de julho de 2026, uma empresa precisa de uma autorização MiCA, ou precisa ser um banco ou outra empresa financeira licenciada que notificou seu regulador nos termos do MiCA, para oferecer serviços de criptoativos na UE. A tabela lista as plataformas com autorização MiCA que vendem cada token."
     },
     "table": {
-      "caption": "Where each token can be sold in the EU",
+      "caption": "Onde cada token pode ser vendido na UE",
       "token": "Token",
-      "authorised": "Venues with a MiCA authorisation",
-      "none": "None found"
+      "authorised": "Plataformas com autorização MiCA",
+      "none": "Nenhuma encontrada"
     },
-    "noVenue": "On its first page of venues, {symbol} has only these: {venues}. None of them holds a MiCA authorisation. A venue without one, or without a notification under MiCA, may not legally offer crypto services to EU customers. A decentralised exchange has no operator that answers to a regulator, so you carry more risk there.",
+    "noVenue": "Na sua primeira página de plataformas, {symbol} tem apenas estas: {venues}. Nenhuma delas tem autorização MiCA. Uma plataforma sem autorização, ou sem notificação nos termos do MiCA, pode não ter permissão legal para oferecer serviços de criptoativos a clientes da UE. Uma exchange descentralizada não tem um operador que responda a um regulador, então você corre mais risco nela.",
     "notes": {
-      "storj": "For older STORJ balances. Storj now pays in USDC.",
-      "xmr": "We found no venue with a MiCA authorisation that offers XMR to EU customers. Kraken delisted it in the EEA in 2024. From 10 July 2027, the EU anti-money-laundering regulation bars these venues from handling it.",
-      "grass": "For GRASS tokens. Grass pays its Stage 2 rewards in USDC instead: claim them on the Grass dashboard by 22 January 2027."
+      "storj": "Para saldos antigos de STORJ. A Storj agora paga em USDC.",
+      "xmr": "Não encontramos nenhuma plataforma com autorização MiCA que ofereça XMR a clientes da UE. A Kraken removeu o XMR no EEE em 2024. A partir de 10 de julho de 2027, o regulamento antilavagem de dinheiro da UE proíbe essas plataformas de operá-lo.",
+      "grass": "Para tokens GRASS. A Grass paga as recompensas do Stage 2 em USDC: resgate-as no painel da Grass até 22 de janeiro de 2027."
     },
-    "checked": "Checked on {date}. Every venue in the table holds a CASP authorisation in ESMA's interim MiCA register, in the version of {registerDate} on <a href=\"{registerUrl}\">ESMA's MiCA page</a>. Bybit EU and KuCoin EU are listed where their own EU market list has the token. OKX is listed where its EEA site has the token. That site shows the same list as OKX's global site. The other venues are listed from the first page of venues for the token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
+    "checked": "Verificado em {date}. Todas as plataformas da tabela têm autorização CASP no registro provisório MiCA da ESMA, na versão de {registerDate} da <a href=\"{registerUrl}\">página MiCA da ESMA</a>. A Bybit EU e a KuCoin EU são listadas quando a própria lista de mercados da UE delas tem o token. A OKX é listada quando o site dela para o EEE tem o token. Esse site mostra a mesma lista que o site global da OKX. As outras plataformas são listadas a partir da primeira página de plataformas do token no CoinGecko. As listas não estão completas. Verifique a plataforma antes de enviar um token e use a rede de depósito que a plataforma indica.",
     "elsewhere": {
-      "title": "Outside the EU",
-      "p1": "We have not checked venues outside the EU yet. Use the checks above and your regulator's register to choose one."
+      "title": "Fora da UE",
+      "p1": "Ainda não verificamos plataformas fora da UE. Use as verificações acima e o registro do seu regulador para escolher uma."
     },
     "how": {
-      "title": "How we choose venue links",
-      "p1": "Every venue links to its own site, and venues show in alphabetical order. When the project has an affiliate code with a venue, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change which venues are listed, the order or what this page says."
+      "title": "Como escolhemos os links de plataformas",
+      "p1": "Cada plataforma tem um link para o próprio site, e as plataformas aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com uma plataforma, o link dela diz \"Link pago\", e um link direto sem o código fica ao lado. A comissão não muda quais plataformas são listadas, a ordem nem o que esta página diz."
     }
   },
   "referrals": {
@@ -634,8 +634,8 @@
     "toc": "Ir para um grupo",
     "tocCount": "{count} com links de indicação",
     "caption": "{group}: links de indicação e o que cada um oferece",
-    "shopsTitle": "Shops",
-    "shopsLead": "These shops pay the project a commission on what you buy through their links. The commission does not change your price."
+    "shopsTitle": "Lojas",
+    "shopsLead": "Estas lojas pagam ao projeto uma comissão sobre o que você compra pelos links delas. A comissão não muda o seu preço."
   },
   "privacy": {
     "title": "Privacidade",
@@ -722,11 +722,11 @@
     "legal": "Confira a lei local e os termos do seu provedor de internet. Não é aconselhamento financeiro.",
     "credit": "Feito pelos colaboradores do CashPilot. Software livre sob a GPL-3.0-or-later.",
     "hardware": "Hardware",
-    "vps": "VPS hosting",
-    "cashOut": "Cash out",
-    "pulse": "Provider Pulse",
-    "secureSetup": "Secure setup",
-    "trademark": "Trademark",
+    "vps": "Hospedagem VPS",
+    "cashOut": "Sacar",
+    "pulse": "Pulso dos provedores",
+    "secureSetup": "Configuração segura",
+    "trademark": "Marca registrada",
     "proxies": "Proxies"
   },
   "categories": {
@@ -746,73 +746,73 @@
     "stripe": "Stripe"
   },
   "paid": {
-    "label": "Paid link",
-    "direct": "direct link",
-    "amazonNotice": "As an Amazon Associate I earn from qualifying purchases."
+    "label": "Link pago",
+    "direct": "link direto",
+    "amazonNotice": "Como Associado da Amazon, recebo por compras qualificadas."
   },
   "secureSetup": {
-    "title": "Secure your setup",
-    "metaTitle": "Hardware wallets and privacy for CashPilot",
-    "description": "How to store crypto payouts on a hardware wallet, keep provider accounts separate, and avoid VPN bans on earner machines.",
-    "lead": "Keep your earned crypto off exchanges, use separate credentials for every provider, and fence earner machines off from your home network.",
+    "title": "Proteja sua configuração",
+    "metaTitle": "Carteiras de hardware e privacidade para o CashPilot",
+    "description": "Como guardar pagamentos em cripto em uma carteira de hardware, manter separadas as contas dos provedores e evitar banimentos por VPN nas máquinas com apps de renda.",
+    "lead": "Mantenha as criptomoedas que você ganhou fora das corretoras, use credenciais separadas para cada provedor e isole com uma barreira as máquinas com apps de renda da sua rede doméstica.",
     "vpnWarning": {
-      "title": "Do not run a VPN on earner machines",
-      "text": "Do not install or enable a VPN on any device that runs bandwidth or DePIN earners. Most providers forbid VPN and datacenter traffic in their terms and will ban the account or forfeit unpaid balances. Use a VPN only on your personal devices, never on the box running earners."
+      "title": "Não use VPN nas máquinas com apps de renda",
+      "text": "Não instale nem ative uma VPN em nenhum dispositivo que rode apps de renda de largura de banda ou DePIN. A maioria dos provedores proíbe tráfego de VPN e de data center nos seus termos e vai banir a conta ou confiscar saldos não pagos. Use VPN apenas nos seus dispositivos pessoais, nunca na máquina que roda os apps de renda."
     },
     "wallets": {
-      "title": "Hardware wallets",
-      "p1": "Several earners pay directly in crypto or tokens. Leaving those balances on a provider dashboard or an exchange exposes you to account freezes, platform shutdowns and theft.",
-      "p2": "A hardware wallet keeps your recovery phrase and signing keys offline on a dedicated device. Buy directly from the manufacturer rather than a third-party marketplace, and verify the tamper seal and firmware before sending funds.",
-      "links": "Hardware wallets:"
+      "title": "Carteiras de hardware",
+      "p1": "Vários apps de renda pagam diretamente em cripto ou tokens. Deixar esses saldos no painel de um provedor ou em uma corretora expõe você a bloqueios de conta, encerramentos de plataformas e roubo.",
+      "p2": "Uma carteira de hardware mantém sua frase de recuperação e suas chaves de assinatura offline em um dispositivo dedicado. Compre diretamente do fabricante, e não de um marketplace de terceiros, e verifique o lacre de segurança e o firmware antes de enviar fundos.",
+      "links": "Carteiras de hardware:"
     },
     "privacy": {
-      "title": "Account hygiene and privacy",
-      "p1": "Give each earning provider its own email alias and a unique password from a password manager. That limits the fallout if one provider suffers a breach or sends unwanted mail.",
-      "p2": "Keep your personal browsing and mail separate from earner accounts, and remember not to route earner traffic through a VPN.",
-      "links": "Privacy tools:"
+      "title": "Higiene das contas e privacidade",
+      "p1": "Dê a cada provedor de renda seu próprio alias de e-mail e uma senha única gerada por um gerenciador de senhas. Isso limita os danos se um provedor sofrer um vazamento ou enviar e-mails indesejados.",
+      "p2": "Mantenha sua navegação e seu e-mail pessoais separados das contas dos apps de renda e lembre-se de não passar o tráfego dos apps de renda por uma VPN.",
+      "links": "Ferramentas de privacidade:"
     },
     "network": {
-      "title": "Isolate your earner machines",
-      "p1": "Earner containers run third-party binaries on your connection. Fence them off from your home LAN so they can reach the internet and nothing else: <a href=\"{homeSecurityUrl}\">home network security guide</a>."
+      "title": "Isole suas máquinas com apps de renda",
+      "p1": "Os contêineres dos apps de renda rodam binários de terceiros na sua conexão. Separe-os da sua LAN doméstica com uma barreira, para que alcancem a internet e nada mais: <a href=\"{homeSecurityUrl}\">guia de segurança da rede doméstica</a>."
     },
     "how": {
-      "title": "How we choose links",
-      "p1": "Tools and hardware wallets appear in alphabetical order. When the project has an affiliate code with a vendor, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Como escolhemos os links",
+      "p1": "As ferramentas e as carteiras de hardware aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com um fornecedor, o link dele indica \"Link pago\", e um link direto sem o código fica ao lado. A comissão não altera o seu preço, a ordem nem o que esta página diz."
     }
   },
   "pulse": {
-    "title": "Provider Pulse",
-    "metaTitle": "Provider Pulse: does it still pay?",
-    "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilot catalog.",
-    "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilot catalog. No private earnings figures or dollar amounts are published here.",
+    "title": "Pulso dos provedores",
+    "metaTitle": "Pulso dos provedores: ainda paga?",
+    "description": "Status de verificação de pagamento, ativos de pagamento e datas de revisão de cada provedor ativo no catálogo do CashPilot.",
+    "lead": "Um provedor ainda paga? Esta página mostra o status de verificação de pagamento, os tipos de ativo de pagamento e as datas de revisão do catálogo do CashPilot. Nenhum valor de ganhos privado nem quantia em dólares é publicado aqui.",
     "scope": {
-      "title": "What this table shows",
-      "p1": "Each row shows only whether payouts have been verified, what asset or method the provider pays in, and when its catalog entry was last reviewed. Earnings vary widely by country and connection and are never stated as typical.",
-      "p2": "Status verdicts follow the published <a href=\"{ratingsUrl}\">rating method</a>. Have a recent payout confirmation or a missed payout to report? Share it in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+      "title": "O que esta tabela mostra",
+      "p1": "Cada linha mostra apenas se os pagamentos foram verificados, em qual ativo ou método o provedor paga e quando a entrada dele no catálogo foi revisada pela última vez. Os ganhos variam muito conforme o país e a conexão e nunca são apresentados como típicos.",
+      "p2": "As classificações de status seguem o <a href=\"{ratingsUrl}\">método de avaliação</a> publicado. Tem uma confirmação recente de pagamento ou um pagamento não recebido para relatar? Compartilhe nas <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     },
     "summary": {
-      "label": "Payout status summary"
+      "label": "Resumo do status de pagamento"
     },
     "status": {
-      "good": "Verified paying",
-      "fair": "Delays reported",
-      "poor": "Issues reported",
-      "unknown": "Unverified"
+      "good": "Pagamento verificado",
+      "fair": "Atrasos relatados",
+      "poor": "Problemas relatados",
+      "unknown": "Não verificado"
     },
     "table": {
-      "caption": "Payout verification status for live CashPilot providers",
-      "provider": "Provider",
-      "status": "Payout status",
-      "asset": "Payout asset / method",
-      "checked": "Last reviewed",
+      "caption": "Status de verificação de pagamento dos provedores ativos do CashPilot",
+      "provider": "Provedor",
+      "status": "Status do pagamento",
+      "asset": "Ativo / método de pagamento",
+      "checked": "Última revisão",
       "links": "Links",
-      "signUp": "Sign up",
-      "website": "Website",
-      "guide": "Guide"
+      "signUp": "Cadastre-se",
+      "website": "Site",
+      "guide": "Guia"
     },
     "report": {
-      "title": "Report a payout status change",
-      "p1": "If a provider stops paying, changes its payout asset, or pays out reliably, open a thread in <a href=\"{discussionsUrl}\">GitHub Discussions</a> so the catalog entry can be reviewed and updated."
+      "title": "Informar uma mudança no status de pagamento",
+      "p1": "Se um provedor parar de pagar, mudar o ativo de pagamento ou pagar de forma confiável, abra um tópico no <a href=\"{discussionsUrl}\">GitHub Discussions</a> para que a entrada do catálogo possa ser revisada e atualizada."
     }
   },
   "proxies": {
