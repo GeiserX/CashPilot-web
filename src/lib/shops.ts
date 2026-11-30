@@ -60,8 +60,22 @@ export const shops = {
   // Raspberry Pi: the maker's list of approved resellers in each country. No
   // affiliate programme, so it stays a plain link.
   raspberrypi: { name: "Raspberry Pi", plain: "https://www.raspberrypi.com/resellers/", url: null },
+  // Seeed Studio: ARM boards, mini PCs and SenseCAP/network hardware.
+  // Affiliate code z9chjIn (active since 2026-11-29).
+  seeedstudio: {
+    name: "Seeed Studio",
+    plain: "https://www.seeedstudio.com/",
+    url: "https://www.seeedstudio.com/?ref=z9chjIn",
+  },
   // WeatherXM: weather stations from the network itself. https://weatherxm.com/affiliates/
   weatherxm: { name: "WeatherXM", plain: "https://weatherxm.com/company/partners/", url: null },
+  // Hardware wallets.
+  // Ledger affiliate (active since 2026-11-29).
+  ledger: {
+    name: "Ledger",
+    plain: "https://shop.ledger.com/",
+    url: "https://shop.ledger.com/?r=338845272f7e",
+  },
   // Hosts for the VPS page. The affiliate terms are in cashpilot-referrals
   // docs/NEW-EARNING-2026-11.md.
   contabo: { name: "Contabo", plain: "https://contabo.com/en/vps/", url: null },
