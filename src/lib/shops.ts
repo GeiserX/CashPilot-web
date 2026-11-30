@@ -92,6 +92,16 @@ export const shops = {
   kraken: { name: "Kraken", plain: "https://www.kraken.com/", url: null, ...exchange },
   kucoineu: { name: "KuCoin EU", plain: "https://www.kucoin.eu/", url: null, ...exchange },
   okx: { name: "OKX", plain: "https://www.okx.com/", url: null, ...exchange },
+  // Hardware wallets and privacy tools for /secure-setup/.
+  // Never cross-link these from individual earner pages.
+  bitbox: { name: "BitBox", plain: "https://bitbox.swiss/", url: null },
+  ledger: {
+    name: "Ledger",
+    plain: "https://shop.ledger.com/",
+    url: "https://shop.ledger.com/?r=338845272f7e",
+  },
+  proton: { name: "Proton", plain: "https://proton.me/", url: null },
+  trezor: { name: "Trezor", plain: "https://trezor.io/", url: null },
 } satisfies Record<string, Shop>;
 
 export type ShopId = keyof typeof shops;

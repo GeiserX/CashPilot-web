@@ -11,6 +11,8 @@ export const repo = {
   mcp: `${GH}/cashpilot-mcp`,
   ha: `${GH}/cashpilot-ha`,
   site: `${GH}/cashpilot-web`,
+  discussions: `${GH}/CashPilot/discussions`,
+  trademark: `${GH}/CashPilot-web/blob/main/TRADEMARK.md`,
 };
 
 export const files = {
