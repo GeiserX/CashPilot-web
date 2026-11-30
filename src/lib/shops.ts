@@ -69,13 +69,6 @@ export const shops = {
   },
   // WeatherXM: weather stations from the network itself. https://weatherxm.com/affiliates/
   weatherxm: { name: "WeatherXM", plain: "https://weatherxm.com/company/partners/", url: null },
-  // Hardware wallets.
-  // Ledger affiliate (active since 2026-11-29).
-  ledger: {
-    name: "Ledger",
-    plain: "https://shop.ledger.com/",
-    url: "https://shop.ledger.com/?r=338845272f7e",
-  },
   // Hosts for the VPS page. The affiliate terms are in cashpilot-referrals
   // docs/NEW-EARNING-2026-11.md.
   contabo: { name: "Contabo", plain: "https://contabo.com/en/vps/", url: null },
@@ -116,6 +109,12 @@ export const shops = {
   },
   proton: { name: "Proton", plain: "https://proton.me/", url: null },
   trezor: { name: "Trezor", plain: "https://trezor.io/", url: null },
+  // Residential and ISP proxy providers for /proxies/.
+  // Plain links only until affiliate codes are set; alphabetical order is enforced by PaidLinks.
+  decodo: { name: "Decodo", plain: "https://decodo.com/", url: null },
+  iproyal: { name: "IPRoyal", plain: "https://iproyal.com/", url: null },
+  proxycheap: { name: "Proxy-Cheap", plain: "https://www.proxy-cheap.com/", url: null },
+  webshare: { name: "Webshare", plain: "https://www.webshare.io/", url: null },
 } satisfies Record<string, Shop>;
 
 export type ShopId = keyof typeof shops;
