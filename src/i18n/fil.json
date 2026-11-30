@@ -568,7 +568,7 @@
     },
     "how": {
       "title": "Paano namin pinipili ang mga link ng host",
-      "p1": "Papunta sa sariling page ng host ang bawat link ng host. Batay sa billing at presyo ang pagkakasunod-sunod, gaya ng sinasabi ng table. Kapag may affiliate code ang project sa isang host, may nakasulat na \"Paid link\" sa link nito, at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
+      "p1": "Papunta sa sariling page ng host ang bawat link ng host. Batay sa billing at presyo ang pagkakasunod-sunod, gaya ng sinasabi ng table. Kapag may affiliate code ang project sa isang host, may nakasulat na \"Bayad na link\" sa link nito, at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   },
   "cashOut": {
@@ -610,7 +610,7 @@
     },
     "how": {
       "title": "Paano namin pinipili ang mga link ng venue",
-      "p1": "Bawat venue ay naka-link sa sarili nitong site, at nakaayos ang mga venue ayon sa alpabeto. Kapag may affiliate code ang project sa isang venue, may nakasulat na \"Paid link\" sa link nito, at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon kung aling mga venue ang nakalista, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
+      "p1": "Bawat venue ay naka-link sa sarili nitong site, at nakaayos ang mga venue ayon sa alpabeto. Kapag may affiliate code ang project sa isang venue, may nakasulat na \"Bayad na link\" sa link nito, at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon kung aling mga venue ang nakalista, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   },
   "referrals": {

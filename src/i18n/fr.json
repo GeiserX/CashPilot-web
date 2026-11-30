@@ -597,7 +597,7 @@
       "authorised": "Plateformes avec un agrément MiCA",
       "none": "Aucune trouvée"
     },
-    "noVenue": "Sur sa première page de plateformes, {symbol} n'a que celles-ci : {venues}. Aucune d'elles ne dispose d'un agrément MiCA. Une plateforme sans agrément, ou sans notification au titre de MiCA, ne peut pas légalement proposer de services de crypto aux clients de l'UE. Une plateforme d'échange décentralisée n'a pas d'opérateur qui rende des comptes à un régulateur : vous y prenez donc plus de risques.",
+    "noVenue": "Sur sa première page de plateformes, {symbol} n'a que celles-ci : {venues}. Aucune d'elles ne dispose d'un agrément MiCA. Une plateforme sans agrément, ou sans notification au titre de MiCA, peut ne pas être en mesure de proposer légalement des services de crypto aux clients de l'UE. Une plateforme d'échange décentralisée n'a pas d'opérateur qui rende des comptes à un régulateur : vous y prenez donc plus de risques.",
     "notes": {
       "storj": "Pour les anciens soldes en STORJ. Storj paie désormais en USDC.",
       "xmr": "Nous n'avons trouvé aucune plateforme disposant d'un agrément MiCA qui propose le XMR aux clients de l'UE. Kraken l'a retiré de sa cote dans l'EEE en 2024. À partir du 10 juillet 2027, le règlement européen de lutte contre le blanchiment d'argent interdit à ces plateformes de le traiter.",
