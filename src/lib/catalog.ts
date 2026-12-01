@@ -1,13 +1,14 @@
 // How the site groups the service catalog.
-export const CATEGORY_ORDER = ["bandwidth", "depin", "compute", "storage", "mining"] as const;
+export const CATEGORY_ORDER = ["bandwidth", "depin", "compute", "storage", "mining", "sensors"] as const;
 export type Category = (typeof CATEGORY_ORDER)[number];
 
-export const categoryIcon: Record<string, "network" | "wifi" | "chip" | "disk" | "pickaxe"> = {
+export const categoryIcon: Record<string, "network" | "wifi" | "chip" | "disk" | "pickaxe" | "router"> = {
   bandwidth: "wifi",
   depin: "network",
   compute: "chip",
   storage: "disk",
   mining: "pickaxe",
+  sensors: "router",
 };
 
 /** Human size for a byte count, in the page's locale: "10.5 MB". */
@@ -28,6 +29,7 @@ export const FEATURED: Record<Category, { count: number; slugs?: string[] }> = {
   compute: { count: 1, slugs: ["vast-ai"] },
   storage: { count: 1, slugs: ["storj"] },
   mining: { count: 1, slugs: ["unmineable"] },
+  sensors: { count: 1, slugs: ["onocoy"] },
 };
 
 /** "v1.7.0" -> "1.7.0" */

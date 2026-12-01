@@ -108,6 +108,10 @@
         "name": "Đào coin",
         "text": "Đào bằng CPU hoặc GPU của bạn, và xem các máy đào ASIC trong mạng của bạn. Đang ở giai đoạn beta."
       },
+      "sensors": {
+        "name": "Cảm biến",
+        "text": "Truyền dữ liệu từ bộ thu của riêng bạn."
+      },
       "all": {
         "name": "Cả {count} dịch vụ trong tài liệu",
         "text": "Hướng dẫn cài đặt cho từng dịch vụ, kèm những gì nó cần."
@@ -734,7 +738,8 @@
     "depin": "DePIN",
     "compute": "Điện toán GPU",
     "storage": "Lưu trữ",
-    "mining": "Đào coin"
+    "mining": "Đào coin",
+    "sensors": "Cảm biến"
   },
   "payment": {
     "paypal": "PayPal",
