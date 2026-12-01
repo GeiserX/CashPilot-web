@@ -108,6 +108,10 @@
         "name": "Kopanie",
         "text": "Kop kryptowaluty na CPU lub GPU i monitoruj koparki ASIC w swojej sieci. W wersji beta."
       },
+      "sensors": {
+        "name": "Czujniki",
+        "text": "Przesyłaj dane z własnego odbiornika."
+      },
       "all": {
         "name": "Pełna lista ({count}) w dokumentacji",
         "text": "Poradnik konfiguracji dla każdej usługi, z jej wymaganiami."
@@ -734,7 +738,8 @@
     "depin": "DePIN",
     "compute": "Obliczenia GPU",
     "storage": "Przestrzeń dyskowa",
-    "mining": "Kopanie"
+    "mining": "Kopanie",
+    "sensors": "Czujniki"
   },
   "payment": {
     "paypal": "PayPal",

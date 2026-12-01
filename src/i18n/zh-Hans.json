@@ -108,6 +108,10 @@
         "name": "挖矿",
         "text": "用 CPU 或 GPU 挖矿，并查看你网络中的 ASIC 矿机。目前为测试版。"
       },
+      "sensors": {
+        "name": "传感器",
+        "text": "从你自己的接收机传输数据。"
+      },
       "all": {
         "name": "文档中的全部 {count} 个服务",
         "text": "每个服务都有一份设置指南，并写明所需条件。"
@@ -734,7 +738,8 @@
     "depin": "DePIN",
     "compute": "GPU 算力",
     "storage": "存储",
-    "mining": "挖矿"
+    "mining": "挖矿",
+    "sensors": "传感器"
   },
   "payment": {
     "paypal": "PayPal",

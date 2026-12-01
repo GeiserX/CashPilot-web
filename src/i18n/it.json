@@ -108,6 +108,10 @@
         "name": "Mining",
         "text": "Fai mining con la CPU o la GPU, e tieni d'occhio i miner ASIC della tua rete. In beta."
       },
+      "sensors": {
+        "name": "Sensori",
+        "text": "Trasmetti i dati dal tuo ricevitore."
+      },
       "all": {
         "name": "Tutti i {count} nella documentazione",
         "text": "Una guida di configurazione per ogni servizio, con ciò che gli serve."
@@ -734,7 +738,8 @@
     "depin": "DePIN",
     "compute": "Calcolo su GPU",
     "storage": "Archiviazione",
-    "mining": "Mining"
+    "mining": "Mining",
+    "sensors": "Sensori"
   },
   "payment": {
     "paypal": "PayPal",

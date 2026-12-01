@@ -108,6 +108,10 @@
         "name": "Minage",
         "text": "Minez avec votre CPU ou votre GPU, et surveillez les mineurs ASIC de votre réseau. En bêta."
       },
+      "sensors": {
+        "name": "Capteurs",
+        "text": "Diffusez les données de votre propre récepteur."
+      },
       "all": {
         "name": "Les {count} dans la documentation",
         "text": "Un guide d'installation pour chaque service, avec ce dont il a besoin."
@@ -734,7 +738,8 @@
     "depin": "DePIN",
     "compute": "Calcul GPU",
     "storage": "Stockage",
-    "mining": "Minage"
+    "mining": "Minage",
+    "sensors": "Capteurs"
   },
   "payment": {
     "paypal": "PayPal",

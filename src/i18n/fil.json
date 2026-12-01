@@ -108,6 +108,10 @@
         "name": "Mining",
         "text": "Mag-mine gamit ang CPU o GPU mo, at makita ang mga ASIC miner sa network mo. Nasa beta pa."
       },
+      "sensors": {
+        "name": "Mga Sensor",
+        "text": "Mag-stream ng data mula sa sarili mong receiver."
+      },
       "all": {
         "name": "Lahat ng {count} sa docs",
         "text": "May setup guide para sa bawat service, kasama ang mga kailangan nito."
@@ -734,7 +738,8 @@
     "depin": "DePIN",
     "compute": "GPU compute",
     "storage": "Storage",
-    "mining": "Mining"
+    "mining": "Mining",
+    "sensors": "Mga Sensor"
   },
   "payment": {
     "paypal": "PayPal",

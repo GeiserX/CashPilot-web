@@ -108,6 +108,10 @@
         "name": "Mining",
         "text": "Lakukan mining dengan CPU atau GPU Anda, dan lihat miner ASIC di jaringan Anda. Masih beta."
       },
+      "sensors": {
+        "name": "Sensor",
+        "text": "Alirkan data dari penerima Anda sendiri."
+      },
       "all": {
         "name": "Semua {count} di dokumentasi",
         "text": "Panduan penyiapan untuk setiap layanan, beserta kebutuhannya."
@@ -734,7 +738,8 @@
     "depin": "DePIN",
     "compute": "Komputasi GPU",
     "storage": "Penyimpanan",
-    "mining": "Mining"
+    "mining": "Mining",
+    "sensors": "Sensor"
   },
   "payment": {
     "paypal": "PayPal",

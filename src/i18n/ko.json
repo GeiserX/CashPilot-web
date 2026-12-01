@@ -108,6 +108,10 @@
         "name": "채굴",
         "text": "CPU나 GPU로 채굴하고, 네트워크에 있는 ASIC 채굴기도 확인합니다. 베타 기능입니다."
       },
+      "sensors": {
+        "name": "센서",
+        "text": "직접 보유한 수신기의 데이터를 스트리밍."
+      },
       "all": {
         "name": "문서에서 {count}개 전체 보기",
         "text": "서비스마다 필요한 것을 정리한 설정 가이드가 있습니다."
@@ -734,7 +738,8 @@
     "depin": "DePIN",
     "compute": "GPU 컴퓨팅",
     "storage": "스토리지",
-    "mining": "채굴"
+    "mining": "채굴",
+    "sensors": "센서"
   },
   "payment": {
     "paypal": "PayPal",

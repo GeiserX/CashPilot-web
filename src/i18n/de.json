@@ -108,6 +108,10 @@
         "name": "Mining",
         "text": "Mine mit deiner CPU oder GPU und behalte ASIC-Miner in deinem Netzwerk im Blick. Noch in der Beta."
       },
+      "sensors": {
+        "name": "Sensoren",
+        "text": "Daten von deinem eigenen Empfänger streamen."
+      },
       "all": {
         "name": "Alle {count} in der Doku",
         "text": "Eine Einrichtungsanleitung für jeden Dienst, mit allem, was er braucht."
@@ -734,7 +738,8 @@
     "depin": "DePIN",
     "compute": "GPU-Computing",
     "storage": "Speicher",
-    "mining": "Mining"
+    "mining": "Mining",
+    "sensors": "Sensoren"
   },
   "payment": {
     "paypal": "PayPal",

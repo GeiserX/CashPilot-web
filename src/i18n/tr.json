@@ -108,6 +108,10 @@
         "name": "Madencilik",
         "text": "CPU veya GPU'nuzla madencilik yapın ve ağınızdaki ASIC madencilerini görün. Beta aşamasında."
       },
+      "sensors": {
+        "name": "Sensörler",
+        "text": "Kendi alıcınızdan veri aktarın."
+      },
       "all": {
         "name": "{count} hizmetin tamamı belgelerde",
         "text": "Her hizmet için gereksinimleriyle birlikte bir kurulum rehberi."
@@ -734,7 +738,8 @@
     "depin": "DePIN",
     "compute": "GPU hesaplama",
     "storage": "Depolama",
-    "mining": "Madencilik"
+    "mining": "Madencilik",
+    "sensors": "Sensörler"
   },
   "payment": {
     "paypal": "PayPal",
