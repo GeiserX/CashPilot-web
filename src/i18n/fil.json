@@ -731,7 +731,7 @@
     "pulse": "Provider Pulse",
     "secureSetup": "Ligtas na setup",
     "trademark": "Trademark",
-    "proxies": "Proxies"
+    "proxies": "Mga proxy"
   },
   "categories": {
     "bandwidth": "Bandwidth sharing",
@@ -821,35 +821,35 @@
     }
   },
   "proxies": {
-    "title": "Proxies for CashPilot",
-    "metaTitle": "Residential and ISP proxies for CashPilot",
-    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
-    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "title": "Mga proxy para sa CashPilot",
+    "metaTitle": "Mga residential at ISP proxy para sa CashPilot",
+    "description": "Kailan gagamit ng residential o ISP proxy sa CashPilot, aling mga bandwidth app ang nagbabawal ng proxy, at ang mga tradeoff sa gastos at ban.",
+    "lead": "Kayang idaan ng CashPilot ang mga dagdag na kopya ng mga sinusuportahang earner app sa isang SOCKS5 o HTTP CONNECT proxy, o sa isang Tailscale exit node. Tingnan ang mga tuntunin ng bawat provider at ang buwanang gastos bago ka magbayad para sa isang proxy.",
     "warning": {
-      "title": "Many bandwidth apps prohibit proxies",
-      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+      "title": "Maraming bandwidth app ang nagbabawal ng proxy",
+      "text": "Kapag gumamit ka ng commercial proxy sa isang earner app na nagbabawal ng proxy o VPN, maaaring ma-suspend ang account mo at mawala ang mga balanseng hindi pa naibabayad. Kinokontrol ng CashPilot ang mga proxied copy gamit ang mga flag sa katalogo (proxy_prohibited at proxy_risk) at tinatanggihan nito ang mga serbisyong nagbabawal ng proxy o container sa kanilang mga tuntunin."
     },
     "tos": {
-      "title": "Which apps prohibit proxies or carry ban risk",
-      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
-      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
-      "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
+      "title": "Aling mga app ang nagbabawal ng proxy o may panganib ng ban",
+      "p1": "Naka-block sa mga proxied copy sa CashPilot ang mga serbisyong nagbabawal ng Docker, virtual machine o proxy sa kanilang mga tuntunin — gaya ng EarnApp — at ang mga serbisyong nangangailangan ng inbound port o GPU — gaya ng Storj, Sia, Anyone Protocol at mga GPU miner.",
+      "p2": "Ang ibang bandwidth app ay nagbabawal ng VPN at datacenter IP at maaaring mag-suspend ng mga account na gumagamit ng iisang proxy address. Halimbawa, kailangan ng Honeygain ng tahasang pagkilala sa panganib sa CashPilot bago mo ito maidaan o makopya sa isang proxy, dahil ang iisang shared exit IP ay maaaring magpa-suspend ng maraming account nang sabay-sabay.",
+      "p3": "Ang mga commercial na residential at ISP proxy provider din ang nagpapasya kung anong traffic ang dadalhin nila. Marami ang nagbo-block ng koneksyon sa mga kakumpitensyang bandwidth-sharing network o pinapayagan lang ang port 80 at 443. Laging subukan ang connectivity at tingnan ang logs ng container bago umasa sa isang proxy."
     },
     "cost": {
-      "title": "Cost and ban tradeoffs",
-      "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
-      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+      "title": "Mga tradeoff sa gastos at ban",
+      "p1": "Ang mga residential proxy na sinisingil kada gigabyte ay halos palaging mas mahal kada GB kaysa sa ibinabayad ng mga bandwidth earner app. Malulugi ka kung magbabayad ka kada GB para magpatakbo ng bandwidth earner app.",
+      "p2": "Ang mga static ISP proxy ay naniningil ng nakapirming buwanang bayad kada IP. Gaya ng VPS, madaling kumita ang isang bayad na proxy nang mas mababa sa upa nito. Walang ipinapangakong kita ang CashPilot, at walang anuman sa page na ito ang karaniwang resulta.",
+      "p3": "Kung may pangalawang linya ka sa bahay o koneksyon ng kamag-anak na may pahintulot nila, maiiwasan ng isang Tailscale exit node ang upa sa proxy at ang mga limitasyon sa port ng commercial proxy. Tingnan ang <a href=\"{proxiesDocUrl}\">gabay sa proxied copies</a> para malaman kung paano ini-isolate ng CashPilot ang bawat tunnel at kung paano ito nagfa-fail closed."
     },
     "providers": {
-      "title": "Residential and ISP proxy providers",
-      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
-      "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
-      "links": "Proxy providers:"
+      "title": "Mga residential at ISP proxy provider",
+      "p1": "Gumagana ang CashPilot sa anumang karaniwang SOCKS5 o HTTP CONNECT proxy; walang bahagi ng CashPilot na nakatali sa isang partikular na vendor.",
+      "p2": "Tingnan ang acceptable-use policy, mga paghihigpit sa port at billing model ng bawat provider bago ka mag-subscribe.",
+      "links": "Mga proxy provider:"
     },
     "how": {
-      "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Paano namin pinipili ang mga link ng provider",
+      "p1": "Nakaayos ayon sa alpabeto ang mga proxy provider. Kapag may affiliate code ang proyekto sa isang provider, nakasulat sa link nito ang \"Bayad na link\", at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   }
 }

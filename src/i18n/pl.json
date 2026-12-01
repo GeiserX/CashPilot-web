@@ -731,7 +731,7 @@
     "pulse": "Provider Pulse",
     "secureSetup": "Bezpieczna konfiguracja",
     "trademark": "Znak towarowy",
-    "proxies": "Proxies"
+    "proxies": "Proxy"
   },
   "categories": {
     "bandwidth": "Udostępnianie łącza",
@@ -821,35 +821,35 @@
     }
   },
   "proxies": {
-    "title": "Proxies for CashPilot",
-    "metaTitle": "Residential and ISP proxies for CashPilot",
-    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
-    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "title": "Proxy dla CashPilot",
+    "metaTitle": "Proxy domowe i ISP dla CashPilot",
+    "description": "Kiedy używać proxy domowego lub ISP z CashPilot, które aplikacje do udostępniania łącza zakazują proxy oraz jak wypada bilans kosztów i ryzyka blokady.",
+    "lead": "CashPilot może kierować dodatkowe kopie obsługiwanych aplikacji zarobkowych przez proxy SOCKS5 lub HTTP CONNECT albo przez exit node Tailscale. Zanim zapłacisz za proxy, sprawdź warunki każdego dostawcy i miesięczny koszt.",
     "warning": {
-      "title": "Many bandwidth apps prohibit proxies",
-      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+      "title": "Wiele aplikacji do udostępniania łącza zakazuje proxy",
+      "text": "Używanie komercyjnego proxy z aplikacją zarobkową, która zabrania proxy lub VPN-ów, może skończyć się zawieszeniem konta i utratą niewypłaconych sald. CashPilot ogranicza kopie przez proxy na podstawie flag katalogu (proxy_prohibited i proxy_risk) i odrzuca usługi, których warunki zakazują proxy lub kontenerów."
     },
     "tos": {
-      "title": "Which apps prohibit proxies or carry ban risk",
-      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
-      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
-      "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
+      "title": "Które aplikacje zakazują proxy lub niosą ryzyko blokady",
+      "p1": "Usługi, których warunki zabraniają Dockera, maszyn wirtualnych lub proxy — takie jak EarnApp — oraz usługi wymagające portów przychodzących lub GPU — takie jak Storj, Sia, Anyone Protocol i koparki GPU — są w CashPilot wykluczone z kopii przez proxy.",
+      "p2": "Inne aplikacje do udostępniania łącza zabraniają VPN-ów i adresów IP z centrów danych i mogą zawiesić konta, które współdzielą adres proxy. Na przykład Honeygain wymaga w CashPilot wyraźnego potwierdzenia ryzyka, zanim skierujesz go przez proxy lub utworzysz jego kopię przez proxy, bo jeden wspólny IP wyjściowy może doprowadzić do zawieszenia wielu kont naraz.",
+      "p3": "Komercyjni dostawcy proxy domowych i ISP również decydują, jaki ruch przepuszczają. Wielu z nich blokuje połączenia z konkurencyjnymi sieciami udostępniania łącza albo zezwala tylko na porty 80 i 443. Zanim zaczniesz polegać na proxy, zawsze sprawdź łączność i przejrzyj logi kontenera."
     },
     "cost": {
-      "title": "Cost and ban tradeoffs",
-      "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
-      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+      "title": "Koszty a ryzyko blokady",
+      "p1": "Proxy domowe rozliczane za gigabajt prawie zawsze kosztują za GB znacznie więcej, niż płacą aplikacje zarobkowe za przepustowość. Płacenie za GB, by uruchamiać aplikację zarobkową za przepustowość, przyniesie stratę.",
+      "p2": "Statyczne proxy ISP pobierają stałą miesięczną opłatę za każdy IP. Podobnie jak VPS, płatne proxy może łatwo zarobić mniej, niż kosztuje jego wynajem. CashPilot nie obiecuje żadnych zarobków, a nic na tej stronie nie jest typowym wynikiem.",
+      "p3": "Jeśli masz drugie łącze domowe albo, za zgodą, dostęp do łącza krewnego, exit node Tailscale pozwala uniknąć zarówno opłat za proxy, jak i ograniczeń portów komercyjnych proxy. Zobacz <a href=\"{proxiesDocUrl}\">przewodnik po kopiach przez proxy</a>, aby dowiedzieć się, jak CashPilot izoluje każdy tunel i w razie awarii blokuje ruch."
     },
     "providers": {
-      "title": "Residential and ISP proxy providers",
-      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
-      "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
-      "links": "Proxy providers:"
+      "title": "Dostawcy proxy domowych i ISP",
+      "p1": "CashPilot działa z każdym standardowym proxy SOCKS5 lub HTTP CONNECT; nic w CashPilot nie jest powiązane z konkretnym dostawcą.",
+      "p2": "Zanim wykupisz subskrypcję, sprawdź zasady dopuszczalnego użytkowania każdego dostawcy, ograniczenia portów i model rozliczeń.",
+      "links": "Dostawcy proxy:"
     },
     "how": {
-      "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Jak wybieramy linki do dostawców",
+      "p1": "Dostawcy proxy są wymienieni w kolejności alfabetycznej. Gdy projekt ma kod afiliacyjny u danego dostawcy, jego link jest oznaczony jako „Link płatny”, a obok znajduje się bezpośredni link bez kodu. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
     }
   }
 }

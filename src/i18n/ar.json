@@ -731,7 +731,7 @@
     "pulse": "نبض المزوّدين",
     "secureSetup": "الإعداد الآمن",
     "trademark": "العلامة التجارية",
-    "proxies": "Proxies"
+    "proxies": "البروكسيات"
   },
   "categories": {
     "bandwidth": "مشاركة النطاق الترددي",
@@ -821,35 +821,35 @@
     }
   },
   "proxies": {
-    "title": "Proxies for CashPilot",
-    "metaTitle": "Residential and ISP proxies for CashPilot",
-    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
-    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "title": "البروكسيات في CashPilot",
+    "metaTitle": "بروكسيات منزلية وبروكسيات ISP لـ CashPilot",
+    "description": "متى تستخدم بروكسي منزليًا أو بروكسي ISP مع CashPilot، وأي تطبيقات عرض النطاق تحظر البروكسيات، وما الموازنة بين التكلفة وخطر الحظر.",
+    "lead": "يستطيع CashPilot توجيه نسخ إضافية من تطبيقات الربح المدعومة عبر بروكسي SOCKS5 أو HTTP CONNECT، أو عبر عقدة خروج Tailscale. راجع شروط كل مزوّد والتكلفة الشهرية قبل أن تدفع مقابل بروكسي.",
     "warning": {
-      "title": "Many bandwidth apps prohibit proxies",
-      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+      "title": "كثير من تطبيقات عرض النطاق تحظر البروكسيات",
+      "text": "قد يؤدي استخدام بروكسي تجاري مع تطبيق ربح يمنع البروكسيات أو شبكات VPN إلى تعليق حسابك وخسارة الأرصدة غير المدفوعة. يقيّد CashPilot النسخ عبر بروكسي باستخدام علامات الكتالوج (proxy_prohibited وproxy_risk)، ويرفض الخدمات التي تحظر شروطها البروكسيات أو الحاويات."
     },
     "tos": {
-      "title": "Which apps prohibit proxies or carry ban risk",
-      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
-      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
-      "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
+      "title": "أي التطبيقات تحظر البروكسيات أو تنطوي على خطر الحظر",
+      "p1": "الخدمات التي تمنع شروطها Docker أو الأجهزة الافتراضية أو البروكسيات — مثل EarnApp — والخدمات التي تحتاج إلى منافذ واردة أو إلى معالج رسوميات — مثل Storj وSia وAnyone Protocol ومعدّني GPU — محظورة من النسخ عبر بروكسي في CashPilot.",
+      "p2": "تمنع تطبيقات عرض النطاق الأخرى شبكات VPN وعناوين IP مراكز البيانات، وقد تعلّق الحسابات التي تتشارك عنوان بروكسي واحدًا. فمثلًا، يشترط CashPilot إقرارًا صريحًا بالمخاطر قبل أن تتمكن من توجيه Honeygain أو نسخه عبر بروكسي، لأن عنوان IP خروج مشتركًا واحدًا قد يؤدي إلى تعليق عدة حسابات دفعة واحدة.",
+      "p3": "يقرّر مزوّدو البروكسيات المنزلية وبروكسيات ISP التجارية أيضًا نوع حركة المرور التي ينقلونها. فكثير منهم يحظر الاتصالات بشبكات مشاركة عرض النطاق المنافسة أو لا يسمح إلا بالمنفذين 80 و443. افحص الاتصال دائمًا وراجع سجلات الحاوية قبل الاعتماد على أي بروكسي."
     },
     "cost": {
-      "title": "Cost and ban tradeoffs",
-      "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
-      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+      "title": "الموازنة بين التكلفة وخطر الحظر",
+      "p1": "تكاد تكلفة البروكسيات المنزلية المحاسَبة بالغيغابايت تفوق دائمًا وبفارق كبير ما تدفعه تطبيقات ربح عرض النطاق لكل GB. والدفع لكل GB لتشغيل تطبيق ربح لعرض النطاق سيؤدي إلى الخسارة.",
+      "p2": "تفرض بروكسيات ISP الثابتة رسمًا شهريًا ثابتًا لكل عنوان IP. وكما هو الحال مع خادم VPS، قد يربح البروكسي المدفوع بسهولة أقل من إيجاره. لا يَعِد CashPilot بأي أرباح، ولا شيء في هذه الصفحة يمثّل نتيجة نموذجية.",
+      "p3": "إذا كان لديك خط منزلي ثانٍ أو اتصال أحد أقاربك بإذنه، فإن عقدة خروج Tailscale تُغنيك عن إيجار البروكسي وعن قيود المنافذ في البروكسيات التجارية معًا. راجع <a href=\"{proxiesDocUrl}\">دليل النسخ عبر بروكسي</a> لمعرفة كيف يعزل CashPilot كل نفق ويُغلق الاتصال عند الإخفاق."
     },
     "providers": {
-      "title": "Residential and ISP proxy providers",
-      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
-      "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
-      "links": "Proxy providers:"
+      "title": "مزوّدو البروكسيات المنزلية وبروكسيات ISP",
+      "p1": "يعمل CashPilot مع أي بروكسي SOCKS5 أو HTTP CONNECT قياسي؛ ولا شيء في CashPilot مرتبط بمورّد بعينه.",
+      "p2": "راجع سياسة الاستخدام المقبول لكل مزوّد وقيود المنافذ ونموذج الفوترة قبل أن تشترك.",
+      "links": "مزوّدو البروكسيات:"
     },
     "how": {
-      "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "كيف نختار روابط المزوّدين",
+      "p1": "يُعرض مزوّدو البروكسيات بترتيب أبجدي. وعندما يكون لدى المشروع رمز تسويق بالعمولة مع أحد المزوّدين، يحمل رابطه عبارة \"رابط مدفوع\"، ويوضع بجانبه رابط مباشر بدون الرمز. لا تغيّر العمولة السعر الذي تدفعه، ولا الترتيب، ولا ما تقوله هذه الصفحة."
     }
   }
 }

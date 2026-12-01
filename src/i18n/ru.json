@@ -731,7 +731,7 @@
     "pulse": "Пульс провайдеров",
     "secureSetup": "Безопасная настройка",
     "trademark": "Товарный знак",
-    "proxies": "Proxies"
+    "proxies": "Прокси"
   },
   "categories": {
     "bandwidth": "Раздача трафика",
@@ -821,35 +821,35 @@
     }
   },
   "proxies": {
-    "title": "Proxies for CashPilot",
-    "metaTitle": "Residential and ISP proxies for CashPilot",
-    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
-    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "title": "Прокси для CashPilot",
+    "metaTitle": "Резидентные и ISP-прокси для CashPilot",
+    "description": "Когда использовать резидентный или ISP-прокси с CashPilot, какие приложения для раздачи трафика запрещают прокси, а также компромиссы между стоимостью и риском блокировки.",
+    "lead": "CashPilot может направлять дополнительные копии поддерживаемых приложений для заработка через прокси SOCKS5 или HTTP CONNECT либо через выходной узел Tailscale. Прежде чем платить за прокси, проверьте условия каждого провайдера и ежемесячную стоимость.",
     "warning": {
-      "title": "Many bandwidth apps prohibit proxies",
-      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+      "title": "Многие приложения для раздачи трафика запрещают прокси",
+      "text": "Использование коммерческого прокси с приложением для заработка, которое запрещает прокси или VPN, может привести к блокировке аккаунта и потере невыплаченного баланса. CashPilot ограничивает копии через прокси с помощью флагов каталога (proxy_prohibited и proxy_risk) и отказывается запускать сервисы, условия которых запрещают прокси или контейнеры."
     },
     "tos": {
-      "title": "Which apps prohibit proxies or carry ban risk",
-      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
-      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
-      "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
+      "title": "Какие приложения запрещают прокси или несут риск блокировки",
+      "p1": "Сервисы, условия которых запрещают Docker, виртуальные машины или прокси, — например, EarnApp, — а также сервисы, которым нужны входящие порты или GPU, — например, Storj, Sia, Anyone Protocol и GPU-майнеры, — в CashPilot недоступны для копий через прокси.",
+      "p2": "Другие приложения для раздачи трафика запрещают VPN и IP дата-центров и могут заблокировать аккаунты, использующие общий адрес прокси. Например, для Honeygain в CashPilot нужно явно подтвердить риск, прежде чем направлять его через прокси или создавать его копию через прокси, потому что из-за одного общего выходного IP могут заблокировать сразу несколько аккаунтов.",
+      "p3": "Коммерческие провайдеры резидентных и ISP-прокси также сами решают, какой трафик пропускать. Многие блокируют подключения к конкурирующим сетям раздачи трафика или разрешают только порты 80 и 443. Всегда проверяйте подключение и логи контейнера, прежде чем полагаться на прокси."
     },
     "cost": {
-      "title": "Cost and ban tradeoffs",
-      "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
-      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+      "title": "Стоимость и риск блокировки",
+      "p1": "Резидентные прокси с оплатой за гигабайт почти всегда стоят за ГБ гораздо больше, чем платят приложения для раздачи трафика. Оплачивая каждый ГБ ради работы такого приложения, вы будете терять деньги.",
+      "p2": "Статические ISP-прокси берут фиксированную ежемесячную плату за каждый IP. Как и VPS, платный прокси легко может заработать меньше своей аренды. CashPilot не обещает никакого заработка, и ничто на этой странице не является типичным результатом.",
+      "p3": "Если у вас есть вторая домашняя линия или подключение родственника (с его разрешения), выходной узел Tailscale позволяет обойтись без аренды прокси и без ограничений портов коммерческих прокси. О том, как CashPilot изолирует каждый туннель и блокирует трафик при сбое, читайте в <a href=\"{proxiesDocUrl}\">руководстве по копиям через прокси</a>."
     },
     "providers": {
-      "title": "Residential and ISP proxy providers",
-      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
-      "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
-      "links": "Proxy providers:"
+      "title": "Провайдеры резидентных и ISP-прокси",
+      "p1": "CashPilot работает с любым стандартным прокси SOCKS5 или HTTP CONNECT; ничто в CashPilot не привязано к конкретному поставщику.",
+      "p2": "Прежде чем оформлять подписку, проверьте правила допустимого использования, ограничения портов и модель оплаты каждого провайдера.",
+      "links": "Провайдеры прокси:"
     },
     "how": {
-      "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Как мы выбираем ссылки на провайдеров",
+      "p1": "Провайдеры прокси перечислены в алфавитном порядке. Если у проекта есть партнёрский код у провайдера, его ссылка помечена «Платная ссылка», а рядом находится прямая ссылка без кода. Комиссия не влияет ни на вашу цену, ни на порядок, ни на содержание этой страницы."
     }
   }
 }
