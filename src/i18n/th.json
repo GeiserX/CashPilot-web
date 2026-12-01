@@ -727,7 +727,7 @@
     "pulse": "Provider Pulse",
     "secureSetup": "ตั้งค่าอย่างปลอดภัย",
     "trademark": "เครื่องหมายการค้า",
-    "proxies": "Proxies"
+    "proxies": "พร็อกซี"
   },
   "categories": {
     "bandwidth": "แบ่งปันแบนด์วิดท์",
@@ -816,35 +816,35 @@
     }
   },
   "proxies": {
-    "title": "Proxies for CashPilot",
-    "metaTitle": "Residential and ISP proxies for CashPilot",
-    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
-    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "title": "พร็อกซีสำหรับ CashPilot",
+    "metaTitle": "พร็อกซีแบบที่อยู่อาศัยและ ISP สำหรับ CashPilot",
+    "description": "ควรใช้พร็อกซีแบบที่อยู่อาศัยหรือ ISP กับ CashPilot เมื่อใด แอปแบนด์วิดท์ใดห้ามใช้พร็อกซี และข้อแลกเปลี่ยนด้านค่าใช้จ่ายและความเสี่ยงที่จะถูกแบน",
+    "lead": "CashPilot สามารถส่งทราฟฟิกของสำเนาเพิ่มเติมของแอปหารายได้ที่รองรับผ่านพร็อกซี SOCKS5 หรือ HTTP CONNECT หรือผ่าน Tailscale exit node ได้ โปรดตรวจสอบข้อกำหนดของผู้ให้บริการแต่ละรายและค่าใช้จ่ายรายเดือนก่อนจ่ายเงินซื้อพร็อกซี",
     "warning": {
-      "title": "Many bandwidth apps prohibit proxies",
-      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+      "title": "แอปแบนด์วิดท์จำนวนมากห้ามใช้พร็อกซี",
+      "text": "การใช้พร็อกซีเชิงพาณิชย์กับแอปหารายได้ที่ห้ามใช้พร็อกซีหรือ VPN อาจทำให้บัญชีถูกระงับและสูญเสียยอดคงเหลือที่ยังไม่ได้จ่าย CashPilot ควบคุมสำเนาผ่านพร็อกซีโดยใช้แฟล็กในแคตตาล็อก (proxy_prohibited และ proxy_risk) และปฏิเสธบริการที่ข้อกำหนดห้ามใช้พร็อกซีหรือคอนเทนเนอร์"
     },
     "tos": {
-      "title": "Which apps prohibit proxies or carry ban risk",
-      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
-      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
-      "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
+      "title": "แอปใดห้ามใช้พร็อกซีหรือมีความเสี่ยงที่จะถูกแบน",
+      "p1": "บริการที่ข้อกำหนดห้ามใช้ Docker, เครื่องเสมือน หรือพร็อกซี เช่น EarnApp และบริการที่ต้องใช้พอร์ตขาเข้าหรือ GPU เช่น Storj, Sia, Anyone Protocol และตัวขุดด้วย GPU จะถูกบล็อกไม่ให้สร้างสำเนาผ่านพร็อกซีใน CashPilot",
+      "p2": "แอปแบนด์วิดท์อื่นๆ ห้ามใช้ VPN และ IP ของศูนย์ข้อมูล และอาจระงับบัญชีที่ใช้ที่อยู่พร็อกซีร่วมกัน ตัวอย่างเช่น Honeygain ต้องมีการยอมรับความเสี่ยงอย่างชัดแจ้งใน CashPilot ก่อนจึงจะส่งทราฟฟิกหรือสร้างสำเนาผ่านพร็อกซีได้ เพราะ IP ขาออกที่ใช้ร่วมกันเพียงหนึ่งเดียวอาจทำให้หลายบัญชีถูกระงับพร้อมกัน",
+      "p3": "ผู้ให้บริการพร็อกซีเชิงพาณิชย์แบบที่อยู่อาศัยและ ISP ก็เป็นผู้กำหนดเองว่าจะรับส่งทราฟฟิกใด หลายรายบล็อกการเชื่อมต่อไปยังเครือข่ายแบ่งปันแบนด์วิดท์ที่เป็นคู่แข่ง หรืออนุญาตเฉพาะพอร์ต 80 และ 443 โปรดทดสอบการเชื่อมต่อและตรวจสอบบันทึกของคอนเทนเนอร์ทุกครั้งก่อนใช้งานพร็อกซีจริง"
     },
     "cost": {
-      "title": "Cost and ban tradeoffs",
-      "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
-      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+      "title": "ข้อแลกเปลี่ยนด้านค่าใช้จ่ายและการถูกแบน",
+      "p1": "พร็อกซีแบบที่อยู่อาศัยที่คิดค่าบริการต่อกิกะไบต์แทบทุกครั้งมีราคาต่อ GB สูงกว่าที่แอปหารายได้ด้านแบนด์วิดท์จ่ายมาก การจ่ายเงินต่อ GB เพื่อรันแอปหารายได้ด้านแบนด์วิดท์จะทำให้ขาดทุน",
+      "p2": "พร็อกซี ISP แบบคงที่คิดค่าบริการรายเดือนคงที่ต่อ IP เช่นเดียวกับ VPS พร็อกซีที่ต้องจ่ายเงินอาจทำรายได้น้อยกว่าค่าเช่าได้ง่ายๆ CashPilot ไม่รับประกันรายได้ใดๆ และไม่มีสิ่งใดในหน้านี้ที่เป็นผลลัพธ์ทั่วไป",
+      "p3": "หากมีอินเทอร์เน็ตบ้านสายที่สอง หรือการเชื่อมต่อของญาติที่ได้รับอนุญาตแล้ว Tailscale exit node จะช่วยเลี่ยงทั้งค่าเช่าพร็อกซีและข้อจำกัดพอร์ตของพร็อกซีเชิงพาณิชย์ ดู<a href=\"{proxiesDocUrl}\">คู่มือสำเนาผ่านพร็อกซี</a> เพื่อดูว่า CashPilot แยกทันเนลทุกตัวและปิดกั้นทราฟฟิกเมื่อเกิดข้อผิดพลาดอย่างไร"
     },
     "providers": {
-      "title": "Residential and ISP proxy providers",
-      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
-      "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
-      "links": "Proxy providers:"
+      "title": "ผู้ให้บริการพร็อกซีแบบที่อยู่อาศัยและ ISP",
+      "p1": "CashPilot ใช้งานได้กับพร็อกซี SOCKS5 หรือ HTTP CONNECT มาตรฐานทุกตัว ไม่มีส่วนใดใน CashPilot ที่ผูกกับผู้จำหน่ายรายใดรายหนึ่ง",
+      "p2": "โปรดตรวจสอบนโยบายการใช้งานที่ยอมรับได้ ข้อจำกัดพอร์ต และรูปแบบการคิดค่าบริการของผู้ให้บริการแต่ละรายก่อนสมัครใช้งาน",
+      "links": "ผู้ให้บริการพร็อกซี:"
     },
     "how": {
-      "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "วิธีที่เราเลือกลิงก์ผู้ให้บริการ",
+      "p1": "ผู้ให้บริการพร็อกซีแสดงตามลำดับตัวอักษร เมื่อโปรเจกต์มีรหัส affiliate กับผู้ให้บริการรายใด ลิงก์นั้นจะระบุว่า \"ลิงก์แบบชำระเงิน\" และจะมีลิงก์ตรงที่ไม่มีรหัสอยู่ข้างๆ ค่าคอมมิชชันไม่ทำให้ราคา ลำดับ หรือเนื้อหาในหน้านี้เปลี่ยนแปลง"
     }
   }
 }

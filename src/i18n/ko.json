@@ -727,7 +727,7 @@
     "pulse": "Provider Pulse",
     "secureSetup": "보안 설정",
     "trademark": "상표",
-    "proxies": "Proxies"
+    "proxies": "프록시"
   },
   "categories": {
     "bandwidth": "대역폭 공유",
@@ -816,35 +816,35 @@
     }
   },
   "proxies": {
-    "title": "Proxies for CashPilot",
-    "metaTitle": "Residential and ISP proxies for CashPilot",
-    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
-    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "title": "CashPilot용 프록시",
+    "metaTitle": "CashPilot용 가정용 및 ISP 프록시",
+    "description": "CashPilot에서 가정용 또는 ISP 프록시를 사용해야 하는 경우, 프록시를 금지하는 대역폭 앱, 그리고 비용과 계정 정지 위험의 득실을 설명합니다.",
+    "lead": "CashPilot은 지원되는 수익 앱의 추가 사본을 SOCKS5 또는 HTTP CONNECT 프록시나 Tailscale 출구 노드를 통해 라우팅할 수 있습니다. 프록시 비용을 지불하기 전에 각 제공업체의 약관과 월 비용을 확인하십시오.",
     "warning": {
-      "title": "Many bandwidth apps prohibit proxies",
-      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+      "title": "많은 대역폭 앱이 프록시를 금지합니다",
+      "text": "프록시나 VPN을 금지하는 수익 앱에 상용 프록시를 사용하면 계정이 정지되고 미지급 잔액을 잃을 수 있습니다. CashPilot은 카탈로그 플래그(proxy_prohibited 및 proxy_risk)로 프록시 사본을 제한하며, 약관에서 프록시나 컨테이너를 금지하는 서비스는 거부합니다."
     },
     "tos": {
-      "title": "Which apps prohibit proxies or carry ban risk",
-      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
-      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
-      "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
+      "title": "프록시를 금지하거나 정지 위험이 있는 앱",
+      "p1": "EarnApp처럼 약관에서 Docker, 가상 머신 또는 프록시를 금지하는 서비스와 Storj, Sia, Anyone Protocol, GPU 채굴기처럼 인바운드 포트나 GPU가 필요한 서비스는 CashPilot에서 프록시 사본을 만들 수 없습니다.",
+      "p2": "그 밖의 대역폭 앱은 VPN과 데이터센터 IP를 금지하며, 프록시 주소를 공유하는 계정을 정지할 수 있습니다. 예를 들어 Honeygain은 하나의 공유 출구 IP 때문에 여러 계정이 한꺼번에 정지될 수 있으므로, 프록시를 통해 라우팅하거나 사본을 만들기 전에 CashPilot에서 위험을 명시적으로 확인해야 합니다.",
+      "p3": "상용 가정용 및 ISP 프록시 제공업체도 어떤 트래픽을 전달할지 스스로 결정합니다. 상당수는 경쟁 대역폭 공유 네트워크로의 연결을 차단하거나 80번과 443번 포트만 허용합니다. 프록시에 의존하기 전에 항상 연결을 점검하고 컨테이너 로그를 확인하십시오."
     },
     "cost": {
-      "title": "Cost and ban tradeoffs",
-      "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
-      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+      "title": "비용과 정지 위험의 득실",
+      "p1": "기가바이트 단위로 과금되는 가정용 프록시는 거의 항상 대역폭 수익 앱이 지급하는 금액보다 GB당 비용이 훨씬 높습니다. GB당 비용을 내고 대역폭 수익 앱을 실행하면 손해를 봅니다.",
+      "p2": "고정 ISP 프록시는 IP당 고정 월 요금을 부과합니다. VPS와 마찬가지로 유료 프록시는 임대료보다 적게 벌기 쉽습니다. CashPilot은 어떠한 수익도 보장하지 않으며, 이 페이지의 어떤 내용도 일반적인 결과가 아닙니다.",
+      "p3": "두 번째 가정용 회선이 있거나 허락을 받은 친척의 회선을 쓸 수 있다면, Tailscale 출구 노드를 사용해 프록시 임대료와 상용 프록시의 포트 제한을 모두 피할 수 있습니다. CashPilot이 모든 터널을 격리하고 실패 시 차단하는 방식은 <a href=\"{proxiesDocUrl}\">프록시 사본 가이드</a>를 참조하십시오."
     },
     "providers": {
-      "title": "Residential and ISP proxy providers",
-      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
-      "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
-      "links": "Proxy providers:"
+      "title": "가정용 및 ISP 프록시 제공업체",
+      "p1": "CashPilot은 모든 표준 SOCKS5 또는 HTTP CONNECT 프록시와 함께 작동하며, CashPilot의 어떤 부분도 특정 업체에 종속되어 있지 않습니다.",
+      "p2": "가입하기 전에 각 제공업체의 허용 사용 정책, 포트 제한 및 과금 방식을 확인하십시오.",
+      "links": "프록시 제공업체:"
     },
     "how": {
-      "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "제공업체 링크 선정 방식",
+      "p1": "프록시 제공업체는 알파벳순으로 표시됩니다. 프로젝트가 제공업체의 제휴 코드를 보유한 경우 해당 링크에는 \"유료 링크\"라고 표시되며, 코드가 없는 직접 링크가 그 옆에 함께 제공됩니다. 수수료는 사용자의 가격, 표시 순서 또는 이 페이지의 내용에 영향을 주지 않습니다."
     }
   }
 }

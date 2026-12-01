@@ -727,7 +727,7 @@
     "pulse": "Provider Pulse",
     "secureSetup": "Thiết lập an toàn",
     "trademark": "Nhãn hiệu",
-    "proxies": "Proxies"
+    "proxies": "Proxy"
   },
   "categories": {
     "bandwidth": "Chia sẻ băng thông",
@@ -816,35 +816,35 @@
     }
   },
   "proxies": {
-    "title": "Proxies for CashPilot",
-    "metaTitle": "Residential and ISP proxies for CashPilot",
-    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
-    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "title": "Proxy cho CashPilot",
+    "metaTitle": "Proxy dân cư và proxy ISP cho CashPilot",
+    "description": "Khi nào nên dùng proxy dân cư hoặc proxy ISP với CashPilot, những ứng dụng băng thông nào cấm proxy, cùng các đánh đổi về chi phí và nguy cơ bị cấm.",
+    "lead": "CashPilot có thể định tuyến các bản sao bổ sung của những ứng dụng kiếm tiền được hỗ trợ qua proxy SOCKS5 hoặc HTTP CONNECT, hoặc qua một exit node Tailscale. Hãy kiểm tra điều khoản của từng nhà cung cấp và chi phí hằng tháng trước khi bạn trả tiền cho một proxy.",
     "warning": {
-      "title": "Many bandwidth apps prohibit proxies",
-      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+      "title": "Nhiều ứng dụng băng thông cấm proxy",
+      "text": "Dùng proxy thương mại với một ứng dụng kiếm tiền cấm proxy hoặc VPN có thể khiến tài khoản của bạn bị đình chỉ và mất các số dư chưa được thanh toán. CashPilot kiểm soát các bản sao qua proxy bằng các cờ trong danh mục (proxy_prohibited và proxy_risk) và từ chối các dịch vụ có điều khoản cấm proxy hoặc container."
     },
     "tos": {
-      "title": "Which apps prohibit proxies or carry ban risk",
-      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
-      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
-      "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
+      "title": "Những ứng dụng nào cấm proxy hoặc có nguy cơ bị cấm",
+      "p1": "Các dịch vụ có điều khoản cấm Docker, máy ảo hoặc proxy — chẳng hạn EarnApp — và các dịch vụ cần cổng đầu vào hoặc GPU — chẳng hạn Storj, Sia, Anyone Protocol và các trình đào coin GPU — đều bị chặn tạo bản sao qua proxy trong CashPilot.",
+      "p2": "Các ứng dụng băng thông khác cấm VPN và IP trung tâm dữ liệu, và có thể đình chỉ các tài khoản dùng chung một địa chỉ proxy. Ví dụ, Honeygain yêu cầu bạn xác nhận rõ ràng về rủi ro trong CashPilot trước khi có thể định tuyến hoặc sao chép nó qua proxy, vì một IP đầu ra dùng chung có thể khiến nhiều tài khoản bị đình chỉ cùng lúc.",
+      "p3": "Các nhà cung cấp proxy dân cư và proxy ISP thương mại cũng tự quyết định họ cho phép lưu lượng nào đi qua. Nhiều nhà cung cấp chặn kết nối tới các mạng chia sẻ băng thông cạnh tranh hoặc chỉ cho phép cổng 80 và 443. Hãy luôn kiểm tra kết nối và xem nhật ký container trước khi dựa vào một proxy."
     },
     "cost": {
-      "title": "Cost and ban tradeoffs",
-      "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
-      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+      "title": "Đánh đổi về chi phí và nguy cơ bị cấm",
+      "p1": "Proxy dân cư tính phí theo gigabyte hầu như luôn đắt hơn rất nhiều trên mỗi GB so với số tiền mà các ứng dụng kiếm tiền băng thông trả. Trả tiền theo GB để chạy một ứng dụng kiếm tiền băng thông sẽ bị lỗ.",
+      "p2": "Proxy ISP tĩnh tính một khoản phí cố định hằng tháng cho mỗi IP. Giống như VPS, một proxy trả phí rất dễ kiếm được ít hơn tiền thuê của nó. CashPilot không hứa hẹn bất kỳ khoản thu nhập nào, và không có gì trên trang này là kết quả điển hình.",
+      "p3": "Nếu bạn có đường truyền internet gia đình thứ hai hoặc được người thân cho phép dùng kết nối của họ, một exit node Tailscale giúp bạn tránh cả tiền thuê proxy lẫn giới hạn cổng của proxy thương mại. Xem <a href=\"{proxiesDocUrl}\">hướng dẫn về bản sao qua proxy</a> để biết cách CashPilot cách ly từng đường hầm và chặn hoàn toàn lưu lượng khi có lỗi."
     },
     "providers": {
-      "title": "Residential and ISP proxy providers",
-      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
-      "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
-      "links": "Proxy providers:"
+      "title": "Nhà cung cấp proxy dân cư và proxy ISP",
+      "p1": "CashPilot hoạt động với mọi proxy SOCKS5 hoặc HTTP CONNECT tiêu chuẩn; không có gì trong CashPilot bị ràng buộc với một nhà cung cấp cụ thể.",
+      "p2": "Hãy kiểm tra chính sách sử dụng được chấp nhận, các giới hạn cổng và mô hình tính phí của từng nhà cung cấp trước khi bạn đăng ký.",
+      "links": "Nhà cung cấp proxy:"
     },
     "how": {
-      "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Cách chúng tôi chọn liên kết nhà cung cấp",
+      "p1": "Các nhà cung cấp proxy được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một nhà cung cấp, liên kết đó sẽ ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Khoản hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
     }
   }
 }

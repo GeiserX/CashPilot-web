@@ -727,7 +727,7 @@
     "pulse": "提供商动态",
     "secureSetup": "安全设置",
     "trademark": "商标",
-    "proxies": "Proxies"
+    "proxies": "代理"
   },
   "categories": {
     "bandwidth": "带宽共享",
@@ -816,35 +816,35 @@
     }
   },
   "proxies": {
-    "title": "Proxies for CashPilot",
-    "metaTitle": "Residential and ISP proxies for CashPilot",
-    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
-    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "title": "CashPilot 代理",
+    "metaTitle": "适用于 CashPilot 的住宅代理和 ISP 代理",
+    "description": "何时在 CashPilot 中使用住宅代理或 ISP 代理、哪些带宽应用禁止使用代理，以及费用和封号风险之间的取舍。",
+    "lead": "CashPilot 可以让受支持收益应用的额外副本通过 SOCKS5 或 HTTP CONNECT 代理，或通过 Tailscale 出口节点运行。在为代理付费之前，请先查看每个提供商的条款和每月费用。",
     "warning": {
-      "title": "Many bandwidth apps prohibit proxies",
-      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+      "title": "许多带宽应用禁止使用代理",
+      "text": "如果收益应用禁止使用代理或 VPN，而你仍为它使用商业代理，你的账户可能会被暂停，未付款的余额也可能被没收。CashPilot 根据目录标志（proxy_prohibited 和 proxy_risk）限制代理副本，并拒绝条款禁止代理或容器的服务。"
     },
     "tos": {
-      "title": "Which apps prohibit proxies or carry ban risk",
-      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
-      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
-      "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
+      "title": "哪些应用禁止使用代理或存在封号风险",
+      "p1": "条款禁止 Docker、虚拟机或代理的服务（例如 EarnApp），以及需要入站端口或 GPU 的服务（例如 Storj、Sia、Anyone Protocol 和 GPU 矿工），在 CashPilot 中都不能创建代理副本。",
+      "p2": "其他带宽应用禁止 VPN 和机房 IP，并可能暂停共用同一代理地址的账户。例如，Honeygain 在 CashPilot 中需要你明确确认风险，之后才能让它通过代理运行或创建代理副本，因为一个共用的出口 IP 可能导致多个账户同时被暂停。",
+      "p3": "商业住宅代理和 ISP 代理提供商也会决定自己承载哪些流量。许多提供商会阻止连接到竞争的带宽共享网络，或只允许 80 和 443 端口。在依赖某个代理之前，务必先探测连通性并检查容器日志。"
     },
     "cost": {
-      "title": "Cost and ban tradeoffs",
-      "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
-      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+      "title": "费用和封号风险的取舍",
+      "p1": "按 GB 计费的住宅代理，每 GB 的费用几乎总是远高于带宽收益应用每 GB 支付的金额。按 GB 付费来运行带宽收益应用一定会亏钱。",
+      "p2": "静态 ISP 代理按每个 IP 收取固定月费。和 VPS 一样，付费代理的收益很容易低于它的租金。CashPilot 不承诺任何收益，本页内容也不代表典型结果。",
+      "p3": "如果你有第二条家庭线路，或经亲友许可可以使用其网络连接，Tailscale 出口节点既能省去代理租金，也能避开商业代理的端口限制。请参阅<a href=\"{proxiesDocUrl}\">代理副本指南</a>，了解 CashPilot 如何隔离每个隧道并在出错时默认断开（fail closed）。"
     },
     "providers": {
-      "title": "Residential and ISP proxy providers",
-      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
-      "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
-      "links": "Proxy providers:"
+      "title": "住宅代理和 ISP 代理提供商",
+      "p1": "CashPilot 支持任何标准的 SOCKS5 或 HTTP CONNECT 代理；CashPilot 不绑定任何特定供应商。",
+      "p2": "订阅之前，请查看每个提供商的可接受使用政策、端口限制和计费方式。",
+      "links": "代理提供商："
     },
     "how": {
-      "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "我们如何选择提供商链接",
+      "p1": "代理提供商按字母顺序排列。如果本项目与某个提供商有推广联盟代码，其链接会标注“付费链接”，旁边还会附上不含该代码的直接链接。佣金不会改变你支付的价格、排列顺序或本页内容。"
     }
   }
 }

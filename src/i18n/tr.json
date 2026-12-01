@@ -727,7 +727,7 @@
     "pulse": "Sağlayıcı Nabzı",
     "secureSetup": "Güvenli kurulum",
     "trademark": "Ticari marka",
-    "proxies": "Proxies"
+    "proxies": "Proxy'ler"
   },
   "categories": {
     "bandwidth": "Bant genişliği paylaşımı",
@@ -816,35 +816,35 @@
     }
   },
   "proxies": {
-    "title": "Proxies for CashPilot",
-    "metaTitle": "Residential and ISP proxies for CashPilot",
-    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
-    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "title": "CashPilot için proxy'ler",
+    "metaTitle": "CashPilot için ev ve ISP proxy'leri",
+    "description": "CashPilot ile ne zaman ev veya ISP proxy'si kullanılmalı, hangi bant genişliği uygulamaları proxy'leri yasaklıyor ve maliyet ile yasaklanma riski arasındaki ödünleşimler.",
+    "lead": "CashPilot, desteklenen kazanç uygulamalarının ek kopyalarını bir SOCKS5 veya HTTP CONNECT proxy'si ya da bir Tailscale çıkış düğümü üzerinden yönlendirebilir. Bir proxy için ödeme yapmadan önce her sağlayıcının koşullarını ve aylık maliyeti kontrol edin.",
     "warning": {
-      "title": "Many bandwidth apps prohibit proxies",
-      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+      "title": "Birçok bant genişliği uygulaması proxy'leri yasaklar",
+      "text": "Proxy'leri veya VPN'leri yasaklayan bir kazanç uygulamasıyla ticari bir proxy kullanmak, hesabınızın askıya alınmasına ve ödenmemiş bakiyelerinizi kaybetmenize yol açabilir. CashPilot, proxy kopyalarını katalog bayraklarıyla (proxy_prohibited ve proxy_risk) sınırlar ve koşulları proxy'leri veya konteynerleri yasaklayan hizmetleri reddeder."
     },
     "tos": {
-      "title": "Which apps prohibit proxies or carry ban risk",
-      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
-      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
-      "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
+      "title": "Hangi uygulamalar proxy'leri yasaklıyor veya yasaklanma riski taşıyor",
+      "p1": "Koşulları Docker'ı, sanal makineleri veya proxy'leri yasaklayan hizmetler — EarnApp gibi — ve gelen bağlantı noktalarına ya da GPU'ya ihtiyaç duyan hizmetler — Storj, Sia, Anyone Protocol ve GPU madencileri gibi — CashPilot içinde proxy kopyalarına kapalıdır.",
+      "p2": "Diğer bant genişliği uygulamaları VPN'leri ve veri merkezi IP'lerini yasaklar ve aynı proxy adresini paylaşan hesapları askıya alabilir. Örneğin Honeygain'i bir proxy üzerinden yönlendirebilmeniz veya kopyalayabilmeniz için CashPilot içinde riski açıkça kabul etmeniz gerekir, çünkü paylaşılan tek bir çıkış IP'si birden fazla hesabın aynı anda askıya alınmasına yol açabilir.",
+      "p3": "Ticari ev ve ISP proxy sağlayıcıları da hangi trafiği taşıyacaklarına kendileri karar verir. Birçoğu rakip bant genişliği paylaşım ağlarına yapılan bağlantıları engeller veya yalnızca 80 ve 443 numaralı bağlantı noktalarına izin verir. Bir proxy'ye güvenmeden önce her zaman bağlantıyı test edin ve konteyner günlüklerini kontrol edin."
     },
     "cost": {
-      "title": "Cost and ban tradeoffs",
-      "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
-      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+      "title": "Maliyet ve yasaklanma ödünleşimleri",
+      "p1": "Gigabayt başına faturalandırılan ev proxy'leri, GB başına neredeyse her zaman bant genişliği kazanç uygulamalarının ödediğinden çok daha pahalıdır. Bir bant genişliği kazanç uygulamasını çalıştırmak için GB başına ödeme yaparsanız zarar edersiniz.",
+      "p2": "Statik ISP proxy'leri IP başına sabit bir aylık ücret alır. Bir VPS gibi, ücretli bir proxy de kolayca kirasından daha az kazandırabilir. CashPilot hiçbir kazanç vaat etmez ve bu sayfadaki hiçbir şey tipik bir sonuç değildir.",
+      "p3": "İkinci bir ev hattınız veya izin aldığınız bir akrabanızın bağlantısı varsa, bir Tailscale çıkış düğümü hem proxy kirasından hem de ticari proxy'lerin bağlantı noktası sınırlarından kurtulmanızı sağlar. Her tünelin CashPilot tarafından nasıl yalıtıldığını ve bir hata olduğunda trafiği nasıl kestiğini görmek için <a href=\"{proxiesDocUrl}\">proxy kopyaları rehberine</a> bakın."
     },
     "providers": {
-      "title": "Residential and ISP proxy providers",
-      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
-      "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
-      "links": "Proxy providers:"
+      "title": "Ev ve ISP proxy sağlayıcıları",
+      "p1": "CashPilot her standart SOCKS5 veya HTTP CONNECT proxy'siyle çalışır; CashPilot içinde hiçbir şey belirli bir satıcıya bağlı değildir.",
+      "p2": "Abone olmadan önce her sağlayıcının kabul edilebilir kullanım politikasını, bağlantı noktası kısıtlamalarını ve faturalandırma modelini kontrol edin.",
+      "links": "Proxy sağlayıcıları:"
     },
     "how": {
-      "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "title": "Sağlayıcı bağlantılarını nasıl seçiyoruz",
+      "p1": "Proxy sağlayıcıları alfabetik sırayla listelenir. Projenin bir sağlayıcıyla ortaklık (affiliate) kodu olduğunda, o sağlayıcının bağlantısında \"Ücretli bağlantı\" yazar ve yanında kod içermeyen doğrudan bir bağlantı bulunur. Komisyon, ödeyeceğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
     }
   }
 }
