@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "Pięć grup usług, łącznie {count}",
+      "title": "{groups} grup usług, łącznie {count}",
       "count": "Usługi: {count}",
       "bandwidth": {
         "name": "Udostępnianie łącza",

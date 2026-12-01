@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} 个服务，分为五类",
+      "title": "{count} 个服务，分为 {groups} 类",
       "count": "{count} 个服务",
       "bandwidth": {
         "name": "带宽共享",

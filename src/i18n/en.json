@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} services in five groups",
+      "title": "{count} services in {groups} groups",
       "count": "{count} services",
       "bandwidth": {
         "name": "Bandwidth sharing",

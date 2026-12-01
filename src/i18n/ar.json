@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} خدمة في خمس مجموعات",
+      "title": "{count} خدمة في {groups} مجموعات",
       "count": "عدد الخدمات: {count}",
       "bandwidth": {
         "name": "مشاركة النطاق الترددي",

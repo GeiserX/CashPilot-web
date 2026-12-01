@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} layanan dalam lima kelompok",
+      "title": "{count} layanan dalam {groups} kelompok",
       "count": "{count} layanan",
       "bandwidth": {
         "name": "Berbagi bandwidth",

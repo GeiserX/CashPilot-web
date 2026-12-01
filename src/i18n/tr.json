@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "Beş grupta {count} hizmet",
+      "title": "{groups} grupta {count} hizmet",
       "count": "{count} hizmet",
       "bandwidth": {
         "name": "Bant genişliği paylaşımı",

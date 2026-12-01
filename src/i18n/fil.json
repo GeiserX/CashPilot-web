@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} service sa limang grupo",
+      "title": "{count} service sa {groups} grupo",
       "count": "{count} service",
       "bandwidth": {
         "name": "Bandwidth sharing",

@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} servizi in cinque gruppi",
+      "title": "{count} servizi in {groups} gruppi",
       "count": "{count} servizi",
       "bandwidth": {
         "name": "Condivisione della banda",

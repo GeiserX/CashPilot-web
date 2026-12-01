@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} บริการ ใน 5 กลุ่ม",
+      "title": "{count} บริการ ใน {groups} กลุ่ม",
       "count": "{count} บริการ",
       "bandwidth": {
         "name": "แบ่งปันแบนด์วิดท์",
