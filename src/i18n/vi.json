@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} dịch vụ trong năm nhóm",
+      "title": "{count} dịch vụ trong {groups} nhóm",
       "count": "{count} dịch vụ",
       "bandwidth": {
         "name": "Chia sẻ băng thông",

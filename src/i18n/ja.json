@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} のサービスを5つのグループに分類",
+      "title": "{count} のサービスを{groups}つのグループに分類",
       "count": "{count} サービス",
       "bandwidth": {
         "name": "帯域共有",

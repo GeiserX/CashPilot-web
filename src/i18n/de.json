@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} Dienste in fünf Gruppen",
+      "title": "{count} Dienste in {groups} Gruppen",
       "count": "{count} Dienste",
       "bandwidth": {
         "name": "Bandbreiten-Sharing",

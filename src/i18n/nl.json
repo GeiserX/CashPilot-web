@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} diensten in vijf groepen",
+      "title": "{count} diensten in {groups} groepen",
       "count": "{count} diensten",
       "bandwidth": {
         "name": "Bandbreedte delen",

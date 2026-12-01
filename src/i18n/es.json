@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} servicios en cinco grupos",
+      "title": "{count} servicios en {groups} grupos",
       "count": "{count} servicios",
       "bandwidth": {
         "name": "Compartir ancho de banda",

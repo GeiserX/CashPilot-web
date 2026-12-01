@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "पाँच समूहों में {count} सेवाएँ",
+      "title": "{groups} समूहों में {count} सेवाएँ",
       "count": "{count} सेवाएँ",
       "bandwidth": {
         "name": "बैंडविड्थ शेयरिंग",

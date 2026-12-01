@@ -1,5 +1,5 @@
 ---
-// "How it works": the three steps as a numbered line, then the five groups as
+// "How it works": the three steps as a numbered line, then the groups as
 // a borderless index, so a sequence and a catalog get different shapes.
 import Icon from "./Icon.astro";
 import type { Translator } from "../i18n";
@@ -13,7 +13,7 @@ interface Props {
 }
 const { t, total, categories, guidesUrl } = Astro.props;
 const steps = t.keys("home.how.steps");
-const groupsTitle = t("home.categories.title", { count: t.num(total) });
+const groupsTitle = t("home.categories.title", { count: t.num(total), groups: t.num(categories.length) });
 const allName = t("home.categories.all.name", { count: t.num(total) });
 ---
 <div class="container">

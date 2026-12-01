@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} serviços em cinco grupos",
+      "title": "{count} serviços em {groups} grupos",
       "count": "{count} serviços",
       "bandwidth": {
         "name": "Compartilhamento de banda",

@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{count} services en cinq groupes",
+      "title": "{count} services en {groups} groupes",
       "count": "{count} services",
       "bandwidth": {
         "name": "Partage de bande passante",
