@@ -791,8 +791,9 @@
     "description": "Status verifikasi pembayaran, aset pembayaran, dan tanggal tinjauan untuk setiap penyedia aktif di katalog CashPilot.",
     "lead": "Apakah suatu penyedia masih membayar? Halaman ini menampilkan status verifikasi pembayaran, jenis aset pembayaran, dan tanggal tinjauan dari katalog CashPilot. Tidak ada angka penghasilan pribadi atau jumlah dolar yang dipublikasikan di sini.",
     "scope": {
+      "projectPayout": "Pembayaran terverifikasi ke CashPilot berarti proyek telah mengonfirmasi penerimaan setidaknya satu pembayaran dari penyedia.",
       "title": "Apa yang ditampilkan tabel ini",
-      "p1": "Setiap baris hanya menunjukkan apakah pembayaran sudah terverifikasi, aset atau metode apa yang digunakan penyedia untuk membayar, dan kapan entri katalognya terakhir ditinjau. Penghasilan sangat bervariasi menurut negara dan koneksi, dan tidak pernah dinyatakan sebagai angka yang umum.",
+      "p1": "Setiap baris menampilkan penilaian pembayaran dalam katalog, aset atau metode pembayaran, dan tanggal peninjauan terakhir. Penghasilan sangat bervariasi menurut negara dan koneksi, sehingga tidak pernah disebut sebagai hasil yang umum.",
       "p2": "Penilaian status mengikuti <a href=\"{ratingsUrl}\">metode peringkat</a> yang dipublikasikan. Punya konfirmasi pembayaran terbaru atau pembayaran yang tidak diterima untuk dilaporkan? Bagikan di <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     },
     "summary": {
@@ -804,7 +805,12 @@
       "poor": "Masalah dilaporkan",
       "unknown": "Belum terverifikasi"
     },
+    "projectPayout": {
+      "verified": "Diterima",
+      "unconfirmed": "Tidak ada catatan"
+    },
     "table": {
+      "projectPayout": "Pembayaran ke CashPilot",
       "caption": "Status verifikasi pembayaran untuk penyedia CashPilot yang aktif",
       "provider": "Penyedia",
       "status": "Status pembayaran",

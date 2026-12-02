@@ -791,8 +791,9 @@
     "description": "Status der Auszahlungsprüfung, Auszahlungswerte und Prüfdaten für jeden aktiven Anbieter im CashPilot-Katalog.",
     "lead": "Zahlt ein Anbieter noch? Diese Seite zeigt den Status der Auszahlungsprüfung, die Arten der Auszahlungswerte und die Prüfdaten aus dem CashPilot-Katalog. Private Einnahmen oder Dollarbeträge werden hier nicht veröffentlicht.",
     "scope": {
+      "projectPayout": "Eine bestätigte Auszahlung an CashPilot bedeutet, dass das Projekt mindestens eine Zahlung vom Anbieter erhalten und den Eingang bestätigt hat.",
       "title": "Was diese Tabelle zeigt",
-      "p1": "Jede Zeile zeigt nur, ob Auszahlungen bestätigt wurden, in welchem Wert oder über welche Methode der Anbieter auszahlt und wann sein Katalogeintrag zuletzt geprüft wurde. Einnahmen schwanken je nach Land und Verbindung stark und werden nie als typisch angegeben.",
+      "p1": "Jede Zeile zeigt die Auszahlungsbewertung aus dem Katalog, das Auszahlungsmedium oder die Methode und das letzte Prüfdatum. Einnahmen hängen stark vom Land und vom Anschluss ab. Typische Werte werden hier nicht genannt.",
       "p2": "Die Status-Einstufungen folgen der veröffentlichten <a href=\"{ratingsUrl}\">Bewertungsmethode</a>. Hast du eine aktuelle Auszahlungsbestätigung oder eine ausgebliebene Auszahlung zu melden? Teile sie in den <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     },
     "summary": {
@@ -804,7 +805,12 @@
       "poor": "Probleme gemeldet",
       "unknown": "Nicht bestätigt"
     },
+    "projectPayout": {
+      "verified": "Erhalten",
+      "unconfirmed": "Kein Eintrag"
+    },
     "table": {
+      "projectPayout": "Auszahlung an CashPilot",
       "caption": "Status der Auszahlungsprüfung für aktive CashPilot-Anbieter",
       "provider": "Anbieter",
       "status": "Auszahlungsstatus",

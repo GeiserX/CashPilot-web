@@ -26,6 +26,8 @@ bun run preview        # serve dist/ the way GitHub Pages does
 
 The build reads live data from GitHub and Docker Hub: the service catalog, star counts, Docker pulls, release versions, file sizes and checksums. Set `GITHUB_TOKEN` to avoid the API rate limit. Locally, any part it cannot fetch comes from `src/data/snapshot.json`, so the build also works offline. In CI (`CI` set) a part that cannot be fetched fails the build, so the last good deploy stays live. `CASHPILOT_OFFLINE=1` skips the network. `bun run data:snapshot` refreshes the snapshot.
 
+Provider Pulse reads `src/data/project-payouts.json` for firsthand payout confirmations. Add a provider’s catalog slug to this array only after the project verifies that it received a payout from that provider. Store only slugs here and keep receipts in the private records. Catalog ratings and community reports are separate from this list.
+
 Download buttons point at the release tags pinned in `src/data/pins.json`, so the version, sizes and checksums on the page always match the file. `.github/workflows/bump-pins.yml` checks every hour for new CashPilot, Desktop and Android releases. When one is out and every file the site links for it answers HTTP 200, it opens a PR that moves the pin. A release with a missing file is not pinned, and the run fails with the file named. `bun scripts/bump-pins.ts --dry-run` runs the same check locally.
 
 ### Checks

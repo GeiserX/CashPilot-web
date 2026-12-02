@@ -791,8 +791,9 @@
     "description": "Stan weryfikacji wypłat, aktywa wypłat i daty przeglądu dla każdego aktywnego dostawcy w katalogu CashPilot.",
     "lead": "Czy dostawca nadal płaci? Ta strona pokazuje stan weryfikacji wypłat, rodzaje aktywów wypłat i daty przeglądu z katalogu CashPilot. Nie publikujemy tu żadnych prywatnych danych o zarobkach ani kwot w dolarach.",
     "scope": {
+      "projectPayout": "Zweryfikowana wypłata dla CashPilot oznacza, że projekt potwierdził otrzymanie co najmniej jednej płatności od dostawcy.",
       "title": "Co pokazuje ta tabela",
-      "p1": "Każdy wiersz pokazuje tylko, czy wypłaty zostały zweryfikowane, w jakim aktywie lub jaką metodą płaci dostawca i kiedy jego wpis w katalogu był ostatnio przeglądany. Zarobki bardzo się różnią w zależności od kraju i łącza i nigdy nie są podawane jako typowe.",
+      "p1": "Każdy wiersz pokazuje ocenę wypłat z katalogu, walutę lub metodę wypłaty i datę ostatniego przeglądu. Zarobki znacznie się różnią w zależności od kraju i połączenia. Nie podajemy wartości typowych.",
       "p2": "Werdykty dotyczące stanu są zgodne z opublikowaną <a href=\"{ratingsUrl}\">metodą oceny</a>. Masz świeże potwierdzenie wypłaty lub chcesz zgłosić brak wypłaty? Podziel się tym w <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     },
     "summary": {
@@ -804,7 +805,12 @@
       "poor": "Zgłoszone problemy",
       "unknown": "Niezweryfikowane"
     },
+    "projectPayout": {
+      "verified": "Otrzymana",
+      "unconfirmed": "Brak wpisu"
+    },
     "table": {
+      "projectPayout": "Wypłata dla CashPilot",
       "caption": "Stan weryfikacji wypłat dla aktywnych dostawców w CashPilot",
       "provider": "Dostawca",
       "status": "Stan wypłat",
