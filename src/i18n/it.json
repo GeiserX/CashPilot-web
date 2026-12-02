@@ -791,8 +791,9 @@
     "description": "Stato di verifica dei pagamenti, asset di pagamento e date di revisione per ogni fornitore attivo nel catalogo di CashPilot.",
     "lead": "Un fornitore paga ancora? Questa pagina mostra lo stato di verifica dei pagamenti, i tipi di asset di pagamento e le date di revisione dal catalogo di CashPilot. Qui non vengono pubblicati dati privati sui guadagni né importi in dollari.",
     "scope": {
+      "projectPayout": "Un pagamento verificato a CashPilot significa che il progetto ha confermato di aver ricevuto almeno un pagamento dal fornitore.",
       "title": "Cosa mostra questa tabella",
-      "p1": "Ogni riga mostra solo se i pagamenti sono stati verificati, in quale asset o metodo paga il fornitore e quando la sua voce nel catalogo è stata rivista l'ultima volta. I guadagni variano molto in base al Paese e alla connessione e non vengono mai indicati come tipici.",
+      "p1": "Ogni riga mostra la valutazione dei pagamenti del catalogo, l’asset o il metodo di pagamento e la data dell’ultima verifica. I guadagni variano molto in base al paese e alla connessione e non sono mai presentati come tipici.",
       "p2": "I giudizi sullo stato seguono il <a href=\"{ratingsUrl}\">metodo di valutazione</a> pubblicato. Hai una conferma di pagamento recente o un pagamento mancato da segnalare? Condividilo nelle <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     },
     "summary": {
@@ -804,7 +805,12 @@
       "poor": "Problemi segnalati",
       "unknown": "Non verificato"
     },
+    "projectPayout": {
+      "verified": "Ricevuto",
+      "unconfirmed": "Nessun dato"
+    },
     "table": {
+      "projectPayout": "Pagamento a CashPilot",
       "caption": "Stato di verifica dei pagamenti per i fornitori CashPilot attivi",
       "provider": "Fornitore",
       "status": "Stato del pagamento",

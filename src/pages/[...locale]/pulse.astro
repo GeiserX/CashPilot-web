@@ -3,11 +3,13 @@ import Base from "../../layouts/Base.astro";
 import Disclosure from "../../components/Disclosure.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isLive, isReferral, type Service } from "../../data";
+import projectPayouts from "../../data/project-payouts.json";
 import { docs, repo } from "../../lib/links";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
 const data = await getData();
+const paidProject = new Set<string>(projectPayouts);
 
 type StatusKey = "good" | "fair" | "poor" | "unknown";
 const statusOf = (s: Service): StatusKey => s.payoutRecord ?? "unknown";
@@ -47,6 +49,7 @@ const checkedDate = (s: Service): string => {
       <section aria-labelledby="h-scope">
         <h2 id="h-scope">{t("pulse.scope.title")}</h2>
         <p>{t("pulse.scope.p1")}</p>
+        <p>{t("pulse.scope.projectPayout")}</p>
         <p set:html={t("pulse.scope.p2", { discussionsUrl: repo.discussions, ratingsUrl: docs.ratings })} />
       </section>
     </div>
@@ -77,6 +80,7 @@ const checkedDate = (s: Service): string => {
           <tr>
             <th scope="col">{t("pulse.table.provider")}</th>
             <th scope="col">{t("pulse.table.status")}</th>
+            <th scope="col">{t("pulse.table.projectPayout")}</th>
             <th scope="col">{t("pulse.table.asset")}</th>
             <th scope="col">{t("pulse.table.checked")}</th>
             <th scope="col">{t("pulse.table.links")}</th>
@@ -95,6 +99,13 @@ const checkedDate = (s: Service): string => {
                   </th>
                   <td data-label={t("pulse.table.status")}>
                     <span class={`pulse__badge pulse__badge--${st}`}>{t(`pulse.status.${st}`)}</span>
+                  </td>
+                  <td data-label={t("pulse.table.projectPayout")}>
+                    {paidProject.has(s.slug) ? (
+                      <span class="pulse__receipt"><span aria-hidden="true">✓</span> {t("pulse.projectPayout.verified")}</span>
+                    ) : (
+                      t("pulse.projectPayout.unconfirmed")
+                    )}
                   </td>
                   <td data-label={t("pulse.table.asset")}>{assetLabel(s)}</td>
                   <td data-label={t("pulse.table.checked")}>{checkedDate(s)}</td>
@@ -210,6 +221,13 @@ const checkedDate = (s: Service): string => {
   }
   .pulse__badge--unknown {
     color: var(--muted);
+  }
+  .pulse__receipt {
+    color: var(--text);
+    font-weight: 600;
+  }
+  .pulse__receipt span {
+    color: var(--accent);
   }
   .pulse__label {
     color: var(--faint);

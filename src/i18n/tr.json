@@ -791,8 +791,9 @@
     "description": "CashPilot kataloğundaki her etkin sağlayıcı için ödeme doğrulama durumu, ödeme varlıkları ve inceleme tarihleri.",
     "lead": "Bir sağlayıcı hâlâ ödüyor mu? Bu sayfa, CashPilot kataloğundaki ödeme doğrulama durumunu, ödeme varlık türlerini ve inceleme tarihlerini gösterir. Burada hiçbir özel kazanç rakamı veya dolar tutarı yayımlanmaz.",
     "scope": {
+      "projectPayout": "CashPilot’a yapılan bir ödemenin doğrulanması, projenin sağlayıcıdan en az bir ödeme aldığını teyit ettiği anlamına gelir.",
       "title": "Bu tablo neyi gösteriyor",
-      "p1": "Her satır yalnızca ödemelerin doğrulanıp doğrulanmadığını, sağlayıcının hangi varlık veya yöntemle ödeme yaptığını ve katalog kaydının en son ne zaman incelendiğini gösterir. Kazanç ülkeye ve bağlantıya göre büyük ölçüde değişir ve asla tipik olarak belirtilmez.",
+      "p1": "Her satır katalogdaki ödeme değerlendirmesini, ödeme varlığını veya yöntemini ve son inceleme tarihini gösterir. Kazanç ülkeye ve bağlantıya göre büyük farklılık gösterir ve tipik bir değer olarak sunulmaz.",
       "p2": "Durum kararları yayımlanmış <a href=\"{ratingsUrl}\">derecelendirme yöntemine</a> göre verilir. Bildirmek istediğiniz yakın tarihli bir ödeme onayı veya gecikmiş bir ödeme mi var? <a href=\"{discussionsUrl}\">GitHub Discussions</a> üzerinden paylaşın."
     },
     "summary": {
@@ -804,7 +805,12 @@
       "poor": "Sorun bildirildi",
       "unknown": "Doğrulanmadı"
     },
+    "projectPayout": {
+      "verified": "Alındı",
+      "unconfirmed": "Kayıt yok"
+    },
     "table": {
+      "projectPayout": "CashPilot’a ödeme",
       "caption": "Etkin CashPilot sağlayıcıları için ödeme doğrulama durumu",
       "provider": "Sağlayıcı",
       "status": "Ödeme durumu",

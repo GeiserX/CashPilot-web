@@ -791,8 +791,9 @@
     "description": "Verificatiestatus van uitbetalingen, uitbetalingsmiddelen en beoordelingsdata voor elke actieve aanbieder in de catalogus van CashPilot.",
     "lead": "Betaalt een aanbieder nog? Deze pagina toont de verificatiestatus van uitbetalingen, de soorten uitbetalingsmiddelen en de beoordelingsdata uit de catalogus van CashPilot. Er worden hier geen privé-inkomstencijfers of dollarbedragen gepubliceerd.",
     "scope": {
+      "projectPayout": "Een bevestigde uitbetaling aan CashPilot betekent dat het project de ontvangst van ten minste één betaling van de aanbieder heeft bevestigd.",
       "title": "Wat deze tabel toont",
-      "p1": "Elke rij toont alleen of uitbetalingen zijn geverifieerd, in welk middel of via welke methode de aanbieder uitbetaalt, en wanneer de vermelding in de catalogus voor het laatst is beoordeeld. Inkomsten verschillen sterk per land en verbinding en worden nooit als typisch vermeld.",
+      "p1": "Elke rij toont de beoordeling van uitbetalingen in de catalogus, het uitbetaalmiddel of de methode, en de datum van de laatste controle. Inkomsten variëren sterk per land en verbinding en worden nooit als typisch opgegeven.",
       "p2": "De statusoordelen volgen de gepubliceerde <a href=\"{ratingsUrl}\">beoordelingsmethode</a>. Heb je een recente bevestiging van een uitbetaling of een gemiste uitbetaling te melden? Deel het in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     },
     "summary": {
@@ -804,7 +805,12 @@
       "poor": "Problemen gemeld",
       "unknown": "Niet geverifieerd"
     },
+    "projectPayout": {
+      "verified": "Ontvangen",
+      "unconfirmed": "Geen vermelding"
+    },
     "table": {
+      "projectPayout": "Uitbetaling aan CashPilot",
       "caption": "Verificatiestatus van uitbetalingen voor actieve aanbieders in CashPilot",
       "provider": "Aanbieder",
       "status": "Uitbetalingsstatus",

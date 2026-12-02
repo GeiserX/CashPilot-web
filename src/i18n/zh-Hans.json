@@ -791,8 +791,9 @@
     "description": "CashPilot 目录中每个在线提供商的付款验证状态、付款资产和审核日期。",
     "lead": "某个提供商还在付款吗？本页显示 CashPilot 目录中的付款验证状态、付款资产类型和审核日期。这里不公布任何私人收益数据或金额。",
     "scope": {
+      "projectPayout": "向 CashPilot 付款已验证，表示项目已确认至少收到过该服务商的一笔付款。",
       "title": "此表显示的内容",
-      "p1": "每一行只显示付款是否已经过验证、提供商以何种资产或方式付款，以及其目录条目的最近审核时间。收益因国家和网络连接而差异很大，因此从不标注典型值。",
+      "p1": "每行显示目录中的付款评级、付款资产或方式，以及最近审核日期。收入因国家和网络连接而异，此处不会列出所谓的典型收入。",
       "p2": "状态结论遵循已公布的<a href=\"{ratingsUrl}\">评级方法</a>。有最近的付款确认或未收到的付款要报告？请在 <a href=\"{discussionsUrl}\">GitHub Discussions</a> 中分享。"
     },
     "summary": {
@@ -804,7 +805,12 @@
       "poor": "有问题报告",
       "unknown": "未验证"
     },
+    "projectPayout": {
+      "verified": "已收到",
+      "unconfirmed": "暂无记录"
+    },
     "table": {
+      "projectPayout": "向 CashPilot 付款",
       "caption": "CashPilot 在线提供商的付款验证状态",
       "provider": "提供商",
       "status": "付款状态",

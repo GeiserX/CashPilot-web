@@ -791,8 +791,9 @@
     "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilot catalog.",
     "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilot catalog. No private earnings figures or dollar amounts are published here.",
     "scope": {
+      "projectPayout": "A verified CashPilot payout means the project has confirmed receiving at least one payment from the provider.",
       "title": "What this table shows",
-      "p1": "Each row shows only whether payouts have been verified, what asset or method the provider pays in, and when its catalog entry was last reviewed. Earnings vary widely by country and connection and are never stated as typical.",
+      "p1": "Each row shows the catalog payout rating, the payout asset or method, and the last review date. Earnings vary widely by country and connection and are never stated as typical.",
       "p2": "Status verdicts follow the published <a href=\"{ratingsUrl}\">rating method</a>. Have a recent payout confirmation or a missed payout to report? Share it in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     },
     "summary": {
@@ -804,7 +805,12 @@
       "poor": "Issues reported",
       "unknown": "Unverified"
     },
+    "projectPayout": {
+      "verified": "Received",
+      "unconfirmed": "No record"
+    },
     "table": {
+      "projectPayout": "Paid CashPilot",
       "caption": "Payout verification status for live CashPilot providers",
       "provider": "Provider",
       "status": "Payout status",
