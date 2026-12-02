@@ -118,6 +118,17 @@
       }
     },
     "tour": {
+      "demo": {
+        "title": "First-run walkthrough",
+        "lead": "A silent walkthrough of a fresh CashPilot install using demo data.",
+        "transcript": "Read the walkthrough",
+        "steps": {
+          "welcome": "Open CashPilot after installing it and start the welcome wizard.",
+          "account": "Create the owner account using the one-time setup token from the server logs.",
+          "providers": "Review the optional provider sign-ups and continue.",
+          "services": "Open Add services and choose which categories to set up."
+        }
+      },
       "title": "A look inside",
       "lead": "Real screens from the apps, with demo data. Select a screen to see all of it.",
       "fleet": {

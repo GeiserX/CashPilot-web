@@ -58,6 +58,30 @@ const sizes = "(min-width: 1160px) 760px, 100vw";
       </figure>
     ))}
   </div>
+
+  <section id="onboarding-demo" class="demo" aria-labelledby="onboarding-demo-title">
+    <h3 id="onboarding-demo-title">{t("home.tour.demo.title")}</h3>
+    <p>{t("home.tour.demo.lead")}</p>
+    <video
+      controls
+      playsinline
+      preload="none"
+      width="1280"
+      height="800"
+      poster="/media/onboarding-poster.webp"
+      aria-labelledby="onboarding-demo-title"
+      aria-describedby="onboarding-demo-transcript"
+    >
+      <source src="/media/onboarding.mp4" type="video/mp4" />
+      <a href="/media/onboarding.mp4">{t("home.tour.demo.title")}</a>
+    </video>
+    <details>
+      <summary id="onboarding-demo-transcript">{t("home.tour.demo.transcript")}</summary>
+      <ol>
+        {t.keys("home.tour.demo.steps").map((step) => <li>{t(`home.tour.demo.steps.${step}`)}</li>)}
+      </ol>
+    </details>
+  </section>
 </div>
 
 <style>
@@ -71,6 +95,35 @@ const sizes = "(min-width: 1160px) 760px, 100vw";
   figcaption p {
     margin-top: 0.35rem;
     color: var(--muted);
+  }
+
+  .demo {
+    max-width: 54rem;
+    margin-top: 2.5rem;
+  }
+  .demo > p {
+    margin: 0.35rem 0 1rem;
+    color: var(--muted);
+  }
+  .demo video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .demo details {
+    margin-top: 0.75rem;
+    color: var(--muted);
+  }
+  .demo summary {
+    width: fit-content;
+    cursor: pointer;
+    color: var(--text);
+  }
+  .demo ol {
+    padding-inline-start: 1.5rem;
   }
 
   .sw__tabs {

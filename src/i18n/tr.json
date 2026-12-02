@@ -118,6 +118,17 @@
       }
     },
     "tour": {
+      "demo": {
+        "title": "İlk açılış rehberi",
+        "lead": "Demo verileriyle yeni bir CashPilot kurulumunu gösteren sessiz video.",
+        "transcript": "Rehberi oku",
+        "steps": {
+          "welcome": "CashPilot’ı kurduktan sonra aç ve karşılama sihirbazını başlat.",
+          "account": "Sunucu günlüklerindeki tek kullanımlık kurulum belirteciyle sahip hesabını oluştur.",
+          "providers": "İsteğe bağlı sağlayıcı kayıtlarını gözden geçir ve devam et.",
+          "services": "Hizmet ekle bölümünü aç ve kuracağın kategorileri seç."
+        }
+      },
       "title": "İçeriden bir bakış",
       "lead": "Uygulamalardan gerçek ekranlar, demo verilerle. Tamamını görmek için bir ekran seçin.",
       "fleet": {

@@ -118,6 +118,17 @@
       }
     },
     "tour": {
+      "demo": {
+        "title": "Guía del primer inicio",
+        "lead": "Un vídeo sin sonido que muestra una instalación nueva de CashPilot con datos de prueba.",
+        "transcript": "Leer la guía",
+        "steps": {
+          "welcome": "Abre CashPilot después de instalarlo e inicia el asistente de bienvenida.",
+          "account": "Crea la cuenta del propietario con el código de configuración de un solo uso que aparece en los registros del servidor.",
+          "providers": "Revisa los registros opcionales en proveedores y continúa.",
+          "services": "Abre «Añadir servicios» y elige las categorías que quieres configurar."
+        }
+      },
       "title": "Un vistazo por dentro",
       "lead": "Pantallas reales de las apps, con datos de demostración. Selecciona una pantalla para verla entera.",
       "fleet": {

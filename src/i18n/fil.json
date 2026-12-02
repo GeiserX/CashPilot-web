@@ -118,6 +118,17 @@
       }
     },
     "tour": {
+      "demo": {
+        "title": "Gabay sa unang pagbukas",
+        "lead": "Isang video na walang tunog na nagpapakita ng bagong install ng CashPilot gamit ang demo data.",
+        "transcript": "Basahin ang gabay",
+        "steps": {
+          "welcome": "Buksan ang CashPilot pagkatapos itong i-install at simulan ang welcome wizard.",
+          "account": "Gumawa ng account ng may-ari gamit ang minsanang setup token mula sa mga log ng server.",
+          "providers": "Tingnan ang mga opsyonal na pagpaparehistro sa provider at magpatuloy.",
+          "services": "Buksan ang Add services at piliin kung aling mga kategorya ang ise-set up."
+        }
+      },
       "title": "Silipin ang loob",
       "lead": "Totoong mga screen mula sa mga app, gamit ang demo data. Pumili ng screen para makita ito nang buo.",
       "fleet": {

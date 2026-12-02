@@ -118,6 +118,17 @@
       }
     },
     "tour": {
+      "demo": {
+        "title": "Erste Einrichtung im Video",
+        "lead": "Ein stummes Video zeigt eine frische CashPilot-Installation mit Demodaten.",
+        "transcript": "Anleitung lesen",
+        "steps": {
+          "welcome": "Öffne CashPilot nach der Installation und starte den Einrichtungsassistenten.",
+          "account": "Erstelle das Eigentümerkonto mit dem einmaligen Einrichtungstoken aus den Serverprotokollen.",
+          "providers": "Sieh dir die optionalen Anbieteranmeldungen an und fahre fort.",
+          "services": "Öffne „Dienste hinzufügen“ und wähle die Kategorien für die Einrichtung aus."
+        }
+      },
       "title": "Ein Blick hinein",
       "lead": "Echte Ansichten aus den Apps, mit Demodaten. Wähle eine Ansicht, um sie ganz zu sehen.",
       "fleet": {

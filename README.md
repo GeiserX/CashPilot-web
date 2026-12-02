@@ -58,7 +58,9 @@ Service strings from the catalog (the bonus and the minimum payout) are translat
 | `src/data/` | Build-time data fetcher and the offline snapshot |
 | `src/lib/links.ts` | Every outside URL |
 | `src/assets/shots/` | Product screenshots, cropped by `scripts/prepare-images.ts` |
-| `public/` | `CNAME`, favicon, link preview image (`scripts/make-og.ts`) |
+| `public/` | `CNAME`, favicon, link preview image (`scripts/make-og.ts`), first-run video and poster (`media/`) |
+
+To recapture the first-run walkthrough, run `uv run python scripts/ui_demo_seed.py /tmp/cashpilot-tour --serve 8100` in a CashPilot server checkout. Record the first-run instance at `http://127.0.0.1:8101/onboarding` at 1280 × 800 in dark mode. Use the demo account details and mask the setup token. Capture the welcome screen for the WebP poster and export the recording as a silent H.264 MP4 with the playback metadata at the start of the file.
 
 ## Deploy
 
