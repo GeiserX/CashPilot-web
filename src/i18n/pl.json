@@ -118,6 +118,17 @@
       }
     },
     "tour": {
+      "demo": {
+        "title": "Przewodnik po pierwszym uruchomieniu",
+        "lead": "Film bez dźwięku pokazuje świeżą instalację CashPilot z danymi demonstracyjnymi.",
+        "transcript": "Przeczytaj przewodnik",
+        "steps": {
+          "welcome": "Po instalacji otwórz CashPilot i uruchom kreator powitalny.",
+          "account": "Utwórz konto właściciela za pomocą jednorazowego tokenu konfiguracji z dzienników serwera.",
+          "providers": "Przejrzyj opcjonalne rejestracje u dostawców i przejdź dalej.",
+          "services": "Otwórz „Dodaj usługi” i wybierz kategorie do skonfigurowania."
+        }
+      },
       "title": "Zajrzyj do środka",
       "lead": "Prawdziwe ekrany z aplikacji, z danymi demonstracyjnymi. Wybierz ekran, aby zobaczyć go w całości.",
       "fleet": {

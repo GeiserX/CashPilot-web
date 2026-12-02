@@ -118,6 +118,17 @@
       }
     },
     "tour": {
+      "demo": {
+        "title": "Rondleiding bij de eerste start",
+        "lead": "Een video zonder geluid van een nieuwe CashPilot-installatie met demogegevens.",
+        "transcript": "Lees de rondleiding",
+        "steps": {
+          "welcome": "Open CashPilot na installatie en start de welkomstwizard.",
+          "account": "Maak het eigenaarsaccount aan met het eenmalige configuratietoken uit de serverlogs.",
+          "providers": "Bekijk de optionele aanmeldingen bij aanbieders en ga verder.",
+          "services": "Open ‘Diensten toevoegen’ en kies welke categorieën je wilt instellen."
+        }
+      },
       "title": "Een kijkje in de apps",
       "lead": "Echte schermen uit de apps, met demogegevens. Kies een scherm om het helemaal te zien.",
       "fleet": {

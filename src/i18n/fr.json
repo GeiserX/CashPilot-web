@@ -118,6 +118,17 @@
       }
     },
     "tour": {
+      "demo": {
+        "title": "Guide du premier démarrage",
+        "lead": "Une vidéo sans son qui montre une installation neuve de CashPilot avec des données de démonstration.",
+        "transcript": "Lire le guide",
+        "steps": {
+          "welcome": "Ouvrez CashPilot après l’installation et lancez l’assistant de bienvenue.",
+          "account": "Créez le compte propriétaire à l’aide du jeton de configuration à usage unique indiqué dans les journaux du serveur.",
+          "providers": "Consultez les inscriptions facultatives auprès des fournisseurs, puis continuez.",
+          "services": "Ouvrez « Ajouter des services » et choisissez les catégories à configurer."
+        }
+      },
       "title": "Un coup d'œil à l'intérieur",
       "lead": "De vrais écrans des applications, avec des données de démonstration. Sélectionnez un écran pour le voir en entier.",
       "fleet": {

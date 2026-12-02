@@ -118,6 +118,17 @@
       }
     },
     "tour": {
+      "demo": {
+        "title": "Panduan mulai pertama",
+        "lead": "Video tanpa suara yang menunjukkan instalasi baru CashPilot dengan data demo.",
+        "transcript": "Baca panduan",
+        "steps": {
+          "welcome": "Buka CashPilot setelah memasangnya dan jalankan panduan sambutan.",
+          "account": "Buat akun pemilik dengan token penyiapan sekali pakai dari log server.",
+          "providers": "Tinjau pilihan pendaftaran penyedia yang bersifat opsional, lalu lanjutkan.",
+          "services": "Buka Tambah layanan dan pilih kategori yang ingin disiapkan."
+        }
+      },
       "title": "Intip isinya",
       "lead": "Tampilan asli dari aplikasi, dengan data demo. Pilih salah satu tampilan untuk melihatnya secara penuh.",
       "fleet": {

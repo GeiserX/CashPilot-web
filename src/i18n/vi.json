@@ -118,6 +118,17 @@
       }
     },
     "tour": {
+      "demo": {
+        "title": "Hướng dẫn lần chạy đầu",
+        "lead": "Video không có âm thanh minh họa bản cài đặt CashPilot mới bằng dữ liệu mẫu.",
+        "transcript": "Đọc hướng dẫn",
+        "steps": {
+          "welcome": "Mở CashPilot sau khi cài đặt và khởi động trình hướng dẫn chào mừng.",
+          "account": "Tạo tài khoản chủ sở hữu bằng mã thiết lập dùng một lần trong nhật ký máy chủ.",
+          "providers": "Xem các lựa chọn đăng ký nhà cung cấp rồi tiếp tục.",
+          "services": "Mở Thêm dịch vụ và chọn các danh mục muốn thiết lập."
+        }
+      },
       "title": "Xem bên trong",
       "lead": "Màn hình thật từ các ứng dụng, với dữ liệu mẫu. Chọn một màn hình để xem đầy đủ.",
       "fleet": {
