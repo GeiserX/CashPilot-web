@@ -101,7 +101,11 @@ export const shops = {
   okx: { name: "OKX", plain: "https://www.okx.com/", url: null, ...exchange },
   // Hardware wallets and privacy tools for /secure-setup/.
   // Never cross-link these from individual earner pages.
-  bitbox: { name: "BitBox", plain: "https://bitbox.swiss/", url: null },
+  bitbox: {
+    name: "BitBox",
+    plain: "https://bitbox.swiss/",
+    url: "https://bitbox.swiss/?ref=zqjjajhn",
+  },
   ledger: {
     name: "Ledger",
     plain: "https://shop.ledger.com/",
