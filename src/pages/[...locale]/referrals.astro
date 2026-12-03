@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Icon from "../../components/Icon.astro";
+import ShopLink from "../../components/ShopLink.astro";
 import Disclosure from "../../components/Disclosure.astro";
 import TypedCode from "../../components/TypedCode.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
@@ -113,7 +114,7 @@ const shops = allLinked();
           <ul>
             {shops.map((s) => (
               <li>
-                <a href={s.url} rel="sponsored noopener">{s.name}</a> ({t("paid.label")})
+                <ShopLink t={t} shop={s} />
                 <span class="url" dir="ltr">{s.url}</span>
               </li>
             ))}
