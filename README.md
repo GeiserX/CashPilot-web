@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/GeiserX/CashPilot-web/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/GeiserX/CashPilot-web/pages.yml?style=flat-square&label=deploy" alt="Deploy"></a>
   <a href="https://github.com/GeiserX/CashPilot-web/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/GeiserX/CashPilot-web/ci.yml?style=flat-square&label=CI" alt="CI"></a>
+  <a href="https://scorecard.dev/viewer/?uri=github.com/GeiserX/CashPilot-web"><img src="https://api.scorecard.dev/projects/github.com/GeiserX/CashPilot-web/badge" alt="OpenSSF Scorecard"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/CashPilot-web?style=flat-square" alt="License"></a>
 </p>
 
