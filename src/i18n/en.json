@@ -655,11 +655,11 @@
   "privacy": {
     "title": "Privacy",
     "metaTitle": "Privacy",
-    "description": "What the CashPilot website and apps collect: the website collects nothing, and the apps send nothing to the project.",
-    "lead": "Short version: this website collects nothing, and the CashPilot apps send nothing to the project.",
+    "description": "This site counts visits with self-hosted Umami without cookies. The CashPilot apps send no usage data to the project.",
+    "lead": "This site counts visits with self-hosted Umami without cookies. The CashPilot apps send no usage data to the project.",
     "site": {
       "title": "This website",
-      "p1": "No cookies, no analytics, no tracking pixels and no ads. The page loads nothing from other websites. The fonts are part of the site.",
+      "p1": "This site counts visits with self-hosted Umami without cookies.",
       "p2": "When you pick a language, your browser keeps that choice in its local storage. It stays on your device and is never sent to us.",
       "p3": "GitHub Pages hosts this site, and Cloudflare carries the traffic to it. Both may log the IP address of each visit for security, and Cloudflare may ask your browser to report network errors to it. Read the <a href=\"{githubPrivacyUrl}\">GitHub privacy statement</a> and the <a href=\"{cloudflarePrivacyUrl}\">Cloudflare privacy policy</a>."
     },

@@ -655,11 +655,11 @@
   "privacy": {
     "title": "Privacy",
     "metaTitle": "Privacy",
-    "description": "Cosa raccolgono il sito e le app di CashPilot: il sito non raccoglie nulla, e le app non inviano nulla al progetto.",
-    "lead": "In breve: questo sito non raccoglie nulla, e le app di CashPilot non inviano nulla al progetto.",
+    "description": "Questo sito conta le visite con Umami, ospitato sul nostro server, senza cookie. Le app CashPilot non inviano dati di utilizzo al progetto.",
+    "lead": "Questo sito conta le visite con Umami, ospitato sul nostro server, senza cookie. Le app CashPilot non inviano dati di utilizzo al progetto.",
     "site": {
       "title": "Questo sito",
-      "p1": "Niente cookie, niente analytics, niente pixel di tracciamento e niente pubblicità. La pagina non carica nulla da altri siti. I font fanno parte del sito.",
+      "p1": "Questo sito conta le visite con Umami, ospitato sul nostro server, senza cookie.",
       "p2": "Quando scegli una lingua, il browser salva la scelta nel suo archivio locale. Resta sul tuo dispositivo e non ci viene mai inviata.",
       "p3": "GitHub Pages ospita questo sito, e il traffico verso il sito passa da Cloudflare. Entrambi possono registrare l'indirizzo IP di ogni visita per motivi di sicurezza, e Cloudflare può chiedere al tuo browser di segnalargli gli errori di rete. Leggi l'<a href=\"{githubPrivacyUrl}\">informativa sulla privacy di GitHub</a> e l'<a href=\"{cloudflarePrivacyUrl}\">informativa sulla privacy di Cloudflare</a>."
     },

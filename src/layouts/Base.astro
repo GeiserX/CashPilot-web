@@ -63,6 +63,7 @@ const ogImage = new URL("/og.png", SITE).href;
     {!noAlternates && AVAILABLE.filter((l) => l.code !== locale.code).map((l) => <meta property="og:locale:alternate" content={l.ogLocale} />)}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content={social.xHandle} />
+    <script is:inline defer src="https://umami.geiser.cloud/script.js" data-website-id="5038894d-03c2-4006-8e8f-ea63b96e7109" data-domains="cashpilot.club" data-exclude-search="true" data-exclude-hash="true"></script>
     <slot name="head" />
   </head>
   <body>

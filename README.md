@@ -76,7 +76,7 @@ A sibling release workflow can send a `release` repository dispatch (`event_type
 - No earnings figure stated as typical.
 - A referral note next to every block of provider links, and every referral link listed on `/referrals/`.
 - No personal data about anyone. Credit "CashPilot contributors".
-- No trackers, cookies, newsletters or third-party requests.
+- Self-hosted Umami counts site visits without cookies. There are no newsletters or tracking pixels.
 
 ## License & Trademark
 

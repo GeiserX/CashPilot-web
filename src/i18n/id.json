@@ -655,11 +655,11 @@
   "privacy": {
     "title": "Privasi",
     "metaTitle": "Privasi",
-    "description": "Apa yang dikumpulkan situs web dan aplikasi CashPilot: situs web tidak mengumpulkan apa pun, dan aplikasi tidak mengirim apa pun ke proyek.",
-    "lead": "Singkatnya: situs web ini tidak mengumpulkan apa pun, dan aplikasi CashPilot tidak mengirim apa pun ke proyek.",
+    "description": "Situs ini menghitung kunjungan dengan Umami yang dihosting sendiri tanpa kuki. Aplikasi CashPilot tidak mengirim data penggunaan ke proyek.",
+    "lead": "Situs ini menghitung kunjungan dengan Umami yang dihosting sendiri tanpa kuki. Aplikasi CashPilot tidak mengirim data penggunaan ke proyek.",
     "site": {
       "title": "Situs web ini",
-      "p1": "Tanpa cookie, tanpa analitik, tanpa piksel pelacak, dan tanpa iklan. Halaman ini tidak memuat apa pun dari situs web lain. Font-nya bagian dari situs ini.",
+      "p1": "Situs ini menghitung kunjungan dengan Umami yang dihosting sendiri tanpa kuki.",
       "p2": "Saat Anda memilih bahasa, browser Anda menyimpan pilihan itu di penyimpanan lokalnya. Pilihan itu tetap di perangkat Anda dan tidak pernah dikirim ke kami.",
       "p3": "Situs ini di-hosting oleh GitHub Pages, dan Cloudflare meneruskan trafik ke situs ini. Keduanya mungkin mencatat alamat IP setiap kunjungan demi keamanan, dan Cloudflare mungkin meminta browser Anda melaporkan galat jaringan kepadanya. Baca <a href=\"{githubPrivacyUrl}\">pernyataan privasi GitHub</a> dan <a href=\"{cloudflarePrivacyUrl}\">kebijakan privasi Cloudflare</a>."
     },

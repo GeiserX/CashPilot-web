@@ -655,11 +655,11 @@
   "privacy": {
     "title": "隐私",
     "metaTitle": "隐私",
-    "description": "CashPilot 网站和应用会收集什么：网站不收集任何数据，应用也不向项目发送任何数据。",
-    "lead": "简而言之：本网站不收集任何数据，CashPilot 应用也不向项目发送任何数据。",
+    "description": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。 CashPilot 应用不会向项目发送使用数据。",
+    "lead": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。 CashPilot 应用不会向项目发送使用数据。",
     "site": {
       "title": "本网站",
-      "p1": "没有 Cookie，没有统计分析，没有跟踪像素，也没有广告。页面不从其他网站加载任何内容。字体是网站自带的。",
+      "p1": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。",
       "p2": "当你选择一种语言时，浏览器会把这个选择保存在本地存储中。它只留在你的设备上，从不发送给我们。",
       "p3": "本网站由 GitHub Pages 托管，访问流量经过 Cloudflare。两者都可能出于安全目的记录每次访问的 IP 地址，Cloudflare 还可能要求你的浏览器向它报告网络错误。请阅读 <a href=\"{githubPrivacyUrl}\">GitHub 隐私声明</a>和 <a href=\"{cloudflarePrivacyUrl}\">Cloudflare 隐私政策</a>。"
     },
