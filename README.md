@@ -13,7 +13,7 @@
 
 <p align="center"><strong>Every earner, every box, one view.</strong></p>
 
-The source of https://cashpilot.club, the website of [CashPilot](https://github.com/GeiserX/CashPilot). CashPilot is a self-hosted dashboard for bandwidth sharing, DePIN, mining, GPU compute and storage earners. It tracks them across servers, desktops and phones, and it can fence these apps off from your home network, so they reach the internet and nothing else. The site has a landing page, downloads for every system, the referral disclosure, and the privacy and disclaimer pages. It is static and dark only, with no cookies, no analytics and no request to any other host at runtime.
+The source of https://cashpilot.club, the website of [CashPilot](https://github.com/GeiserX/CashPilot). CashPilot is a self-hosted dashboard for bandwidth sharing, DePIN, mining, GPU compute and storage earners. It tracks them across servers, desktops and phones, and it can fence these apps off from your home network, so they reach the internet and nothing else. The site has a landing page, downloads for every system, the referral disclosure, and the privacy and disclaimer pages. The site is static with a dark theme. Self-hosted Umami counts visits without cookies.
 
 ## Build
 
@@ -35,7 +35,7 @@ Download buttons point at the release tags pinned in `src/data/pins.json`, so th
 
 ```sh
 bun run i18n:check     # placeholder and HTML mismatches; --strict: no missing keys; --all: all 20 files
-bun run screenshots    # full-page shots at 1440 and 390 px into screenshots/; fails on any third-party request
+bun run screenshots    # full-page shots at 1440 and 390 px into screenshots/; allows the self-hosted Umami script and fails on other external requests
 bun run a11y           # axe-core WCAG 2.2 AA on every page; fails on any violation
 bun run overflow       # fails when a page scrolls sideways, from 320 to 1440 px
 ```
