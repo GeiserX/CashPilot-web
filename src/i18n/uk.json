@@ -86,7 +86,7 @@
       }
     },
     "categories": {
-      "title": "{groups} груп сервісів, усього {count}",
+      "title": "Сервісів: {count}, груп: {groups}",
       "count": "Сервісів: {count}",
       "bandwidth": {
         "name": "Роздача трафіку",
