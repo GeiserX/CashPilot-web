@@ -51,8 +51,13 @@ export const shops = {
   },
   // Crypship: GEODNET, Wingbits and other network devices. https://crypship.io/affiliate/
   crypship: { name: "Crypship", plain: "https://crypship.io/", url: null },
-  // FreshMiners: GEODNET, Hivemapper, NATIX, Wingbits and other network devices. https://freshminers.com/affiliates/
-  freshminers: { name: "FreshMiners", plain: "https://freshminers.com/", url: null },
+  // FreshMiners: GEODNET, Hivemapper, NATIX, Wingbits and other network devices.
+  // Affiliate ID 35 (active since 2026-12-05).
+  freshminers: {
+    name: "FreshMiners",
+    plain: "https://freshminers.com/",
+    url: "https://freshminers.com/ref/35/",
+  },
   // HeliumDeploy: Bitaxe miners and network devices. https://heliumdeploy.com/pages/become-an-affiliate
   heliumdeploy: { name: "HeliumDeploy", plain: "https://heliumdeploy.com/", url: null },
   // MINISFORUM: mini PCs from the maker. https://store.minisforum.com/pages/affiliate
