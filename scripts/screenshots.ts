@@ -1,6 +1,6 @@
 // Builds nothing: run `bun run build` first. Serves dist/, opens every page in
 // Chromium with the dark colour scheme at 1440px and 390px, saves full-page
-// screenshots to screenshots/, and fails if a page makes a request to another
+// screenshots to screenshots/, and fails if a page makes an unexpected request to another
 // host or logs a console error.
 import { chromium } from "playwright";
 import { mkdirSync } from "node:fs";
@@ -31,7 +31,10 @@ for (const w of widths) {
     const page = await ctx.newPage();
     page.on("request", (r) => {
       const u = new URL(r.url());
-      if (u.host !== new URL(base).host && !u.protocol.startsWith("data")) problems.push(`${w.name} ${route}: third-party request ${r.url()}`);
+      const isTracker = r.url() === "https://umami.geiser.cloud/script.js";
+      if (u.host !== new URL(base).host && !u.protocol.startsWith("data") && !isTracker) {
+        problems.push(`${w.name} ${route}: unexpected external request ${r.url()}`);
+      }
     });
     page.on("console", (m) => {
       if (m.type() === "error" && !(route === "/nope/" && m.text().includes("404"))) problems.push(`${w.name} ${route}: console ${m.text()}`);
@@ -56,4 +59,4 @@ if (problems.length) {
   console.error(problems.join("\n"));
   process.exit(1);
 }
-console.log("no third-party requests, no console errors");
+console.log("No unexpected external requests or console errors");

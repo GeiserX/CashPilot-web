@@ -655,11 +655,11 @@
   "privacy": {
     "title": "Privacy",
     "metaTitle": "Privacy",
-    "description": "Wat de CashPilot-website en -apps verzamelen: de website verzamelt niets, en de apps sturen niets naar het project.",
-    "lead": "Kort gezegd: deze website verzamelt niets, en de CashPilot-apps sturen niets naar het project.",
+    "description": "Deze site telt bezoeken met zelfgehoste Umami, zonder cookies. De CashPilot-apps sturen geen gebruiksgegevens naar het project.",
+    "lead": "Deze site telt bezoeken met zelfgehoste Umami, zonder cookies. De CashPilot-apps sturen geen gebruiksgegevens naar het project.",
     "site": {
       "title": "Deze website",
-      "p1": "Geen cookies, geen analytics, geen trackingpixels en geen advertenties. De pagina laadt niets van andere websites. De lettertypen maken deel uit van de site.",
+      "p1": "Deze site telt bezoeken met zelfgehoste Umami, zonder cookies.",
       "p2": "Als je een taal kiest, bewaart je browser die keuze in zijn lokale opslag. Die blijft op je apparaat en wordt nooit naar ons gestuurd.",
       "p3": "GitHub Pages host deze site, en Cloudflare leidt het verkeer ernaartoe. Beide kunnen voor de beveiliging het IP-adres van elk bezoek loggen, en Cloudflare kan je browser vragen netwerkfouten aan Cloudflare te melden. Lees de <a href=\"{githubPrivacyUrl}\">privacyverklaring van GitHub</a> en het <a href=\"{cloudflarePrivacyUrl}\">privacybeleid van Cloudflare</a>."
     },

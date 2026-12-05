@@ -655,11 +655,11 @@
   "privacy": {
     "title": "Gizlilik",
     "metaTitle": "Gizlilik",
-    "description": "CashPilot web sitesi ve uygulamaları neler toplar: web sitesi hiçbir şey toplamaz, uygulamalar da projeye hiçbir şey göndermez.",
-    "lead": "Kısaca: bu web sitesi hiçbir şey toplamaz ve CashPilot uygulamaları projeye hiçbir şey göndermez.",
+    "description": "Bu site, kendi sunucumuzda barındırılan Umami ile çerez kullanmadan ziyaretleri sayar. CashPilot uygulamaları projeye kullanım verisi göndermez.",
+    "lead": "Bu site, kendi sunucumuzda barındırılan Umami ile çerez kullanmadan ziyaretleri sayar. CashPilot uygulamaları projeye kullanım verisi göndermez.",
     "site": {
       "title": "Bu web sitesi",
-      "p1": "Çerez yok, analiz aracı yok, izleme pikseli yok, reklam yok. Sayfa başka web sitelerinden hiçbir şey yüklemez. Yazı tipleri sitenin kendisinden yüklenir.",
+      "p1": "Bu site, kendi sunucumuzda barındırılan Umami ile çerez kullanmadan ziyaretleri sayar.",
       "p2": "Bir dil seçtiğinizde tarayıcınız bu seçimi kendi yerel depolamasında tutar. Seçim cihazınızda kalır ve bize asla gönderilmez.",
       "p3": "Bu siteyi GitHub Pages barındırır ve trafiği Cloudflare üzerinden geçer. Her ikisi de güvenlik için her ziyaretin IP adresini kaydedebilir. Cloudflare ayrıca tarayıcınızdan ağ hatalarını kendisine bildirmesini isteyebilir. <a href=\"{githubPrivacyUrl}\">GitHub gizlilik bildirimini</a> ve <a href=\"{cloudflarePrivacyUrl}\">Cloudflare gizlilik politikasını</a> okuyun."
     },
