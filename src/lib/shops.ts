@@ -52,11 +52,13 @@ export const shops = {
   // Crypship: GEODNET, Wingbits and other network devices. https://crypship.io/affiliate/
   crypship: { name: "Crypship", plain: "https://crypship.io/", url: null },
   // FreshMiners: GEODNET, Hivemapper, NATIX, Wingbits and other network devices.
-  // Affiliate ID 35 (active since 2026-12-05).
+  // Affiliate ID 35 (active since 2026-12-05). The portal shows /ref/35/, but
+  // the site's AffiliateWP also reads ?ref= (AFFWP.referral_var), and the
+  // query form keeps the paid link on the same page as the plain one.
   freshminers: {
     name: "FreshMiners",
     plain: "https://freshminers.com/",
-    url: "https://freshminers.com/ref/35/",
+    url: "https://freshminers.com/?ref=35",
   },
   // HeliumDeploy: Bitaxe miners and network devices. https://heliumdeploy.com/pages/become-an-affiliate
   heliumdeploy: { name: "HeliumDeploy", plain: "https://heliumdeploy.com/", url: null },
