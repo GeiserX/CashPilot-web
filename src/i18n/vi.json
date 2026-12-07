@@ -655,11 +655,11 @@
   "privacy": {
     "title": "Quyền riêng tư",
     "metaTitle": "Quyền riêng tư",
-    "description": "Trang web đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie. Các ứng dụng CashPilot không gửi dữ liệu sử dụng về dự án.",
-    "lead": "Trang web đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie. Các ứng dụng CashPilot không gửi dữ liệu sử dụng về dự án.",
+    "description": "Trang web này đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie. Các ứng dụng CashPilot không gửi dữ liệu sử dụng về dự án.",
+    "lead": "Trang web này đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie. Các ứng dụng CashPilot không gửi dữ liệu sử dụng về dự án.",
     "site": {
       "title": "Trang web này",
-      "p1": "Trang web đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie.",
+      "p1": "Trang web này đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie.",
       "p2": "Khi bạn chọn ngôn ngữ, trình duyệt lưu lựa chọn đó trong bộ nhớ cục bộ. Lựa chọn này chỉ nằm trên thiết bị của bạn và không bao giờ được gửi cho chúng tôi.",
       "p3": "GitHub Pages lưu trữ trang này, và Cloudflare chuyển lưu lượng đến trang. Cả hai có thể ghi lại địa chỉ IP của mỗi lượt truy cập vì lý do bảo mật, và Cloudflare có thể yêu cầu trình duyệt của bạn báo lỗi mạng cho họ. Hãy đọc <a href=\"{githubPrivacyUrl}\">tuyên bố quyền riêng tư của GitHub</a> và <a href=\"{cloudflarePrivacyUrl}\">chính sách quyền riêng tư của Cloudflare</a>."
     },
