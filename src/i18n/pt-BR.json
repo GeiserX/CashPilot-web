@@ -655,8 +655,8 @@
   "privacy": {
     "title": "Privacidade",
     "metaTitle": "Privacidade",
-    "description": "Este site conta visitas com o Umami, hospedado em servidor próprio, sem cookies. Os aplicativos do CashPilot não enviam dados de uso ao projeto.",
-    "lead": "Este site conta visitas com o Umami, hospedado em servidor próprio, sem cookies. Os aplicativos do CashPilot não enviam dados de uso ao projeto.",
+    "description": "Este site conta visitas com o Umami, hospedado em servidor próprio, sem cookies. Os apps do CashPilot não enviam dados de uso ao projeto.",
+    "lead": "Este site conta visitas com o Umami, hospedado em servidor próprio, sem cookies. Os apps do CashPilot não enviam dados de uso ao projeto.",
     "site": {
       "title": "Este site",
       "p1": "Este site conta visitas com o Umami, hospedado em servidor próprio, sem cookies.",

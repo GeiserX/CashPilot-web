@@ -655,8 +655,8 @@
   "privacy": {
     "title": "隐私",
     "metaTitle": "隐私",
-    "description": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。 CashPilot 应用不会向项目发送使用数据。",
-    "lead": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。 CashPilot 应用不会向项目发送使用数据。",
+    "description": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。CashPilot 应用不会向项目发送使用数据。",
+    "lead": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。CashPilot 应用不会向项目发送使用数据。",
     "site": {
       "title": "本网站",
       "p1": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。",
