@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T14:58:20.828Z",
+  "fetchedAt": "2026-12-08T14:56:07.288Z",
   "services": [
     {
       "slug": "2miners-etc",
@@ -22,14 +22,14 @@
       "earningsLow": null,
       "earningsHigh": null,
       "payCurrency": "ETC",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": "0.1 ETC (adjustable)",
       "docker": false,
-      "platforms": [],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-25"
+      "platforms": []
     },
     {
       "slug": "anyone-protocol",
@@ -52,6 +52,8 @@
       "earningsLow": 0,
       "earningsHigh": 50,
       "payCurrency": "ANYONE",
+      "payoutRecord": "fair",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -60,9 +62,7 @@
       "platforms": [
         "docker",
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "bitping",
@@ -85,19 +85,52 @@
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
-      "minimumPayout": "$0.05",
+      "minimumPayout": "> $0.05",
       "docker": true,
       "platforms": [
         "docker",
         "windows",
         "macos",
         "linux"
-      ],
+      ]
+    },
+    {
+      "slug": "blockcast",
+      "name": "Blockcast (BEACON)",
+      "category": "depin",
+      "status": "beta",
+      "priority": null,
+      "website": "https://blockcast.network",
+      "shortDescription": "Outbound-only DePIN beacon node (points only, self-managed; no RELAY)",
+      "signupUrl": "https://app.blockcast.network",
+      "code": null,
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": null,
+      "residentialIp": true,
+      "vpsIp": false,
+      "gpu": false,
+      "devicesPerIp": null,
+      "note": "BEACON only (outbound-only, no inbound ports; NEVER enable RELAY mode). Self-managed via Blockcast/beacon-docker-compose because blockcastd mounts /var/run/docker.sock as root to launch beacond and control-proxy, which conflicts with CashPilot's unprivileged container baseline. Requires a one-time browser registration with the Hardware ID and Challenge Key from `blockcastd init`.",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "USD",
       "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "Points only (no token yet)",
+      "docker": false,
+      "platforms": [
+        "docker",
+        "linux"
+      ]
     },
     {
       "slug": "blockmesh",
@@ -120,6 +153,8 @@
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "BMESH",
+      "payoutRecord": null,
+      "ratingReviewedOn": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -127,9 +162,7 @@
       "docker": false,
       "platforms": [
         "browser-extension"
-      ],
-      "payoutRecord": null,
-      "ratingReviewedOn": null
+      ]
     },
     {
       "slug": "bytebenefit",
@@ -138,7 +171,7 @@
       "status": "active",
       "priority": 3,
       "website": "https://bytebenefit.io",
-      "shortDescription": "Bandwidth sharing - PayPal/Stripe payouts, desktop/Android app",
+      "shortDescription": "Bandwidth sharing - PayPal/crypto payouts, desktop/Android app",
       "signupUrl": "https://bytebenefit.io/invited?ref=Brl4z3",
       "code": "Brl4z3",
       "codeEntry": null,
@@ -152,17 +185,18 @@
       "earningsLow": 0,
       "earningsHigh": 3,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
-        "paypal"
+        "paypal",
+        "crypto"
       ],
-      "minimumPayout": "$5",
+      "minimumPayout": "$3",
       "docker": false,
       "platforms": [
         "windows",
         "android"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "bytelixir",
@@ -185,6 +219,8 @@
       "earningsLow": 0,
       "earningsHigh": 3,
       "payCurrency": "USD",
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -193,9 +229,7 @@
       "platforms": [
         "windows",
         "android"
-      ],
-      "payoutRecord": "good",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "clore-ai",
@@ -218,6 +252,8 @@
       "earningsLow": 0,
       "earningsHigh": 490,
       "payCurrency": "CLORE",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -225,9 +261,7 @@
       "docker": false,
       "platforms": [
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-27"
+      ]
     },
     {
       "slug": "dawn",
@@ -250,6 +284,8 @@
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "DAWN",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -257,9 +293,7 @@
       "docker": false,
       "platforms": [
         "browser-extension"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "deeper-network",
@@ -282,14 +316,14 @@
       "earningsLow": 0,
       "earningsHigh": 30,
       "payCurrency": "DPR",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": null,
       "docker": false,
-      "platforms": [],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      "platforms": []
     },
     {
       "slug": "earncc",
@@ -312,6 +346,8 @@
       "earningsLow": 0,
       "earningsHigh": 0,
       "payCurrency": "USD",
+      "payoutRecord": null,
+      "ratingReviewedOn": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -321,9 +357,7 @@
         "windows",
         "macos",
         "linux"
-      ],
-      "payoutRecord": null,
-      "ratingReviewedOn": null
+      ]
     },
     {
       "slug": "earnfm",
@@ -346,6 +380,8 @@
       "earningsLow": 0,
       "earningsHigh": 3,
       "payCurrency": "USD",
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto",
         "paypal",
@@ -357,9 +393,7 @@
       "platforms": [
         "docker",
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "earnapp",
@@ -382,6 +416,8 @@
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "USD",
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "paypal",
         "amazon_giftcard",
@@ -395,9 +431,7 @@
         "macos",
         "linux",
         "android"
-      ],
-      "payoutRecord": "good",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "ebesucher",
@@ -420,6 +454,8 @@
       "earningsLow": null,
       "earningsHigh": null,
       "payCurrency": "EUR",
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "paypal"
       ],
@@ -427,9 +463,7 @@
       "docker": false,
       "platforms": [
         "browser-extension"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "flux",
@@ -452,6 +486,8 @@
       "earningsLow": 0,
       "earningsHigh": 100,
       "payCurrency": "FLUX",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -459,9 +495,7 @@
       "docker": false,
       "platforms": [
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "gaganode",
@@ -484,6 +518,8 @@
       "earningsLow": 0,
       "earningsHigh": 0,
       "payCurrency": "USD",
+      "payoutRecord": null,
+      "ratingReviewedOn": null,
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -495,9 +531,7 @@
         "macos",
         "linux",
         "android"
-      ],
-      "payoutRecord": null,
-      "ratingReviewedOn": null
+      ]
     },
     {
       "slug": "golem",
@@ -520,6 +554,8 @@
       "earningsLow": 0,
       "earningsHigh": 50,
       "payCurrency": "GLM",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -527,9 +563,7 @@
       "docker": false,
       "platforms": [
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "gradient",
@@ -552,6 +586,8 @@
       "earningsLow": 0,
       "earningsHigh": 0,
       "payCurrency": "GRADIENT",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -559,9 +595,7 @@
       "docker": false,
       "platforms": [
         "browser-extension"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "grass",
@@ -570,7 +604,7 @@
       "status": "active",
       "priority": null,
       "website": "https://www.grass.io",
-      "shortDescription": "DePIN bandwidth sharing for AI data - earns GRASS tokens",
+      "shortDescription": "DePIN bandwidth sharing for AI data",
       "signupUrl": "https://app.grass.io/register?referralCode=kn8FNEPnUr2tMqE",
       "code": "kn8FNEPnUr2tMqE",
       "codeEntry": null,
@@ -583,7 +617,9 @@
       "note": null,
       "earningsLow": 0,
       "earningsHigh": 10,
-      "payCurrency": "GRASS",
+      "payCurrency": "USDC",
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -595,9 +631,7 @@
         "macos",
         "android",
         "ios"
-      ],
-      "payoutRecord": "good",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "helium",
@@ -620,14 +654,14 @@
       "earningsLow": 0,
       "earningsHigh": 8,
       "payCurrency": "HNT",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": null,
       "docker": false,
-      "platforms": [],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      "platforms": []
     },
     {
       "slug": "herominers-kas",
@@ -650,14 +684,14 @@
       "earningsLow": null,
       "earningsHigh": null,
       "payCurrency": "KAS",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": "1 KAS (adjustable)",
       "docker": false,
-      "platforms": [],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-25"
+      "platforms": []
     },
     {
       "slug": "honeygain",
@@ -671,7 +705,7 @@
       "code": "SERGIB4014",
       "codeEntry": null,
       "bonusReferee": "$3 sign-up bonus with this link",
-      "bonusReferrer": "Up to 25% of each referred friend's earnings in Honeygain mode",
+      "bonusReferrer": "30% in Honeygain mode",
       "residentialIp": true,
       "vpsIp": false,
       "gpu": false,
@@ -680,6 +714,8 @@
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "USD",
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -692,9 +728,42 @@
         "macos",
         "linux",
         "android"
-      ],
+      ]
+    },
+    {
+      "slug": "idlepay",
+      "name": "IdlePay",
+      "category": "bandwidth",
+      "status": "beta",
+      "priority": null,
+      "website": "https://idlepay.io",
+      "shortDescription": "Not verified yet. Bandwidth sharing - fixed per-GB rate, USDT payouts",
+      "signupUrl": "https://idlepay.io/?ref=5896D60E",
+      "code": "5896D60E",
+      "codeEntry": null,
+      "bonusReferee": "Nothing extra; the bonus never reduces what the referee earns",
+      "bonusReferrer": "10% of what the referee earns, paid by IdlePay on top, with no end date, once 3 referees have each earned $1",
+      "residentialIp": true,
+      "vpsIp": true,
+      "gpu": false,
+      "devicesPerIp": 1,
+      "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 3,
+      "payCurrency": "USD",
       "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "$10",
+      "docker": true,
+      "platforms": [
+        "docker",
+        "windows",
+        "macos",
+        "linux"
+      ]
     },
     {
       "slug": "ionet",
@@ -717,6 +786,8 @@
       "earningsLow": 0,
       "earningsHigh": 500,
       "payCurrency": "IO",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -724,16 +795,14 @@
       "docker": false,
       "platforms": [
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "iproyal",
       "name": "IPRoyal Pawns",
       "category": "bandwidth",
-      "status": "active",
-      "priority": 9,
+      "status": "dead",
+      "priority": null,
       "website": "https://pawns.app",
       "shortDescription": "Bandwidth sharing - up to $3 bonus on your first payouts",
       "signupUrl": "https://pawns.app?r=19266874",
@@ -749,6 +818,8 @@
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "USD",
+      "payoutRecord": "fair",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "paypal",
         "crypto",
@@ -763,9 +834,7 @@
         "linux",
         "android",
         "ios"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "koii",
@@ -788,6 +857,8 @@
       "earningsLow": 0,
       "earningsHigh": 0,
       "payCurrency": "KOII",
+      "payoutRecord": null,
+      "ratingReviewedOn": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -797,9 +868,128 @@
         "windows",
         "macos",
         "linux"
+      ]
+    },
+    {
+      "slug": "kryptex-conflux",
+      "name": "Kryptex Pool (Conflux)",
+      "category": "mining",
+      "status": "beta",
+      "priority": null,
+      "website": "https://pool.kryptex.com/cfx",
+      "shortDescription": "",
+      "signupUrl": "https://pool.kryptex.com/?ref=2444cca8",
+      "code": "2444cca8",
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": "Up to 20% of Kryptex's pool fee from referred users",
+      "residentialIp": null,
+      "vpsIp": null,
+      "gpu": true,
+      "devicesPerIp": null,
+      "note": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "CFX",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-04",
+      "paymentMethods": [
+        "crypto"
       ],
-      "payoutRecord": null,
-      "ratingReviewedOn": null
+      "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
+      "docker": false,
+      "platforms": []
+    },
+    {
+      "slug": "kryptex-ergo",
+      "name": "Kryptex Pool (Ergo)",
+      "category": "mining",
+      "status": "beta",
+      "priority": null,
+      "website": "https://pool.kryptex.com/en/erg",
+      "shortDescription": "Mine Ergo on an NVIDIA GPU and get account credit in Bitcoin",
+      "signupUrl": "https://pool.kryptex.com/?ref=2444cca8",
+      "code": "2444cca8",
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": "20% of Kryptex's pool income from referred users",
+      "residentialIp": null,
+      "vpsIp": null,
+      "gpu": true,
+      "devicesPerIp": null,
+      "note": "Linux amd64, an NVIDIA GPU and the NVIDIA Container Toolkit",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "ERG",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
+      "docker": true,
+      "platforms": []
+    },
+    {
+      "slug": "kryptex-xmr",
+      "name": "Kryptex Pool (Monero)",
+      "category": "mining",
+      "status": "beta",
+      "priority": null,
+      "website": "https://pool.kryptex.com/en/xmr",
+      "shortDescription": "Mine Monero on your CPU with XMRig pointed at Kryptex Pool",
+      "signupUrl": "https://pool.kryptex.com/?ref=2444cca8",
+      "code": "2444cca8",
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": "Up to 20% of Kryptex's pool fee from referred users",
+      "residentialIp": false,
+      "vpsIp": true,
+      "gpu": false,
+      "devicesPerIp": null,
+      "note": null,
+      "earningsLow": 0,
+      "earningsHigh": 8,
+      "payCurrency": "XMR",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto",
+        "giftcard"
+      ],
+      "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
+      "docker": true,
+      "platforms": []
+    },
+    {
+      "slug": "kryptex-nexa",
+      "name": "Kryptex Pool (Nexa)",
+      "category": "mining",
+      "status": "beta",
+      "priority": null,
+      "website": "https://pool.kryptex.com/nexa",
+      "shortDescription": "",
+      "signupUrl": "https://pool.kryptex.com/?ref=2444cca8",
+      "code": "2444cca8",
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": "Up to 20% of Kryptex's pool fee from referred users",
+      "residentialIp": null,
+      "vpsIp": null,
+      "gpu": true,
+      "devicesPerIp": null,
+      "note": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "NEXA",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-04",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
+      "docker": false,
+      "platforms": []
     },
     {
       "slug": "kryptex-pearl",
@@ -822,14 +1012,194 @@
       "earningsLow": null,
       "earningsHigh": null,
       "payCurrency": "PRL",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
       "docker": true,
-      "platforms": [],
+      "platforms": []
+    },
+    {
+      "slug": "kryptex-quai",
+      "name": "Kryptex Pool (Quai)",
+      "category": "mining",
+      "status": "beta",
+      "priority": null,
+      "website": "https://pool.kryptex.com/en/quai-kawpow",
+      "shortDescription": "Mine Quai on an NVIDIA GPU, paid to your Quai wallet",
+      "signupUrl": "https://pool.kryptex.com/?ref=2444cca8",
+      "code": "2444cca8",
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": "20% of Kryptex's pool income from referred users",
+      "residentialIp": null,
+      "vpsIp": null,
+      "gpu": true,
+      "devicesPerIp": null,
+      "note": "Linux amd64, an NVIDIA GPU and the NVIDIA Container Toolkit",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "QUAI",
       "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-25"
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "100 QUAI",
+      "docker": true,
+      "platforms": []
+    },
+    {
+      "slug": "kryptex-quantus",
+      "name": "Kryptex Pool (Quantus)",
+      "category": "mining",
+      "status": "beta",
+      "priority": null,
+      "website": "https://pool.kryptex.com/en/qtc",
+      "shortDescription": "Mine Quantus on an NVIDIA GPU and get account credit in Bitcoin",
+      "signupUrl": "https://pool.kryptex.com/?ref=2444cca8",
+      "code": "2444cca8",
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": "20% of Kryptex's pool income from referred users",
+      "residentialIp": null,
+      "vpsIp": null,
+      "gpu": true,
+      "devicesPerIp": null,
+      "note": "Linux amd64, an NVIDIA GPU from Pascal (GTX 1000), Turing or newer, and NVIDIA Container Toolkit. Volta (V100, TITAN V) does not work.",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "QTC",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
+      "docker": true,
+      "platforms": []
+    },
+    {
+      "slug": "kryptex-ravencoin",
+      "name": "Kryptex Pool (Ravencoin)",
+      "category": "mining",
+      "status": "beta",
+      "priority": null,
+      "website": "https://pool.kryptex.com/en/rvn",
+      "shortDescription": "Mine Ravencoin on an NVIDIA GPU and get account credit in Bitcoin",
+      "signupUrl": "https://pool.kryptex.com/?ref=2444cca8",
+      "code": "2444cca8",
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": "20% of Kryptex's pool income from referred users",
+      "residentialIp": null,
+      "vpsIp": null,
+      "gpu": true,
+      "devicesPerIp": null,
+      "note": "Linux amd64, an NVIDIA GPU and the NVIDIA Container Toolkit",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "RVN",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
+      "docker": true,
+      "platforms": []
+    },
+    {
+      "slug": "kryptex-tari-cuckaroo29",
+      "name": "Kryptex Pool (Tari Cuckaroo29)",
+      "category": "mining",
+      "status": "beta",
+      "priority": null,
+      "website": "https://pool.kryptex.com/xtm-c29",
+      "shortDescription": "",
+      "signupUrl": "https://pool.kryptex.com/?ref=2444cca8",
+      "code": "2444cca8",
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": "Up to 20% of Kryptex's pool fee from referred users",
+      "residentialIp": null,
+      "vpsIp": null,
+      "gpu": true,
+      "devicesPerIp": null,
+      "note": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "XTM",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
+      "docker": false,
+      "platforms": []
+    },
+    {
+      "slug": "kryptex-tari-randomx",
+      "name": "Kryptex Pool (Tari RandomX)",
+      "category": "mining",
+      "status": "beta",
+      "priority": null,
+      "website": "https://pool.kryptex.com/xtm-rx",
+      "shortDescription": "",
+      "signupUrl": "https://pool.kryptex.com/?ref=2444cca8",
+      "code": "2444cca8",
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": "Up to 20% of Kryptex's pool fee from referred users",
+      "residentialIp": null,
+      "vpsIp": null,
+      "gpu": false,
+      "devicesPerIp": null,
+      "note": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "XTM",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-04",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
+      "docker": true,
+      "platforms": []
+    },
+    {
+      "slug": "kryptex-xelis",
+      "name": "Kryptex Pool (Xelis)",
+      "category": "mining",
+      "status": "beta",
+      "priority": null,
+      "website": "https://pool.kryptex.com/en/xel",
+      "shortDescription": "Mine Xelis on an NVIDIA GPU and get account credit in Bitcoin",
+      "signupUrl": "https://pool.kryptex.com/?ref=2444cca8",
+      "code": "2444cca8",
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": "20% of Kryptex's pool income from referred users",
+      "residentialIp": null,
+      "vpsIp": null,
+      "gpu": true,
+      "devicesPerIp": null,
+      "note": "Linux amd64, an NVIDIA GPU and the NVIDIA Container Toolkit",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "XEL",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "0.00001 BTC via Lightning (other methods vary)",
+      "docker": true,
+      "platforms": []
     },
     {
       "slug": "mysterium",
@@ -852,6 +1222,8 @@
       "earningsLow": 0,
       "earningsHigh": 10,
       "payCurrency": "MYST",
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -864,9 +1236,7 @@
         "linux",
         "android",
         "browser-extension"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "network3",
@@ -889,6 +1259,8 @@
       "earningsLow": 0,
       "earningsHigh": 0,
       "payCurrency": "N3",
+      "payoutRecord": null,
+      "ratingReviewedOn": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -898,41 +1270,41 @@
         "windows",
         "macos",
         "linux"
-      ],
-      "payoutRecord": null,
-      "ratingReviewedOn": null
+      ]
     },
     {
       "slug": "nodepay",
       "name": "Nodepay",
       "category": "depin",
-      "status": "active",
+      "status": "beta",
       "priority": null,
       "website": "https://nodepay.ai",
-      "shortDescription": "DePIN bandwidth sharing for AI - browser extension",
-      "signupUrl": "https://app.nodepay.ai/register?ref=0wzzyznen64j9zx",
+      "shortDescription": "Market sentiment and prediction signals",
+      "signupUrl": "https://nodepay.ai/ref/0wzzyznen64j9zx",
       "code": "0wzzyznen64j9zx",
       "codeEntry": null,
       "bonusReferee": null,
       "bonusReferrer": null,
-      "residentialIp": true,
-      "vpsIp": false,
+      "residentialIp": false,
+      "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
-      "earningsLow": 0,
-      "earningsHigh": 5,
+      "earningsLow": null,
+      "earningsHigh": null,
       "payCurrency": "NC",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": null,
       "docker": false,
       "platforms": [
-        "browser-extension"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+        "web",
+        "android",
+        "ios"
+      ]
     },
     {
       "slug": "noderr",
@@ -941,7 +1313,7 @@
       "status": "beta",
       "priority": null,
       "website": "https://micronodes.noderr.xyz",
-      "shortDescription": "Free micronode (Android connection sharing, Windows, Mac, browser) - testnet, rewards unfunded so far",
+      "shortDescription": "Noderr micronode: Android, Windows, Mac, Linux (incl. Raspberry Pi), Chrome extension",
       "signupUrl": "https://micronodes.noderr.xyz/",
       "code": null,
       "codeEntry": null,
@@ -951,10 +1323,12 @@
       "vpsIp": null,
       "gpu": false,
       "devicesPerIp": null,
-      "note": "Android needs a SIM with mobile data; the desktop and browser clients publish no IP requirement.",
+      "note": "Android connects over Wi-Fi or mobile data; sharing its carrier connection needs a SIM with mobile data. The other clients publish no IP requirement.",
       "earningsLow": 0,
       "earningsHigh": 0,
       "payCurrency": "NODR",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -964,10 +1338,9 @@
         "android",
         "windows",
         "macos",
+        "linux",
         "browser-extension"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "nodle",
@@ -990,6 +1363,8 @@
       "earningsLow": 0,
       "earningsHigh": 3,
       "payCurrency": "NODL",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -998,9 +1373,7 @@
       "platforms": [
         "ios",
         "android"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "nosana",
@@ -1008,9 +1381,9 @@
       "category": "compute",
       "status": "active",
       "priority": null,
-      "website": "https://nosana.io",
+      "website": "https://nosana.com",
       "shortDescription": "GPU compute on Solana - NOS tokens, RTX 3060 ~$0.048/hr",
-      "signupUrl": "https://nosana.io",
+      "signupUrl": "https://nosana.com",
       "code": null,
       "codeEntry": null,
       "bonusReferee": null,
@@ -1023,6 +1396,8 @@
       "earningsLow": 0,
       "earningsHigh": 100,
       "payCurrency": "NOS",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-04",
       "paymentMethods": [
         "crypto"
       ],
@@ -1030,9 +1405,7 @@
       "docker": false,
       "platforms": [
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "ocean",
@@ -1055,14 +1428,47 @@
       "earningsLow": null,
       "earningsHigh": null,
       "payCurrency": "BTC",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": "0.01048576 BTC",
       "docker": false,
-      "platforms": [],
+      "platforms": []
+    },
+    {
+      "slug": "onocoy",
+      "name": "onocoy",
+      "category": "sensors",
+      "status": "beta",
+      "priority": null,
+      "website": "https://www.onocoy.com",
+      "shortDescription": "GNSS reference station sensor - outbound NTRIP, earns ONO tokens",
+      "signupUrl": "https://console.onocoy.com",
+      "code": null,
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": null,
+      "residentialIp": false,
+      "vpsIp": false,
+      "gpu": false,
+      "devicesPerIp": null,
+      "note": null,
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "ONO",
       "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-25"
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": null,
+      "docker": true,
+      "platforms": [
+        "docker",
+        "linux"
+      ]
     },
     {
       "slug": "packetshare",
@@ -1085,6 +1491,8 @@
       "earningsLow": 0,
       "earningsHigh": 4,
       "payCurrency": "USD",
+      "payoutRecord": null,
+      "ratingReviewedOn": null,
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -1096,9 +1504,7 @@
         "windows",
         "macos",
         "linux"
-      ],
-      "payoutRecord": null,
-      "ratingReviewedOn": null
+      ]
     },
     {
       "slug": "packetstream",
@@ -1116,11 +1522,13 @@
       "residentialIp": true,
       "vpsIp": false,
       "gpu": false,
-      "devicesPerIp": null,
+      "devicesPerIp": 1,
       "note": null,
       "earningsLow": 0,
       "earningsHigh": 4,
       "payCurrency": "USD",
+      "payoutRecord": "fair",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "paypal"
       ],
@@ -1131,9 +1539,7 @@
         "windows",
         "linux",
         "android"
-      ],
-      "payoutRecord": "fair",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "passiveapp",
@@ -1156,6 +1562,8 @@
       "earningsLow": 0,
       "earningsHigh": 4,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -1164,9 +1572,7 @@
       "docker": false,
       "platforms": [
         "windows"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "peer2profit",
@@ -1189,6 +1595,8 @@
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "USD",
+      "payoutRecord": null,
+      "ratingReviewedOn": null,
       "paymentMethods": [
         "paypal",
         "crypto"
@@ -1201,9 +1609,7 @@
         "macos",
         "linux",
         "android"
-      ],
-      "payoutRecord": null,
-      "ratingReviewedOn": null
+      ]
     },
     {
       "slug": "presearch",
@@ -1226,6 +1632,8 @@
       "earningsLow": 0,
       "earningsHigh": 30,
       "payCurrency": "PRE",
+      "payoutRecord": null,
+      "ratingReviewedOn": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -1234,9 +1642,7 @@
       "platforms": [
         "docker",
         "linux"
-      ],
-      "payoutRecord": null,
-      "ratingReviewedOn": null
+      ]
     },
     {
       "slug": "proxybase",
@@ -1254,11 +1660,13 @@
       "residentialIp": false,
       "vpsIp": true,
       "gpu": false,
-      "devicesPerIp": null,
+      "devicesPerIp": 1,
       "note": null,
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-04",
       "paymentMethods": [
         "crypto"
       ],
@@ -1268,9 +1676,7 @@
         "docker",
         "windows",
         "linux"
-      ],
-      "payoutRecord": "good",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "proxybase-xyz",
@@ -1293,6 +1699,8 @@
       "earningsLow": 0,
       "earningsHigh": 15,
       "payCurrency": "USDC",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -1303,9 +1711,7 @@
         "linux",
         "macos",
         "windows"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "proxylite",
@@ -1328,6 +1734,8 @@
       "earningsLow": 0,
       "earningsHigh": 3,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -1338,9 +1746,7 @@
         "docker",
         "windows",
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "proxyrack",
@@ -1363,6 +1769,8 @@
       "earningsLow": 0,
       "earningsHigh": 4,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "paypal",
         "giftcard",
@@ -1375,9 +1783,7 @@
         "windows",
         "macos",
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "repocket",
@@ -1386,7 +1792,7 @@
       "status": "active",
       "priority": 8,
       "website": "https://repocket.com",
-      "shortDescription": "Bandwidth sharing - max 5 devices, API key auth",
+      "shortDescription": "Bandwidth sharing with API key authentication",
       "signupUrl": "https://link.repocket.com/b1zM",
       "code": "b1zM",
       "codeEntry": null,
@@ -1396,10 +1802,12 @@
       "vpsIp": false,
       "gpu": false,
       "devicesPerIp": null,
-      "note": "Repocket documents a five-device limit per ACCOUNT but publishes no per-IP device limit. The '2 devices per IP' figure repeated on review sites has no provider source, so CashPilot does not assert it.",
+      "note": "Repocket may limit devices, IPs, or connections per account. Its terms give no fixed limit.",
       "earningsLow": 0,
       "earningsHigh": 4,
       "payCurrency": "USD",
+      "payoutRecord": "poor",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "giftcard",
         "crypto"
@@ -1412,9 +1820,7 @@
         "macos",
         "linux",
         "android"
-      ],
-      "payoutRecord": "poor",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "salad",
@@ -1437,6 +1843,8 @@
       "earningsLow": 0,
       "earningsHigh": 100,
       "payCurrency": "USD",
+      "payoutRecord": "good",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "paypal",
         "giftcard"
@@ -1445,9 +1853,7 @@
       "docker": false,
       "platforms": [
         "windows"
-      ],
-      "payoutRecord": "good",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "sentinel-dvpn",
@@ -1469,7 +1875,9 @@
       "note": null,
       "earningsLow": 0,
       "earningsHigh": 30,
-      "payCurrency": "DVPN",
+      "payCurrency": "P2P",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -1477,9 +1885,7 @@
       "docker": false,
       "platforms": [
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "sia-hostd",
@@ -1502,6 +1908,8 @@
       "earningsLow": 0,
       "earningsHigh": 2,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -1512,9 +1920,7 @@
         "linux",
         "windows",
         "macos"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "speedshare",
@@ -1537,6 +1943,8 @@
       "earningsLow": 0,
       "earningsHigh": 3,
       "payCurrency": "USD",
+      "payoutRecord": null,
+      "ratingReviewedOn": null,
       "paymentMethods": [
         "crypto",
         "paypal"
@@ -1548,9 +1956,7 @@
         "windows",
         "macos",
         "linux"
-      ],
-      "payoutRecord": null,
-      "ratingReviewedOn": null
+      ]
     },
     {
       "slug": "spide",
@@ -1573,6 +1979,8 @@
       "earningsLow": 0,
       "earningsHigh": 3,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -1581,9 +1989,7 @@
       "platforms": [
         "windows",
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "srbminer-multi",
@@ -1606,14 +2012,14 @@
       "earningsLow": 0,
       "earningsHigh": 75,
       "payCurrency": "PRL",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": "1 PRL (HeroMiners)",
       "docker": true,
-      "platforms": [],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-26"
+      "platforms": []
     },
     {
       "slug": "storj",
@@ -1632,22 +2038,22 @@
       "vpsIp": true,
       "gpu": false,
       "devicesPerIp": null,
-      "note": "Storj nodes on the same /24 subnet share data allocation, reducing per-node earnings.",
+      "note": "Storj treats nodes on the same public /24 subnet as one node for incoming data.",
       "earningsLow": 0,
       "earningsHigh": 15,
       "payCurrency": "USDC",
+      "payoutRecord": "fair",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
-      "minimumPayout": "4x the Ethereum transaction fee, smaller balances roll over",
+      "minimumPayout": "4x the Ethereum transaction fee, smaller unpaid earnings roll over",
       "docker": true,
       "platforms": [
         "docker",
         "windows",
         "linux"
-      ],
-      "payoutRecord": "fair",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "supportxmr",
@@ -1670,14 +2076,48 @@
       "earningsLow": null,
       "earningsHigh": null,
       "payCurrency": "XMR",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": "0.1 XMR (automatic), 0.01 XMR on request",
       "docker": false,
-      "platforms": [],
+      "platforms": []
+    },
+    {
+      "slug": "swarm-bee",
+      "name": "Swarm (Bee)",
+      "category": "storage",
+      "status": "beta",
+      "priority": null,
+      "website": "https://www.ethswarm.org",
+      "shortDescription": "Ethereum Swarm Bee storage node - official Docker image, earn xBZZ on Gnosis Chain",
+      "signupUrl": "https://docs.ethswarm.org/docs/bee/installation/docker",
+      "code": null,
+      "codeEntry": null,
+      "bonusReferee": null,
+      "bonusReferrer": null,
+      "residentialIp": false,
+      "vpsIp": true,
+      "gpu": false,
+      "devicesPerIp": null,
+      "note": "Requires a Gnosis Chain RPC endpoint, a 10 xBZZ non-refundable stake plus xDAI for gas on Gnosis Chain, and TCP/UDP port 1634 reachable from the internet.",
+      "earningsLow": 0,
+      "earningsHigh": 1,
+      "payCurrency": "USD",
       "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-25"
+      "ratingReviewedOn": "2026-12-03",
+      "paymentMethods": [
+        "crypto"
+      ],
+      "minimumPayout": "$0",
+      "docker": true,
+      "platforms": [
+        "docker",
+        "linux",
+        "macos"
+      ]
     },
     {
       "slug": "teneo",
@@ -1700,6 +2140,8 @@
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "USDC",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -1711,9 +2153,7 @@
         "linux",
         "android",
         "ios"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-27"
+      ]
     },
     {
       "slug": "theta-edge",
@@ -1736,6 +2176,8 @@
       "earningsLow": 0,
       "earningsHigh": 10,
       "payCurrency": "TFUEL",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -1745,9 +2187,7 @@
         "windows",
         "macos",
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "titan",
@@ -1756,7 +2196,7 @@
       "status": "active",
       "priority": null,
       "website": "https://titannet.io",
-      "shortDescription": "DePIN sharing IP, storage, bandwidth - $5-30/month",
+      "shortDescription": "Browser extension and native nodes for resource sharing",
       "signupUrl": "https://edge.titannet.info/signup?inviteCode=2GKKJ495",
       "code": "2GKKJ495",
       "codeEntry": null,
@@ -1767,21 +2207,23 @@
       "gpu": false,
       "devicesPerIp": null,
       "note": null,
-      "earningsLow": 0,
-      "earningsHigh": 30,
-      "payCurrency": "TNT",
+      "earningsLow": null,
+      "earningsHigh": null,
+      "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": null,
       "docker": false,
       "platforms": [
+        "browser-extension",
         "windows",
         "macos",
+        "linux",
         "android"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "traffmonetizer",
@@ -1804,6 +2246,8 @@
       "earningsLow": 0,
       "earningsHigh": 4,
       "payCurrency": "USD",
+      "payoutRecord": "poor",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto",
         "bank"
@@ -1815,9 +2259,7 @@
         "windows",
         "macos",
         "android"
-      ],
-      "payoutRecord": "poor",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "unmineable",
@@ -1830,8 +2272,8 @@
       "signupUrl": "https://unmineable.com/?ref=awk6-j1z0",
       "code": "awk6-j1z0",
       "codeEntry": null,
-      "bonusReferee": null,
-      "bonusReferrer": null,
+      "bonusReferee": "Platform fee lowered from 1% to 0.75%",
+      "bonusReferrer": "0.25% of each referred miner's mining rewards",
       "residentialIp": false,
       "vpsIp": true,
       "gpu": false,
@@ -1840,14 +2282,14 @@
       "earningsLow": 0,
       "earningsHigh": 8,
       "payCurrency": null,
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": "Set per coin by unMineable (0.03 XMR on 2026-11-26)",
       "docker": true,
-      "platforms": [],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-26"
+      "platforms": []
     },
     {
       "slug": "uprock",
@@ -1870,6 +2312,8 @@
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "UPT",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -1878,9 +2322,7 @@
       "platforms": [
         "browser-extension",
         "android"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "urnetwork",
@@ -1893,7 +2335,7 @@
       "signupUrl": "https://ur.io/c?bonus=1Q3G19",
       "code": "1Q3G19",
       "codeEntry": null,
-      "bonusReferee": "3 GiB a day of free UR data once you use at least 10 MiB through the app on 2 days within 90 days of joining; otherwise the referral ends",
+      "bonusReferee": "3 GiB a day of free UR data once you use at least 10 MiB through the app on each of two separate days within 90 days of joining. Otherwise, the referral ends.",
       "bonusReferrer": "3 GiB a day of free UR data per friend, up to 20 friends (data, not money)",
       "residentialIp": false,
       "vpsIp": true,
@@ -1903,6 +2345,8 @@
       "earningsLow": 0,
       "earningsHigh": 5,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -1913,9 +2357,7 @@
         "windows",
         "macos",
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "vast-ai",
@@ -1938,6 +2380,8 @@
       "earningsLow": 0,
       "earningsHigh": 300,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "wise",
         "paypal",
@@ -1947,9 +2391,7 @@
       "docker": false,
       "platforms": [
         "linux"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-04"
+      ]
     },
     {
       "slug": "wipter",
@@ -1972,6 +2414,8 @@
       "earningsLow": 0,
       "earningsHigh": 10,
       "payCurrency": "USD",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
@@ -1982,9 +2426,7 @@
         "macos",
         "linux",
         "android"
-      ],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-13"
+      ]
     },
     {
       "slug": "wizardgain",
@@ -2007,6 +2449,8 @@
       "earningsLow": 0,
       "earningsHigh": 4,
       "payCurrency": "USD",
+      "payoutRecord": null,
+      "ratingReviewedOn": null,
       "paymentMethods": [
         "crypto"
       ],
@@ -2016,9 +2460,7 @@
         "docker",
         "windows",
         "linux"
-      ],
-      "payoutRecord": null,
-      "ratingReviewedOn": null
+      ]
     },
     {
       "slug": "xmrig",
@@ -2041,53 +2483,1253 @@
       "earningsLow": 0,
       "earningsHigh": 8,
       "payCurrency": "XMR",
+      "payoutRecord": "unknown",
+      "ratingReviewedOn": "2026-12-03",
       "paymentMethods": [
         "crypto"
       ],
       "minimumPayout": "0.003 XMR (MoneroOcean, after you lower it)",
       "docker": true,
-      "platforms": [],
-      "payoutRecord": "unknown",
-      "ratingReviewedOn": "2026-11-25"
+      "platforms": []
     }
   ],
-  "catalogI18n": {},
+  "catalogI18n": {
+    "it": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (regolabile)",
+      "2miners-etc.requirements.note": "Richiede un miner ETCHash puntato su 2Miners",
+      "blockcast.payment.minimum_payout": "Solo punti (ancora nessun token)",
+      "blockcast.requirements.note": "Solo BEACON (solo in uscita, nessuna porta in ingresso; non attivare MAI la modalità RELAY). Autogestito tramite Blockcast/beacon-docker-compose, perché blockcastd monta /var/run/docker.sock come root per avviare beacond e control-proxy, il che va contro la base di container senza privilegi di CashPilot. Richiede una registrazione una tantum nel browser con l'Hardware ID e la Challenge Key mostrati da `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "Bonus di benvenuto di $1 (10.000 Coins)",
+      "bytelixir.referral.bonus.referee": "Bonus di benvenuto di $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "5% di sconto sul dispositivo Deeper Connect con il coupon SERGIO",
+      "earnfm.referral.bonus.referee": "Saldo iniziale di $5",
+      "herominers-kas.payment.minimum_payout": "1 KAS (regolabile)",
+      "herominers-kas.requirements.note": "Richiede un miner Kaspa puntato su HeroMiners",
+      "honeygain.referral.bonus.referee": "Bonus di registrazione di $3 con questo link",
+      "idlepay.referral.bonus.referee": "Nulla in più; il bonus non riduce mai quanto guadagna l'invitato",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC via Lightning (gli altri metodi variano)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC tramite Lightning (gli altri metodi variano)",
+      "kryptex-ergo.requirements.note": "Linux amd64, una GPU NVIDIA e NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC via Lightning (gli altri metodi variano)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC tramite Lightning (gli altri metodi variano)",
+      "kryptex-pearl.requirements.note": "Linux amd64, una GPU NVIDIA Volta (sm_70) o più recente, e NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, una GPU NVIDIA e NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC tramite Lightning (gli altri metodi variano)",
+      "kryptex-quantus.requirements.note": "Linux amd64, una GPU NVIDIA Pascal (GTX 1000), Turing o più recente, e NVIDIA Container Toolkit. Volta (V100, TITAN V) non funziona.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC tramite Lightning (gli altri metodi variano)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, una GPU NVIDIA e NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC via Lightning (gli altri metodi variano)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC via Lightning (gli altri metodi variano)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC tramite Lightning (gli altri metodi variano)",
+      "kryptex-xelis.requirements.note": "Linux amd64, una GPU NVIDIA e NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC via Lightning (gli altri metodi variano)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST quando il tuo nodo guadagna i suoi primi 5 MYST (IP residenziale, nodo associato su mystnodes.com)",
+      "noderr.requirements.note": "Android si connette tramite Wi-Fi o dati mobili; per condividere la connessione dell'operatore serve una SIM con dati mobili. Gli altri client non pubblicano alcun requisito di IP.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Richiede un miner ASIC Bitcoin (un Bitaxe, un Antminer) puntato su mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "Credito bonus del 10% sul tuo primo deposito con carta o PayPal (clienti proxy)",
+      "proxybase-xyz.referral.bonus.referee": "+10% sul primo deposito di un acquirente",
+      "proxyrack.requirements.note": "Proxyrack documenta un limite di 500 dispositivi per ACCOUNT e nessun limite per IP. Gli IP di data center sono accettati ma riclassificati a una tariffa più bassa.",
+      "repocket.payment.minimum_payout": "$4 ($2 dopo il primo pagamento)",
+      "repocket.referral.bonus.referee": "Bonus di $2 nel wallet alla registrazione",
+      "repocket.requirements.note": "Repocket può limitare dispositivi, IP o connessioni per account. I suoi termini non indicano un limite fisso.",
+      "sia-hostd.requirements.note": "Un indirizzo pubblico stabile con le porte 9981 (TCP, consenso) e 9984 (TCP e UDP, contratti con gli affittuari) inoltrate. Su Sia l'hosting in data center/VPS è comune. Il wallet ha bisogno di Siacoin prima che il nodo possa accettare contratti.",
+      "spide.referral.bonus.referee": "Bonus di registrazione di $5",
+      "spide.requirements.note": "Il traffico che passa da un IP pubblico viene diviso tra i dispositivi che lo condividono, quindi un secondo dispositivo sulla stessa connessione non aggiunge nulla.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, una GPU NVIDIA e NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4 volte la commissione di transazione Ethereum, i guadagni non ancora pagati più piccoli passano al mese successivo",
+      "storj.requirements.note": "Per i dati in ingresso, Storj tratta i nodi della stessa sottorete pubblica /24 come un unico nodo.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (automatico), 0.01 XMR su richiesta",
+      "supportxmr.requirements.note": "Richiede un miner Monero (XMRig) puntato su pool.supportxmr.com",
+      "swarm-bee.requirements.note": "Richiede un endpoint RPC di Gnosis Chain, uno stake non rimborsabile di 10 xBZZ più xDAI per il gas su Gnosis Chain, e la porta TCP/UDP 1634 raggiungibile da Internet.",
+      "teneo.referral.bonus.referee": "+100 Fragments alla registrazione, e altri +150 quando raggiungi 480 Fragments",
+      "teneo.requirements.note": "Guadagna un solo Beacon per ogni connessione internet. Le macchine in data center guadagnano solo sui fornitori di hosting abilitati da Teneo, con la metà dei Fragments e senza punti né bonus referral. Le connessioni VPN non guadagnano mai.",
+      "traffmonetizer.requirements.note": "I termini di servizio di Traffmonetizer consentono solo un IP residenziale e vietano server, VPN e proxy.",
+      "unmineable.payment.minimum_payout": "Fissato per ogni moneta da unMineable (0.03 XMR il 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Commissione della piattaforma ridotta dall'1% allo 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "3 GiB al giorno di dati UR gratuiti se, entro 90 giorni dall’iscrizione, usi almeno 10 MiB tramite l’app in ciascuno di due giorni distinti. Altrimenti il referral termina.",
+      "wipter.referral.bonus.referee": "Bonus di registrazione di $5",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, dopo averlo abbassato)"
+    },
+    "es": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (ajustable)",
+      "2miners-etc.requirements.note": "Necesita un minero ETCHash apuntado a 2Miners",
+      "blockcast.payment.minimum_payout": "Solo puntos (aún sin token)",
+      "blockcast.requirements.note": "Solo BEACON (solo de salida, sin puertos de entrada; NUNCA actives el modo RELAY). Autogestionado con Blockcast/beacon-docker-compose, porque blockcastd monta /var/run/docker.sock como root para lanzar beacond y control-proxy, lo que choca con la base de contenedores sin privilegios de CashPilot. Requiere un registro único en el navegador con el Hardware ID y la Challenge Key que da `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "Bono de bienvenida de $1 (10.000 Coins)",
+      "bytelixir.referral.bonus.referee": "Bono de bienvenida de $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "5% de descuento en el dispositivo Deeper Connect con el cupón SERGIO",
+      "earnfm.referral.bonus.referee": "Saldo inicial de $5",
+      "herominers-kas.payment.minimum_payout": "1 KAS (ajustable)",
+      "herominers-kas.requirements.note": "Necesita un minero de Kaspa apuntado a HeroMiners",
+      "honeygain.referral.bonus.referee": "Bono de registro de $3 con este enlace",
+      "idlepay.referral.bonus.referee": "Nada extra; la bonificación nunca reduce lo que gana el referido",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC por Lightning (otros métodos varían)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC por Lightning (otros métodos varían)",
+      "kryptex-ergo.requirements.note": "Linux amd64, una GPU NVIDIA y NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC por Lightning (otros métodos varían)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC por Lightning (otros métodos varían)",
+      "kryptex-pearl.requirements.note": "Linux amd64, una GPU NVIDIA Volta (sm_70) o posterior, y NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, una GPU NVIDIA y NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC por Lightning (otros métodos varían)",
+      "kryptex-quantus.requirements.note": "Linux amd64, una GPU NVIDIA Pascal (GTX 1000), Turing o posterior, y NVIDIA Container Toolkit. Volta (V100, TITAN V) no funciona.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC por Lightning (otros métodos varían)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, una GPU NVIDIA y NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC por Lightning (otros métodos varían)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC por Lightning (otros métodos varían)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC por Lightning (otros métodos varían)",
+      "kryptex-xelis.requirements.note": "Linux amd64, una GPU NVIDIA y NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC por Lightning (otros métodos varían)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST cuando tu nodo gane sus primeros 5 MYST (IP residencial, nodo reclamado en mystnodes.com)",
+      "noderr.requirements.note": "Android se conecta por Wi-Fi o datos móviles; compartir la conexión del operador necesita una SIM con datos móviles. Los demás clientes no publican ningún requisito de IP.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Necesita un minero ASIC de Bitcoin (un Bitaxe, un Antminer) apuntado a mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "10% de crédito extra en tu primer depósito con tarjeta o PayPal (clientes de proxy)",
+      "proxybase-xyz.referral.bonus.referee": "+10% en el primer depósito de un comprador",
+      "proxyrack.requirements.note": "Proxyrack documenta un límite de 500 dispositivos por CUENTA y ningún límite por IP. Las IP de centros de datos se aceptan, pero se reclasifican a una tarifa más baja.",
+      "repocket.payment.minimum_payout": "$4 ($2 después del primer pago)",
+      "repocket.referral.bonus.referee": "Bono de $2 en la billetera al registrarte",
+      "repocket.requirements.note": "Repocket puede limitar los dispositivos, las IP o las conexiones por cuenta. Sus condiciones no fijan ningún límite.",
+      "sia-hostd.requirements.note": "Una dirección pública estable con los puertos 9981 (TCP, consenso) y 9984 (TCP y UDP, contratos de inquilinos) redirigidos. Alojar en centros de datos o VPS es habitual en Sia. La billetera necesita Siacoin antes de que el nodo pueda aceptar contratos.",
+      "spide.referral.bonus.referee": "Bono de registro de $5",
+      "spide.requirements.note": "El tráfico que pasa por una IP pública se reparte entre los dispositivos que la comparten, así que un segundo dispositivo en la misma conexión no suma nada.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, una GPU NVIDIA y NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4 veces la comisión de transacción de Ethereum; las ganancias pendientes de pago menores pasan al mes siguiente",
+      "storj.requirements.note": "Para los datos entrantes, Storj trata los nodos de una misma subred pública /24 como un solo nodo.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (automático), 0.01 XMR bajo petición",
+      "supportxmr.requirements.note": "Necesita un minero de Monero (XMRig) apuntado a pool.supportxmr.com",
+      "swarm-bee.requirements.note": "Requiere un endpoint RPC de Gnosis Chain, un depósito no reembolsable de 10 xBZZ más xDAI para el gas en Gnosis Chain, y el puerto TCP/UDP 1634 accesible desde internet.",
+      "teneo.referral.bonus.referee": "+100 Fragments al registrarte, y +150 más cuando llegues a 480 Fragments",
+      "teneo.requirements.note": "Solo gana un Beacon por conexión a internet. Las máquinas de centros de datos solo ganan en los proveedores de hosting que Teneo ha habilitado, con la mitad de Fragments y sin puntos ni bono de referido. Las conexiones por VPN nunca ganan.",
+      "traffmonetizer.requirements.note": "Las condiciones de Traffmonetizer solo permiten una IP residencial y prohíben servidores, VPN y proxies.",
+      "unmineable.payment.minimum_payout": "Lo fija unMineable para cada moneda (0.03 XMR el 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Comisión de plataforma reducida del 1% al 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "3 GiB al día de datos UR gratis cuando uses al menos 10 MiB a través de la app en cada uno de dos días distintos dentro de los 90 días siguientes a unirte. Si no, el bono de referido se cancela.",
+      "wipter.referral.bonus.referee": "Bono de registro de $5",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, después de bajarlo)"
+    },
+    "nl": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (aanpasbaar)",
+      "2miners-etc.requirements.note": "Vereist een ETCHash-miner die naar 2Miners wijst",
+      "blockcast.payment.minimum_payout": "Alleen punten (nog geen token)",
+      "blockcast.requirements.note": "Alleen BEACON (alleen uitgaand, geen inkomende poorten; zet de RELAY-modus NOOIT aan). Zelf beheerd via Blockcast/beacon-docker-compose, omdat blockcastd /var/run/docker.sock als root koppelt om beacond en control-proxy te starten. Dat botst met de basis van CashPilot voor containers zonder privileges. Vereist een eenmalige registratie in de browser met de Hardware ID en de Challenge Key van `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "Welkomstbonus van $1 (10.000 Coins)",
+      "bytelixir.referral.bonus.referee": "Welkomstbonus van $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "5% korting op het Deeper Connect-apparaat met kortingscode SERGIO",
+      "earnfm.referral.bonus.referee": "$5 startsaldo",
+      "herominers-kas.payment.minimum_payout": "1 KAS (aanpasbaar)",
+      "herominers-kas.requirements.note": "Vereist een Kaspa-miner die naar HeroMiners wijst",
+      "honeygain.referral.bonus.referee": "$3 aanmeldbonus met deze link",
+      "idlepay.referral.bonus.referee": "Niets extra; de bonus vermindert nooit wat de doorverwezen gebruiker verdient",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC via Lightning (andere methoden verschillen)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC via Lightning (andere methoden verschillen)",
+      "kryptex-ergo.requirements.note": "Linux amd64, een NVIDIA-GPU en de NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC via Lightning (andere methoden verschillen)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC via Lightning (andere methoden verschillen)",
+      "kryptex-pearl.requirements.note": "Linux amd64, een NVIDIA-GPU vanaf Volta (sm_70) of nieuwer, en NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, een NVIDIA-GPU en de NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC via Lightning (andere methoden verschillen)",
+      "kryptex-quantus.requirements.note": "Linux amd64, een NVIDIA-GPU vanaf Pascal (GTX 1000), Turing of nieuwer, en NVIDIA Container Toolkit. Volta (V100, TITAN V) werkt niet.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC via Lightning (andere methoden verschillen)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, een NVIDIA-GPU en de NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC via Lightning (andere methoden verschillen)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC via Lightning (andere methoden verschillen)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC via Lightning (andere methoden verschillen)",
+      "kryptex-xelis.requirements.note": "Linux amd64, een NVIDIA-GPU en de NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC via Lightning (andere methoden verschillen)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST zodra je node zijn eerste 5 MYST verdient (residentieel IP-adres, node geclaimd op mystnodes.com)",
+      "noderr.requirements.note": "Android maakt verbinding via wifi of mobiele data; om de providerverbinding te delen is een simkaart met mobiele data nodig. De andere clients publiceren geen IP-vereiste.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Vereist een Bitcoin-ASIC-miner (een Bitaxe, een Antminer) die naar mine.ocean.xyz:3334 wijst",
+      "packetstream.referral.bonus.referee": "10% bonustegoed op je eerste storting met kaart of PayPal (proxyklanten)",
+      "proxybase-xyz.referral.bonus.referee": "+10% op de eerste storting van een koper",
+      "proxyrack.requirements.note": "Proxyrack documenteert een limiet van 500 apparaten per ACCOUNT en geen limiet per IP-adres. IP-adressen van datacenters worden geaccepteerd, maar ingedeeld in een lager tarief.",
+      "repocket.payment.minimum_payout": "$4 ($2 na de eerste uitbetaling)",
+      "repocket.referral.bonus.referee": "$2 walletbonus bij aanmelding",
+      "repocket.requirements.note": "Repocket kan apparaten, IP-adressen of verbindingen per account beperken. De voorwaarden noemen geen vaste limiet.",
+      "sia-hostd.requirements.note": "Een stabiel openbaar adres met de poorten 9981 (TCP, consensus) en 9984 (TCP en UDP, huurderscontracten) doorgestuurd. Hosting in een datacenter of op een VPS is gebruikelijk op Sia. De wallet heeft Siacoin nodig voordat de node contracten kan aannemen.",
+      "spide.referral.bonus.referee": "$5 aanmeldbonus",
+      "spide.requirements.note": "Verkeer via één openbaar IP-adres wordt verdeeld over de apparaten die het delen, dus een tweede apparaat op dezelfde verbinding voegt niets toe.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, een NVIDIA-GPU en de NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4x de Ethereum-transactiekosten, kleinere nog niet uitbetaalde inkomsten schuiven door",
+      "storj.requirements.note": "Voor inkomende data behandelt Storj nodes op hetzelfde openbare /24-subnet als één node.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (automatisch), 0.01 XMR op aanvraag",
+      "supportxmr.requirements.note": "Vereist een Monero-miner (XMRig) die naar pool.supportxmr.com wijst",
+      "swarm-bee.requirements.note": "Vereist een RPC-endpoint voor Gnosis Chain, een niet-terugbetaalbare stake van 10 xBZZ plus xDAI voor gas op Gnosis Chain, en TCP/UDP-poort 1634 bereikbaar vanaf internet.",
+      "teneo.referral.bonus.referee": "+100 Fragments bij aanmelding, en nog eens +150 zodra je 480 Fragments bereikt",
+      "teneo.requirements.note": "Per internetverbinding verdient één Beacon. Machines in een datacenter verdienen alleen bij hostingproviders die Teneo heeft toegelaten, met de helft van de Fragments en zonder punten of verwijzingsbonus. VPN-verbindingen verdienen nooit.",
+      "traffmonetizer.requirements.note": "De voorwaarden van Traffmonetizer staan alleen een residentieel IP-adres toe en verbieden servers, VPN's en proxy's.",
+      "unmineable.payment.minimum_payout": "Per munt vastgesteld door unMineable (0.03 XMR op 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Platformkosten verlaagd van 1% naar 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "3 GiB gratis UR-data per dag zodra je binnen 90 dagen na aanmelding op twee verschillende dagen telkens minstens 10 MiB via de app gebruikt. Anders vervalt de doorverwijzing.",
+      "wipter.referral.bonus.referee": "$5 aanmeldbonus",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, nadat je de drempel verlaagt)"
+    },
+    "de": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (einstellbar)",
+      "2miners-etc.requirements.note": "Benötigt einen ETCHash-Miner, der auf 2Miners ausgerichtet ist",
+      "blockcast.payment.minimum_payout": "Nur Punkte (noch kein Token)",
+      "blockcast.requirements.note": "Nur BEACON (nur ausgehend, keine eingehenden Ports; aktiviere NIE den RELAY-Modus). Selbst verwaltet über Blockcast/beacon-docker-compose, weil blockcastd /var/run/docker.sock als root einhängt, um beacond und control-proxy zu starten. Das widerspricht der CashPilot-Basis für Container ohne Privilegien. Erfordert eine einmalige Registrierung im Browser mit der Hardware ID und dem Challenge Key aus `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "$1 (10.000 Coins) Willkommensbonus",
+      "bytelixir.referral.bonus.referee": "$1 Begrüßungsbonus",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "5% Rabatt auf das Deeper-Connect-Gerät mit dem Gutscheincode SERGIO",
+      "earnfm.referral.bonus.referee": "$5 Startguthaben",
+      "herominers-kas.payment.minimum_payout": "1 KAS (einstellbar)",
+      "herominers-kas.requirements.note": "Benötigt einen Kaspa-Miner, der auf HeroMiners ausgerichtet ist",
+      "honeygain.referral.bonus.referee": "$3 Registrierungsbonus mit diesem Link",
+      "idlepay.referral.bonus.referee": "Nichts extra; der Bonus verringert nie, was der Geworbene verdient",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC per Lightning (andere Methoden variieren)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC über Lightning (andere Methoden unterschiedlich)",
+      "kryptex-ergo.requirements.note": "Linux amd64, eine NVIDIA-GPU und das NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC per Lightning (andere Methoden variieren)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC über Lightning (andere Methoden unterschiedlich)",
+      "kryptex-pearl.requirements.note": "Linux amd64, eine NVIDIA-GPU ab Volta (sm_70) oder neuer und das NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, eine NVIDIA-GPU und das NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC über Lightning (andere Methoden unterschiedlich)",
+      "kryptex-quantus.requirements.note": "Linux amd64, eine NVIDIA-GPU ab Pascal (GTX 1000), Turing oder neuer und das NVIDIA Container Toolkit. Volta (V100, TITAN V) funktioniert nicht.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC über Lightning (andere Methoden unterschiedlich)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, eine NVIDIA-GPU und das NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC per Lightning (andere Methoden variieren)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC per Lightning (andere Methoden variieren)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC über Lightning (andere Methoden unterschiedlich)",
+      "kryptex-xelis.requirements.note": "Linux amd64, eine NVIDIA-GPU und das NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC per Lightning (andere Methoden variieren)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST, sobald dein Node seine ersten 5 MYST verdient (Residential-IP, Node auf mystnodes.com beansprucht)",
+      "noderr.requirements.note": "Android verbindet sich über WLAN oder mobile Daten; um die Mobilfunkverbindung zu teilen, braucht es eine SIM-Karte mit mobilen Daten. Für die anderen Clients ist keine IP-Anforderung veröffentlicht.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Benötigt einen Bitcoin-ASIC-Miner (einen Bitaxe, einen Antminer), der auf mine.ocean.xyz:3334 ausgerichtet ist",
+      "packetstream.referral.bonus.referee": "10% Bonusguthaben auf deine erste Einzahlung per Karte oder PayPal (Proxy-Kunden)",
+      "proxybase-xyz.referral.bonus.referee": "+10% auf die erste Einzahlung eines Käufers",
+      "proxyrack.requirements.note": "Proxyrack dokumentiert ein Limit von 500 Geräten pro KONTO und kein Limit pro IP. Rechenzentrums-IPs werden akzeptiert, aber auf einen niedrigeren Satz herabgestuft.",
+      "repocket.payment.minimum_payout": "$4 ($2 nach der ersten Auszahlung)",
+      "repocket.referral.bonus.referee": "$2 Wallet-Bonus bei der Registrierung",
+      "repocket.requirements.note": "Repocket kann Geräte, IPs oder Verbindungen pro Konto begrenzen. Die Nutzungsbedingungen nennen kein festes Limit.",
+      "sia-hostd.requirements.note": "Eine stabile öffentliche Adresse mit weitergeleiteten Ports 9981 (TCP, Konsens) und 9984 (TCP und UDP, Mieterverträge). Hosting im Rechenzentrum/auf VPS ist bei Sia üblich. Die Wallet braucht Siacoin, bevor der Node Verträge annehmen kann.",
+      "spide.referral.bonus.referee": "$5 Registrierungsbonus",
+      "spide.requirements.note": "Der Datenverkehr über eine öffentliche IP wird auf die Geräte aufgeteilt, die sie gemeinsam nutzen, ein zweites Gerät am selben Anschluss bringt also nichts.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, eine NVIDIA-GPU und das NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "Das 4-Fache der Ethereum-Transaktionsgebühr, kleinere noch nicht ausgezahlte Einnahmen werden übertragen",
+      "storj.requirements.note": "Storj behandelt Nodes im selben öffentlichen /24-Subnetz für eingehende Daten wie einen einzigen Node.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (automatisch), 0.01 XMR auf Anfrage",
+      "supportxmr.requirements.note": "Benötigt einen Monero-Miner (XMRig), der auf pool.supportxmr.com ausgerichtet ist",
+      "swarm-bee.requirements.note": "Erfordert einen RPC-Endpunkt für Gnosis Chain, einen nicht erstattbaren Stake von 10 xBZZ plus xDAI für Gas auf Gnosis Chain und den TCP/UDP-Port 1634 aus dem Internet erreichbar.",
+      "teneo.referral.bonus.referee": "+100 Fragments bei der Registrierung und weitere +150, sobald du 480 Fragments erreichst",
+      "teneo.requirements.note": "Pro Internetanschluss verdient ein Beacon. Rechenzentrumsrechner verdienen nur bei Hosting-Anbietern, die Teneo freigeschaltet hat, mit halben Fragments und ohne Punkte oder Empfehlungsbonus. VPN-Verbindungen verdienen nie.",
+      "traffmonetizer.requirements.note": "Die Nutzungsbedingungen von Traffmonetizer erlauben nur eine Residential-IP und verbieten Server, VPNs und Proxys.",
+      "unmineable.payment.minimum_payout": "Von unMineable pro Coin festgelegt (0.03 XMR am 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Plattformgebühr von 1% auf 0.75% gesenkt",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "3 GiB kostenlose UR-Daten pro Tag, sobald du innerhalb von 90 Tagen nach dem Beitritt an zwei verschiedenen Tagen jeweils mindestens 10 MiB über die App nutzt. Andernfalls endet die Empfehlung.",
+      "wipter.referral.bonus.referee": "$5 Registrierungsbonus",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, nachdem du die Schwelle gesenkt hast)"
+    },
+    "pt-BR": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (ajustável)",
+      "2miners-etc.requirements.note": "Requer um minerador ETCHash apontado para a 2Miners",
+      "blockcast.payment.minimum_payout": "Só pontos (ainda sem token)",
+      "blockcast.requirements.note": "Apenas BEACON (apenas de saída, sem portas de entrada; NUNCA ative o modo RELAY). Autogerenciado com Blockcast/beacon-docker-compose, porque o blockcastd monta /var/run/docker.sock como root para iniciar o beacond e o control-proxy, o que conflita com a base de contêineres sem privilégios do CashPilot. Exige um registro único no navegador com o Hardware ID e a Challenge Key gerados por `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "Bônus de boas-vindas de $1 (10.000 Coins)",
+      "bytelixir.referral.bonus.referee": "Bônus de boas-vindas de $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "5% de desconto no dispositivo Deeper Connect com o cupom SERGIO",
+      "earnfm.referral.bonus.referee": "Saldo inicial de $5",
+      "herominers-kas.payment.minimum_payout": "1 KAS (ajustável)",
+      "herominers-kas.requirements.note": "Requer um minerador de Kaspa apontado para a HeroMiners",
+      "honeygain.referral.bonus.referee": "Bônus de cadastro de $3 com este link",
+      "idlepay.referral.bonus.referee": "Nada extra; o bônus nunca reduz o que o indicado ganha",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC via Lightning (outros métodos variam)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC via Lightning (outros métodos variam)",
+      "kryptex-ergo.requirements.note": "Linux amd64, uma GPU NVIDIA e o NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC via Lightning (outros métodos variam)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC via Lightning (outros métodos variam)",
+      "kryptex-pearl.requirements.note": "Linux amd64, uma GPU NVIDIA Volta (sm_70) ou mais recente e o NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, uma GPU NVIDIA e o NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC via Lightning (outros métodos variam)",
+      "kryptex-quantus.requirements.note": "Linux amd64, uma GPU NVIDIA Pascal (GTX 1000), Turing ou mais recente e o NVIDIA Container Toolkit. Volta (V100, TITAN V) não funciona.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC via Lightning (outros métodos variam)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, uma GPU NVIDIA e o NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC via Lightning (outros métodos variam)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC via Lightning (outros métodos variam)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC via Lightning (outros métodos variam)",
+      "kryptex-xelis.requirements.note": "Linux amd64, uma GPU NVIDIA e o NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC via Lightning (outros métodos variam)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST quando o seu nó ganhar os primeiros 5 MYST (IP residencial, nó reivindicado em mystnodes.com)",
+      "noderr.requirements.note": "O Android se conecta por Wi-Fi ou dados móveis; compartilhar a conexão da operadora exige um chip (SIM) com dados móveis. Os outros clientes não publicam nenhum requisito de IP.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Requer um minerador ASIC de Bitcoin (um Bitaxe, um Antminer) apontado para mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "Crédito bônus de 10% no seu primeiro depósito por cartão ou PayPal (clientes de proxy)",
+      "proxybase-xyz.referral.bonus.referee": "+10% no primeiro depósito de um comprador",
+      "proxyrack.requirements.note": "A Proxyrack documenta um limite de 500 dispositivos por CONTA e nenhum limite por IP. IPs de data center são aceitos, mas reclassificados para uma taxa mais baixa.",
+      "repocket.payment.minimum_payout": "$4 ($2 após o primeiro pagamento)",
+      "repocket.referral.bonus.referee": "Bônus de $2 na carteira ao se cadastrar",
+      "repocket.requirements.note": "O Repocket pode limitar dispositivos, IPs ou conexões por conta. Os termos dele não definem um limite fixo.",
+      "sia-hostd.requirements.note": "Um endereço público estável com as portas 9981 (TCP, consenso) e 9984 (TCP e UDP, contratos com locatários) encaminhadas. Hospedagem em data center/VPS é comum na Sia. A carteira precisa de Siacoin antes que o nó possa aceitar contratos.",
+      "spide.referral.bonus.referee": "Bônus de cadastro de $5",
+      "spide.requirements.note": "O tráfego por um mesmo IP público é dividido entre os dispositivos que o compartilham, então um segundo dispositivo na mesma conexão não acrescenta nada.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, uma GPU NVIDIA e o NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4x a taxa de transação da Ethereum; ganhos ainda não pagos menores passam para o mês seguinte",
+      "storj.requirements.note": "Para os dados recebidos, a Storj trata os nós na mesma sub-rede pública /24 como um único nó.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (automático), 0.01 XMR sob solicitação",
+      "supportxmr.requirements.note": "Requer um minerador de Monero (XMRig) apontado para pool.supportxmr.com",
+      "swarm-bee.requirements.note": "Exige um endpoint RPC da Gnosis Chain, um stake não reembolsável de 10 xBZZ mais xDAI para o gas na Gnosis Chain, e a porta TCP/UDP 1634 acessível pela internet.",
+      "teneo.referral.bonus.referee": "+100 Fragments no cadastro e mais +150 quando você chegar a 480 Fragments",
+      "teneo.requirements.note": "Um Beacon ganha por conexão de internet. Máquinas em data center só ganham em provedores de hospedagem que a Teneo habilitou, com metade dos Fragments e sem pontos nem bônus de indicação. Conexões via VPN nunca ganham.",
+      "traffmonetizer.requirements.note": "Os termos de uso do Traffmonetizer permitem apenas IP residencial e proíbem servidores, VPNs e proxies.",
+      "unmineable.payment.minimum_payout": "Definido por moeda pela unMineable (0.03 XMR em 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Taxa de plataforma reduzida de 1% para 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "3 GiB por dia de dados UR grátis quando você usar pelo menos 10 MiB pelo app em cada um de dois dias distintos dentro de 90 dias após entrar. Caso contrário, a indicação termina.",
+      "wipter.referral.bonus.referee": "Bônus de cadastro de $5",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, depois que você reduzir)"
+    },
+    "fr": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (réglable)",
+      "2miners-etc.requirements.note": "Nécessite un mineur ETCHash dirigé vers 2Miners",
+      "blockcast.payment.minimum_payout": "Points seulement (pas encore de jeton)",
+      "blockcast.requirements.note": "BEACON uniquement (en sortie uniquement, aucun port entrant ; n'activez JAMAIS le mode RELAY). Autogéré via Blockcast/beacon-docker-compose, car blockcastd monte /var/run/docker.sock en root pour lancer beacond et control-proxy, ce qui va à l'encontre de la base de conteneurs sans privilèges de CashPilot. Nécessite un enregistrement unique dans le navigateur avec le Hardware ID et la Challenge Key affichés par `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "Bonus de bienvenue de $1 (10 000 Coins)",
+      "bytelixir.referral.bonus.referee": "Bonus de bienvenue de $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "5 % de réduction sur l'appareil Deeper Connect avec le coupon SERGIO",
+      "earnfm.referral.bonus.referee": "Solde de départ de $5",
+      "herominers-kas.payment.minimum_payout": "1 KAS (réglable)",
+      "herominers-kas.requirements.note": "Nécessite un mineur Kaspa dirigé vers HeroMiners",
+      "honeygain.referral.bonus.referee": "Bonus d'inscription de $3 avec ce lien",
+      "idlepay.referral.bonus.referee": "Rien de plus ; le bonus ne réduit jamais ce que gagne le filleul",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC via Lightning (les autres méthodes varient)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC via Lightning (variable selon les autres moyens)",
+      "kryptex-ergo.requirements.note": "Linux amd64, un GPU NVIDIA et NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC via Lightning (les autres méthodes varient)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC via Lightning (variable selon les autres moyens)",
+      "kryptex-pearl.requirements.note": "Linux amd64, un GPU NVIDIA Volta (sm_70) ou plus récent, et NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, un GPU NVIDIA et NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC via Lightning (variable selon les autres moyens)",
+      "kryptex-quantus.requirements.note": "Linux amd64, un GPU NVIDIA Pascal (GTX 1000), Turing ou plus récent, et NVIDIA Container Toolkit. Volta (V100, TITAN V) ne fonctionne pas.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC via Lightning (variable selon les autres moyens)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, un GPU NVIDIA et NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC via Lightning (les autres méthodes varient)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC via Lightning (les autres méthodes varient)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC via Lightning (variable selon les autres moyens)",
+      "kryptex-xelis.requirements.note": "Linux amd64, un GPU NVIDIA et NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC via Lightning (les autres méthodes varient)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST dès que votre nœud gagne ses 5 premiers MYST (IP résidentielle, nœud associé sur mystnodes.com)",
+      "noderr.requirements.note": "Android se connecte en Wi-Fi ou avec les données mobiles ; partager la connexion de l'opérateur nécessite une SIM avec des données mobiles. Les autres clients ne publient aucune exigence d'IP.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Nécessite un mineur ASIC Bitcoin (un Bitaxe, un Antminer) dirigé vers mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "Crédit bonus de 10 % sur votre premier dépôt par carte ou PayPal (clients proxy)",
+      "proxybase-xyz.referral.bonus.referee": "+10 % sur le premier dépôt d'un acheteur",
+      "proxyrack.requirements.note": "Proxyrack documente une limite de 500 appareils par COMPTE et aucune limite par IP. Les IP de centre de données sont acceptées mais reclassées à un tarif plus bas.",
+      "repocket.payment.minimum_payout": "$4 ($2 après le premier paiement)",
+      "repocket.referral.bonus.referee": "Bonus de $2 sur le portefeuille à l'inscription",
+      "repocket.requirements.note": "Repocket peut limiter le nombre d'appareils, d'IP ou de connexions par compte. Ses conditions ne fixent aucune limite précise.",
+      "sia-hostd.requirements.note": "Une adresse publique stable avec les ports 9981 (TCP, consensus) et 9984 (TCP et UDP, contrats des locataires) redirigés. L'hébergement en centre de données/VPS est courant sur Sia. Le portefeuille doit contenir des Siacoin avant que le nœud puisse accepter des contrats.",
+      "spide.referral.bonus.referee": "Bonus d'inscription de $5",
+      "spide.requirements.note": "Le trafic qui passe par une même IP publique est réparti entre les appareils qui la partagent : un deuxième appareil sur la même connexion n'apporte donc rien.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, un GPU NVIDIA et NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4x les frais de transaction Ethereum, les gains non encore payés plus petits sont reportés",
+      "storj.requirements.note": "Pour les données entrantes, Storj traite les nœuds d’un même sous-réseau public /24 comme un seul nœud.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (automatique), 0.01 XMR sur demande",
+      "supportxmr.requirements.note": "Nécessite un mineur Monero (XMRig) dirigé vers pool.supportxmr.com",
+      "swarm-bee.requirements.note": "Nécessite un point d'accès RPC Gnosis Chain, un stake non remboursable de 10 xBZZ plus du xDAI pour le gas sur Gnosis Chain, et le port TCP/UDP 1634 joignable depuis Internet.",
+      "teneo.referral.bonus.referee": "+100 Fragments à l'inscription, et +150 de plus une fois 480 Fragments atteints",
+      "teneo.requirements.note": "Un seul Beacon gagne par connexion Internet. Les machines en centre de données ne gagnent que chez les hébergeurs que Teneo a activés, avec moitié moins de Fragments et sans points ni bonus de parrainage. Les connexions VPN ne gagnent jamais.",
+      "traffmonetizer.requirements.note": "Les conditions d'utilisation de Traffmonetizer n'autorisent qu'une IP résidentielle et interdisent les serveurs, les VPN et les proxys.",
+      "unmineable.payment.minimum_payout": "Fixé par unMineable pour chaque cryptomonnaie (0.03 XMR le 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Frais de plateforme réduits de 1 % à 0.75 %",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "3 GiB de données UR gratuites par jour dès que vous utilisez au moins 10 MiB via l’app sur chacun de deux jours distincts dans les 90 jours suivant votre inscription. Sinon, le parrainage prend fin.",
+      "wipter.referral.bonus.referee": "Bonus d'inscription de $5",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, après l'avoir abaissé)"
+    },
+    "pl": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (do ustawienia)",
+      "2miners-etc.requirements.note": "Wymaga minera ETCHash skierowanego na 2Miners",
+      "blockcast.payment.minimum_payout": "Tylko punkty (jeszcze bez tokena)",
+      "blockcast.requirements.note": "Tylko BEACON (tylko ruch wychodzący, bez portów przychodzących; NIGDY nie włączaj trybu RELAY). Zarządzany samodzielnie przez Blockcast/beacon-docker-compose, bo blockcastd montuje /var/run/docker.sock jako root, aby uruchomić beacond i control-proxy, co jest sprzeczne z podstawą CashPilot dla kontenerów bez uprawnień. Wymaga jednorazowej rejestracji w przeglądarce z Hardware ID i Challenge Key podanymi przez `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "Bonus powitalny $1 (10 000 Coins)",
+      "bytelixir.referral.bonus.referee": "Bonus powitalny $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "5% zniżki na urządzenie Deeper Connect z kuponem SERGIO",
+      "earnfm.referral.bonus.referee": "$5 salda na start",
+      "herominers-kas.payment.minimum_payout": "1 KAS (do ustawienia)",
+      "herominers-kas.requirements.note": "Wymaga minera Kaspa skierowanego na HeroMiners",
+      "honeygain.referral.bonus.referee": "$3 bonusu za rejestrację z tego linku",
+      "idlepay.referral.bonus.referee": "Nic dodatkowego; premia nigdy nie zmniejsza zarobków poleconego",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC przez Lightning (inne metody się różnią)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC przez Lightning (inne metody się różnią)",
+      "kryptex-ergo.requirements.note": "Linux amd64, karta NVIDIA i NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC przez Lightning (inne metody się różnią)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC przez Lightning (inne metody się różnią)",
+      "kryptex-pearl.requirements.note": "Linux amd64, karta NVIDIA od generacji Volta (sm_70) wzwyż i NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, karta NVIDIA i NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC przez Lightning (inne metody się różnią)",
+      "kryptex-quantus.requirements.note": "Linux amd64, karta NVIDIA z generacji Pascal (GTX 1000), Turing lub nowszej i NVIDIA Container Toolkit. Volta (V100, TITAN V) nie działa.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC przez Lightning (inne metody się różnią)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, karta NVIDIA i NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC przez Lightning (inne metody się różnią)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC przez Lightning (inne metody się różnią)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC przez Lightning (inne metody się różnią)",
+      "kryptex-xelis.requirements.note": "Linux amd64, karta NVIDIA i NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC przez Lightning (inne metody się różnią)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST, gdy Twój węzeł zarobi pierwsze 5 MYST (IP domowy, węzeł przypisany na mystnodes.com)",
+      "noderr.requirements.note": "Android łączy się przez Wi-Fi lub transmisję danych; udostępnianie łącza operatora wymaga karty SIM z transmisją danych. Pozostali klienci nie publikują wymagań dotyczących IP.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Wymaga koparki ASIC do Bitcoina (Bitaxe, Antminer) skierowanej na mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "10% bonusu przy pierwszej wpłacie kartą lub przez PayPal (klienci proxy)",
+      "proxybase-xyz.referral.bonus.referee": "+10% przy pierwszej wpłacie kupującego",
+      "proxyrack.requirements.note": "Proxyrack podaje limit 500 urządzeń na KONTO i brak limitu na IP. IP z centrów danych są akceptowane, ale przenoszone do niższej stawki.",
+      "repocket.payment.minimum_payout": "$4 ($2 po pierwszej wypłacie)",
+      "repocket.referral.bonus.referee": "$2 bonusu do portfela przy rejestracji",
+      "repocket.requirements.note": "Repocket może ograniczać liczbę urządzeń, IP lub połączeń na konto. Jego regulamin nie podaje stałego limitu.",
+      "sia-hostd.requirements.note": "Stały publiczny adres z przekierowanymi portami 9981 (TCP, konsensus) i 9984 (TCP i UDP, kontrakty najemców). Hosting w centrach danych i na VPS jest w Sia powszechny. Portfel potrzebuje Siacoin, zanim węzeł będzie mógł przyjmować kontrakty.",
+      "spide.referral.bonus.referee": "$5 bonusu za rejestrację",
+      "spide.requirements.note": "Ruch przez jeden publiczny IP jest dzielony między urządzenia, które z niego korzystają, więc drugie urządzenie na tym samym łączu nic nie dodaje.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, karta NVIDIA i NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4x opłata transakcyjna Ethereum, mniejsze niewypłacone zarobki przechodzą na kolejny miesiąc",
+      "storj.requirements.note": "Przy przydzielaniu danych przychodzących Storj traktuje węzły w tej samej publicznej podsieci /24 jak jeden węzeł.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (automatycznie), 0.01 XMR na żądanie",
+      "supportxmr.requirements.note": "Wymaga minera Monero (XMRig) skierowanego na pool.supportxmr.com",
+      "swarm-bee.requirements.note": "Wymaga punktu końcowego RPC Gnosis Chain, bezzwrotnego stake'u 10 xBZZ oraz xDAI na gas na Gnosis Chain, a także portu TCP/UDP 1634 osiągalnego z internetu.",
+      "teneo.referral.bonus.referee": "+100 Fragments przy rejestracji i kolejne +150, gdy osiągniesz 480 Fragments",
+      "teneo.requirements.note": "Na jednym łączu internetowym zarabia jeden Beacon. Maszyny w centrach danych zarabiają tylko u dostawców hostingu, których Teneo dopuściło, za połowę Fragments i bez punktów oraz bonusu za polecenie. Połączenia VPN nigdy nie zarabiają.",
+      "traffmonetizer.requirements.note": "Regulamin Traffmonetizer dopuszcza tylko IP domowy i zabrania serwerów, VPN i proxy.",
+      "unmineable.payment.minimum_payout": "Ustalane przez unMineable dla każdej monety (0.03 XMR na 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Opłata platformy obniżona z 1% do 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "3 GiB darmowych danych UR dziennie, jeśli w ciągu 90 dni od dołączenia zużyjesz w aplikacji co najmniej 10 MiB każdego z dwóch różnych dni. W przeciwnym razie polecenie wygasa.",
+      "wipter.referral.bonus.referee": "$5 bonusu za rejestrację",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, po obniżeniu progu)"
+    },
+    "tr": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (ayarlanabilir)",
+      "2miners-etc.requirements.note": "2Miners'a yönlendirilmiş bir ETCHash madencisi gerekir",
+      "blockcast.payment.minimum_payout": "Yalnızca puan (henüz token yok)",
+      "blockcast.requirements.note": "Yalnızca BEACON (yalnızca giden trafik, gelen port yok; RELAY modunu ASLA açmayın). Blockcast/beacon-docker-compose ile kendiniz yönetirsiniz, çünkü blockcastd beacond ve control-proxy'yi başlatmak için /var/run/docker.sock'u root olarak bağlar. Bu, CashPilot'ın ayrıcalıksız konteyner temeliyle çelişir. `blockcastd init` komutunun verdiği Hardware ID ve Challenge Key ile tarayıcıda tek seferlik kayıt gerekir.",
+      "bytebenefit.referral.bonus.referee": "$1 (10.000 Coin) hoş geldin bonusu",
+      "bytelixir.referral.bonus.referee": "$1 karşılama bonusu",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "SERGIO kuponuyla Deeper Connect cihazında %5 indirim",
+      "earnfm.referral.bonus.referee": "$5 başlangıç bakiyesi",
+      "herominers-kas.payment.minimum_payout": "1 KAS (ayarlanabilir)",
+      "herominers-kas.requirements.note": "HeroMiners'a yönlendirilmiş bir Kaspa madencisi gerekir",
+      "honeygain.referral.bonus.referee": "Bu bağlantıyla $3 kayıt bonusu",
+      "idlepay.referral.bonus.referee": "Ek bir şey yok; bonus davet edilenin kazancını asla azaltmaz",
+      "kryptex-conflux.payment.minimum_payout": "Lightning ile 0.00001 BTC (diğer yöntemler değişir)",
+      "kryptex-ergo.payment.minimum_payout": "Lightning ile 0.00001 BTC (diğer yöntemler değişir)",
+      "kryptex-ergo.requirements.note": "Linux amd64, bir NVIDIA GPU ve NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "Lightning ile 0.00001 BTC (diğer yöntemler değişir)",
+      "kryptex-pearl.payment.minimum_payout": "Lightning ile 0.00001 BTC (diğer yöntemler değişir)",
+      "kryptex-pearl.requirements.note": "Linux amd64, Volta (sm_70) veya daha yeni bir NVIDIA GPU ve NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, bir NVIDIA GPU ve NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "Lightning ile 0.00001 BTC (diğer yöntemler değişir)",
+      "kryptex-quantus.requirements.note": "Linux amd64, Pascal (GTX 1000), Turing veya daha yeni bir NVIDIA GPU ve NVIDIA Container Toolkit. Volta (V100, TITAN V) çalışmaz.",
+      "kryptex-ravencoin.payment.minimum_payout": "Lightning ile 0.00001 BTC (diğer yöntemler değişir)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, bir NVIDIA GPU ve NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "Lightning ile 0.00001 BTC (diğer yöntemler değişir)",
+      "kryptex-tari-randomx.payment.minimum_payout": "Lightning ile 0.00001 BTC (diğer yöntemler değişir)",
+      "kryptex-xelis.payment.minimum_payout": "Lightning ile 0.00001 BTC (diğer yöntemler değişir)",
+      "kryptex-xelis.requirements.note": "Linux amd64, bir NVIDIA GPU ve NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "Lightning ile 0.00001 BTC (diğer yöntemler değişir)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "Düğümünüz ilk 5 MYST'ini kazandığında 5 MYST (ev IP'si, düğüm mystnodes.com'da sahiplenilmiş olmalı)",
+      "noderr.requirements.note": "Android, Wi-Fi veya mobil veriyle bağlanır; operatör bağlantısını paylaşmak için mobil verisi olan bir SIM kart gerekir. Diğer istemciler herhangi bir IP gereksinimi yayımlamaz.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "mine.ocean.xyz:3334 adresine yönlendirilmiş bir Bitcoin ASIC madencisi (bir Bitaxe, bir Antminer) gerekir",
+      "packetstream.referral.bonus.referee": "İlk kart veya PayPal yüklemenizde %10 bonus kredi (proxy müşterileri)",
+      "proxybase-xyz.referral.bonus.referee": "Bir alıcının ilk yüklemesinde +%10",
+      "proxyrack.requirements.note": "Proxyrack, HESAP başına 500 cihaz sınırı belgeler ve IP başına bir sınır belirtmez. Veri merkezi IP'leri kabul edilir ancak daha düşük bir ücret sınıfına alınır.",
+      "repocket.payment.minimum_payout": "$4 (ilk ödemeden sonra $2)",
+      "repocket.referral.bonus.referee": "Kayıtta $2 cüzdan bonusu",
+      "repocket.requirements.note": "Repocket hesap başına cihaz, IP veya bağlantı sayısını sınırlayabilir. Koşulları sabit bir sınır belirtmez.",
+      "sia-hostd.requirements.note": "9981 (TCP, konsensüs) ve 9984 (TCP ve UDP, kiracı sözleşmeleri) portları yönlendirilmiş, sabit bir herkese açık adres. Sia'da veri merkezi/VPS barındırma yaygındır. Düğümün sözleşme alabilmesi için cüzdanda Siacoin bulunmalıdır.",
+      "spide.referral.bonus.referee": "$5 kayıt bonusu",
+      "spide.requirements.note": "Tek bir herkese açık IP üzerinden geçen trafik, onu paylaşan cihazlar arasında bölünür; bu yüzden aynı bağlantıdaki ikinci bir cihaz hiçbir şey eklemez.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, bir NVIDIA GPU ve NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "Ethereum işlem ücretinin 4 katı; daha küçük ödenmemiş kazançlar devreder",
+      "storj.requirements.note": "Storj, gelen veriler için aynı genel /24 alt ağındaki düğümleri tek bir düğüm olarak değerlendirir.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (otomatik), talep üzerine 0.01 XMR",
+      "supportxmr.requirements.note": "pool.supportxmr.com adresine yönlendirilmiş bir Monero madencisi (XMRig) gerekir",
+      "swarm-bee.requirements.note": "Bir Gnosis Chain RPC uç noktası, iade edilmeyen 10 xBZZ stake ile Gnosis Chain'de gas için xDAI ve internetten erişilebilen TCP/UDP 1634 portu gerekir.",
+      "teneo.referral.bonus.referee": "Kayıtta +100 Fragments ve 480 Fragments'a ulaştığınızda +150 daha",
+      "teneo.requirements.note": "İnternet bağlantısı başına bir Beacon kazanır. Veri merkezi makineleri yalnızca Teneo'nun etkinleştirdiği barındırma sağlayıcılarında, yarı Fragments ile ve puan veya referans bonusu olmadan kazanır. VPN bağlantıları asla kazanmaz.",
+      "traffmonetizer.requirements.note": "Traffmonetizer kullanım koşulları yalnızca ev IP'sine izin verir ve sunucuları, VPN'leri ve proxy'leri yasaklar.",
+      "unmineable.payment.minimum_payout": "unMineable tarafından coin başına belirlenir (2026-11-26 tarihinde 0.03 XMR)",
+      "unmineable.referral.bonus.referee": "Platform ücreti %1'den %0.75'e düşer",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "Katıldıktan sonraki 90 gün içinde iki ayrı günün her birinde uygulama üzerinden en az 10 MiB veri kullanırsanız günde 3 GiB ücretsiz UR verisi alırsınız. Aksi hâlde referans sona erer.",
+      "wipter.referral.bonus.referee": "$5 kayıt bonusu",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, siz düşürdükten sonra)"
+    },
+    "ru": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (настраивается)",
+      "2miners-etc.requirements.note": "Нужен майнер ETCHash, направленный на 2Miners",
+      "blockcast.payment.minimum_payout": "Только баллы (токена пока нет)",
+      "blockcast.requirements.note": "Только BEACON (только исходящий трафик, без входящих портов; НИКОГДА не включайте режим RELAY). Управляется самостоятельно через Blockcast/beacon-docker-compose, потому что blockcastd монтирует /var/run/docker.sock от root, чтобы запускать beacond и control-proxy. Это противоречит базовым правилам CashPilot для контейнеров без привилегий. Нужна однократная регистрация в браузере с Hardware ID и Challenge Key, которые выдаёт `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "Приветственный бонус $1 (10 000 Coins)",
+      "bytelixir.referral.bonus.referee": "Приветственный бонус $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "Скидка 5% на устройство Deeper Connect по купону SERGIO",
+      "earnfm.referral.bonus.referee": "Стартовый баланс $5",
+      "herominers-kas.payment.minimum_payout": "1 KAS (настраивается)",
+      "herominers-kas.requirements.note": "Нужен майнер Kaspa, направленный на HeroMiners",
+      "honeygain.referral.bonus.referee": "Бонус за регистрацию $3 по этой ссылке",
+      "idlepay.referral.bonus.referee": "Ничего дополнительно; бонус никогда не уменьшает заработок реферала",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC через Lightning (у других способов по-разному)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC через Lightning (для других способов по-разному)",
+      "kryptex-ergo.requirements.note": "Linux amd64, GPU NVIDIA и NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC через Lightning (у других способов по-разному)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC через Lightning (для других способов по-разному)",
+      "kryptex-pearl.requirements.note": "Linux amd64, GPU NVIDIA поколения Volta (sm_70) или новее и NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, GPU NVIDIA и NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC через Lightning (для других способов по-разному)",
+      "kryptex-quantus.requirements.note": "Linux amd64, GPU NVIDIA поколения Pascal (GTX 1000), Turing или новее и NVIDIA Container Toolkit. Volta (V100, TITAN V) не работает.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC через Lightning (для других способов по-разному)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, GPU NVIDIA и NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC через Lightning (у других способов по-разному)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC через Lightning (у других способов по-разному)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC через Lightning (для других способов по-разному)",
+      "kryptex-xelis.requirements.note": "Linux amd64, GPU NVIDIA и NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC через Lightning (у других способов по-разному)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST, когда ваш узел заработает первые 5 MYST (домашний IP, узел привязан на mystnodes.com)",
+      "noderr.requirements.note": "Android подключается через Wi-Fi или мобильный интернет; чтобы делиться подключением мобильного оператора, нужна SIM-карта с мобильным интернетом. Для остальных клиентов требования к IP не опубликованы.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Нужен ASIC-майнер Bitcoin (Bitaxe, Antminer), направленный на mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "Бонус 10% к первому пополнению картой или через PayPal (для клиентов прокси)",
+      "proxybase-xyz.referral.bonus.referee": "+10% к первому пополнению покупателя",
+      "proxyrack.requirements.note": "Proxyrack указывает лимит в 500 устройств на АККАУНТ и не указывает лимит на IP. IP дата-центров принимаются, но переводятся на более низкую ставку.",
+      "repocket.payment.minimum_payout": "$4 ($2 после первой выплаты)",
+      "repocket.referral.bonus.referee": "Бонус $2 на кошелёк при регистрации",
+      "repocket.requirements.note": "Repocket может ограничивать количество устройств, IP или подключений на аккаунт. Фиксированного лимита в его условиях нет.",
+      "sia-hostd.requirements.note": "Стабильный публичный адрес с проброшенными портами 9981 (TCP, консенсус) и 9984 (TCP и UDP, контракты арендаторов). Хостинг в дата-центрах и на VPS для Sia — обычное дело. Прежде чем узел сможет брать контракты, на кошельке должны быть Siacoin.",
+      "spide.referral.bonus.referee": "Бонус за регистрацию $5",
+      "spide.requirements.note": "Трафик через один публичный IP делится между устройствами, которые его используют, поэтому второе устройство на том же подключении ничего не добавляет.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, GPU NVIDIA и NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4x комиссии за транзакцию Ethereum, меньший невыплаченный заработок переносится",
+      "storj.requirements.note": "При распределении входящих данных Storj считает узлы в одной публичной подсети /24 одним узлом.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (автоматически), 0.01 XMR по запросу",
+      "supportxmr.requirements.note": "Нужен майнер Monero (XMRig), направленный на pool.supportxmr.com",
+      "swarm-bee.requirements.note": "Нужны RPC-адрес Gnosis Chain, невозвратный стейк 10 xBZZ плюс xDAI на газ в Gnosis Chain и порт TCP/UDP 1634, доступный из интернета.",
+      "teneo.referral.bonus.referee": "+100 Fragments при регистрации и ещё +150, когда вы наберёте 480 Fragments",
+      "teneo.requirements.note": "На одно интернет-подключение зарабатывает один Beacon. Машины в дата-центрах зарабатывают только у хостинг-провайдеров, которых включила Teneo, — вдвое меньше Fragments и без очков и реферального бонуса. Подключения через VPN не зарабатывают никогда.",
+      "traffmonetizer.requirements.note": "Условия Traffmonetizer допускают только домашний IP и запрещают серверы, VPN и прокси.",
+      "unmineable.payment.minimum_payout": "Устанавливается unMineable для каждой монеты (0.03 XMR на 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Комиссия платформы снижена с 1% до 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "3 GiB бесплатных данных UR в день, если в течение 90 дней после регистрации вы используете через приложение не менее 10 MiB в каждый из двух разных дней. Иначе реферальная программа для вас заканчивается.",
+      "wipter.referral.bonus.referee": "Бонус за регистрацию $5",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, после того как вы его снизите)"
+    },
+    "uk": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (можна змінити)",
+      "2miners-etc.requirements.note": "Потрібен майнер ETCHash, направлений на 2Miners",
+      "blockcast.payment.minimum_payout": "Лише бали (токена ще немає)",
+      "blockcast.requirements.note": "Лише BEACON (лише вихідний трафік, без вхідних портів; НІКОЛИ не вмикайте режим RELAY). Керується самостійно через Blockcast/beacon-docker-compose, бо blockcastd монтує /var/run/docker.sock від root, щоб запускати beacond і control-proxy. Це суперечить базовим правилам CashPilot для контейнерів без привілеїв. Потрібна одноразова реєстрація в браузері з Hardware ID і Challenge Key, які видає `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "Вітальний бонус $1 (10 000 Coins)",
+      "bytelixir.referral.bonus.referee": "Вітальний бонус $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "Знижка 5% на пристрій Deeper Connect з купоном SERGIO",
+      "earnfm.referral.bonus.referee": "Стартовий баланс $5",
+      "herominers-kas.payment.minimum_payout": "1 KAS (можна змінити)",
+      "herominers-kas.requirements.note": "Потрібен майнер Kaspa, направлений на HeroMiners",
+      "honeygain.referral.bonus.referee": "Бонус $3 за реєстрацію за цим посиланням",
+      "idlepay.referral.bonus.referee": "Нічого додаткового; бонус ніколи не зменшує заробіток реферала",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC через Lightning (в інших способів по-різному)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC через Lightning (для інших способів інакше)",
+      "kryptex-ergo.requirements.note": "Linux amd64, GPU NVIDIA і NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC через Lightning (в інших способів по-різному)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC через Lightning (для інших способів інакше)",
+      "kryptex-pearl.requirements.note": "Linux amd64, GPU NVIDIA покоління Volta (sm_70) або новіший і NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, GPU NVIDIA і NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC через Lightning (для інших способів інакше)",
+      "kryptex-quantus.requirements.note": "Linux amd64, GPU NVIDIA покоління Pascal (GTX 1000), Turing або новіший і NVIDIA Container Toolkit. Volta (V100, TITAN V) не працює.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC через Lightning (для інших способів інакше)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, GPU NVIDIA і NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC через Lightning (в інших способів по-різному)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC через Lightning (в інших способів по-різному)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC через Lightning (для інших способів інакше)",
+      "kryptex-xelis.requirements.note": "Linux amd64, GPU NVIDIA і NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC через Lightning (в інших способів по-різному)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST, щойно ваш вузол заробить перші 5 MYST (домашня IP, вузол прив'язано на mystnodes.com)",
+      "noderr.requirements.note": "Android підключається через Wi-Fi або мобільний інтернет; щоб ділитися підключенням мобільного оператора, потрібна SIM-картка з мобільним інтернетом. Інші клієнти не публікують вимог до IP.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Потрібен ASIC-майнер Bitcoin (Bitaxe, Antminer), направлений на mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "Бонус 10% на перше поповнення карткою або через PayPal (для клієнтів проксі)",
+      "proxybase-xyz.referral.bonus.referee": "+10% до першого поповнення покупця",
+      "proxyrack.requirements.note": "Proxyrack документує обмеження в 500 пристроїв на АКАУНТ і жодного обмеження на IP. IP дата-центрів приймаються, але переводяться на нижчу ставку.",
+      "repocket.payment.minimum_payout": "$4 ($2 після першої виплати)",
+      "repocket.referral.bonus.referee": "Бонус $2 на гаманець за реєстрацію",
+      "repocket.requirements.note": "Repocket може обмежувати кількість пристроїв, IP або підключень на акаунт. Його умови не встановлюють фіксованого обмеження.",
+      "sia-hostd.requirements.note": "Стабільна публічна адреса з перенаправленими портами 9981 (TCP, консенсус) і 9984 (TCP і UDP, контракти з орендарями). Хостинг у дата-центрах і на VPS у Sia поширений. Перш ніж вузол зможе брати контракти, на гаманці має бути Siacoin.",
+      "spide.referral.bonus.referee": "Бонус $5 за реєстрацію",
+      "spide.requirements.note": "Трафік через одну публічну IP розподіляється між пристроями, які її спільно використовують, тож другий пристрій на тому самому підключенні нічого не додає.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, GPU NVIDIA і NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4x комісії за транзакцію Ethereum, менший невиплачений заробіток переноситься",
+      "storj.requirements.note": "Розподіляючи вхідні дані, Storj вважає вузли в одній публічній підмережі /24 одним вузлом.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (автоматично), 0.01 XMR за запитом",
+      "supportxmr.requirements.note": "Потрібен майнер Monero (XMRig), направлений на pool.supportxmr.com",
+      "swarm-bee.requirements.note": "Потрібні RPC-адреса Gnosis Chain, неповоротний стейк 10 xBZZ плюс xDAI на газ у Gnosis Chain і порт TCP/UDP 1634, доступний з інтернету.",
+      "teneo.referral.bonus.referee": "+100 Fragments під час реєстрації і ще +150, коли ви досягнете 480 Fragments",
+      "teneo.requirements.note": "На одне інтернет-підключення заробляє один Beacon. Машини в дата-центрах заробляють лише в тих хостинг-провайдерів, яких Teneo дозволив, — з половиною Fragments і без балів та реферального бонусу. VPN-підключення ніколи не заробляють.",
+      "traffmonetizer.requirements.note": "Умови використання Traffmonetizer дозволяють лише домашню IP і забороняють сервери, VPN і проксі.",
+      "unmineable.payment.minimum_payout": "Встановлює unMineable для кожної монети (0.03 XMR станом на 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Комісія платформи знижена з 1% до 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "3 GiB безплатних даних UR на день, якщо протягом 90 днів після реєстрації ви використаєте через застосунок щонайменше 10 MiB кожного з двох різних днів. Інакше реферальна програма для вас завершується.",
+      "wipter.referral.bonus.referee": "Бонус $5 за реєстрацію",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, якщо ви його знизите)"
+    },
+    "ar": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (قابل للتعديل)",
+      "2miners-etc.requirements.note": "يحتاج إلى برنامج تعدين ETCHash موجَّه إلى 2Miners",
+      "blockcast.payment.minimum_payout": "نقاط فقط (لا يوجد رمز بعد)",
+      "blockcast.requirements.note": "BEACON فقط (اتصالات صادرة فقط، دون منافذ واردة؛ لا تفعّل وضع RELAY أبدًا). إدارة ذاتية عبر Blockcast/beacon-docker-compose، لأن blockcastd يركّب /var/run/docker.sock بصلاحيات root لتشغيل beacond وcontrol-proxy، وهذا يتعارض مع أساس CashPilot للحاويات دون صلاحيات. يتطلب تسجيلًا لمرة واحدة في المتصفح باستخدام Hardware ID وChallenge Key اللذين يعرضهما `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "مكافأة ترحيب بقيمة $1 (10,000 Coins)",
+      "bytelixir.referral.bonus.referee": "مكافأة ترحيب بقيمة $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "خصم 5% على جهاز Deeper Connect باستخدام القسيمة SERGIO",
+      "earnfm.referral.bonus.referee": "رصيد ابتدائي بقيمة $5",
+      "herominers-kas.payment.minimum_payout": "1 KAS (قابل للتعديل)",
+      "herominers-kas.requirements.note": "يحتاج إلى برنامج تعدين Kaspa موجَّه إلى HeroMiners",
+      "honeygain.referral.bonus.referee": "مكافأة تسجيل بقيمة $3 مع هذا الرابط",
+      "idlepay.referral.bonus.referee": "لا شيء إضافي؛ ولا تُنقص المكافأة أبدًا ما يكسبه المُحال",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC عبر Lightning (تختلف الطرق الأخرى)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC عبر Lightning (تختلف الطرق الأخرى)",
+      "kryptex-ergo.requirements.note": "Linux amd64، وNVIDIA GPU، وNVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC عبر Lightning (تختلف الطرق الأخرى)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC عبر Lightning (تختلف الطرق الأخرى)",
+      "kryptex-pearl.requirements.note": "Linux amd64، وNVIDIA GPU من جيل Volta (sm_70) أو أحدث، وNVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64، وNVIDIA GPU، وNVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC عبر Lightning (تختلف الطرق الأخرى)",
+      "kryptex-quantus.requirements.note": "Linux amd64، وNVIDIA GPU من جيل Pascal (GTX 1000) أو Turing أو أحدث، وNVIDIA Container Toolkit. لا يعمل جيل Volta (V100 وTITAN V).",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC عبر Lightning (تختلف الطرق الأخرى)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64، وNVIDIA GPU، وNVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC عبر Lightning (تختلف الطرق الأخرى)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC عبر Lightning (تختلف الطرق الأخرى)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC عبر Lightning (تختلف الطرق الأخرى)",
+      "kryptex-xelis.requirements.note": "Linux amd64، وNVIDIA GPU، وNVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC عبر Lightning (تختلف الطرق الأخرى)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST بمجرد أن تكسب عقدتك أول 5 MYST (عنوان IP منزلي، وعقدة مُطالَب بها على mystnodes.com)",
+      "noderr.requirements.note": "يتصل Android عبر Wi-Fi أو بيانات الجوّال؛ وتحتاج مشاركة اتصال مشغّل الشبكة إلى شريحة SIM فيها بيانات جوّال. ولا ينشر العملاء الآخرون أي متطلب لعنوان IP.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "يحتاج إلى جهاز تعدين Bitcoin من نوع ASIC (Bitaxe أو Antminer) موجَّه إلى mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "رصيد إضافي بنسبة 10% على أول إيداع لك بالبطاقة أو PayPal (لعملاء البروكسي)",
+      "proxybase-xyz.referral.bonus.referee": "+10% على أول إيداع للمشتري",
+      "proxyrack.requirements.note": "توثّق Proxyrack حدًا قدره 500 جهاز لكل حساب، ولا حد لكل عنوان IP. تُقبل عناوين IP لمراكز البيانات لكن يُعاد تصنيفها بسعر أقل.",
+      "repocket.payment.minimum_payout": "$4 ($2 بعد الدفعة الأولى)",
+      "repocket.referral.bonus.referee": "مكافأة $2 في المحفظة عند التسجيل",
+      "repocket.requirements.note": "قد يحدّ Repocket من عدد الأجهزة أو عناوين IP أو الاتصالات لكل حساب. ولا تحدد شروطه أي حد ثابت.",
+      "sia-hostd.requirements.note": "عنوان عام ثابت مع إعادة توجيه المنفذين 9981 (TCP، للإجماع) و9984 (TCP وUDP، لعقود المستأجرين). الاستضافة على مراكز البيانات وخوادم VPS شائعة على Sia. تحتاج المحفظة إلى Siacoin قبل أن تتمكن العقدة من قبول العقود.",
+      "spide.referral.bonus.referee": "مكافأة تسجيل بقيمة $5",
+      "spide.requirements.note": "تُقسَّم حركة المرور عبر عنوان IP عام واحد بين الأجهزة التي تتشاركه، لذا لا يضيف جهاز ثانٍ على الاتصال نفسه شيئًا.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64، وNVIDIA GPU، وNVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4 أضعاف رسوم معاملة Ethereum، وتُرحَّل الأرباح غير المدفوعة الأصغر",
+      "storj.requirements.note": "تتعامل Storj مع العقد على الشبكة الفرعية العامة نفسها /24 بوصفها عقدة واحدة عند استقبال البيانات.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (تلقائيًا)، 0.01 XMR عند الطلب",
+      "supportxmr.requirements.note": "يحتاج إلى برنامج تعدين Monero (XMRig) موجَّه إلى pool.supportxmr.com",
+      "swarm-bee.requirements.note": "يتطلب نقطة نهاية RPC لـ Gnosis Chain، ورهنًا غير قابل للاسترداد قدره 10 xBZZ مع xDAI للغاز على Gnosis Chain، ومنفذ TCP/UDP رقم 1634 يمكن الوصول إليه من الإنترنت.",
+      "teneo.referral.bonus.referee": "+100 Fragments عند التسجيل، و+150 أخرى بمجرد وصولك إلى 480 Fragments",
+      "teneo.requirements.note": "يكسب Beacon واحد فقط لكل اتصال بالإنترنت. أجهزة مراكز البيانات لا تكسب إلا لدى مزوّدي الاستضافة الذين فعّلتهم Teneo، بنصف Fragments ودون نقاط أو مكافأة إحالة. اتصالات VPN لا تكسب أبدًا.",
+      "traffmonetizer.requirements.note": "لا تسمح شروط Traffmonetizer إلا بعنوان IP منزلي، وتحظر الخوادم وشبكات VPN والبروكسيات.",
+      "unmineable.payment.minimum_payout": "تحدده unMineable لكل عملة (0.03 XMR في 2026-11-26)",
+      "unmineable.referral.bonus.referee": "خفض رسوم المنصة من 1% إلى 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "تحصل على 3 GiB يوميًا من بيانات UR المجانية إذا استخدمت 10 MiB على الأقل عبر التطبيق في كلٍّ من يومين منفصلين خلال 90 يومًا من الانضمام. وإلا تنتهي الإحالة.",
+      "wipter.referral.bonus.referee": "مكافأة تسجيل بقيمة $5",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean، بعد أن تخفضه)"
+    },
+    "hi": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (बदला जा सकता है)",
+      "2miners-etc.requirements.note": "2Miners की ओर पॉइंट किया गया ETCHash माइनर ज़रूरी है",
+      "blockcast.payment.minimum_payout": "केवल पॉइंट (अभी कोई टोकन नहीं)",
+      "blockcast.requirements.note": "केवल BEACON (केवल आउटबाउंड, कोई इनबाउंड पोर्ट नहीं; RELAY मोड कभी चालू न करें)। Blockcast/beacon-docker-compose से खुद प्रबंधित, क्योंकि blockcastd, beacond और control-proxy चलाने के लिए /var/run/docker.sock को root के रूप में माउंट करता है, जो CashPilot के बिना-विशेषाधिकार कंटेनर आधार से टकराता है। `blockcastd init` से मिले Hardware ID और Challenge Key के साथ ब्राउज़र में एक बार रजिस्ट्रेशन ज़रूरी है।",
+      "bytebenefit.referral.bonus.referee": "$1 (10,000 Coins) स्वागत बोनस",
+      "bytelixir.referral.bonus.referee": "$1 स्वागत बोनस",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "कूपन SERGIO से Deeper Connect डिवाइस पर 5% छूट",
+      "earnfm.referral.bonus.referee": "$5 शुरुआती बैलेंस",
+      "herominers-kas.payment.minimum_payout": "1 KAS (बदला जा सकता है)",
+      "herominers-kas.requirements.note": "HeroMiners की ओर पॉइंट किया गया Kaspa माइनर ज़रूरी है",
+      "honeygain.referral.bonus.referee": "इस लिंक से $3 साइन-अप बोनस",
+      "idlepay.referral.bonus.referee": "कुछ अतिरिक्त नहीं; यह बोनस रेफ़र किए गए व्यक्ति की कमाई कभी कम नहीं करता",
+      "kryptex-conflux.payment.minimum_payout": "Lightning से 0.00001 BTC (अन्य तरीके अलग-अलग)",
+      "kryptex-ergo.payment.minimum_payout": "Lightning से 0.00001 BTC (दूसरे तरीकों में अलग-अलग)",
+      "kryptex-ergo.requirements.note": "Linux amd64, एक NVIDIA GPU और NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "Lightning से 0.00001 BTC (अन्य तरीके अलग-अलग)",
+      "kryptex-pearl.payment.minimum_payout": "Lightning से 0.00001 BTC (दूसरे तरीकों में अलग-अलग)",
+      "kryptex-pearl.requirements.note": "Linux amd64, Volta (sm_70) या नया NVIDIA GPU, और NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, एक NVIDIA GPU और NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "Lightning से 0.00001 BTC (दूसरे तरीकों में अलग-अलग)",
+      "kryptex-quantus.requirements.note": "Linux amd64, Pascal (GTX 1000), Turing या नया NVIDIA GPU, और NVIDIA Container Toolkit। Volta (V100, TITAN V) काम नहीं करता।",
+      "kryptex-ravencoin.payment.minimum_payout": "Lightning से 0.00001 BTC (दूसरे तरीकों में अलग-अलग)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, एक NVIDIA GPU और NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "Lightning से 0.00001 BTC (अन्य तरीके अलग-अलग)",
+      "kryptex-tari-randomx.payment.minimum_payout": "Lightning से 0.00001 BTC (अन्य तरीके अलग-अलग)",
+      "kryptex-xelis.payment.minimum_payout": "Lightning से 0.00001 BTC (दूसरे तरीकों में अलग-अलग)",
+      "kryptex-xelis.requirements.note": "Linux amd64, एक NVIDIA GPU और NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "Lightning से 0.00001 BTC (अन्य तरीके अलग-अलग)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "आपके नोड के पहले 5 MYST कमाते ही 5 MYST (आवासीय IP, mystnodes.com पर क्लेम किया गया नोड)",
+      "noderr.requirements.note": "Android, Wi-Fi या मोबाइल डेटा से जुड़ता है; कैरियर कनेक्शन शेयर करने के लिए मोबाइल डेटा वाला SIM चाहिए। बाकी क्लाइंट कोई IP आवश्यकता प्रकाशित नहीं करते।",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "mine.ocean.xyz:3334 की ओर पॉइंट किया गया Bitcoin ASIC माइनर (Bitaxe, Antminer) ज़रूरी है",
+      "packetstream.referral.bonus.referee": "आपके पहले कार्ड या PayPal डिपॉज़िट पर 10% बोनस क्रेडिट (प्रॉक्सी ग्राहकों के लिए)",
+      "proxybase-xyz.referral.bonus.referee": "खरीदार के पहले डिपॉज़िट पर +10%",
+      "proxyrack.requirements.note": "Proxyrack प्रति खाता 500 डिवाइस की सीमा बताता है और कोई प्रति-IP सीमा नहीं। डेटासेंटर IP स्वीकार किए जाते हैं पर उन्हें कम दर वाली श्रेणी में रखा जाता है।",
+      "repocket.payment.minimum_payout": "$4 (पहले भुगतान के बाद $2)",
+      "repocket.referral.bonus.referee": "साइन अप पर $2 वॉलेट बोनस",
+      "repocket.requirements.note": "Repocket प्रति खाता डिवाइस, IP या कनेक्शन सीमित कर सकता है। इसकी शर्तों में कोई तय सीमा नहीं दी गई है।",
+      "sia-hostd.requirements.note": "एक स्थिर सार्वजनिक पता, जिस पर पोर्ट 9981 (TCP, consensus) और 9984 (TCP और UDP, किराएदार अनुबंध) फ़ॉरवर्ड हों। Sia पर डेटासेंटर/VPS होस्टिंग आम है। नोड के अनुबंध लेने से पहले वॉलेट में Siacoin होने चाहिए।",
+      "spide.referral.bonus.referee": "$5 साइन-अप बोनस",
+      "spide.requirements.note": "एक सार्वजनिक IP से जाने वाला ट्रैफ़िक उसे शेयर करने वाले डिवाइस में बँट जाता है, इसलिए उसी कनेक्शन पर दूसरा डिवाइस कुछ नहीं जोड़ता।",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, एक NVIDIA GPU और NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "Ethereum ट्रांज़ैक्शन शुल्क का 4 गुना, अभी तक न चुकाई गई छोटी कमाई आगे ले जाई जाती है",
+      "storj.requirements.note": "आने वाले डेटा के लिए Storj एक ही सार्वजनिक /24 सबनेट के नोडों को एक नोड मानता है।",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (अपने-आप), अनुरोध पर 0.01 XMR",
+      "supportxmr.requirements.note": "pool.supportxmr.com की ओर पॉइंट किया गया Monero माइनर (XMRig) ज़रूरी है",
+      "swarm-bee.requirements.note": "Gnosis Chain RPC एंडपॉइंट, 10 xBZZ का वापस न मिलने वाला स्टेक और Gnosis Chain पर गैस के लिए xDAI, और इंटरनेट से पहुँचने योग्य TCP/UDP पोर्ट 1634 ज़रूरी है।",
+      "teneo.referral.bonus.referee": "साइन अप पर +100 Fragments, और 480 Fragments तक पहुँचने पर +150 और",
+      "teneo.requirements.note": "प्रति इंटरनेट कनेक्शन एक Beacon कमाता है। डेटासेंटर मशीनें सिर्फ़ उन होस्टिंग प्रदाताओं पर कमाती हैं जिन्हें Teneo ने चालू किया है, आधे Fragments के साथ और बिना पॉइंट या रेफ़रल बोनस के। VPN कनेक्शन कभी नहीं कमाते।",
+      "traffmonetizer.requirements.note": "Traffmonetizer की शर्तें सिर्फ़ आवासीय IP की अनुमति देती हैं और सर्वर, VPN और प्रॉक्सी मना करती हैं।",
+      "unmineable.payment.minimum_payout": "unMineable हर कॉइन के लिए तय करता है (2026-11-26 को 0.03 XMR)",
+      "unmineable.referral.bonus.referee": "प्लेटफ़ॉर्म शुल्क 1% से घटकर 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "जुड़ने के 90 दिनों के भीतर दो अलग-अलग दिनों में से हर दिन ऐप से कम से कम 10 MiB डेटा इस्तेमाल करने पर रोज़ 3 GiB मुफ़्त UR डेटा मिलता है। वरना रेफ़रल खत्म हो जाता है।",
+      "wipter.referral.bonus.referee": "$5 साइन-अप बोनस",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, आपके घटाने के बाद)"
+    },
+    "id": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (dapat diubah)",
+      "2miners-etc.requirements.note": "Memerlukan miner ETCHash yang diarahkan ke 2Miners",
+      "blockcast.payment.minimum_payout": "Hanya poin (belum ada token)",
+      "blockcast.requirements.note": "Hanya BEACON (khusus koneksi keluar, tanpa port masuk; JANGAN PERNAH aktifkan mode RELAY). Dikelola sendiri lewat Blockcast/beacon-docker-compose karena blockcastd memasang /var/run/docker.sock sebagai root untuk menjalankan beacond dan control-proxy, dan itu bertentangan dengan dasar kontainer tanpa hak istimewa CashPilot. Perlu pendaftaran sekali di browser dengan Hardware ID dan Challenge Key dari `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "Bonus sambutan $1 (10.000 Coins)",
+      "bytelixir.referral.bonus.referee": "Bonus sambutan $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "Diskon 5% untuk perangkat Deeper Connect dengan kupon SERGIO",
+      "earnfm.referral.bonus.referee": "Saldo awal $5",
+      "herominers-kas.payment.minimum_payout": "1 KAS (dapat diubah)",
+      "herominers-kas.requirements.note": "Memerlukan miner Kaspa yang diarahkan ke HeroMiners",
+      "honeygain.referral.bonus.referee": "Bonus pendaftaran $3 dengan tautan ini",
+      "idlepay.referral.bonus.referee": "Tidak ada tambahan; bonus ini tidak pernah mengurangi penghasilan orang yang direferensikan",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC via Lightning (metode lain berbeda)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC melalui Lightning (metode lain bervariasi)",
+      "kryptex-ergo.requirements.note": "Linux amd64, GPU NVIDIA, dan NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC via Lightning (metode lain berbeda)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC melalui Lightning (metode lain bervariasi)",
+      "kryptex-pearl.requirements.note": "Linux amd64, GPU NVIDIA generasi Volta (sm_70) atau lebih baru, dan NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, GPU NVIDIA, dan NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC melalui Lightning (metode lain bervariasi)",
+      "kryptex-quantus.requirements.note": "Linux amd64, GPU NVIDIA generasi Pascal (GTX 1000), Turing atau lebih baru, dan NVIDIA Container Toolkit. Volta (V100, TITAN V) tidak berfungsi.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC melalui Lightning (metode lain bervariasi)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, GPU NVIDIA, dan NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC via Lightning (metode lain berbeda)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC via Lightning (metode lain berbeda)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC melalui Lightning (metode lain bervariasi)",
+      "kryptex-xelis.requirements.note": "Linux amd64, GPU NVIDIA, dan NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC via Lightning (metode lain berbeda)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST begitu node Anda menghasilkan 5 MYST pertamanya (IP residensial, node diklaim di mystnodes.com)",
+      "noderr.requirements.note": "Android terhubung melalui Wi-Fi atau data seluler; berbagi koneksi operator memerlukan SIM dengan data seluler. Klien lainnya tidak memublikasikan persyaratan IP.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Memerlukan miner ASIC Bitcoin (Bitaxe, Antminer) yang diarahkan ke mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "Bonus kredit 10% untuk setoran pertama Anda dengan kartu atau PayPal (pelanggan proxy)",
+      "proxybase-xyz.referral.bonus.referee": "+10% pada setoran pertama pembeli",
+      "proxyrack.requirements.note": "Proxyrack mendokumentasikan batas 500 perangkat per AKUN dan tanpa batas per IP. IP pusat data diterima tetapi diklasifikasikan ulang ke tarif lebih rendah.",
+      "repocket.payment.minimum_payout": "$4 ($2 setelah pembayaran pertama)",
+      "repocket.referral.bonus.referee": "Bonus dompet $2 saat mendaftar",
+      "repocket.requirements.note": "Repocket dapat membatasi perangkat, IP, atau koneksi per akun. Ketentuannya tidak menyebutkan batas yang pasti.",
+      "sia-hostd.requirements.note": "Alamat publik yang stabil dengan port 9981 (TCP, konsensus) dan 9984 (TCP dan UDP, kontrak penyewa) diteruskan. Hosting di pusat data/VPS umum di Sia. Dompet memerlukan Siacoin sebelum node dapat menerima kontrak.",
+      "spide.referral.bonus.referee": "Bonus pendaftaran $5",
+      "spide.requirements.note": "Lalu lintas melalui satu IP publik dibagi di antara perangkat yang memakainya, jadi perangkat kedua di koneksi yang sama tidak menambah apa pun.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, GPU NVIDIA, dan NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4x biaya transaksi Ethereum, penghasilan belum dibayar yang lebih kecil dibawa ke bulan berikutnya",
+      "storj.requirements.note": "Untuk data masuk, Storj memperlakukan node di subnet publik /24 yang sama sebagai satu node.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (otomatis), 0.01 XMR sesuai permintaan",
+      "supportxmr.requirements.note": "Memerlukan miner Monero (XMRig) yang diarahkan ke pool.supportxmr.com",
+      "swarm-bee.requirements.note": "Memerlukan endpoint RPC Gnosis Chain, stake 10 xBZZ yang tidak dapat dikembalikan ditambah xDAI untuk gas di Gnosis Chain, dan port TCP/UDP 1634 yang dapat dijangkau dari internet.",
+      "teneo.referral.bonus.referee": "+100 Fragments saat mendaftar, dan +150 lagi begitu Anda mencapai 480 Fragments",
+      "teneo.requirements.note": "Hanya satu Beacon yang menghasilkan per koneksi internet. Mesin pusat data hanya menghasilkan di penyedia hosting yang telah diaktifkan Teneo, dengan separuh Fragments dan tanpa poin atau bonus referal. Koneksi VPN tidak pernah menghasilkan.",
+      "traffmonetizer.requirements.note": "Ketentuan layanan Traffmonetizer hanya mengizinkan IP residensial dan melarang server, VPN, dan proxy.",
+      "unmineable.payment.minimum_payout": "Ditetapkan per koin oleh unMineable (0.03 XMR pada 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Biaya platform diturunkan dari 1% menjadi 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "Anda mendapat 3 GiB data UR gratis per hari setelah menggunakan setidaknya 10 MiB melalui aplikasi pada masing-masing dari dua hari berbeda dalam 90 hari sejak bergabung. Jika tidak, referal berakhir.",
+      "wipter.referral.bonus.referee": "Bonus pendaftaran $5",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, setelah Anda menurunkannya)"
+    },
+    "vi": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (có thể điều chỉnh)",
+      "2miners-etc.requirements.note": "Cần một máy đào ETCHash trỏ tới 2Miners",
+      "blockcast.payment.minimum_payout": "Chỉ điểm (chưa có token)",
+      "blockcast.requirements.note": "Chỉ BEACON (chỉ kết nối đi ra, không có cổng vào; KHÔNG BAO GIỜ bật chế độ RELAY). Tự quản lý qua Blockcast/beacon-docker-compose vì blockcastd gắn /var/run/docker.sock với quyền root để chạy beacond và control-proxy, điều này mâu thuẫn với nền tảng container không đặc quyền của CashPilot. Cần đăng ký một lần trên trình duyệt bằng Hardware ID và Challenge Key do `blockcastd init` in ra.",
+      "bytebenefit.referral.bonus.referee": "Thưởng chào mừng $1 (10.000 Coins)",
+      "bytelixir.referral.bonus.referee": "Thưởng chào mừng $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "Giảm 5% cho thiết bị Deeper Connect với mã giảm giá SERGIO",
+      "earnfm.referral.bonus.referee": "Số dư khởi đầu $5",
+      "herominers-kas.payment.minimum_payout": "1 KAS (có thể điều chỉnh)",
+      "herominers-kas.requirements.note": "Cần một máy đào Kaspa trỏ tới HeroMiners",
+      "honeygain.referral.bonus.referee": "Thưởng đăng ký $3 với liên kết này",
+      "idlepay.referral.bonus.referee": "Không có gì thêm; khoản thưởng không bao giờ làm giảm thu nhập của người được giới thiệu",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC qua Lightning (các phương thức khác tùy loại)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC qua Lightning (các phương thức khác thay đổi)",
+      "kryptex-ergo.requirements.note": "Linux amd64, một GPU NVIDIA và NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC qua Lightning (các phương thức khác tùy loại)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC qua Lightning (các phương thức khác thay đổi)",
+      "kryptex-pearl.requirements.note": "Linux amd64, một GPU NVIDIA từ Volta (sm_70) trở lên, và NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, một GPU NVIDIA và NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC qua Lightning (các phương thức khác thay đổi)",
+      "kryptex-quantus.requirements.note": "Linux amd64, một GPU NVIDIA Pascal (GTX 1000), Turing trở lên, và NVIDIA Container Toolkit. Volta (V100, TITAN V) không hoạt động.",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC qua Lightning (các phương thức khác thay đổi)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, một GPU NVIDIA và NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC qua Lightning (các phương thức khác tùy loại)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC qua Lightning (các phương thức khác tùy loại)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC qua Lightning (các phương thức khác thay đổi)",
+      "kryptex-xelis.requirements.note": "Linux amd64, một GPU NVIDIA và NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC qua Lightning (các phương thức khác tùy loại)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST khi nút của bạn kiếm được 5 MYST đầu tiên (IP dân cư, nút đã được nhận trên mystnodes.com)",
+      "noderr.requirements.note": "Android kết nối qua Wi-Fi hoặc dữ liệu di động; để chia sẻ kết nối của nhà mạng cần SIM có dữ liệu di động. Các client khác không công bố yêu cầu nào về IP.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Cần một máy đào ASIC Bitcoin (Bitaxe, Antminer) trỏ tới mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "Tín dụng thưởng 10% cho lần nạp tiền đầu tiên bằng thẻ hoặc PayPal (khách hàng proxy)",
+      "proxybase-xyz.referral.bonus.referee": "+10% cho lần nạp đầu tiên của người mua",
+      "proxyrack.requirements.note": "Proxyrack ghi nhận giới hạn 500 thiết bị mỗi TÀI KHOẢN và không giới hạn theo IP. IP trung tâm dữ liệu được chấp nhận nhưng bị xếp lại vào mức trả thấp hơn.",
+      "repocket.payment.minimum_payout": "$4 ($2 sau lần thanh toán đầu tiên)",
+      "repocket.referral.bonus.referee": "Thưởng $2 vào ví khi đăng ký",
+      "repocket.requirements.note": "Repocket có thể giới hạn số thiết bị, IP hoặc kết nối mỗi tài khoản. Điều khoản của họ không đưa ra giới hạn cố định nào.",
+      "sia-hostd.requirements.note": "Một địa chỉ công khai ổn định với các cổng 9981 (TCP, đồng thuận) và 9984 (TCP và UDP, hợp đồng người thuê) được chuyển tiếp. Thuê máy chủ ở trung tâm dữ liệu/VPS là phổ biến trên Sia. Ví cần có Siacoin trước khi nút nhận được hợp đồng.",
+      "spide.referral.bonus.referee": "Thưởng đăng ký $5",
+      "spide.requirements.note": "Lưu lượng qua một IP công khai được chia cho các thiết bị dùng chung IP đó, nên thiết bị thứ hai trên cùng kết nối không thêm được gì.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, một GPU NVIDIA và NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "Gấp 4 lần phí giao dịch Ethereum, thu nhập chưa được trả nhỏ hơn được chuyển sang kỳ sau",
+      "storj.requirements.note": "Khi phân bổ dữ liệu đến, Storj coi các nút trong cùng một mạng con công cộng /24 là một nút.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (tự động), 0.01 XMR theo yêu cầu",
+      "supportxmr.requirements.note": "Cần một máy đào Monero (XMRig) trỏ tới pool.supportxmr.com",
+      "swarm-bee.requirements.note": "Cần endpoint RPC của Gnosis Chain, stake không hoàn lại 10 xBZZ cùng xDAI làm gas trên Gnosis Chain, và cổng TCP/UDP 1634 truy cập được từ internet.",
+      "teneo.referral.bonus.referee": "+100 Fragments khi đăng ký, và thêm +150 khi bạn đạt 480 Fragments",
+      "teneo.requirements.note": "Mỗi kết nối internet chỉ một Beacon kiếm tiền. Máy ở trung tâm dữ liệu chỉ kiếm được trên các nhà cung cấp máy chủ mà Teneo đã cho phép, với một nửa Fragments và không có điểm hay thưởng giới thiệu. Kết nối VPN không bao giờ kiếm được.",
+      "traffmonetizer.requirements.note": "Điều khoản của Traffmonetizer chỉ cho phép IP dân cư và cấm máy chủ, VPN và proxy.",
+      "unmineable.payment.minimum_payout": "unMineable đặt theo từng đồng coin (0.03 XMR vào ngày 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Phí nền tảng giảm từ 1% xuống 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "Bạn nhận 3 GiB dữ liệu UR miễn phí mỗi ngày nếu dùng ít nhất 10 MiB qua ứng dụng vào mỗi ngày trong hai ngày khác nhau, trong vòng 90 ngày kể từ khi tham gia. Nếu không, việc giới thiệu sẽ kết thúc.",
+      "wipter.referral.bonus.referee": "Thưởng đăng ký $5",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, sau khi bạn hạ ngưỡng)"
+    },
+    "th": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (ปรับได้)",
+      "2miners-etc.requirements.note": "ต้องมีเครื่องขุด ETCHash ที่ชี้ไปที่ 2Miners",
+      "blockcast.payment.minimum_payout": "คะแนนเท่านั้น (ยังไม่มีโทเคน)",
+      "blockcast.requirements.note": "BEACON เท่านั้น (ขาออกเท่านั้น ไม่มีพอร์ตขาเข้า ห้ามเปิดโหมด RELAY เด็ดขาด) จัดการเองผ่าน Blockcast/beacon-docker-compose เพราะ blockcastd เมานต์ /var/run/docker.sock ในฐานะ root เพื่อเปิด beacond และ control-proxy ซึ่งขัดกับพื้นฐานคอนเทนเนอร์ไร้สิทธิพิเศษของ CashPilot ต้องลงทะเบียนในเบราว์เซอร์หนึ่งครั้งด้วย Hardware ID และ Challenge Key จาก `blockcastd init`",
+      "bytebenefit.referral.bonus.referee": "โบนัสต้อนรับ $1 (10,000 Coins)",
+      "bytelixir.referral.bonus.referee": "โบนัสต้อนรับ $1",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "ลด 5% สำหรับอุปกรณ์ Deeper Connect ด้วยคูปอง SERGIO",
+      "earnfm.referral.bonus.referee": "ยอดเริ่มต้น $5",
+      "herominers-kas.payment.minimum_payout": "1 KAS (ปรับได้)",
+      "herominers-kas.requirements.note": "ต้องมีเครื่องขุด Kaspa ที่ชี้ไปที่ HeroMiners",
+      "honeygain.referral.bonus.referee": "โบนัสสมัคร $3 เมื่อใช้ลิงก์นี้",
+      "idlepay.referral.bonus.referee": "ไม่ได้รับอะไรเพิ่ม โบนัสนี้ไม่ลดรายได้ของผู้ที่ได้รับการแนะนำ",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC ผ่าน Lightning (วิธีอื่นแตกต่างกัน)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC ผ่าน Lightning (ช่องทางอื่นแตกต่างกัน)",
+      "kryptex-ergo.requirements.note": "Linux amd64, GPU NVIDIA และ NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC ผ่าน Lightning (วิธีอื่นแตกต่างกัน)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC ผ่าน Lightning (ช่องทางอื่นแตกต่างกัน)",
+      "kryptex-pearl.requirements.note": "Linux amd64, GPU NVIDIA ตั้งแต่ Volta (sm_70) ขึ้นไป และ NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, GPU NVIDIA และ NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC ผ่าน Lightning (ช่องทางอื่นแตกต่างกัน)",
+      "kryptex-quantus.requirements.note": "Linux amd64, GPU NVIDIA รุ่น Pascal (GTX 1000), Turing ขึ้นไป และ NVIDIA Container Toolkit ส่วน Volta (V100, TITAN V) ใช้งานไม่ได้",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC ผ่าน Lightning (ช่องทางอื่นแตกต่างกัน)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, GPU NVIDIA และ NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC ผ่าน Lightning (วิธีอื่นแตกต่างกัน)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC ผ่าน Lightning (วิธีอื่นแตกต่างกัน)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC ผ่าน Lightning (ช่องทางอื่นแตกต่างกัน)",
+      "kryptex-xelis.requirements.note": "Linux amd64, GPU NVIDIA และ NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC ผ่าน Lightning (วิธีอื่นแตกต่างกัน)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST เมื่อโหนดได้รับ 5 MYST แรก (IP ที่อยู่อาศัย และเคลมโหนดบน mystnodes.com แล้ว)",
+      "noderr.requirements.note": "Android เชื่อมต่อผ่าน Wi-Fi หรืออินเทอร์เน็ตมือถือ การแชร์การเชื่อมต่อของผู้ให้บริการเครือข่ายต้องมี SIM ที่มีอินเทอร์เน็ตมือถือ ไคลเอนต์อื่นไม่ได้เผยแพร่ข้อกำหนดด้าน IP",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "ต้องมีเครื่องขุด ASIC สำหรับ Bitcoin (Bitaxe, Antminer) ที่ชี้ไปที่ mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "เครดิตโบนัส 10% สำหรับการฝากเงินครั้งแรกด้วยบัตรหรือ PayPal (ลูกค้าพร็อกซี)",
+      "proxybase-xyz.referral.bonus.referee": "+10% ในการฝากเงินครั้งแรกของผู้ซื้อ",
+      "proxyrack.requirements.note": "Proxyrack ระบุขีดจำกัด 500 อุปกรณ์ต่อบัญชี และไม่มีขีดจำกัดต่อ IP รับ IP ศูนย์ข้อมูลแต่จะจัดเป็นอัตราที่ต่ำกว่า",
+      "repocket.payment.minimum_payout": "$4 ($2 หลังการจ่ายเงินครั้งแรก)",
+      "repocket.referral.bonus.referee": "โบนัส $2 เข้ากระเป๋าเงินเมื่อสมัคร",
+      "repocket.requirements.note": "Repocket อาจจำกัดจำนวนอุปกรณ์ IP หรือการเชื่อมต่อต่อบัญชี ข้อกำหนดไม่ได้ระบุขีดจำกัดที่แน่นอน",
+      "sia-hostd.requirements.note": "ที่อยู่สาธารณะที่คงที่ พร้อมส่งต่อพอร์ต 9981 (TCP, consensus) และ 9984 (TCP และ UDP, สัญญาของผู้เช่า) การโฮสต์บนศูนย์ข้อมูล/VPS เป็นเรื่องปกติบน Sia กระเป๋าเงินต้องมี Siacoin ก่อนที่โหนดจะรับสัญญาได้",
+      "spide.referral.bonus.referee": "โบนัสสมัคร $5",
+      "spide.requirements.note": "ทราฟฟิกผ่าน IP สาธารณะหนึ่ง IP จะถูกแบ่งระหว่างอุปกรณ์ที่ใช้ร่วมกัน อุปกรณ์เครื่องที่สองบนการเชื่อมต่อเดียวกันจึงไม่ได้เพิ่มอะไร",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, GPU NVIDIA และ NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4 เท่าของค่าธรรมเนียมธุรกรรม Ethereum รายได้ที่ยังไม่ได้จ่ายซึ่งน้อยกว่านั้นจะยกไปเดือนถัดไป",
+      "storj.requirements.note": "สำหรับข้อมูลขาเข้า Storj นับโหนดในซับเน็ตสาธารณะ /24 เดียวกันเป็นโหนดเดียว",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (อัตโนมัติ), 0.01 XMR เมื่อร้องขอ",
+      "supportxmr.requirements.note": "ต้องมีเครื่องขุด Monero (XMRig) ที่ชี้ไปที่ pool.supportxmr.com",
+      "swarm-bee.requirements.note": "ต้องมีเอนด์พอยต์ RPC ของ Gnosis Chain สเตก 10 xBZZ แบบไม่คืนเงินพร้อม xDAI เป็นค่าแก๊สบน Gnosis Chain และพอร์ต TCP/UDP 1634 ที่เข้าถึงได้จากอินเทอร์เน็ต",
+      "teneo.referral.bonus.referee": "+100 Fragments เมื่อสมัคร และเพิ่มอีก +150 เมื่อได้ถึง 480 Fragments",
+      "teneo.requirements.note": "มี Beacon เพียงตัวเดียวที่มีรายได้ต่อการเชื่อมต่ออินเทอร์เน็ตหนึ่งเส้น เครื่องในศูนย์ข้อมูลมีรายได้เฉพาะบนผู้ให้บริการโฮสติ้งที่ Teneo เปิดให้ ได้ Fragments ครึ่งหนึ่ง และไม่มีคะแนนหรือโบนัสการแนะนำ การเชื่อมต่อผ่าน VPN จะไม่มีรายได้เลย",
+      "traffmonetizer.requirements.note": "ข้อกำหนดการให้บริการของ Traffmonetizer อนุญาตเฉพาะ IP ที่อยู่อาศัย และห้ามใช้เซิร์ฟเวอร์ VPN และพร็อกซี",
+      "unmineable.payment.minimum_payout": "unMineable กำหนดต่อเหรียญ (0.03 XMR เมื่อ 2026-11-26)",
+      "unmineable.referral.bonus.referee": "ค่าธรรมเนียมแพลตฟอร์มลดจาก 1% เหลือ 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "รับข้อมูล UR ฟรี 3 GiB ต่อวันเมื่อใช้ข้อมูลผ่านแอปอย่างน้อย 10 MiB ในแต่ละวันของสองวันแยกกัน ภายใน 90 วันหลังเข้าร่วม มิฉะนั้นการแนะนำจะสิ้นสุด",
+      "wipter.referral.bonus.referee": "โบนัสสมัคร $5",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean หลังจากลดเกณฑ์แล้ว)"
+    },
+    "zh-Hans": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC（可调整）",
+      "2miners-etc.requirements.note": "需要一台指向 2Miners 的 ETCHash 矿机",
+      "blockcast.payment.minimum_payout": "只有积分（尚无代币）",
+      "blockcast.requirements.note": "仅限 BEACON（仅出站，无入站端口；切勿开启 RELAY 模式）。通过 Blockcast/beacon-docker-compose 自行管理，因为 blockcastd 以 root 身份挂载 /var/run/docker.sock 来启动 beacond 和 control-proxy，这与 CashPilot 的无特权容器基线相冲突。需要用 `blockcastd init` 给出的 Hardware ID 和 Challenge Key 在浏览器中注册一次。",
+      "bytebenefit.referral.bonus.referee": "$1（10,000 Coins）欢迎奖励",
+      "bytelixir.referral.bonus.referee": "$1 欢迎奖励",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "使用优惠码 SERGIO 购买 Deeper Connect 设备可享 5% 折扣",
+      "earnfm.referral.bonus.referee": "$5 初始余额",
+      "herominers-kas.payment.minimum_payout": "1 KAS（可调整）",
+      "herominers-kas.requirements.note": "需要一台指向 HeroMiners 的 Kaspa 矿机",
+      "honeygain.referral.bonus.referee": "通过此链接注册可获 $3 奖励",
+      "idlepay.referral.bonus.referee": "没有额外奖励；该奖励绝不会减少被推荐人的收益",
+      "kryptex-conflux.payment.minimum_payout": "通过 Lightning 0.00001 BTC（其他方式各不相同）",
+      "kryptex-ergo.payment.minimum_payout": "通过 Lightning 为 0.00001 BTC（其他方式各不相同）",
+      "kryptex-ergo.requirements.note": "Linux amd64、一张 NVIDIA GPU 以及 NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "通过 Lightning 0.00001 BTC（其他方式各不相同）",
+      "kryptex-pearl.payment.minimum_payout": "通过 Lightning 为 0.00001 BTC（其他方式各不相同）",
+      "kryptex-pearl.requirements.note": "Linux amd64、Volta（sm_70）或更新架构的 NVIDIA GPU，以及 NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64、一张 NVIDIA GPU 以及 NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "通过 Lightning 为 0.00001 BTC（其他方式各不相同）",
+      "kryptex-quantus.requirements.note": "Linux amd64、Pascal（GTX 1000）、Turing 或更新架构的 NVIDIA GPU，以及 NVIDIA Container Toolkit。Volta（V100、TITAN V）无法使用。",
+      "kryptex-ravencoin.payment.minimum_payout": "通过 Lightning 为 0.00001 BTC（其他方式各不相同）",
+      "kryptex-ravencoin.requirements.note": "Linux amd64、一张 NVIDIA GPU 以及 NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "通过 Lightning 0.00001 BTC（其他方式各不相同）",
+      "kryptex-tari-randomx.payment.minimum_payout": "通过 Lightning 0.00001 BTC（其他方式各不相同）",
+      "kryptex-xelis.payment.minimum_payout": "通过 Lightning 为 0.00001 BTC（其他方式各不相同）",
+      "kryptex-xelis.requirements.note": "Linux amd64、一张 NVIDIA GPU 以及 NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "通过 Lightning 0.00001 BTC（其他方式各不相同）",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "你的节点赚到首个 5 MYST 后奖励 5 MYST（住宅 IP，且已在 mystnodes.com 上认领节点）",
+      "noderr.requirements.note": "Android 可通过 Wi-Fi 或移动数据连接；共享运营商连接需要一张开通移动数据的 SIM 卡。其他客户端没有公布 IP 要求。",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "需要一台指向 mine.ocean.xyz:3334 的比特币 ASIC 矿机（Bitaxe、Antminer）",
+      "packetstream.referral.bonus.referee": "首次用银行卡或 PayPal 充值可获 10% 赠送额度（代理客户）",
+      "proxybase-xyz.referral.bonus.referee": "买家首次充值额外 +10%",
+      "proxyrack.requirements.note": "Proxyrack 的文档规定每个账户最多 500 台设备，没有每个 IP 的上限。接受数据中心 IP，但会被重新归类为较低的费率。",
+      "repocket.payment.minimum_payout": "$4（首次付款后为 $2）",
+      "repocket.referral.bonus.referee": "注册即获 $2 钱包奖励",
+      "repocket.requirements.note": "Repocket 可能会限制每个账户的设备、IP 或连接数量。其条款没有给出固定上限。",
+      "sia-hostd.requirements.note": "需要一个稳定的公网地址，并转发端口 9981（TCP，共识）和 9984（TCP 和 UDP，租用合约）。在 Sia 上使用数据中心/VPS 托管很常见。节点开始接受合约之前，钱包中需要有 Siacoin。",
+      "spide.referral.bonus.referee": "$5 注册奖励",
+      "spide.requirements.note": "同一个公网 IP 上的流量会在共享该 IP 的设备之间分配，因此同一网络连接上的第二台设备不会带来额外收益。",
+      "srbminer-multi.payment.minimum_payout": "1 PRL（HeroMiners）",
+      "srbminer-multi.requirements.note": "Linux amd64、一张 NVIDIA GPU 以及 NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "以太坊交易手续费的 4 倍，更少的未付收益顺延",
+      "storj.requirements.note": "分配传入数据时，Storj 将同一公网 /24 子网内的节点视为一个节点。",
+      "supportxmr.payment.minimum_payout": "0.1 XMR（自动），按需申请为 0.01 XMR",
+      "supportxmr.requirements.note": "需要一个指向 pool.supportxmr.com 的门罗币挖矿程序（XMRig）",
+      "swarm-bee.requirements.note": "需要 Gnosis Chain RPC 端点、10 xBZZ 的不可退还质押以及 Gnosis Chain 上用于 gas 的 xDAI，并且 TCP/UDP 1634 端口需可从互联网访问。",
+      "teneo.referral.bonus.referee": "注册时 +100 Fragments，达到 480 Fragments 后再 +150",
+      "teneo.requirements.note": "每个网络连接只有一个 Beacon 产生收益。数据中心机器只在 Teneo 已启用的托管服务商上产生收益，Fragments 减半，且没有积分和推荐奖励。VPN 连接永远不会产生收益。",
+      "traffmonetizer.requirements.note": "Traffmonetizer 的条款只允许住宅 IP，并禁止服务器、VPN 和代理。",
+      "unmineable.payment.minimum_payout": "由 unMineable 按币种设定（2026-11-26 为 0.03 XMR）",
+      "unmineable.referral.bonus.referee": "平台费从 1% 降至 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "加入后 90 天内，在两个不同的日子里各通过应用使用至少 10 MiB 流量，即可每天获得 3 GiB 免费 UR 流量。否则推荐关系终止。",
+      "wipter.referral.bonus.referee": "$5 注册奖励",
+      "xmrig.payment.minimum_payout": "0.003 XMR（MoneroOcean，需你自行调低）"
+    },
+    "ko": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (조정 가능)",
+      "2miners-etc.requirements.note": "2Miners를 가리키는 ETCHash 채굴기가 필요합니다",
+      "blockcast.payment.minimum_payout": "포인트만(아직 토큰 없음)",
+      "blockcast.requirements.note": "BEACON 전용입니다(아웃바운드 전용, 인바운드 포트 없음. RELAY 모드는 절대 켜지 마십시오). blockcastd가 beacond와 control-proxy를 실행하려고 /var/run/docker.sock을 root로 마운트하여 CashPilot의 비특권 컨테이너 기준과 충돌하므로, Blockcast/beacon-docker-compose로 직접 관리합니다. `blockcastd init`이 출력하는 Hardware ID와 Challenge Key로 브라우저에서 한 번 등록해야 합니다.",
+      "bytebenefit.referral.bonus.referee": "$1(10,000 Coins) 환영 보너스",
+      "bytelixir.referral.bonus.referee": "$1 환영 보너스",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "쿠폰 SERGIO로 Deeper Connect 기기 5% 할인",
+      "earnfm.referral.bonus.referee": "$5 시작 잔액",
+      "herominers-kas.payment.minimum_payout": "1 KAS (조정 가능)",
+      "herominers-kas.requirements.note": "HeroMiners를 가리키는 Kaspa 채굴기가 필요합니다",
+      "honeygain.referral.bonus.referee": "이 링크로 가입 시 $3 보너스",
+      "idlepay.referral.bonus.referee": "추가 혜택 없음. 보너스로 인해 추천받은 사용자의 수익이 줄어들지 않습니다",
+      "kryptex-conflux.payment.minimum_payout": "Lightning으로 0.00001 BTC(다른 방법은 다름)",
+      "kryptex-ergo.payment.minimum_payout": "Lightning으로 0.00001 BTC(다른 방법은 다름)",
+      "kryptex-ergo.requirements.note": "Linux amd64, NVIDIA GPU, NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "Lightning으로 0.00001 BTC(다른 방법은 다름)",
+      "kryptex-pearl.payment.minimum_payout": "Lightning으로 0.00001 BTC(다른 방법은 다름)",
+      "kryptex-pearl.requirements.note": "Linux amd64, Volta(sm_70) 이상의 NVIDIA GPU, NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, NVIDIA GPU, NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "Lightning으로 0.00001 BTC(다른 방법은 다름)",
+      "kryptex-quantus.requirements.note": "Linux amd64, Pascal(GTX 1000), Turing 이상의 NVIDIA GPU, NVIDIA Container Toolkit. Volta(V100, TITAN V)는 작동하지 않습니다.",
+      "kryptex-ravencoin.payment.minimum_payout": "Lightning으로 0.00001 BTC(다른 방법은 다름)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, NVIDIA GPU, NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "Lightning으로 0.00001 BTC(다른 방법은 다름)",
+      "kryptex-tari-randomx.payment.minimum_payout": "Lightning으로 0.00001 BTC(다른 방법은 다름)",
+      "kryptex-xelis.payment.minimum_payout": "Lightning으로 0.00001 BTC(다른 방법은 다름)",
+      "kryptex-xelis.requirements.note": "Linux amd64, NVIDIA GPU, NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "Lightning으로 0.00001 BTC(다른 방법은 다름)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "노드가 처음 5 MYST를 벌면 5 MYST(가정용 IP, mystnodes.com에서 노드 등록 필요)",
+      "noderr.requirements.note": "Android는 Wi-Fi 또는 모바일 데이터로 연결됩니다. 통신사 연결을 공유하려면 모바일 데이터가 있는 SIM이 필요합니다. 다른 클라이언트는 IP 요구 사항을 공개하지 않습니다.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "mine.ocean.xyz:3334를 가리키는 Bitcoin ASIC 채굴기(Bitaxe, Antminer)가 필요합니다",
+      "packetstream.referral.bonus.referee": "첫 카드 또는 PayPal 입금 시 10% 보너스 크레딧(프록시 고객)",
+      "proxybase-xyz.referral.bonus.referee": "구매자의 첫 입금 시 +10%",
+      "proxyrack.requirements.note": "Proxyrack은 계정당 기기 500대 제한을 명시하며 IP당 제한은 없습니다. 데이터 센터 IP는 허용되지만 더 낮은 요율로 재분류됩니다.",
+      "repocket.payment.minimum_payout": "$4(첫 지급 이후 $2)",
+      "repocket.referral.bonus.referee": "가입 시 $2 지갑 보너스",
+      "repocket.requirements.note": "Repocket은 계정당 기기, IP 또는 연결 수를 제한할 수 있습니다. 약관에는 정해진 제한이 없습니다.",
+      "sia-hostd.requirements.note": "포트 9981(TCP, 합의)과 9984(TCP 및 UDP, 임차인 계약)가 포워딩된 안정적인 공개 주소가 필요합니다. Sia에서는 데이터 센터/VPS 호스팅이 흔합니다. 노드가 계약을 받으려면 지갑에 Siacoin이 있어야 합니다.",
+      "spide.referral.bonus.referee": "$5 가입 보너스",
+      "spide.requirements.note": "공개 IP 하나를 통한 트래픽은 그 IP를 공유하는 기기들 사이에 나뉘므로, 같은 연결에 두 번째 기기를 추가해도 늘어나는 것이 없습니다.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL(HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, NVIDIA GPU, NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "Ethereum 거래 수수료의 4x, 그보다 적은 미지급 수익은 이월",
+      "storj.requirements.note": "Storj는 수신 데이터를 배정할 때 같은 공인 /24 서브넷의 노드들을 하나의 노드로 취급합니다.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR(자동), 요청 시 0.01 XMR",
+      "supportxmr.requirements.note": "pool.supportxmr.com을 가리키는 Monero 채굴기(XMRig)가 필요합니다",
+      "swarm-bee.requirements.note": "Gnosis Chain RPC 엔드포인트, 환불 불가 10 xBZZ 스테이크와 Gnosis Chain 가스비용 xDAI, 인터넷에서 접근 가능한 TCP/UDP 포트 1634가 필요합니다.",
+      "teneo.referral.bonus.referee": "가입 시 +100 Fragments, 480 Fragments에 도달하면 +150 추가",
+      "teneo.requirements.note": "인터넷 연결당 Beacon 하나만 수익을 냅니다. 데이터 센터 머신은 Teneo가 허용한 호스팅 제공업체에서만, Fragments 절반으로, 포인트와 추천 보너스 없이 법니다. VPN 연결은 절대 수익을 내지 않습니다.",
+      "traffmonetizer.requirements.note": "Traffmonetizer 이용 약관은 가정용 IP만 허용하며 서버, VPN, 프록시를 금지합니다.",
+      "unmineable.payment.minimum_payout": "unMineable이 코인마다 정함(2026-11-26 기준 0.03 XMR)",
+      "unmineable.referral.bonus.referee": "플랫폼 수수료 1%에서 0.75%로 인하",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "가입 후 90일 이내에 서로 다른 두 날에 앱으로 각각 10 MiB 이상의 데이터를 사용하면 하루 3 GiB의 무료 UR 데이터를 받습니다. 조건을 충족하지 않으면 추천이 종료됩니다.",
+      "wipter.referral.bonus.referee": "$5 가입 보너스",
+      "xmrig.payment.minimum_payout": "0.003 XMR(MoneroOcean, 기준액을 낮춘 경우)"
+    },
+    "fil": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC (nababago)",
+      "2miners-etc.requirements.note": "Kailangan ng ETCHash miner na nakaturo sa 2Miners",
+      "blockcast.payment.minimum_payout": "Points lang (wala pang token)",
+      "blockcast.requirements.note": "BEACON lang (papalabas lang, walang papasok na port; HUWAG KAILANMAN i-on ang RELAY mode). Ikaw ang namamahala gamit ang Blockcast/beacon-docker-compose, dahil nagma-mount ang blockcastd ng /var/run/docker.sock bilang root para patakbuhin ang beacond at control-proxy, na salungat sa unprivileged container baseline ng CashPilot. Kailangan ng isang beses na pag-register sa browser gamit ang Hardware ID at Challenge Key mula sa `blockcastd init`.",
+      "bytebenefit.referral.bonus.referee": "$1 (10,000 Coins) na welcome bonus",
+      "bytelixir.referral.bonus.referee": "$1 na greeting bonus",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "5% diskwento sa Deeper Connect device gamit ang coupon na SERGIO",
+      "earnfm.referral.bonus.referee": "$5 na panimulang balanse",
+      "herominers-kas.payment.minimum_payout": "1 KAS (nababago)",
+      "herominers-kas.requirements.note": "Kailangan ng Kaspa miner na nakaturo sa HeroMiners",
+      "honeygain.referral.bonus.referee": "$3 na sign-up bonus gamit ang link na ito",
+      "idlepay.referral.bonus.referee": "Walang dagdag; hindi kailanman binabawasan ng bonus ang kinikita ng referee",
+      "kryptex-conflux.payment.minimum_payout": "0.00001 BTC sa Lightning (iba-iba sa ibang paraan)",
+      "kryptex-ergo.payment.minimum_payout": "0.00001 BTC sa Lightning (iba-iba sa ibang paraan)",
+      "kryptex-ergo.requirements.note": "Linux amd64, isang NVIDIA GPU at NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "0.00001 BTC sa Lightning (iba-iba sa ibang paraan)",
+      "kryptex-pearl.payment.minimum_payout": "0.00001 BTC sa Lightning (iba-iba sa ibang paraan)",
+      "kryptex-pearl.requirements.note": "Linux amd64, isang NVIDIA GPU na Volta (sm_70) o mas bago, at NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64, isang NVIDIA GPU at NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "0.00001 BTC sa Lightning (iba-iba sa ibang paraan)",
+      "kryptex-quantus.requirements.note": "Linux amd64, isang NVIDIA GPU na Pascal (GTX 1000), Turing o mas bago, at NVIDIA Container Toolkit. Hindi gumagana ang Volta (V100, TITAN V).",
+      "kryptex-ravencoin.payment.minimum_payout": "0.00001 BTC sa Lightning (iba-iba sa ibang paraan)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64, isang NVIDIA GPU at NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "0.00001 BTC sa Lightning (iba-iba sa ibang paraan)",
+      "kryptex-tari-randomx.payment.minimum_payout": "0.00001 BTC sa Lightning (iba-iba sa ibang paraan)",
+      "kryptex-xelis.payment.minimum_payout": "0.00001 BTC sa Lightning (iba-iba sa ibang paraan)",
+      "kryptex-xelis.requirements.note": "Linux amd64, isang NVIDIA GPU at NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "0.00001 BTC sa Lightning (iba-iba sa ibang paraan)",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "5 MYST kapag kumita na ang node mo ng unang 5 MYST nito (residential IP, node na na-claim sa mystnodes.com)",
+      "noderr.requirements.note": "Kumokonekta ang Android sa Wi-Fi o mobile data; ang pag-share ng carrier connection ay kailangan ng SIM na may mobile data. Walang inilalathalang IP requirement ang ibang client.",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "Kailangan ng Bitcoin ASIC miner (isang Bitaxe, isang Antminer) na nakaturo sa mine.ocean.xyz:3334",
+      "packetstream.referral.bonus.referee": "10% na bonus credit sa una mong deposito gamit ang card o PayPal (para sa mga proxy customer)",
+      "proxybase-xyz.referral.bonus.referee": "+10% sa unang deposito ng buyer",
+      "proxyrack.requirements.note": "Dinodokumento ng Proxyrack ang limitasyong 500 device kada ACCOUNT at walang limitasyon kada IP. Tinatanggap ang mga datacentre IP pero inililipat sa mas mababang rate.",
+      "repocket.payment.minimum_payout": "$4 ($2 pagkatapos ng unang payout)",
+      "repocket.referral.bonus.referee": "$2 na wallet bonus sa pag-sign up",
+      "repocket.requirements.note": "Puwedeng limitahan ng Repocket ang mga device, IP o koneksyon kada account. Walang tiyak na limitasyong ibinibigay ang mga termino nito.",
+      "sia-hostd.requirements.note": "Isang stable na public address na naka-forward ang mga port na 9981 (TCP, consensus) at 9984 (TCP at UDP, mga contract ng renter). Karaniwan sa Sia ang datacenter/VPS hosting. Kailangan ng wallet ng Siacoin bago makatanggap ng contract ang node.",
+      "spide.referral.bonus.referee": "$5 na sign-up bonus",
+      "spide.requirements.note": "Hinahati sa mga device na nagshe-share nito ang traffic na dumadaan sa isang public IP, kaya walang naidadagdag ang pangalawang device sa parehong koneksyon.",
+      "srbminer-multi.payment.minimum_payout": "1 PRL (HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64, isang NVIDIA GPU at NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "4x ng Ethereum transaction fee, ipinapasa sa susunod ang mas maliit na hindi pa nababayarang kita",
+      "storj.requirements.note": "Itinuturing ng Storj na iisang node ang mga node sa parehong pampublikong /24 subnet para sa papasok na data.",
+      "supportxmr.payment.minimum_payout": "0.1 XMR (awtomatiko), 0.01 XMR kapag hiniling",
+      "supportxmr.requirements.note": "Kailangan ng Monero miner (XMRig) na nakaturo sa pool.supportxmr.com",
+      "swarm-bee.requirements.note": "Kailangan ng Gnosis Chain RPC endpoint, 10 xBZZ stake na hindi na maibabalik at xDAI para sa gas sa Gnosis Chain, at TCP/UDP port 1634 na naaabot mula sa internet.",
+      "teneo.referral.bonus.referee": "+100 Fragments sa pag-sign up, at +150 pa kapag naabot mo ang 480 Fragments",
+      "teneo.requirements.note": "Isang Beacon lang ang kumikita kada internet connection. Kumikita lang ang mga datacentre machine sa mga hosting provider na in-enable ng Teneo, sa kalahati ng Fragments at walang points o referral bonus. Hindi kailanman kumikita ang mga VPN connection.",
+      "traffmonetizer.requirements.note": "Pinapayagan lang ng mga termino ng Traffmonetizer ang residential IP at ipinagbabawal ang mga server, VPN at proxy.",
+      "unmineable.payment.minimum_payout": "Itinatakda ng unMineable kada coin (0.03 XMR noong 2026-11-26)",
+      "unmineable.referral.bonus.referee": "Ibinaba ang platform fee mula 1% tungong 0.75%",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "Makakakuha ka ng 3 GiB kada araw na libreng UR data kapag nakagamit ka ng hindi bababa sa 10 MiB sa app sa bawat isa sa dalawang magkahiwalay na araw sa unang 90 araw mula nang sumali. Kung hindi, matatapos ang referral.",
+      "wipter.referral.bonus.referee": "$5 na sign-up bonus",
+      "xmrig.payment.minimum_payout": "0.003 XMR (MoneroOcean, pagkatapos mo itong ibaba)"
+    },
+    "ja": {
+      "2miners-etc.payment.minimum_payout": "0.1 ETC(変更可能)",
+      "2miners-etc.requirements.note": "2Miners に接続した ETCHash マイナーが必要です",
+      "blockcast.payment.minimum_payout": "ポイントのみ（トークンはまだありません）",
+      "blockcast.requirements.note": "BEACON のみです（送信のみで受信ポートなし。RELAY モードは絶対に有効にしないでください）。blockcastd が beacond と control-proxy を起動するために /var/run/docker.sock を root でマウントし、CashPilot の非特権コンテナの基準と衝突するため、Blockcast/beacon-docker-compose で自分で管理します。`blockcastd init` が表示する Hardware ID と Challenge Key を使い、ブラウザで一度だけ登録する必要があります。",
+      "bytebenefit.referral.bonus.referee": "$1(10,000 Coins)のウェルカムボーナス",
+      "bytelixir.referral.bonus.referee": "$1 の歓迎ボーナス",
+      "clore-ai.payment.minimum_payout": "200 CLORE",
+      "deeper-network.referral.bonus.referee": "クーポン SERGIO で Deeper Connect 機器が 5% オフ",
+      "earnfm.referral.bonus.referee": "$5 の初期残高",
+      "herominers-kas.payment.minimum_payout": "1 KAS(変更可能)",
+      "herominers-kas.requirements.note": "HeroMiners に接続した Kaspa マイナーが必要です",
+      "honeygain.referral.bonus.referee": "このリンクで $3 の登録ボーナス",
+      "idlepay.referral.bonus.referee": "特典はありません。ボーナスによって紹介された人の収益が減ることはありません",
+      "kryptex-conflux.payment.minimum_payout": "Lightning で 0.00001 BTC（ほかの方法は異なります）",
+      "kryptex-ergo.payment.minimum_payout": "Lightning で 0.00001 BTC(他の方法は異なります)",
+      "kryptex-ergo.requirements.note": "Linux amd64、NVIDIA GPU、NVIDIA Container Toolkit",
+      "kryptex-nexa.payment.minimum_payout": "Lightning で 0.00001 BTC（ほかの方法は異なります）",
+      "kryptex-pearl.payment.minimum_payout": "Lightning で 0.00001 BTC(他の方法は異なります)",
+      "kryptex-pearl.requirements.note": "Linux amd64、Volta(sm_70)以降の NVIDIA GPU、NVIDIA Container Toolkit",
+      "kryptex-quai.payment.minimum_payout": "100 QUAI",
+      "kryptex-quai.requirements.note": "Linux amd64、NVIDIA GPU、NVIDIA Container Toolkit",
+      "kryptex-quantus.payment.minimum_payout": "Lightning で 0.00001 BTC(他の方法は異なります)",
+      "kryptex-quantus.requirements.note": "Linux amd64、Pascal(GTX 1000)、Turing 以降の NVIDIA GPU、NVIDIA Container Toolkit。Volta(V100、TITAN V)は動作しません。",
+      "kryptex-ravencoin.payment.minimum_payout": "Lightning で 0.00001 BTC(他の方法は異なります)",
+      "kryptex-ravencoin.requirements.note": "Linux amd64、NVIDIA GPU、NVIDIA Container Toolkit",
+      "kryptex-tari-cuckaroo29.payment.minimum_payout": "Lightning で 0.00001 BTC（ほかの方法は異なります）",
+      "kryptex-tari-randomx.payment.minimum_payout": "Lightning で 0.00001 BTC（ほかの方法は異なります）",
+      "kryptex-xelis.payment.minimum_payout": "Lightning で 0.00001 BTC(他の方法は異なります)",
+      "kryptex-xelis.requirements.note": "Linux amd64、NVIDIA GPU、NVIDIA Container Toolkit",
+      "kryptex-xmr.payment.minimum_payout": "Lightning で 0.00001 BTC（ほかの方法は異なります）",
+      "mysterium.payment.minimum_payout": "5 MYST",
+      "mysterium.referral.bonus.referee": "あなたのノードが最初の 5 MYST を稼いだ時点で 5 MYST(住宅用 IP、mystnodes.com でノードを登録済み)",
+      "noderr.requirements.note": "Android は Wi-Fi またはモバイルデータで接続します。通信事業者の回線を共有するには、モバイルデータ付きの SIM が必要です。その他のクライアントでは IP の要件は公開されていません。",
+      "ocean.payment.minimum_payout": "0.01048576 BTC",
+      "ocean.requirements.note": "mine.ocean.xyz:3334 に接続した Bitcoin ASIC マイナー(Bitaxe、Antminer など)が必要です",
+      "packetstream.referral.bonus.referee": "初回のカードまたは PayPal での入金に 10% のボーナスクレジット(プロキシの顧客向け)",
+      "proxybase-xyz.referral.bonus.referee": "購入者の初回入金に +10%",
+      "proxyrack.requirements.note": "Proxyrack は、アカウントごとに 500 デバイスの上限があり、IP ごとの上限はないと文書化しています。データセンターの IP も受け付けられますが、低い料率に再分類されます。",
+      "repocket.payment.minimum_payout": "$4(初回の支払い後は $2)",
+      "repocket.referral.bonus.referee": "登録時に $2 のウォレットボーナス",
+      "repocket.requirements.note": "Repocket は、アカウントごとのデバイス、IP、接続の数を制限することがあります。利用規約には固定の上限は示されていません。",
+      "sia-hostd.requirements.note": "ポート 9981(TCP、コンセンサス)と 9984(TCP と UDP、借り手との契約)を転送した、安定した公開アドレスが必要です。Sia ではデータセンター/VPS でのホスティングが一般的です。ノードが契約を受けるには、ウォレットに Siacoin が必要です。",
+      "spide.referral.bonus.referee": "$5 の登録ボーナス",
+      "spide.requirements.note": "1 つの公開 IP を通るトラフィックは、それを共有するデバイスの間で分けられるため、同じ回線に 2 台目のデバイスを置いても何も増えません。",
+      "srbminer-multi.payment.minimum_payout": "1 PRL(HeroMiners)",
+      "srbminer-multi.requirements.note": "Linux amd64、NVIDIA GPU、NVIDIA Container Toolkit",
+      "storj.payment.minimum_payout": "Ethereum のトランザクション手数料の 4x。それ未満の未払いの収益は繰り越されます",
+      "storj.requirements.note": "Storj は受信データの割り当てにおいて、同じパブリック /24 サブネット上のノードを 1 つのノードとして扱います。",
+      "supportxmr.payment.minimum_payout": "0.1 XMR(自動)、申請時は 0.01 XMR",
+      "supportxmr.requirements.note": "pool.supportxmr.com に接続した Monero マイナー(XMRig)が必要です",
+      "swarm-bee.requirements.note": "Gnosis Chain の RPC エンドポイント、返金不可の 10 xBZZ のステークと Gnosis Chain のガス代用 xDAI、そしてインターネットから届く TCP/UDP ポート 1634 が必要です。",
+      "teneo.referral.bonus.referee": "登録時に +100 Fragments、480 Fragments に達するとさらに +150",
+      "teneo.requirements.note": "収益を得られる Beacon は、インターネット回線 1 つにつき 1 台です。データセンターのマシンは、Teneo が有効にしたホスティングプロバイダーでのみ収益を得られ、Fragments は半分で、ポイントや紹介ボーナスはありません。VPN 接続では一切収益を得られません。",
+      "traffmonetizer.requirements.note": "Traffmonetizer の利用規約では住宅用 IP のみが認められ、サーバー、VPN、プロキシは禁止されています。",
+      "unmineable.payment.minimum_payout": "unMineable がコインごとに設定(2026-11-26 時点で 0.03 XMR)",
+      "unmineable.referral.bonus.referee": "プラットフォーム手数料が 1% から 0.75% に下がります",
+      "uprock.payment.minimum_payout": "250 UPT",
+      "urnetwork.referral.bonus.referee": "参加後 90 日以内に、異なる 2 日にアプリでそれぞれ 10 MiB 以上のデータを使うと、毎日 3 GiB の無料 UR データを受け取れます。条件を満たさない場合は、紹介が終了します。",
+      "wipter.referral.bonus.referee": "$5 の登録ボーナス",
+      "xmrig.payment.minimum_payout": "0.003 XMR(MoneroOcean、しきい値を下げた後)"
+    }
+  },
   "stars": {
-    "web": 90,
+    "web": 91,
     "desktop": 4,
     "android": 9,
     "mcp": 3,
     "ha": 3
   },
   "pulls": {
-    "ui": 93853,
-    "worker": 99024
+    "ui": 101585,
+    "worker": 107706
   },
   "releases": {
     "web": {
-      "tag": "v3.0.1",
-      "publishedAt": "2026-11-27T10:01:58Z",
-      "assets": []
+      "tag": "v3.5.0",
+      "publishedAt": "2026-12-04T22:40:08Z",
+      "assets": [
+        {
+          "name": "attestation.sigstore.json",
+          "size": 11153
+        },
+        {
+          "name": "docker-compose.fleet.yml",
+          "size": 24074
+        },
+        {
+          "name": "docker-compose.worker.yml",
+          "size": 18955
+        },
+        {
+          "name": "docker-compose.yml",
+          "size": 24369
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": 268
+        }
+      ]
     },
     "desktop": {
-      "tag": "v1.7.0",
-      "publishedAt": "2026-11-26T00:36:59Z",
+      "tag": "v2.3.0",
+      "publishedAt": "2026-11-29T15:23:16Z",
       "assets": [
         {
           "name": "CashPilot-Desktop-darwin-arm64.zip",
-          "size": 8022742
+          "size": 12714633
         },
         {
           "name": "CashPilot-Desktop-linux-amd64.tar.gz",
-          "size": 8808997
+          "size": 13360833
         },
         {
           "name": "CashPilot-Desktop-windows-amd64-setup.exe",
-          "size": 11027839
+          "size": 15758673
         },
         {
           "name": "CashPilot-Desktop-windows-amd64.exe",
-          "size": 23287296
+          "size": 38901760
         },
         {
           "name": "SHA256SUMS",
@@ -2096,46 +3738,46 @@
       ]
     },
     "android": {
-      "tag": "v1.0.2",
-      "publishedAt": "2026-11-27T01:39:57Z",
+      "tag": "v1.1.0",
+      "publishedAt": "2026-11-27T23:03:03Z",
       "assets": [
         {
           "name": "app-release.aab",
-          "size": 5625467
+          "size": 6547183
         },
         {
           "name": "app-release.apk",
-          "size": 2528614
+          "size": 3437556
         }
       ]
     },
     "mcp": {
-      "tag": "v0.4.0",
-      "publishedAt": "2026-11-27T02:32:21Z",
+      "tag": "v0.4.1",
+      "publishedAt": "2026-11-27T15:58:29Z",
       "assets": [
         {
-          "name": "cashpilot-mcp_0.4.0_darwin_amd64.tar.gz",
-          "size": 4193891
+          "name": "cashpilot-mcp_0.4.1_darwin_amd64.tar.gz",
+          "size": 4199337
         },
         {
-          "name": "cashpilot-mcp_0.4.0_darwin_arm64.tar.gz",
-          "size": 3803832
+          "name": "cashpilot-mcp_0.4.1_darwin_arm64.tar.gz",
+          "size": 3806064
         },
         {
-          "name": "cashpilot-mcp_0.4.0_linux_amd64.tar.gz",
-          "size": 4030541
+          "name": "cashpilot-mcp_0.4.1_linux_amd64.tar.gz",
+          "size": 4034993
         },
         {
-          "name": "cashpilot-mcp_0.4.0_linux_arm64.tar.gz",
-          "size": 3649106
+          "name": "cashpilot-mcp_0.4.1_linux_arm64.tar.gz",
+          "size": 3652084
         },
         {
-          "name": "cashpilot-mcp_0.4.0_windows_amd64.zip",
-          "size": 4130536
+          "name": "cashpilot-mcp_0.4.1_windows_amd64.zip",
+          "size": 4133785
         },
         {
-          "name": "cashpilot-mcp_0.4.0_windows_arm64.zip",
-          "size": 3693494
+          "name": "cashpilot-mcp_0.4.1_windows_arm64.zip",
+          "size": 3696086
         },
         {
           "name": "checksums.txt",
@@ -2145,14 +3787,14 @@
     }
   },
   "desktopSha256": {
-    "CashPilot-Desktop-darwin-arm64.zip": "f6da7f57b138e8fde392019a2a7c7d8e93bc9726d967e98ce4c64d8e4c3c19a1",
-    "CashPilot-Desktop-linux-amd64.tar.gz": "b52d89114e422bbfd798cfecfe74f0bb83d20f20d437dbb6147e0603defce41b",
-    "CashPilot-Desktop-windows-amd64-setup.exe": "eab95341665442311f6cdc681e6f896f8a4fd7368507c91a2901fa021b7b1f81",
-    "CashPilot-Desktop-windows-amd64.exe": "0d0d98075cb7a4911012eafaee05e0c72c00c5940a42ea4078c5fa6a8de68b85"
+    "CashPilot-Desktop-darwin-arm64.zip": "f68233b79f7a51c6fa8a1262cda24aa39f3992e54b929487a634f4c34eb491dd",
+    "CashPilot-Desktop-linux-amd64.tar.gz": "210821388c5ad5d086d6f7da0a11eb06c661e105462f718616eb4c640dff735d",
+    "CashPilot-Desktop-windows-amd64-setup.exe": "b7724d8128ec722a912c14d37dba51b4172dcb9fc03fd57f74385b51b8b73615",
+    "CashPilot-Desktop-windows-amd64.exe": "6a6797e1f35b11761ee8d70fad1354c43d5b39257f240ff7166404733db9a2a1"
   },
   "images": {
-    "ui": "drumsergio/cashpilot:3.0",
-    "worker": "drumsergio/cashpilot-worker:3.0"
+    "ui": "drumsergio/cashpilot:3.4",
+    "worker": "drumsergio/cashpilot-worker:3.4"
   },
   "agentsDoc": true
 }
