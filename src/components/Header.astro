@@ -3,15 +3,17 @@ import Logo from "./Logo.astro";
 import Icon from "./Icon.astro";
 import PlatformIcon from "./PlatformIcon.astro";
 import LanguagePicker from "./LanguagePicker.astro";
-import type { Translator } from "../i18n";
+import type { Locale, Translator } from "../i18n";
 import { docs, repo } from "../lib/links";
 
 interface Props {
   t: Translator;
   route: string;
   stars: number;
+  /** The locales this page exists in, when not all of them. */
+  locales?: Locale[];
 }
-const { t, route, stars } = Astro.props;
+const { t, route, stars, locales } = Astro.props;
 ---
 <header class="site-header">
   <div class="container site-header__inner">
@@ -26,7 +28,7 @@ const { t, route, stars } = Astro.props;
         <span class="site-nav__gh-label">{t("nav.github")}</span>
         <span class="site-nav__stars num"><Icon name="star" />{t.num(stars)}<span class="visually-hidden"> {t("nav.stars")}</span></span>
       </a>
-      <LanguagePicker t={t} route={route} />
+      <LanguagePicker t={t} route={route} locales={locales} />
       <a class="btn btn--primary btn--sm site-nav__download" href={t.href("/download/")}>
         <Icon name="download" /><span class="site-nav__download-label">{t("nav.download")}</span>
       </a>

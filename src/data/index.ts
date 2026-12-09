@@ -5,6 +5,7 @@ import snapshot from "./snapshot.json";
 import { fetchLive, type SiteData, type Service } from "./fetch";
 import { CATEGORY_ORDER } from "../lib/catalog";
 import { checkTypedCodes } from "../lib/typed-codes";
+import { checkEarners } from "../lib/earners";
 
 export type { SiteData, Service };
 
@@ -37,6 +38,8 @@ function check(data: SiteData): SiteData {
   if (unknown.length) throw new Error(`[data] unknown catalog categories, add them to CATEGORY_ORDER in src/lib/catalog.ts: ${unknown.join(", ")}`);
   const typed = checkTypedCodes(data.services);
   if (typed.length) throw new Error(`[data] typed codes in src/lib/typed-codes.ts no longer match the catalog: ${typed.join("; ")}`);
+  const earners = checkEarners(data);
+  if (earners.length) throw new Error(`[data] live earners that cannot make a full /earners/ page, fix them in the catalog: ${earners.join("; ")}`);
   return data;
 }
 

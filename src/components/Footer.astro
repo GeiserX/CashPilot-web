@@ -4,6 +4,8 @@ import type { Translator } from "../i18n";
 import { docs, repo, feeds, social, CONTACT_EMAIL } from "../lib/links";
 import { getData } from "../data";
 import en from "../i18n/en.json";
+import { EARNER_LOCALES } from "../lib/earners";
+import { earnerT } from "../lib/earners-copy";
 
 interface Props {
   t: Translator;
@@ -13,6 +15,8 @@ const { t } = Astro.props;
 const { agentsDoc } = await getData();
 // The botnet link stays English until the nightly sync translates it; mark it so.
 const botnetAttrs = t.locale.code !== "en" && t("footer.botnet") === en.footer.botnet ? { lang: "en", dir: "ltr" } : {};
+// The earner pages exist only in English and Spanish.
+const earners = EARNER_LOCALES.some((l) => l.code === t.locale.code) && earnerT(t.locale.code)("page.breadcrumbEarners");
 ---
 <footer class="site-footer">
   <div class="container">
@@ -28,6 +32,7 @@ const botnetAttrs = t.locale.code !== "en" && t("footer.botnet") === en.footer.b
         <h2 id="ft-product">{t("footer.product")}</h2>
         <ul>
           <li><a href={t.href("/download/")}>{t("footer.download")}</a></li>
+          {earners && <li><a href={t.href("/earners/")}>{earners}</a></li>}
           <li><a href={docs.home}>{t("footer.docs")}</a></li>
           <li><a href={t.href("/referrals/")}>{t("footer.referrals")}</a></li>
           <li><a href={t.href("/hardware/")}>{t("footer.hardware")}</a></li>
