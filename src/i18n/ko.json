@@ -8,6 +8,7 @@
     "skip": "본문으로 건너뛰기",
     "home": "CashPilotClub 홈",
     "docs": "문서",
+    "security": "보안",
     "github": "GitHub",
     "download": "다운로드",
     "main": "주 메뉴",
@@ -745,7 +746,8 @@
     "proxies": "프록시",
     "discussions": "GitHub Discussions",
     "discord": "Discord",
-    "renamed": "CashPilot의 이름이 CashPilotClub으로 바뀌었습니다."
+    "renamed": "CashPilot의 이름이 CashPilotClub으로 바뀌었습니다.",
+    "security": "보안"
   },
   "categories": {
     "bandwidth": "대역폭 공유",
@@ -870,6 +872,202 @@
     "how": {
       "title": "제공업체 링크 선정 방식",
       "p1": "프록시 제공업체는 알파벳순으로 표시됩니다. 프로젝트가 제공업체의 제휴 코드를 보유한 경우 해당 링크에는 \"유료 링크\"라고 표시되며, 코드가 없는 직접 링크가 그 옆에 함께 제공됩니다. 수수료는 사용자의 가격, 표시 순서 또는 이 페이지의 내용에 영향을 주지 않습니다."
+    }
+  },
+  "security": {
+    "metaTitle": "보안",
+    "description": "CashPilotClub이 서드파티 수익 앱을 격리·강화·다이제스트 고정·서명하는 방법과 코드, 테스트, 솔직한 한계 및 비교를 확인하세요.",
+    "hero": {
+      "pill": "펜스 격리, 다이제스트 고정, 서명 및 오픈 소스",
+      "title": "수익 앱은 낯선 이가 만든 비공개 소스 앱입니다. CashPilotClub은 이를 적대적인 것으로 간주해 실행합니다.",
+      "lead": "오픈 소스, GPL-3.0. 아래의 모든 주장은 이를 유지하는 코드와 테스트에 연결됩니다.",
+      "scope": "Docker Compose에서 대시보드는 기본적으로 loopback에만 바인딩됩니다(Unraid는 8080과 8081을 게시합니다)."
+    },
+    "demo": {
+      "badge": "라이브 프로브 데모",
+      "title": "같은 적대적 컨테이너, 두 가지 구성",
+      "lead": "무해한 10개 프로브 카나리가 CashPilotClub 기본값과 펜스 없는 스택에서 수익 앱이 어디까지 접근할 수 있는지 시험합니다.",
+      "comingSoon": "데모 영상 준비 중",
+      "placeholderNote": "녹화된 실행 영상과 공개 재실행 스크립트가 게시되면 여기에 표시됩니다.",
+      "rerun": "직접 실행하기"
+    },
+    "defaults": {
+      "title": "처음 실행할 때부터 켜져 있는 보호",
+      "lead": "아래의 모든 통제는 수정 없는 새 Docker Compose 설치에서 즉시 작동합니다. 각 카드는 이를 강제하는 코드와 테스트로 연결됩니다.",
+      "howWeTest": "테스트 방법",
+      "lastVerified": "최근 검증 {date}",
+      "notYetVerified": "아직 검증되지 않음",
+      "socket_proxy": {
+        "title": "소켓 프록시 및 권한 상승 모드 금지",
+        "body": "Docker Compose 설치에서 워커는 원시 Docker 소켓에 절대 접근하지 않습니다. 다이제스트로 고정된 sockguard 프록시가 모든 API 호출을 필터링하고 특권 컨테이너, 호스트 네임스페이스, 미등록 마운트를 거부합니다.",
+        "scope": "범위: Docker Compose(및 신규 Unraid 프록시 설치). TrueNAS, Cosmos, CasaOS PR 또는 프록시 템플릿 이전의 Unraid 설치는 제외됩니다.",
+        "test": "CI가 모든 compose 파일의 프록시 정책을 카탈로그와 대조하고 워커 API가 특권 배포 사양을 거부하는지 확인합니다.",
+        "extra": "워커 API의 특권 모드 거부"
+      },
+      "lan_fence": {
+        "title": "신규 설치의 LAN 펜스",
+        "body": "신규 설치는 수익 앱을 LAN, tailnet 및 클라우드 메타데이터로부터 차단합니다. nftables 방화벽 테이블이 RFC1918, CGNAT/tailnet, 링크-로컬 메타데이터 및 호스트 자체를 차단합니다.",
+        "scope": "범위: 신규 Docker 설치. 업그레이드된 설치는 직접 켤 때까지 기존 브리지를 유지하며, Podman 및 비-Docker 앱은 펜스가 적용되지 않습니다.",
+        "test": "대시보드에서 직접 펜스를 테스트해 보세요. 자동화 테스트가 방화벽 규칙과 신규 설치 모드 선택을 검증합니다.",
+        "extra": "대시보드에서 직접 펜스 테스트하기"
+      },
+      "min_capabilities": {
+        "title": "최소 권한 및 강화",
+        "body": "모든 수익 앱은 카탈로그 항목에 필요한 것 외의 모든 Linux 권한을 제거하고, 새 권한 획득을 금지하며 프로세스 수 제한을 받습니다.",
+        "scope": "범위: 배포되는 모든 수익 컨테이너에 항상 켜져 있으며 끌 수 없습니다.",
+        "test": "워커 테스트가 모든 배포 경로에서 cap_drop ALL, no-new-privileges, privileged=False, pids_limit을 검증합니다."
+      },
+      "digest_pinning": {
+        "title": "다이제스트로 고정된 이미지",
+        "body": "배포 가능한 카탈로그 수익 앱 이미지 30개 전체가 다이제스트로 고정되어 있습니다.",
+        "scope": "범위: 카탈로그 이미지. 사용자가 추가한 사용자 지정 이미지는 강화되지만 당사가 다이제스트를 고정하지는 않습니다.",
+        "test": "활성 또는 베타 카탈로그 이미지에 @sha256 다이제스트가 없으면 CI가 실패합니다."
+      },
+      "encrypted_logins": {
+        "title": "디스크에 암호화되어 저장되는 로그인",
+        "body": "제공자 자격 증명은 UI 데이터베이스에 Fernet으로 저장 시 암호화됩니다. CASHPILOT_ENCRYPTION_KEY_FILE로 키를 데이터 폴더 밖으로 옮길 수 있습니다.",
+        "scope": "범위: 디스크에 저장된 자격 증명. 수익 앱 비밀번호를 docker inspect에서 제외하는 기능은 CASHPILOT_EARNER_SECRETS=file로 선택 적용합니다.",
+        "test": "테스트가 키 지속성, 비공개 파일 권한, 외부 키 우선순위 및 키 불일치 시 시작 거부를 검증합니다."
+      }
+    },
+    "layers": {
+      "title": "추가할 수 있는 계층",
+      "lead": "명령 하나로 gVisor 또는 Secure VM을 추가하고 같은 방식으로 되돌릴 수 있습니다. 기존 설치에 강제되지 않습니다.",
+      "gvisor": {
+        "title": "gVisor(수익 앱별 사용자 공간 커널)",
+        "body": "각 수익 앱을 사용자 공간 커널 안에서 실행해 컨테이너 syscall 버그가 호스트 커널에 닿지 않도록 합니다. 설치, 확인, 되돌리기를 한 명령으로 수행합니다.",
+        "cost": "일반 비용: syscall이 많은 워크로드에서 약 6배 CPU 오버헤드",
+        "scope": "범위: Linux의 Docker. Unraid나 Docker Desktop에서는 지원되지 않습니다.",
+        "link": "gVisor 가이드 읽기"
+      },
+      "vm": {
+        "title": "Secure VM(컴퓨터당 VM 1개)",
+        "body": "워커와 수익 앱을 하드웨어 격리가 적용된 전용 가상 머신 안에 배치합니다. 설치, 확인, 되돌리기를 한 명령으로 수행합니다.",
+        "cost": "일반 비용: 580~810 MB RAM",
+        "scope": "범위: KVM이 있는 x86_64 Linux 또는 데스크톱의 Windows 11 Pro Hyper-V.",
+        "link": "Secure VM 가이드 읽기"
+      }
+    },
+    "never": {
+      "title": "절대 하지 않을 것",
+      "lead": "편의를 위해서라도 넘지 않을 여섯 가지 원칙.",
+      "telemetry": {
+        "title": "텔레메트리 없음",
+        "text": "분석이나 외부 전송이 없으며, 선택적 릴리스 확인도 어떠한 식별자도 보내지 않습니다."
+      },
+      "fee": {
+        "title": "수수료 없음",
+        "text": "무료 GPL-3.0 소프트웨어입니다. CashPilotClub은 수익의 일부를 가져가지 않습니다."
+      },
+      "keyServer": {
+        "title": "키 서버 없음",
+        "text": "암호화 키, 암호구 또는 지갑 시드를 당사가 통제하는 서버에 절대 보관하지 않습니다."
+      },
+      "keyRecovery": {
+        "title": "키 복구 없음",
+        "text": "키를 분실하면 데이터를 복호화할 수 없습니다. /data/.fernet_key를 백업하세요."
+      },
+      "multiAccount": {
+        "title": "다중 계정 우회 도구 없음",
+        "text": "제공자의 가구당 계정 제한을 우회하도록 설계된 도구는 절대 제공하지 않습니다."
+      },
+      "paidRatings": {
+        "title": "유료 등급 없음",
+        "text": "제공자 등급은 공개 기준에 따르며 돈으로 살 수 없습니다."
+      },
+      "link": "SECURITY.md에서 전체 약속 읽기"
+    },
+    "verify": {
+      "title": "직접 검증하세요",
+      "lead": "당사 이미지는 Sigstore로 서명되며 SBOM과 빌드 출처 증명이 포함됩니다. 실행 전에 다이제스트를 확인하세요.",
+      "cosignTitle": "cosign으로 서명 검증",
+      "cosignText": "태그를 한 번 다이제스트로 변환한 뒤 해당 다이제스트를 GitHub Actions 빌드 워크플로에 대조해 검증합니다.",
+      "signedScope": "서명된 이미지: cashpilot, cashpilot-worker, cashpilot-tunnel, xmrig, earnapp, anyone, krig, srbminer-multi. drumsergio/cashpilot-teneo-beacon은 아직 서명되지 않았습니다.",
+      "sbomTitle": "SBOM 및 빌드 출처 확인",
+      "sbomText": "모든 CashPilotClub 이미지에는 SPDX 소프트웨어 자재 명세서와 빌드 출처 증명이 포함됩니다.",
+      "guideLink": "SECURITY.md의 전체 검증 안내",
+      "badgesTitle": "공개 보안 점검",
+      "scorecardLabel": "OpenSSF Scorecard",
+      "bestPracticesLabel": "OpenSSF Best Practices",
+      "bestPracticesStatus": "진행 중",
+      "challengeTitle": "펜스 돌파 챌린지",
+      "challengeText": "실험실 환경에서 LAN 펜스, 소켓 프록시 정책 또는 워커 API 우회 방법을 찾아보세요. 유효한 제보는 명예의 전당에 이름을 올립니다.",
+      "challengeLink": "SECURITY.md에서 규칙 및 명예의 전당 읽기"
+    },
+    "limits": {
+      "title": "솔직한 한계",
+      "lead": "모든 사실을 바탕으로 판단할 수 있도록 위협 모델의 실제 한계 다섯 가지를 공개합니다.",
+      "nestedPaths": "허용된 바인드 경로 하나가 다른 경로 안에 들어 있으면(CASHPILOT_COMPOSE_DIR 포함) 소켓 프록시는 완전한 root 경계가 아닙니다. 지정한 호스트 경로를 분리하세요.",
+      "rawSocket": "원시 Docker 소켓은 compose up 시 일회성 cashpilot-migrate 컨테이너와 프록시 미사용 스토어 설치(TrueNAS, Cosmos, 프록시 이전 Unraid)에는 여전히 도달합니다.",
+      "compromisedWorker": "침해된 워커는 자체 수익 앱을 제어할 수 있으며, LAN 펜스 도우미가 해당 권한을 필요로 하므로 호스트 네트워크 NET_ADMIN 컨테이너를 시작할 수 있습니다.",
+      "sharedKernel": "수익 앱은 기본적으로 호스트 커널을 공유합니다. 이 경계를 닫으려면 gVisor 또는 Secure VM을 선택하세요.",
+      "hostRoot": "호스트의 root는 모든 것을 읽을 수 있으며, 각 제공자는 자신이 임대한 트래픽과 IP를 볼 수 있습니다.",
+      "link": "전체 위협 모델 읽기"
+    },
+    "compare": {
+      "title": "다른 도구와의 비교",
+      "lead": "점검한 네 경쟁 프로젝트 모두 앱 이미지를 다이제스트로 고정하거나 서명하지 않습니다(money4band af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "igmCredit": "공정한 인정: income-generator(IGM)는 2026-12-04 다음 커밋에서 LAN 가드와 sockguard 소켓 프록시를 추가했습니다:",
+      "colControl": "통제 항목",
+      "fullLink": "파일 링크가 포함된 전체 나란히 비교 읽기",
+      "rows": {
+        "socket": {
+          "label": "Docker 소켓",
+          "cp": "sockguard 3.0.0(다이제스트 고정); 워커에 원시 소켓 없음. compose up 시 일회성 cashpilot-migrate.",
+          "m4b": "Watchtower가 원시 소켓 보유",
+          "igm": "Guard 켜짐 시 TCP 2375의 sockguard 2.4.6(다이제스트 없음); 꺼짐 시 Watchtower 원시 소켓",
+          "ii": "docker:cli 도우미 4개 + Watchtower :nightly가 원시 소켓 보유",
+          "cf": "모든 인터페이스의 Portainer CE :latest + Watchtower 2개"
+        },
+        "hardening": {
+          "label": "수익 앱 강화",
+          "cp": "cap_drop ALL, no-new-privileges, pids 512, privileged 거부",
+          "m4b": "비특권 앱에 no-new-privileges",
+          "igm": "앱 서비스에 없음",
+          "ii": "없음(Ebesucher seccomp=unconfined)",
+          "cf": "없음"
+        },
+        "lan": {
+          "label": "LAN 격리",
+          "cp": "신규 Docker 설치에서 nftables 펜스 켜짐",
+          "m4b": "자체 브리지 서브넷(LAN 차단 안 함)",
+          "igm": "IGM Guard: 신규 설치 켜짐, 업그레이드는 레거시",
+          "ii": "없음",
+          "cf": "없음"
+        },
+        "pinning": {
+          "label": "앱 이미지 고정",
+          "cp": "배포 가능한 카탈로그 이미지 30/30 다이제스트 고정",
+          "m4b": "14개 :latest",
+          "igm": "대부분 태그 없음(:latest)",
+          "ii": "대부분 :latest",
+          "cf": ":latest 또는 태그 없음"
+        },
+        "signing": {
+          "label": "서명 / SBOM / 출처 증명",
+          "cp": "예 / 예 / 예(Sigstore)",
+          "m4b": "아니요",
+          "igm": "아니요(동일 릴리스의 SHA256SUMS)",
+          "ii": "아니요",
+          "cf": "아니요"
+        },
+        "reporting": {
+          "label": "비공개 취약점 제보",
+          "cp": "켜짐(8개 저장소 + security.txt)",
+          "m4b": "꺼짐",
+          "igm": "꺼짐",
+          "ii": "꺼짐",
+          "cf": "꺼짐"
+        }
+      }
+    },
+    "report": {
+      "title": "문제 제보",
+      "lead": "보안 취약점에 대해 공개 issue를 열지 마세요. security.txt의 비공개 채널을 사용해 주세요.",
+      "advisoryLabel": "CashPilotClub 보안 권고(권장)",
+      "siteAdvisoryLabel": "웹사이트 보안 권고",
+      "emailLabel": "이메일",
+      "policyLabel": "정책 및 RFC 9116 파일"
     }
   }
 }

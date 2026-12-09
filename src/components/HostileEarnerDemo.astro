@@ -1,0 +1,97 @@
+---
+// Placeholder slot for the hostile-earner demo clip ("Same hostile container, two setups").
+// Another lane supplies the rendered video and rerun script link later: pass `videoSrc`,
+// `posterSrc`, and `rerunUrl` to render the clip without changing the page layout.
+import type { Translator } from "../i18n";
+
+export interface Props {
+  t: Translator;
+  videoSrc?: string;
+  posterSrc?: string;
+  rerunUrl?: string;
+}
+
+const { t, videoSrc, posterSrc, rerunUrl } = Astro.props;
+---
+<section id="demo" class="sec-demo" aria-labelledby="h-demo">
+  <div class="container">
+    <div class="sec-demo__card card">
+      <div class="sec-demo__head">
+        <span class="pill">{t("security.demo.badge")}</span>
+        <h2 id="h-demo">{t("security.demo.title")}</h2>
+        <p class="sec-demo__lead">{t("security.demo.lead")}</p>
+      </div>
+      {
+        videoSrc ? (
+          <div class="sec-demo__media">
+            <video controls preload="metadata" poster={posterSrc} width="960" height="540">
+              <source src={videoSrc} type="video/mp4" />
+            </video>
+            {rerunUrl && (
+              <p class="sec-demo__rerun">
+                <a href={rerunUrl}>{t("security.demo.rerun")}</a>
+              </p>
+            )}
+          </div>
+        ) : (
+          <div class="sec-demo__placeholder" data-slot="hostile-earner-demo">
+            <p class="sec-demo__status">{t("security.demo.comingSoon")}</p>
+            <p class="sec-demo__note">{t("security.demo.placeholderNote")}</p>
+          </div>
+        )
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .sec-demo {
+    padding-block: 1.5rem 2.5rem;
+  }
+  .sec-demo__card {
+    display: grid;
+    gap: 1.25rem;
+  }
+  .sec-demo__head {
+    display: grid;
+    gap: 0.55rem;
+    justify-items: start;
+  }
+  .sec-demo__head h2 {
+    font-size: clamp(1.35rem, 2.6vw, 1.75rem);
+  }
+  .sec-demo__lead {
+    color: var(--muted);
+    max-width: 60ch;
+  }
+  .sec-demo__placeholder {
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--bg-alt);
+    padding: 2rem 1.5rem;
+    display: grid;
+    gap: 0.4rem;
+    text-align: center;
+    justify-items: center;
+  }
+  .sec-demo__status {
+    font-weight: 600;
+    color: var(--text);
+  }
+  .sec-demo__note {
+    color: var(--muted);
+    font-size: 0.9375rem;
+    max-width: 52ch;
+  }
+  .sec-demo__media video {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg);
+  }
+  .sec-demo__rerun {
+    margin-top: 0.75rem;
+    font-size: 0.9375rem;
+  }
+</style>

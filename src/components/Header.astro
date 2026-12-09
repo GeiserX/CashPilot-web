@@ -20,6 +20,7 @@ const { t, route, stars } = Astro.props;
       <span class="brand__name">CashPilotClub</span>
     </a>
     <nav class="site-nav" aria-label={t("nav.main")}>
+      <a class="site-nav__link site-nav__security" href={t.href("/security/")}>{t("nav.security")}</a>
       <a class="site-nav__link site-nav__docs" href={docs.home}>{t("nav.docs")}</a>
       <a class="site-nav__link site-nav__gh" href={repo.web}>
         <PlatformIcon name="github" />
@@ -117,6 +118,11 @@ const { t, route, stars } = Astro.props;
       overflow: hidden;
       clip: rect(0 0 0 0);
       white-space: nowrap;
+    }
+  }
+  @media (max-width: 900px) {
+    .site-nav__security {
+      display: none;
     }
   }
   @media (max-width: 520px) {

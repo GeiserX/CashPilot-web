@@ -5,7 +5,7 @@
 import { OSES } from "../../lib/catalog";
 
 export function getStaticPaths() {
-  const routes = ["", "download", ...OSES.map((o) => `download/${o}`), "referrals", "privacy", "disclaimer", "hardware", "vps", "proxies", "cash-out", "pulse", "secure-setup"];
+  const routes = ["", "download", ...OSES.map((o) => `download/${o}`), "security", "referrals", "privacy", "disclaimer", "hardware", "vps", "proxies", "cash-out", "pulse", "secure-setup"];
   return routes.map((r) => ({ params: { path: r || undefined } }));
 }
 const target = Astro.params.path ? `/${Astro.params.path}/` : "/";
