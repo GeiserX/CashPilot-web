@@ -1,0 +1,106 @@
+{
+  "5224bb16fee4": {
+    "en": "proxybase.org - bandwidth sharing, crypto payout, Access Token auth. No wallet is generated",
+    "text": "proxybase.org: compartir ancho de banda, cobro en criptomonedas, autenticación con token de acceso (Access Token). No se genera ninguna cartera"
+  },
+  "df37e24893ad": {
+    "en": "ProxyBase is a bandwidth-sharing platform that pays users in cryptocurrency for sharing their unused internet connection. You authenticate the peer client with an Access Token from your dashboard. Residential IPs earn the most, but datacenter IPs are also supported. Official multi-arch Docker image (amd64/arm64/armv7).",
+    "text": "ProxyBase es una plataforma para compartir ancho de banda que paga a los usuarios en criptomonedas por compartir su conexión a internet sin usar. El cliente peer se autentica con un token de acceso (Access Token) de tu panel. Las IP residenciales son las que más ganan, pero también se admiten IP de centro de datos. Imagen de Docker oficial multiarquitectura (amd64/arm64/armv7)."
+  },
+  "1c65ee9618ee": {
+    "en": "$0.20",
+    "text": "$0.20"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "A petición"
+  },
+  "452b38e35357": {
+    "en": "ProxyBase switched peer clients in 2026 and shut the old backend, so containers on the old image kept running and stopped earning.",
+    "text": "ProxyBase cambió de cliente peer en 2026 y cerró el backend antiguo, así que los contenedores con la imagen antigua siguieron funcionando pero dejaron de ganar."
+  },
+  "2f15ff41b14c": {
+    "en": "Crypto only, as USDC on Polygon, POL or Litecoin, with no fiat method. The minimum is $0.20 and ProxyBase pays the network fee.",
+    "text": "Solo en criptomonedas, como USDC en Polygon, POL o Litecoin, sin ningún método en moneda fiduciaria. El mínimo es de $0.20 y ProxyBase paga la comisión de red."
+  },
+  "9d824beab75e": {
+    "en": "ProxyBase Peer can take back earnings it attributes to fraudulent activity.",
+    "text": "ProxyBase Peer puede retirar las ganancias que atribuya a actividad fraudulenta."
+  },
+  "50bd6af1bffe": {
+    "en": "ProxyBase says it vets business buyers but gives no details on how it does so.",
+    "text": "ProxyBase dice que examina a los compradores empresariales, pero no da detalles de cómo lo hace."
+  },
+  "db7b317e4027": {
+    "en": "ProxyBase pays less for datacenter traffic. Local demand determines how much you can share.",
+    "text": "ProxyBase paga menos por el tráfico de centros de datos. La demanda local determina cuánto puedes compartir."
+  },
+  "985d03ae1755": {
+    "en": "A withdrawal needs only an address typed into the request.",
+    "text": "Para cobrar solo hace falta escribir una dirección en la solicitud."
+  },
+  "cf916eded5f1": {
+    "en": "ProxyBase publishes its own peer client image and supports datacentre IPs.",
+    "text": "ProxyBase publica su propia imagen del cliente peer y admite IP de centro de datos."
+  },
+  "a11c17c135c5": {
+    "en": "The Peer privacy policy limits device metrics to app version, uptime and total bandwidth shared.",
+    "text": "La política de privacidad de Peer limita las métricas del dispositivo a la versión de la aplicación, el tiempo de actividad y el ancho de banda total compartido."
+  },
+  "4b7c5796d2f9": {
+    "en": "The dashboard marked our October withdrawal complete. We checked for a matching on-chain transfer and independent payout reports. Receipt remains unverified.",
+    "text": "El panel marcó como completado nuestro cobro de octubre. Buscamos una transferencia on-chain correspondiente e informes independientes de cobros. La recepción sigue sin verificar."
+  },
+  "6a15b049645f": {
+    "en": "Crypto only (USDC, POL, Litecoin), $0.20 minimum",
+    "text": "Solo en criptomonedas (USDC, POL, Litecoin), mínimo de $0.20"
+  },
+  "0810252bb30d": {
+    "en": "The Peer terms allow earnings forfeiture for fraud.",
+    "text": "Las condiciones de Peer permiten la pérdida de las ganancias por fraude."
+  },
+  "1b36f3ecbbd8": {
+    "en": "Own peer client image, supports datacentre IPs",
+    "text": "Imagen propia del cliente peer, admite IP de centro de datos"
+  },
+  "4035ad8fa9e7": {
+    "en": "ProxyBase names business buyers and says it vets them. It gives no screening details.",
+    "text": "ProxyBase nombra a compradores empresariales y dice que los examina. No da detalles de la verificación."
+  },
+  "d40a68a5b7d6": {
+    "en": "The Peer privacy policy lists limited account, network, device and payout data.",
+    "text": "La política de privacidad de Peer enumera datos limitados de la cuenta, la red, el dispositivo y los cobros."
+  },
+  "979a3f63e5bb": {
+    "en": "Only an address typed into the request",
+    "text": "Solo una dirección escrita en la solicitud"
+  },
+  "38387272d52e": {
+    "en": "No reports found.",
+    "text": "No encontramos informes."
+  },
+  "587a53307cd7": {
+    "en": "Regional demand governs how much you share. Datacenter rates are lower.",
+    "text": "La demanda regional determina cuánto compartes. Las tarifas de centro de datos son más bajas."
+  },
+  "3ee53ea091cd": {
+    "en": "Old backend shut in 2026, old-image containers stopped earning",
+    "text": "Backend antiguo cerrado en 2026; los contenedores con la imagen antigua dejaron de ganar"
+  },
+  "f9db72ced1ee": {
+    "en": "Access Token",
+    "text": "Token de acceso"
+  },
+  "3571c2e99729": {
+    "en": "Log in at <a href=\"https://peer.proxybase.org/dashboard/login?referral=nXzS3c6iTO\">peer.proxybase.org/dashboard</a> → copy your Access Token (shown in the Docker command on the setup page)",
+    "text": "Inicia sesión en <a href=\"https://peer.proxybase.org/dashboard/login?referral=nXzS3c6iTO\">peer.proxybase.org/dashboard</a> → copia tu Access Token (aparece en el comando de Docker de la página de configuración)"
+  },
+  "6415f86bc24f": {
+    "en": "Device Name",
+    "text": "Nombre del dispositivo"
+  },
+  "906ebedecbc7": {
+    "en": "Any name (no spaces) to identify this device in your ProxyBase dashboard",
+    "text": "Cualquier nombre (sin espacios) para identificar este dispositivo en tu panel de ProxyBase"
+  }
+}

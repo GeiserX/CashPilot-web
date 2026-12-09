@@ -1,0 +1,150 @@
+{
+  "b9d78adb614b": {
+    "en": "Bandwidth sharing with API key authentication",
+    "text": "Compartir ancho de banda con autenticación por clave de API"
+  },
+  "687153c04d42": {
+    "en": "Repocket lets you earn passive income by sharing your unused internet bandwidth. Residential IPs earn the most; VPS/datacenter IPs are accepted at lower rates. The Docker container authenticates with your account email and an API key from the Repocket dashboard.",
+    "text": "Repocket te permite obtener ingresos pasivos compartiendo el ancho de banda de internet que no usas. Las IP residenciales son las que más ganan; las IP de VPS o de centro de datos se aceptan con tarifas más bajas. El contenedor de Docker se autentica con el correo electrónico de tu cuenta y una clave de API del panel de Repocket."
+  },
+  "9eef6853be60": {
+    "en": "Bandwidth. Repocket sells your unused internet capacity to its commercial partners for proxy and data-collection use.",
+    "text": "Ancho de banda. Repocket vende tu capacidad de internet sin usar a sus socios comerciales para usos de proxy y de recopilación de datos."
+  },
+  "3cba7be5f0e0": {
+    "en": "Yes. Repocket and its partners route traffic through your connection, and the terms do not name those partners or explain how they are vetted.",
+    "text": "Sí. Repocket y sus socios dirigen tráfico a través de tu conexión, y las condiciones no nombran a esos socios ni explican cómo se les examina."
+  },
+  "821d06ffd514": {
+    "en": "Your account email, API key, IP address, and bandwidth usage. Terms allow requiring identity or account verification at any time for payouts; the client is closed source.",
+    "text": "El correo electrónico de tu cuenta, la clave de API, tu dirección IP y el uso de ancho de banda. Las condiciones permiten exigir la verificación de la identidad o de la cuenta en cualquier momento para cobrar; el cliente es de código cerrado."
+  },
+  "a0904075244d": {
+    "en": "Real on home connections. Unidentified third-party traffic leaves through your IP, which can violate consumer ISP terms or trigger IP blocks.",
+    "text": "Real en conexiones domésticas. Tráfico de terceros no identificados sale por tu IP, lo que puede incumplir las condiciones de los proveedores de internet (ISP) para particulares o provocar bloqueos de IP."
+  },
+  "f2662d355a7b": {
+    "en": "Repocket may limit devices, IPs, or connections per account. Its terms give no fixed limit. Terms allow containers you own, and unpaid balances on accounts dormant for 12 months may be forfeited.",
+    "text": "Repocket puede limitar los dispositivos, las IP o las conexiones por cuenta. Sus condiciones no fijan un límite concreto. Las condiciones permiten contenedores de tu propiedad, y los saldos no pagados de cuentas inactivas durante 12 meses pueden perderse."
+  },
+  "7e4440ec5ec8": {
+    "en": "$4 ($2 after the first payout)",
+    "text": "$4 ($2 después del primer cobro)"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "A petición"
+  },
+  "0227076a427a": {
+    "en": "$2 wallet bonus on sign-up",
+    "text": "Bono de $2 en la cartera al registrarte"
+  },
+  "2d5df6357e4b": {
+    "en": "Repocket may limit devices, IPs, or connections per account. Its terms give no fixed limit.",
+    "text": "Repocket puede limitar los dispositivos, las IP o las conexiones por cuenta. Sus condiciones no fijan un límite concreto."
+  },
+  "9c914f1442de": {
+    "en": "Several Trustpilot reviewers report cancelled payouts and balances reset to zero; one says support cited irregular bandwidth earnings. The page rates Repocket 2.7 and notes it has not replied to negative reviews.",
+    "text": "Varios usuarios de Trustpilot cuentan cobros cancelados y saldos puestos a cero; uno dice que el soporte alegó ganancias de ancho de banda irregulares. La página da a Repocket una puntuación de 2,7 e indica que no ha respondido a las reseñas negativas."
+  },
+  "5a1bec3c2b0a": {
+    "en": "Reviewers report rejected withdrawals and having to chase payment.",
+    "text": "Hay reseñas que cuentan retiradas rechazadas y que tuvieron que reclamar el pago."
+  },
+  "e8734ecbadca": {
+    "en": "Repocket's payment policy lets it reverse, cancel or permanently forfeit earnings whenever it suspects they are invalid, and forfeit the unpaid earnings of a dormant account.",
+    "text": "La política de pagos de Repocket le permite revertir, cancelar o quedarse para siempre con las ganancias siempre que sospeche que no son válidas, y quedarse con las ganancias no pagadas de una cuenta inactiva."
+  },
+  "ea94189515f8": {
+    "en": "The same policy lets Repocket add, remove or replace payout methods at any time without notice; PayPal was removed.",
+    "text": "La misma política permite a Repocket añadir, quitar o sustituir métodos de cobro en cualquier momento sin previo aviso; PayPal se eliminó."
+  },
+  "2b636ca32b29": {
+    "en": "The terms say Repocket may require identity or account verification at any time, and payout eligibility depends on it.",
+    "text": "Las condiciones dicen que Repocket puede exigir la verificación de la identidad o de la cuenta en cualquier momento, y que el derecho a cobrar depende de ella."
+  },
+  "914de00dcae8": {
+    "en": "The terms say Repocket and its partners use the network capacity, but do not say who the partners are or how they are vetted.",
+    "text": "Las condiciones dicen que Repocket y sus socios usan la capacidad de la red, pero no dicen quiénes son los socios ni cómo se les examina."
+  },
+  "c5446659b3fd": {
+    "en": "The current terms name Repocket Pte. Ltd. in Singapore; older terms named no company.",
+    "text": "Las condiciones actuales nombran a Repocket Pte. Ltd., en Singapur; las anteriores no nombraban ninguna empresa."
+  },
+  "ade354519ea7": {
+    "en": "The privacy policy lists device details, routing data and app usage, including a hashed hardware identifier on supported devices.",
+    "text": "La política de privacidad enumera datos del dispositivo, datos de enrutamiento y el uso de la aplicación, incluido un identificador de hardware en formato hash en los dispositivos compatibles."
+  },
+  "bba72adf08d9": {
+    "en": "Users report waiting weeks for a reply about a withdrawal or getting no reply to their messages.",
+    "text": "Hay usuarios que cuentan que esperaron semanas una respuesta sobre una retirada o que no recibieron respuesta a sus mensajes."
+  },
+  "251ccf7350a1": {
+    "en": "Repocket publishes its own Docker image, repocket/repocket, and its terms allow containers you own.",
+    "text": "Repocket publica su propia imagen de Docker, repocket/repocket, y sus condiciones permiten contenedores de tu propiedad."
+  },
+  "ff8121a15aeb": {
+    "en": "The minimum is low: $4 before the first payout and $2 after it.",
+    "text": "El mínimo es bajo: $4 antes del primer cobro y $2 después."
+  },
+  "23fc985712fb": {
+    "en": "Our USDT payout arrived on Polygon about 12 days after we requested it.",
+    "text": "Nuestro cobro en USDT llegó por Polygon unos 12 días después de solicitarlo."
+  },
+  "a01f85151f25": {
+    "en": "Our Polygon payout arrived in about 12 days. Other users report withdrawals rejected without repayment.",
+    "text": "Nuestro cobro por Polygon llegó en unos 12 días. Otros usuarios cuentan retiradas rechazadas sin reembolso."
+  },
+  "280a7c7e4770": {
+    "en": "Earnings can be forfeited on suspicion, PayPal removed",
+    "text": "Las ganancias pueden perderse por sospecha; PayPal eliminado"
+  },
+  "850658cb70be": {
+    "en": "Reviewers report cancelled payouts and balances reset to zero",
+    "text": "Hay reseñas que cuentan cobros cancelados y saldos puestos a cero"
+  },
+  "7f7c4296ac7e": {
+    "en": "Own Docker image, terms allow containers you own",
+    "text": "Imagen de Docker propia, las condiciones permiten contenedores de tu propiedad"
+  },
+  "a9cb09f1136b": {
+    "en": "Partners use your capacity, who they are is not said",
+    "text": "Los socios usan tu capacidad, no se dice quiénes son"
+  },
+  "030eb7d9b159": {
+    "en": "The privacy policy lists device, session, routing and diagnostic data.",
+    "text": "La política de privacidad enumera datos del dispositivo, de la sesión, de enrutamiento y de diagnóstico."
+  },
+  "8bb4ebffeb28": {
+    "en": "Verification can be required at any time, payouts depend on it",
+    "text": "Se puede exigir la verificación en cualquier momento, y los cobros dependen de ella"
+  },
+  "f33c32473595": {
+    "en": "Some users report long waits or no answer. Repocket has replied publicly to at least one payout complaint.",
+    "text": "Algunos usuarios cuentan largas esperas o falta de respuesta. Repocket ha respondido públicamente a al menos una queja sobre un cobro."
+  },
+  "1c77f1c31251": {
+    "en": "We checked the terms and user reports. Demand varies by location, and we could not verify typical earnings on a home connection.",
+    "text": "Revisamos las condiciones y los testimonios de usuarios. La demanda varía según la ubicación, y no pudimos verificar las ganancias típicas en una conexión doméstica."
+  },
+  "1956b10113ac": {
+    "en": "Current terms name Repocket Pte. Ltd., older ones no company",
+    "text": "Las condiciones actuales nombran a Repocket Pte. Ltd.; las anteriores, a ninguna empresa"
+  },
+  "969ccbd3cf63": {
+    "en": "Email",
+    "text": "Correo electrónico"
+  },
+  "24f7b113af79": {
+    "en": "Your Repocket account email",
+    "text": "El correo electrónico de tu cuenta de Repocket"
+  },
+  "97ec806e0e5a": {
+    "en": "API Key (UUIDv4, not your password)",
+    "text": "Clave de API (UUIDv4, no tu contraseña)"
+  },
+  "7e1eafc8a20f": {
+    "en": "Your Repocket API key — log in at <a href=\"https://app.repocket.com/dashboard/share-internet\">Bandwidth sharing</a> and copy the API key shown under Use this API key with Docker (this is NOT your account password). Need an account? Sign up with <a href=\"https://link.repocket.com/b1zM\">link.repocket.com/b1zM</a>",
+    "text": "Tu clave de API de Repocket: inicia sesión en <a href=\"https://app.repocket.com/dashboard/share-internet\">Bandwidth sharing</a> y copia la clave de API que aparece bajo Use this API key with Docker (NO es la contraseña de tu cuenta). ¿Necesitas una cuenta? Regístrate con <a href=\"https://link.repocket.com/b1zM\">link.repocket.com/b1zM</a>"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "e23871afdcd9": {
+    "en": "DePIN bandwidth/compute - Windows only, crypto and PayPal payouts",
+    "text": "Ancho de banda y computación DePIN: solo Windows, cobros en criptomonedas y PayPal"
+  },
+  "cddad3a3b0c8": {
+    "en": "PassiveApp is a DePIN platform that lets you earn crypto and PayPal rewards by sharing unused bandwidth and computing resources. Windows only in practice: the vendor's own download page has listed Android, iOS and Linux as \"coming soon\" unchanged since at least February 2025, and no macOS version exists — despite marketing copy on the same site claiming broader support. No Docker image.",
+    "text": "PassiveApp es una plataforma DePIN que te permite ganar recompensas en criptomonedas y PayPal compartiendo ancho de banda y recursos de computación sin usar. En la práctica solo funciona en Windows: la propia página de descargas del proveedor muestra Android, iOS y Linux como \"próximamente\" sin cambios desde al menos febrero de 2025, y no existe versión para macOS, aunque los textos comerciales del mismo sitio afirman que es compatible con más plataformas. No hay imagen de Docker."
+  },
+  "4879e9c95387": {
+    "en": "$5",
+    "text": "$5"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "A petición"
+  },
+  "823292774ed4": {
+    "en": "The terms allow Passive App to cancel accrued earnings over inaccurate, outdated or incomplete account information.",
+    "text": "Las condiciones permiten a Passive App cancelar las ganancias acumuladas si la información de la cuenta es inexacta, está desactualizada o incompleta."
+  },
+  "d3b93a773e98": {
+    "en": "The terms name PassiveApp.com as the contracting party and give no legal company name.",
+    "text": "Las condiciones nombran a PassiveApp.com como parte contratante y no dan ninguna razón social."
+  },
+  "0ca0385cbab5": {
+    "en": "Passive App can cancel accrued earnings if it suspends or closes an account over information it considers inaccurate, outdated or incomplete.",
+    "text": "Passive App puede cancelar las ganancias acumuladas si suspende o cierra una cuenta por información que considere inexacta, desactualizada o incompleta."
+  },
+  "497fedb255e9": {
+    "en": "Passive App lists price monitoring and market research as customer uses. It says it vets companies and gives no details about the checks.",
+    "text": "Passive App menciona la monitorización de precios y los estudios de mercado como usos de sus clientes. Dice que examina a las empresas y no da detalles sobre las comprobaciones."
+  },
+  "53e2e93221e3": {
+    "en": "PassiveApp collects device details, approximate location, payout information and app analytics.",
+    "text": "PassiveApp recopila datos del dispositivo, la ubicación aproximada, la información de cobro y analíticas de la aplicación."
+  },
+  "1fcab05fb52b": {
+    "en": "Passive App and its payment processors may ask for personal information or documents before releasing a payout.",
+    "text": "Passive App y sus procesadores de pagos pueden pedir información personal o documentos antes de liberar un cobro."
+  },
+  "a36df59c537b": {
+    "en": "The terms require a device you own and give no guidance on servers or containers.",
+    "text": "Las condiciones exigen un dispositivo de tu propiedad y no dan indicaciones sobre servidores ni contenedores."
+  },
+  "5fb04eb0efdc": {
+    "en": "PassiveApp's site lists PayPal, crypto and gift cards from a $3 minimum.",
+    "text": "El sitio de PassiveApp indica PayPal, criptomonedas y tarjetas regalo desde un mínimo de $3."
+  },
+  "b8d95e1b3a60": {
+    "en": "We checked the payout terms and searched for independent reports. We found no consistent account of payouts arriving.",
+    "text": "Revisamos las condiciones de cobro y buscamos informes independientes. No encontramos testimonios coherentes de cobros recibidos."
+  },
+  "5224ecf3b9a0": {
+    "en": "The terms set a $5 withdrawal minimum. The home page advertises a $3 minimum.",
+    "text": "Las condiciones fijan un mínimo de retirada de $5. La página de inicio anuncia un mínimo de $3."
+  },
+  "2bd2d62d9cdc": {
+    "en": "CashPilot does not run PassiveApp. Use the provider’s app.",
+    "text": "CashPilotClub no ejecuta PassiveApp. Usa la aplicación del proveedor."
+  },
+  "9aac90e4855d": {
+    "en": "We found a contact form and a Discord channel but could not verify response times.",
+    "text": "Encontramos un formulario de contacto y un canal de Discord, pero no pudimos verificar los tiempos de respuesta."
+  },
+  "b4b41fe16cb3": {
+    "en": "The provider says traffic demand varies by location. We found no measurements from a home connection.",
+    "text": "El proveedor dice que la demanda de tráfico varía según la ubicación. No encontramos mediciones desde una conexión doméstica."
+  },
+  "e0a6ebadaad1": {
+    "en": "The provider lists only Windows as released on its download page.",
+    "text": "En su página de descargas, el proveedor solo indica como publicada la versión para Windows."
+  }
+}

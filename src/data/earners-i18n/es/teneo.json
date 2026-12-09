@@ -1,0 +1,86 @@
+{
+  "611b2fe95a62": {
+    "en": "DePIN bandwidth app (Beacon) - Fragments toward seasonal USDC draws, +100 Fragments with a referral link",
+    "text": "Aplicación DePIN de ancho de banda (Beacon): Fragments para sorteos de temporada en USDC, +100 Fragments con un enlace de referido"
+  },
+  "cbfbe9208b0f": {
+    "en": "Teneo Protocol gives AI agents access to the live web through a network of Beacons. The Teneo Beacon is Teneo's own app for Android, iOS, macOS, Windows and Linux, with a command-line version for servers and a Raspberry Pi. It shares your unused bandwidth after you accept its consent screen, and earns Teneo Protocol Points and Fragments while it is online. Fragments count toward seasonal draws paid in USDC (the Beacon Drop). Teneo says the Beacon earns twice the points of its older browser extension. One Beacon earns per internet connection. Other devices on the same connection stand by. Sign up in the Expedition Hub with the referral link or code PSA3BHPJ, then sign in to the Beacon.",
+    "text": "Teneo Protocol da a los agentes de IA acceso a la web en vivo a través de una red de Beacons. Teneo Beacon es la aplicación propia de Teneo para Android, iOS, macOS, Windows y Linux, con una versión de línea de comandos para servidores y para Raspberry Pi. Comparte tu ancho de banda sin usar después de que aceptes su pantalla de consentimiento, y gana Teneo Protocol Points y Fragments mientras está en línea. Los Fragments cuentan para sorteos de temporada que se pagan en USDC (el Beacon Drop). Teneo dice que Beacon gana el doble de puntos que su antigua extensión de navegador. Solo gana un Beacon por conexión a internet. Los demás dispositivos de la misma conexión quedan en espera. Regístrate en el Expedition Hub con el enlace de referido o el código PSA3BHPJ y después inicia sesión en Beacon."
+  },
+  "5e2e1da9e1ad": {
+    "en": "Seasonal draw (Beacon Drop)",
+    "text": "Sorteo de temporada (Beacon Drop)"
+  },
+  "6a12fe8e4754": {
+    "en": "+100 Fragments at signup, and +150 more once you reach 480 Fragments",
+    "text": "+100 Fragments al registrarte y +150 más cuando llegas a 480 Fragments"
+  },
+  "f567880b8f24": {
+    "en": "One Beacon earns per internet connection. Datacentre machines earn only on hosting providers Teneo has enabled, at half the Fragments and with no points or referral bonus. VPN connections never earn.",
+    "text": "Solo gana un Beacon por conexión a internet. Los equipos en centros de datos solo ganan en los proveedores de alojamiento que Teneo ha habilitado, con la mitad de Fragments y sin puntos ni bono de referido. Las conexiones por VPN nunca ganan."
+  },
+  "aa946d8317c0": {
+    "en": "The Beacon's Fragments pay USDC only as prizes in seasonal draws, so running it does not earn a set amount.",
+    "text": "Los Fragments de Beacon solo pagan USDC como premios en sorteos de temporada, así que ejecutarlo no da una cantidad fija."
+  },
+  "70349aaccbb0": {
+    "en": "Teneo says points will be consolidated into $AGENTIC, a non-transferable reward token, not the $TENEO token.",
+    "text": "Teneo dice que los puntos se consolidarán en $AGENTIC, un token de recompensa no transferible, no en el token $TENEO."
+  },
+  "77717754fe10": {
+    "en": "No $TENEO launch date, allocation or claim process had been confirmed by November 2026, after an earlier target of the second quarter of 2026 passed.",
+    "text": "En noviembre de 2026 aún no se había confirmado la fecha de lanzamiento, la asignación ni el proceso de reclamación de $TENEO, tras pasar un objetivo anterior del segundo trimestre de 2026."
+  },
+  "b3d1634ab7a1": {
+    "en": "Teneo says the traffic comes from vetted business customers and blocks private addresses and abuse-prone ports, but does not say how it vets those customers.",
+    "text": "Teneo dice que el tráfico procede de clientes empresariales examinados y que bloquea las direcciones privadas y los puertos propensos al abuso, pero no dice cómo examina a esos clientes."
+  },
+  "beaead791ae4": {
+    "en": "Teneo describes collecting connection and device data, including metadata from jobs run by the background browser.",
+    "text": "Teneo describe la recopilación de datos de la conexión y del dispositivo, incluidos metadatos de las tareas que ejecuta el navegador en segundo plano."
+  },
+  "5b09bf47bc46": {
+    "en": "The ELOOP Foundation operates Teneo Beacon.",
+    "text": "La ELOOP Foundation opera Teneo Beacon."
+  },
+  "b2192f62f62e": {
+    "en": "Teneo introduced Beacon in June 2026 as the successor to its original browser-extension Community Node.",
+    "text": "Teneo presentó Beacon en junio de 2026 como sucesor de su Community Node original, que era una extensión de navegador."
+  },
+  "a5f5e3d2e47d": {
+    "en": "The Beacon help page sends operators to Discord and the FAQ.",
+    "text": "La página de ayuda de Beacon remite a los operadores a Discord y a las preguntas frecuentes (FAQ)."
+  },
+  "9c61d8348d62": {
+    "en": "Only one Beacon earns per internet connection. Teneo limits which datacenter hosting providers can earn and pays those at half the Fragment rate.",
+    "text": "Solo gana un Beacon por conexión a internet. Teneo limita qué proveedores de alojamiento en centros de datos pueden ganar y les paga la mitad de Fragments."
+  },
+  "53e48ca53273": {
+    "en": "Teneo describes seasonal prizes. We found too few independent payout reports to assess payment timing.",
+    "text": "Teneo describe premios de temporada. Encontramos muy pocos informes independientes de cobros para evaluar los plazos de pago."
+  },
+  "772496e18972": {
+    "en": "USDC only as seasonal draw prizes; points become non-transferable $AGENTIC",
+    "text": "USDC solo como premios de sorteos de temporada; los puntos se convierten en $AGENTIC no transferible"
+  },
+  "ad151745e2d4": {
+    "en": "The terms allow Teneo to suspend access. We found no terms or recurring reports about whether confirmed prizes are kept after suspension.",
+    "text": "Las condiciones permiten a Teneo suspender el acceso. No encontramos condiciones ni testimonios recurrentes sobre si se conservan los premios confirmados tras una suspensión."
+  },
+  "c4c11cf53975": {
+    "en": "CashPilot does not run Teneo. Use the Beacon app or the Beacon CLI.",
+    "text": "CashPilotClub no ejecuta Teneo. Usa la aplicación Beacon o el Beacon CLI."
+  },
+  "ae0b133c5791": {
+    "en": "Vetted business customers, vetting not described",
+    "text": "Clientes empresariales examinados, sin describir cómo"
+  },
+  "e9be569fef4a": {
+    "en": "The Beacon page documents a wallet for prizes. We did not verify what personal information each winner must provide.",
+    "text": "La página de Beacon documenta una cartera para los premios. No verificamos qué información personal debe dar cada ganador."
+  },
+  "adf7a985e657": {
+    "en": "No $TENEO launch date confirmed, Q2 2026 target passed",
+    "text": "Sin fecha de lanzamiento confirmada para $TENEO; pasó el objetivo del Q2 2026"
+  }
+}

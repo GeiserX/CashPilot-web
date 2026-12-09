@@ -1,0 +1,82 @@
+{
+  "23e023813fc6": {
+    "en": "Bluetooth IoT relay - mobile app, NODL token rewards",
+    "text": "Relé IoT por Bluetooth: app móvil, recompensas en tokens NODL"
+  },
+  "b758cb498445": {
+    "en": "Nodle uses smartphone Bluetooth to create IoT infrastructure. The app passively detects and relays data from nearby IoT devices, earning NODL tokens. Featured in Forbes, enterprise partnerships with Vivendi and Hayden AI. Mobile-only (iOS and Android).",
+    "text": "Nodle usa el Bluetooth del smartphone para crear infraestructura IoT. La app detecta de forma pasiva los dispositivos IoT cercanos y retransmite sus datos, con lo que gana tokens NODL. Ha aparecido en Forbes y tiene acuerdos empresariales con Vivendi y Hayden AI. Solo para móviles (iOS y Android)."
+  },
+  "04f13cecbc50": {
+    "en": "Continuous",
+    "text": "Continuo"
+  },
+  "70cce6bcf8bc": {
+    "en": "One reviewer reports about $3 earned over three to four years; others report daily earnings falling sharply.",
+    "text": "Un usuario cuenta que ganó unos $3 en tres o cuatro años; otros informan de que las ganancias diarias cayeron mucho."
+  },
+  "d8598fdc3244": {
+    "en": "Rewards are NODL tokens only. Claiming pending rewards needs a little available NODL to pay the fee.",
+    "text": "Las recompensas son solo en tokens NODL. Reclamar las recompensas pendientes requiere un poco de NODL disponible para pagar la comisión."
+  },
+  "6ff82e341f1f": {
+    "en": "Nodle names the kinds of customers that use phone sightings, such as asset tracking and fleet recovery. It does not say how it checks them.",
+    "text": "Nodle nombra los tipos de clientes que usan las detecciones de los teléfonos, como el seguimiento de activos y la recuperación de flotas. No dice cómo los comprueba."
+  },
+  "d9df13a01417": {
+    "en": "Its privacy policy says the app collects location data with timestamps and your device's IP and MAC addresses.",
+    "text": "Su política de privacidad dice que la app recoge datos de ubicación con marcas de tiempo y las direcciones IP y MAC de tu dispositivo."
+  },
+  "6a2b46e9a92c": {
+    "en": "Nodle moved its network and token to ZKsync and ended support for its former Polkadot chain.",
+    "text": "Nodle trasladó su red y su token a ZKsync y dejó de dar soporte a su antigua cadena de Polkadot."
+  },
+  "b85c79e28f4a": {
+    "en": "Its terms say nothing about running it on a server or in a container.",
+    "text": "Sus condiciones no dicen nada sobre ejecutarlo en un servidor o en un contenedor."
+  },
+  "862e4dd7b7df": {
+    "en": "The app’s reward setup requires creating a wallet. The documented flow lists no identity check.",
+    "text": "La configuración de recompensas de la app exige crear una cartera. El proceso documentado no incluye ninguna comprobación de identidad."
+  },
+  "466f8e083491": {
+    "en": "App Store reports describe trouble bridging tokens already credited on Polkadot. We found no repeated pattern of delayed or missing payouts under the current ZKsync system.",
+    "text": "Opiniones en la App Store describen problemas para transferir mediante puente tokens ya acreditados en Polkadot. No encontramos un patrón repetido de cobros retrasados o perdidos con el sistema actual en ZKsync."
+  },
+  "cadbb1acc91f": {
+    "en": "Crypto only (NODL on ZKsync Era); the claim fee is paid in available NODL; no minimum published",
+    "text": "Solo cripto (NODL en ZKsync Era); la comisión de reclamación se paga con NODL disponible; no hay mínimo publicado"
+  },
+  "38387272d52e": {
+    "en": "No reports found.",
+    "text": "No se encontraron opiniones."
+  },
+  "0b8399652c19": {
+    "en": "CashPilot does not run Nodle; you use its own phone app. Its EULA says nothing about servers or containers.",
+    "text": "CashPilotClub no ejecuta Nodle; se usa su propia app para el teléfono. Su EULA no dice nada sobre servidores ni contenedores."
+  },
+  "1511d3cd6872": {
+    "en": "Names the uses (asset tags, fleets, logistics) in general terms; no customer checks described",
+    "text": "Nombra los usos (etiquetas de activos, flotas, logística) en términos generales; no describe comprobaciones de clientes"
+  },
+  "b12340cee449": {
+    "en": "A privacy policy covers it; it collects location, IP and MAC address",
+    "text": "Hay una política de privacidad que lo cubre; recoge la ubicación y las direcciones IP y MAC"
+  },
+  "6d9fa7c87074": {
+    "en": "Nodle documents a wallet-only setup for app rewards.",
+    "text": "Nodle documenta una configuración que solo requiere una cartera para las recompensas de la app."
+  },
+  "675f654afe1e": {
+    "en": "Nodle staff replies on the App Store point users to email support. We did not verify a pattern of ticket response times.",
+    "text": "Las respuestas del personal de Nodle en la App Store remiten a los usuarios al soporte por correo electrónico. No verificamos un patrón en los tiempos de respuesta a los tickets."
+  },
+  "8e11fe54df4c": {
+    "en": "One reviewer earned about $3 over three to four years",
+    "text": "Un usuario ganó unos $3 en tres o cuatro años"
+  },
+  "d8ebd2f1916c": {
+    "en": "Nodle International is named in the EULA. Its network relaunched on ZKsync after running on Polkadot.",
+    "text": "Nodle International aparece nombrada en el EULA. Su red se relanzó en ZKsync después de funcionar en Polkadot."
+  }
+}

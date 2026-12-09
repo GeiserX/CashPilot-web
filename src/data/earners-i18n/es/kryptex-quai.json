@@ -1,0 +1,150 @@
+{
+  "2f0f0e5d77ce": {
+    "en": "Mine Quai on an NVIDIA GPU, paid to your Quai wallet",
+    "text": "Mina Quai en una GPU NVIDIA, con cobro en tu cartera de Quai"
+  },
+  "ab50cd0e5b11": {
+    "en": "Mine Quai with SRBMiner-Multi on one NVIDIA GPU. Kryptex Pool does not convert Quai to Bitcoin yet, so you mine to your own Quai wallet and the pool pays it there.",
+    "text": "Mina Quai con SRBMiner-Multi en una GPU NVIDIA. Kryptex Pool todavía no convierte Quai a Bitcoin, así que minas hacia tu propia cartera de Quai y el pool te paga allí."
+  },
+  "b04a12f6483e": {
+    "en": "compute",
+    "text": "computación"
+  },
+  "caefaf3bd998": {
+    "en": "No. SRBMiner-Multi submits mining work to Kryptex Pool.",
+    "text": "No. SRBMiner-Multi envía el trabajo de minería a Kryptex Pool."
+  },
+  "377f9d0ece5b": {
+    "en": "Kryptex sees your Quai address, worker name, hashrate and IP address. The first start downloads the miner from GitHub.",
+    "text": "Kryptex ve tu dirección de Quai, el nombre del worker, la tasa de hash y tu dirección IP. El primer arranque descarga el minero desde GitHub."
+  },
+  "6e2ea365730d": {
+    "en": "Some networks and DNS resolvers block mining pool connections.",
+    "text": "Algunas redes y resolutores DNS bloquean las conexiones a pools de minería."
+  },
+  "876a01d49b00": {
+    "en": "You mine to a public Quai address. No Kryptex account is needed.",
+    "text": "Minas hacia una dirección pública de Quai. No hace falta una cuenta de Kryptex."
+  },
+  "82fc9faed300": {
+    "en": "100 QUAI",
+    "text": "100 QUAI"
+  },
+  "6c6d28b5c7e0": {
+    "en": "When the pool threshold is reached",
+    "text": "Cuando se alcanza el umbral del pool"
+  },
+  "97ce03b75cdb": {
+    "en": "Linux amd64, an NVIDIA GPU and the NVIDIA Container Toolkit",
+    "text": "Linux amd64, una GPU NVIDIA y el NVIDIA Container Toolkit"
+  },
+  "8896f33e3cc8": {
+    "en": "This machine reports a hosting connection. Check your provider's terms before mining. Some providers, including Hetzner Cloud, prohibit it. Check your actual power costs before relying on a profit estimate.",
+    "text": "Esta máquina indica una conexión de hosting. Consulta las condiciones de tu proveedor antes de minar. Algunos proveedores, como Hetzner Cloud, lo prohíben. Comprueba tu coste real de electricidad antes de fiarte de una estimación de beneficios."
+  },
+  "db9467b1939c": {
+    "en": "Kryptex resets unpaid direct-wallet earnings after 90 days without mining to that wallet.",
+    "text": "Kryptex pone a cero las ganancias no pagadas de la cartera directa tras 90 días sin minar hacia esa cartera."
+  },
+  "4661b65a1d00": {
+    "en": "Kryptex does not convert Quai to Bitcoin yet, so you need a Quai wallet.",
+    "text": "Kryptex todavía no convierte Quai a Bitcoin, así que necesitas una cartera de Quai."
+  },
+  "24e2c05d46d1": {
+    "en": "Quai blocks take about two weeks to confirm, and Kryptex pays only confirmed coins.",
+    "text": "Los bloques de Quai tardan unas dos semanas en confirmarse, y Kryptex solo paga monedas confirmadas."
+  },
+  "7b870dc66806": {
+    "en": "Kryptex keeps 1% of Quai rewards as its pool fee.",
+    "text": "Kryptex se queda con el 1 % de las recompensas de Quai como comisión del pool."
+  },
+  "dc93579a4936": {
+    "en": "SRBMiner-Multi keeps 0.85% of hashing time on Quai as its miner fee.",
+    "text": "SRBMiner-Multi se queda con el 0,85 % del tiempo de minado en Quai como comisión del minero."
+  },
+  "b2aef0ab418e": {
+    "en": "The miner is closed source, so nobody outside its developer can audit what it runs.",
+    "text": "El minero es de código cerrado, así que nadie ajeno a su desarrollador puede auditar lo que ejecuta."
+  },
+  "75c328007375": {
+    "en": "Some hosting providers prohibit cryptocurrency mining.",
+    "text": "Algunos proveedores de hosting prohíben la minería de criptomonedas."
+  },
+  "148c3c69025e": {
+    "en": "The miner sends work to the pool and does not relay anyone else's traffic.",
+    "text": "El minero envía trabajo al pool y no retransmite el tráfico de nadie más."
+  },
+  "11b7372a7a29": {
+    "en": "SRBMiner-Multi uses a published TLS endpoint to submit Quai shares to Kryptex Pool.",
+    "text": "SRBMiner-Multi usa un endpoint TLS publicado para enviar las shares de Quai a Kryptex Pool."
+  },
+  "1ab16d0737e0": {
+    "en": "You can mine Quai on Kryptex Pool with a public address and no account.",
+    "text": "Puedes minar Quai en Kryptex Pool con una dirección pública y sin cuenta."
+  },
+  "d325c4bfeaf6": {
+    "en": "Kryptex Pool answered our support message in about five hours.",
+    "text": "Kryptex Pool respondió a nuestro mensaje de soporte en unas cinco horas."
+  },
+  "0ecb2a6e1f90": {
+    "en": "xBlock Ventures OÜ identifies itself as the company behind the Kryptex mining platform in a U.S. trademark filing.",
+    "text": "xBlock Ventures OÜ se identifica como la empresa detrás de la plataforma de minería Kryptex en una solicitud de marca registrada en EE. UU."
+  },
+  "3c8d6d513ec6": {
+    "en": "Kryptex opened its mining pools for direct access in August 2022.",
+    "text": "Kryptex abrió sus pools de minería al acceso directo en agosto de 2022."
+  },
+  "dbc8c683ba15": {
+    "en": "We checked Kryptex Pool’s payout guide and public reports. They did not establish a pattern of on-time payouts.",
+    "text": "Revisamos la guía de cobros de Kryptex Pool y los informes públicos. No establecieron un patrón de cobros puntuales."
+  },
+  "b071ada8b36e": {
+    "en": "Quai pays only to a Quai wallet after confirmation. A wallet with no mining activity for 90 days loses unpaid earnings.",
+    "text": "Quai solo paga a una cartera de Quai tras la confirmación. Una cartera sin actividad de minería durante 90 días pierde las ganancias no pagadas."
+  },
+  "09eed2ecf431": {
+    "en": "Quai uses direct wallet payouts. We checked the inactive-wallet policy and public reviews for how the pool handles restrictions at cash-out.",
+    "text": "Quai usa cobros directos a la cartera. Revisamos la política de carteras inactivas y las opiniones públicas sobre cómo gestiona el pool las restricciones al cobrar."
+  },
+  "b916d4207e0b": {
+    "en": "CashPilot can run the miner on an owned machine. Check hosting terms before using a VPS.",
+    "text": "CashPilotClub puede ejecutar el minero en una máquina propia. Consulta las condiciones del hosting antes de usar un VPS."
+  },
+  "86853bd96bad": {
+    "en": "Kryptex documents the TLS endpoint where SRBMiner-Multi submits Quai shares.",
+    "text": "Kryptex documenta el endpoint TLS al que SRBMiner-Multi envía las shares de Quai."
+  },
+  "027114f807a1": {
+    "en": "The miner is closed source. Kryptex sees your Quai address, worker name and IP address.",
+    "text": "El minero es de código cerrado. Kryptex ve tu dirección de Quai, el nombre del worker y la dirección IP."
+  },
+  "ca4ef76027b9": {
+    "en": "Kryptex Pool accepts a public Quai address with no account.",
+    "text": "Kryptex Pool acepta una dirección pública de Quai sin cuenta."
+  },
+  "d64f261188ae": {
+    "en": "Kryptex Pool offers direct support. It answered our message the same day.",
+    "text": "Kryptex Pool ofrece soporte directo. Respondió a nuestro mensaje el mismo día."
+  },
+  "cf4138056e97": {
+    "en": "We checked Kryptex's Quai mining and revenue figures. We did not find measured home earnings to compare with its calculator.",
+    "text": "Revisamos las cifras de minería e ingresos de Kryptex para Quai. No encontramos ganancias domésticas medidas con las que comparar su calculadora."
+  },
+  "4e3826e1604a": {
+    "en": "Kryptex Pool has operated under its current brand since opening direct access in 2022.",
+    "text": "Kryptex Pool opera con su marca actual desde que abrió el acceso directo en 2022."
+  },
+  "919c369486d7": {
+    "en": "Quai address",
+    "text": "Dirección de Quai"
+  },
+  "3221500a0578": {
+    "en": "Your public Quai address on shard Cyprus-1. It starts with 0x00, then a digit from 0 to 7. The check covers only the format and shard. Copy the address from your Quai wallet (Pelagus or Koala) on Quai mainnet; an Ethereum address can look the same and would lose the payouts. Kryptex does not pay to Qi addresses or addresses on other shards.",
+    "text": "Tu dirección pública de Quai en el shard Cyprus-1. Empieza por 0x00 seguido de un dígito del 0 al 7. La comprobación solo cubre el formato y el shard. Copia la dirección desde tu cartera de Quai (Pelagus o Koala) en la red principal de Quai; una dirección de Ethereum puede tener el mismo aspecto y se perderían los cobros. Kryptex no paga a direcciones Qi ni a direcciones de otros shards."
+  },
+  "73f1a739a9a5": {
+    "en": "Worker name",
+    "text": "Nombre del worker"
+  }
+}

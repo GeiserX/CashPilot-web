@@ -1,0 +1,126 @@
+{
+  "d74693321b51": {
+    "en": "Bandwidth sharing - email/password auth, lightweight client",
+    "text": "Compartir ancho de banda: autenticación con correo y contraseña, cliente ligero"
+  },
+  "e9555b774948": {
+    "en": "Earn.fm pays you for sharing your internet bandwidth. Earnings collector uses email/password auth via Supabase. Lightweight Docker image with straightforward deployment (Docker client uses separate UUID token).",
+    "text": "Earn.fm te paga por compartir tu ancho de banda de internet. El recolector de ganancias usa autenticación con correo y contraseña mediante Supabase. Imagen de Docker ligera con un despliegue sencillo (el cliente de Docker usa un token UUID aparte)."
+  },
+  "dbe4a02d1bdb": {
+    "en": "Bandwidth. Earn.fm sells your unused internet bandwidth through its proxy network (its terms link to InfiniteProxies' business terms).",
+    "text": "Ancho de banda. Earn.fm vende el ancho de banda de internet que no usas a través de su red de proxies (sus condiciones enlazan a las condiciones comerciales de InfiniteProxies)."
+  },
+  "1f2386fbf7a7": {
+    "en": "Yes. Buyers route proxy traffic through your IP address, and Earn.fm does not publish how buyers are vetted.",
+    "text": "Sí. Los compradores enrutan tráfico de proxy a través de tu dirección IP, y Earn.fm no publica cómo verifica a los compradores."
+  },
+  "7552754ac582": {
+    "en": "Your account email, API token, IP address, and bandwidth usage. Before the first payout you must fill in a billing profile with your legal name and address; the client is closed source.",
+    "text": "El correo de tu cuenta, el token de API, tu dirección IP y el uso de ancho de banda. Antes del primer cobro debes rellenar un perfil de facturación con tu nombre legal y tu dirección; el cliente es de código cerrado."
+  },
+  "f431c737d9e5": {
+    "en": "Real on home connections. Third-party proxy traffic leaves under your IP, which many consumer ISP contracts forbid and may trigger abuse complaints.",
+    "text": "Real en conexiones domésticas. El tráfico de proxy de terceros sale con tu IP, algo que prohíben muchos contratos de proveedores de internet (ISP) para particulares y que puede provocar quejas por abuso."
+  },
+  "0bf0cdc4f796": {
+    "en": "1 device per IP. Accepts both residential and VPS/datacenter IPs; no per-account device limit is published by the provider.",
+    "text": "1 dispositivo por IP. Acepta tanto IP residenciales como de VPS o centro de datos; el proveedor no publica ningún límite de dispositivos por cuenta."
+  },
+  "012c420ecec5": {
+    "en": "$15",
+    "text": "$15"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "fb8d2b82e1e7": {
+    "en": "$5 starting balance",
+    "text": "$5 de saldo inicial"
+  },
+  "1e1a5493f40f": {
+    "en": "A $15 minimum, a $1 to $3 fee on USDT, and a bank wire only from $1,000.",
+    "text": "Un mínimo de $15, una comisión de $1 a $3 en USDT y transferencia bancaria solo a partir de $1,000."
+  },
+  "bec69b884da2": {
+    "en": "Before the first payout you fill in a billing profile with your legal name and address.",
+    "text": "Antes del primer cobro rellenas un perfil de facturación con tu nombre legal y tu dirección."
+  },
+  "cb53e3b66c35": {
+    "en": "Reviewers in 2025 report support on email and Discord not answering; Trustpilot notes Earn.fm has not replied to negative reviews.",
+    "text": "Reseñas de 2025 indican que el soporte por correo electrónico y Discord no responde; Trustpilot señala que Earn.fm no ha respondido a las reseñas negativas."
+  },
+  "8a57f03a72c6": {
+    "en": "Earn.fm requires at least $15 before a withdrawal. PayPal payouts are redeemed through Tremendous.",
+    "text": "Earn.fm exige al menos $15 para hacer una retirada. Los cobros por PayPal se canjean a través de Tremendous."
+  },
+  "1bf5b171ee61": {
+    "en": "Earn.fm says data scientists use the bandwidth. It does not explain who qualifies for access.",
+    "text": "Earn.fm dice que el ancho de banda lo usan científicos de datos. No explica quién cumple los requisitos para acceder."
+  },
+  "ad658a213d08": {
+    "en": "Earn.fm’s iOS privacy disclosure says the app may collect contact details and diagnostics. The developer may use contact data for marketing.",
+    "text": "La declaración de privacidad de Earn.fm para iOS indica que la aplicación puede recopilar datos de contacto y de diagnóstico. El desarrollador puede usar los datos de contacto con fines de marketing."
+  },
+  "0be7297e2539": {
+    "en": "Earn.fm publishes its own Docker image, earnfm/earnfm-client.",
+    "text": "Earn.fm publica su propia imagen de Docker, earnfm/earnfm-client."
+  },
+  "be0b8e41320a": {
+    "en": "Several Earn.fm users report receiving their payouts, including two who reported their first withdrawal in 2026.",
+    "text": "Varios usuarios de Earn.fm afirman haber recibido sus cobros, entre ellos dos que informaron de su primera retirada en 2026."
+  },
+  "2ab914414c06": {
+    "en": "TeraShift GmbH is the listed seller. Earn.fm’s App Store release history goes back to 2023.",
+    "text": "TeraShift GmbH figura como vendedor. El historial de versiones de Earn.fm en la App Store se remonta a 2023."
+  },
+  "fac2c0e59893": {
+    "en": "Multiple reviewers report receiving payouts, including in 2026. We found isolated reports of a late or missing payout.",
+    "text": "Varias reseñas afirman haber recibido cobros, también en 2026. Encontramos casos aislados de cobros con retraso o que no llegaron."
+  },
+  "7d92524368e0": {
+    "en": "The minimum withdrawal is $15. Earn.fm’s help describes redeeming approved payouts through Tremendous.",
+    "text": "La retirada mínima es de $15. La ayuda de Earn.fm describe el canje de los cobros aprobados a través de Tremendous."
+  },
+  "5cce92868537": {
+    "en": "We checked Earn.fm’s suspension guide, terms and reviewer reports. We found no rule on what happens to earned funds after a ban or repeated reports of confiscation.",
+    "text": "Revisamos la guía de suspensiones de Earn.fm, sus condiciones y los testimonios de usuarios. No encontramos ninguna norma sobre qué ocurre con los fondos ganados tras un bloqueo ni casos repetidos de confiscación."
+  },
+  "41692b437cd8": {
+    "en": "Own Docker image, earnfm/earnfm-client",
+    "text": "Imagen de Docker propia, earnfm/earnfm-client"
+  },
+  "a30ec8e8943d": {
+    "en": "Earn.fm says data scientists use the bandwidth. The help page does not explain how it checks who can buy access.",
+    "text": "Earn.fm dice que el ancho de banda lo usan científicos de datos. La página de ayuda no explica cómo comprueba quién puede comprar acceso."
+  },
+  "46e146e3a34d": {
+    "en": "Earn.fm’s iOS privacy disclosure lists contact details and diagnostics.",
+    "text": "La declaración de privacidad de Earn.fm para iOS incluye datos de contacto y de diagnóstico."
+  },
+  "051cb79d313b": {
+    "en": "Billing profile with legal name and address first",
+    "text": "Primero, perfil de facturación con nombre legal y dirección"
+  },
+  "ed82dcf67351": {
+    "en": "Reviewers report email and Discord support not answering",
+    "text": "Hay reseñas que indican que el soporte por correo y Discord no responde"
+  },
+  "225da99f8d72": {
+    "en": "Earn.fm’s help says earnings depend on demand in your region. App-store reviews differ, and we found no measured range for a typical home connection.",
+    "text": "La ayuda de Earn.fm dice que las ganancias dependen de la demanda en tu región. Las reseñas en las tiendas de aplicaciones no coinciden, y no encontramos un rango medido para una conexión doméstica típica."
+  },
+  "1e301af1c70a": {
+    "en": "TeraShift GmbH has published Earn.fm since 2023.",
+    "text": "TeraShift GmbH publica Earn.fm desde 2023."
+  },
+  "23189d55f697": {
+    "en": "API Key",
+    "text": "Clave de API"
+  },
+  "ffda6d89eec7": {
+    "en": "Log in at <a href=\"https://app.earn.fm\">app.earn.fm</a> → click your profile icon (top right) → Account Settings → copy the API Key (UUID format)",
+    "text": "Inicia sesión en <a href=\"https://app.earn.fm\">app.earn.fm</a> → haz clic en el icono de tu perfil (arriba a la derecha) → Account Settings → copia la API Key (formato UUID)"
+  }
+}

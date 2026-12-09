@@ -1,0 +1,70 @@
+{
+  "c1e7f82b138f": {
+    "en": "Decentralized VPN - requires proprietary hardware device",
+    "text": "VPN descentralizada: requiere un dispositivo de hardware propietario"
+  },
+  "6855239b0b57": {
+    "en": "Deeper Network is a decentralized VPN and web3 infrastructure project. Primarily requires proprietary Deeper Connect hardware devices. Moken is a related mining/staking platform. Not software-only.",
+    "text": "Deeper Network es un proyecto de VPN descentralizada e infraestructura web3. Requiere sobre todo dispositivos de hardware propietarios Deeper Connect. Moken es una plataforma de minería y staking relacionada. No funciona solo con software."
+  },
+  "04f13cecbc50": {
+    "en": "Continuous",
+    "text": "Continuo"
+  },
+  "5ad6de87c70a": {
+    "en": "5% off the Deeper Connect device with coupon SERGIO",
+    "text": "5 % de descuento en el dispositivo Deeper Connect con el cupón SERGIO"
+  },
+  "69856242403f": {
+    "en": "Mining rewards are in DPR and depend on a credit score that grows slowly or by staking DPR.",
+    "text": "Las recompensas de minería se pagan en DPR y dependen de una puntuación de crédito que sube despacio o haciendo staking de DPR."
+  },
+  "f8522d30bf3b": {
+    "en": "Deeper Connect earns DPR tokens. Converting them to cash requires an exchange.",
+    "text": "Deeper Connect gana tokens DPR. Para convertirlos en dinero hace falta un exchange (plataforma de intercambio)."
+  },
+  "bbaa49d3d087": {
+    "en": "Deeper Network says other users can use your connection. The terms do not explain how those users are screened.",
+    "text": "Deeper Network dice que otros usuarios pueden usar tu conexión. Las condiciones no explican cómo se filtra a esos usuarios."
+  },
+  "cbd7f6e06760": {
+    "en": "Deeper Network's device terms do not address running its mining software on a server or in a container.",
+    "text": "Las condiciones del dispositivo de Deeper Network no tratan el uso de su software de minería en un servidor o en un contenedor."
+  },
+  "309ee77a084f": {
+    "en": "Deeper Network Inc. was founded in 2018 and released the Deeper Connect Lite in 2019.",
+    "text": "Deeper Network Inc. se fundó en 2018 y lanzó el Deeper Connect Lite en 2019."
+  },
+  "3247517e52f3": {
+    "en": "Deeper Network continued to report work on its hardware and rewards in late 2026.",
+    "text": "Deeper Network seguía informando de trabajo en su hardware y sus recompensas a finales de 2026."
+  },
+  "04d9f76cf0bc": {
+    "en": "The hardware wallet documentation describes daily DPR deposits. We did not find first-hand evidence or a repeated user pattern of deposits arriving as expected.",
+    "text": "La documentación de la cartera de hardware describe depósitos diarios de DPR. No encontramos pruebas de primera mano ni un patrón repetido de usuarios que confirme que los depósitos llegan como se espera."
+  },
+  "b8c3a1b4a4e6": {
+    "en": "The device terms permit account closure. We did not find what happens to unpaid rewards or a repeated pattern of cash-out bans.",
+    "text": "Las condiciones del dispositivo permiten cerrar la cuenta. No encontramos qué pasa con las recompensas no pagadas ni un patrón repetido de bloqueos al cobrar."
+  },
+  "d77e07b3474f": {
+    "en": "CashPilot does not run Deeper Network. Use a Deeper Connect device.",
+    "text": "CashPilotClub no ejecuta Deeper Network. Usa un dispositivo Deeper Connect."
+  },
+  "a966fdd654cc": {
+    "en": "The device terms and security FAQ describe no central traffic logs and separate local logs. We did not confirm exactly what the mining client sends.",
+    "text": "Las condiciones del dispositivo y las preguntas frecuentes (FAQ) de seguridad describen que no hay registros centrales de tráfico y que los registros locales están separados. No confirmamos exactamente qué envía el cliente de minería."
+  },
+  "7c8cb77e3845": {
+    "en": "The wallet documentation explains DPR transfers. It does not establish what identity checks are required for hardware mining or first cash-out.",
+    "text": "La documentación de la cartera explica las transferencias de DPR. No aclara qué comprobaciones de identidad se exigen para minar con hardware ni para el primer cobro."
+  },
+  "9d76442af7e9": {
+    "en": "Trustpilot reviews describe both helpful support and unanswered requests. We did not establish a current pattern of unanswered tickets.",
+    "text": "Las reseñas de Trustpilot describen tanto un soporte útil como solicitudes sin respuesta. No establecimos un patrón actual de tickets sin responder."
+  },
+  "7ea12d0a866a": {
+    "en": "Paid in DPR, tied to a slow-growing credit score",
+    "text": "Se paga en DPR, ligado a una puntuación de crédito que sube despacio"
+  }
+}

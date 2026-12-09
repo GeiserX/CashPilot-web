@@ -1,0 +1,146 @@
+{
+  "583d6cb0e210": {
+    "en": "Bandwidth sharing - simple CID-based setup",
+    "text": "Compartir ancho de banda: configuración sencilla con el CID"
+  },
+  "e8d66aec7447": {
+    "en": "PacketStream is a peer-to-peer bandwidth marketplace where you can sell your unused bandwidth. It powers a residential proxy network used for market research, SEO monitoring, and ad verification. Simple Docker setup with just a CID (Client ID) required. Note that CAPTCHA-protected login can make automated earnings collection challenging.",
+    "text": "PacketStream es un mercado de ancho de banda entre particulares donde puedes vender el ancho de banda que no usas. Alimenta una red de proxies residenciales que se usa para estudios de mercado, seguimiento SEO y verificación de anuncios. Configuración sencilla en Docker que solo requiere un CID (Client ID). Ten en cuenta que el inicio de sesión protegido con CAPTCHA puede dificultar la recogida automática de las ganancias."
+  },
+  "13b160a077e8": {
+    "en": "Bandwidth. PacketStream operates a peer-to-peer residential proxy marketplace used for market research, SEO monitoring, and ad verification.",
+    "text": "Ancho de banda. PacketStream gestiona un mercado de proxies residenciales entre particulares que se usa para estudios de mercado, seguimiento SEO y verificación de anuncios."
+  },
+  "ef4be6da58c4": {
+    "en": "Yes. Proxy customers and PacketStream itself route traffic through your residential IP address, with no published vetting of ordinary buyers.",
+    "text": "Sí. Los clientes de proxies y la propia PacketStream enrutan tráfico a través de tu dirección IP residencial, sin ningún examen publicado de los compradores corrientes."
+  },
+  "9f509b6b539d": {
+    "en": "Your Client ID (CID), IP address, and bandwidth shared. Payouts go to your PayPal email without separate ID verification; the client is closed source.",
+    "text": "Tu Client ID (CID), tu dirección IP y el ancho de banda compartido. Los cobros van a tu correo de PayPal sin verificación de identidad aparte; el cliente es de código cerrado."
+  },
+  "8ea2a4a6b176": {
+    "en": "Real on home connections. Third-party proxy traffic leaves under your residential IP, which many consumer ISP agreements disallow and can affect IP reputation.",
+    "text": "Real en conexiones domésticas. El tráfico de proxy de terceros sale con tu IP residencial, algo que muchos contratos de proveedores de internet (ISP) para particulares no permiten y que puede afectar a la reputación de la IP."
+  },
+  "4762639abc8c": {
+    "en": "1 client per residential IP (non-residential IPs are rejected). Terms require a device and connection you own or are authorized to use, and allow withholding earnings tied to fraud or prohibited activity.",
+    "text": "1 cliente por IP residencial (las IP no residenciales se rechazan). Las condiciones exigen un dispositivo y una conexión que sean tuyos o que tengas autorización para usar, y permiten retener las ganancias vinculadas a fraude o actividad prohibida."
+  },
+  "4879e9c95387": {
+    "en": "$5",
+    "text": "$5"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "b3485c0e6eef": {
+    "en": "10% bonus credit on your first card or PayPal deposit (proxy customers)",
+    "text": "10 % de crédito adicional en tu primer depósito con tarjeta o PayPal (clientes de proxies)"
+  },
+  "4885bceb8df9": {
+    "en": "Trustpilot notes PacketStream has not replied to negative reviews; reviewers report unanswered emails.",
+    "text": "Trustpilot indica que PacketStream no ha respondido a las opiniones negativas; los usuarios informan de correos sin respuesta."
+  },
+  "2d4eefe9c2a2": {
+    "en": "Trustpilot reviewers in 2025 and 2026 report payouts arriving late or not at all, and one long-time user says payouts slowed and then stopped; others in 2026 report being paid.",
+    "text": "Usuarios de Trustpilot en 2025 y 2026 informan de cobros que llegan tarde o no llegan, y un usuario veterano dice que los cobros se ralentizaron y luego se detuvieron; otros en 2026 informan de que sí cobraron."
+  },
+  "f31b2ebf4935": {
+    "en": "PayPal only, with a 3% cashout fee; users in countries PayPal does not serve have no other method.",
+    "text": "Solo PayPal, con una comisión de cobro del 3 %; los usuarios de países donde PayPal no opera no tienen otro método."
+  },
+  "f9be9a406341": {
+    "en": "The terms let PacketStream withhold, reverse or invalidate earnings it ties to fraud, manipulation or prohibited activity.",
+    "text": "Las condiciones permiten a PacketStream retener, revertir o invalidar las ganancias que vincule a fraude, manipulación o actividad prohibida."
+  },
+  "fd4707690d2b": {
+    "en": "The terms say proxy customers and PacketStream itself route traffic through your connection; they describe no vetting of ordinary buyers.",
+    "text": "Las condiciones dicen que los clientes de proxies y la propia PacketStream enrutan tráfico a través de tu conexión; no describen ningún examen de los compradores corrientes."
+  },
+  "8e17eec6c67d": {
+    "en": "The Packeter policy lists device details, approximate location, connection status, traffic volume and diagnostics.",
+    "text": "La política de Packeter enumera datos del dispositivo, ubicación aproximada, estado de la conexión, volumen de tráfico y diagnósticos."
+  },
+  "b4ba96b8e59b": {
+    "en": "Three users report slow earnings. One says it took nearly a year to reach the payout minimum with the app running around the clock.",
+    "text": "Tres usuarios informan de ganancias lentas. Uno dice que tardó casi un año en llegar al cobro mínimo con la app funcionando día y noche."
+  },
+  "b358af0b3419": {
+    "en": "PacketStream publishes its own Docker image, packetstream/psclient.",
+    "text": "PacketStream publica su propia imagen de Docker, packetstream/psclient."
+  },
+  "bde1b5ad5a6a": {
+    "en": "The terms only require a device and connection you own or may use.",
+    "text": "Las condiciones solo exigen un dispositivo y una conexión que sean tuyos o que puedas usar."
+  },
+  "a05886b55edc": {
+    "en": "The terms describe no identity check; a payout needs a PayPal address.",
+    "text": "Las condiciones no describen ninguna comprobación de identidad; para cobrar hace falta una dirección de PayPal."
+  },
+  "7966bde559dd": {
+    "en": "The terms name PacketStream Inc. under California law.",
+    "text": "Las condiciones nombran a PacketStream Inc., sujeta a la legislación de California."
+  },
+  "70db8167d5bc": {
+    "en": "PacketStream has run since 2018.",
+    "text": "PacketStream funciona desde 2018."
+  },
+  "d6a8e27df141": {
+    "en": "Our PayPal payout arrived about 15 hours after we requested it.",
+    "text": "Nuestro cobro por PayPal llegó unas 15 horas después de solicitarlo."
+  },
+  "2c586ae9014b": {
+    "en": "PacketStream answered our support ticket in about five hours.",
+    "text": "PacketStream respondió a nuestro ticket de soporte en unas cinco horas."
+  },
+  "9fc95495eee0": {
+    "en": "We received our PayPal payout the same day. Several other users reported delayed or missing payouts.",
+    "text": "Recibimos nuestro cobro por PayPal el mismo día. Otros usuarios informaron de cobros retrasados o que no llegaron."
+  },
+  "7575577b255d": {
+    "en": "PayPal only, 3% cashout fee",
+    "text": "Solo PayPal, comisión de cobro del 3 %"
+  },
+  "53ef3d6c7ed6": {
+    "en": "Earnings tied to fraud can be withheld or reversed",
+    "text": "Las ganancias vinculadas a fraude pueden retenerse o revertirse"
+  },
+  "c45a83d278fb": {
+    "en": "Own Docker image, packetstream/psclient",
+    "text": "Imagen de Docker propia, packetstream/psclient"
+  },
+  "649b3c678180": {
+    "en": "Proxy customers route traffic, no vetting described",
+    "text": "Los clientes de proxies enrutan tráfico, no se describe ningún examen"
+  },
+  "d8e54d94969e": {
+    "en": "The Packeter privacy policy lists operating, device and network data.",
+    "text": "La política de privacidad de Packeter enumera datos de funcionamiento, del dispositivo y de la red."
+  },
+  "dfbcefb23a57": {
+    "en": "No identity check, a PayPal address is enough",
+    "text": "Sin comprobación de identidad, basta una dirección de PayPal"
+  },
+  "556c4a912070": {
+    "en": "Our ticket was answered in about five hours. Other users report unanswered messages about withdrawals.",
+    "text": "Nuestro ticket se respondió en unas cinco horas. Otros usuarios informan de mensajes sobre retiradas que no recibieron respuesta."
+  },
+  "d4a7d91f2a7d": {
+    "en": "Earnings depend on traffic routed through the connection. Several users report slow earnings.",
+    "text": "Las ganancias dependen del tráfico enrutado a través de la conexión. Varios usuarios informan de ganancias lentas."
+  },
+  "51cf2189a628": {
+    "en": "Named company under California law, running since 2018",
+    "text": "Empresa identificada, sujeta a la legislación de California, en funcionamiento desde 2018"
+  },
+  "8726db013948": {
+    "en": "Client ID",
+    "text": "Client ID"
+  },
+  "98b278da2ff7": {
+    "en": "Log in at <a href=\"https://packetstream.io/dashboard\">packetstream.io/dashboard</a> → click Setup in the sidebar → your CID is displayed in the Docker command",
+    "text": "Inicia sesión en <a href=\"https://packetstream.io/dashboard\">packetstream.io/dashboard</a> → haz clic en Setup en la barra lateral → tu CID aparece en el comando de Docker"
+  }
+}

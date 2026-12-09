@@ -1,0 +1,150 @@
+{
+  "03bd0d4f2004": {
+    "en": "Mine with your CPU and get paid in the coin you choose",
+    "text": "Mina con tu CPU y cobra en la moneda que elijas"
+  },
+  "a91a1a6282bd": {
+    "en": "Mine with your CPU and get paid in the coin you choose, such as SHIB, DOGE or XMR. CashPilot runs XMRig against unMineable's RandomX pool, and unMineable converts the Monero your CPU mines into your coin. It pays your public address once your balance reaches the coin's payment threshold. Every worker CashPilot deploys carries CashPilot's unMineable referral code, which lowers your platform fee from 1% to 0.75%. Electricity can cost more than you earn.",
+    "text": "Mina con tu CPU y cobra en la moneda que elijas, como SHIB, DOGE o XMR. CashPilotClub ejecuta XMRig contra el pool RandomX de unMineable, y unMineable convierte a tu moneda el Monero que mina tu CPU. Paga a tu dirección pública cuando tu saldo alcanza el umbral de pago de la moneda. Cada worker que despliega CashPilotClub lleva el código de referido de unMineable de CashPilotClub, que reduce tu comisión de la plataforma del 1 % al 0,75 %. La electricidad puede costar más de lo que ganas."
+  },
+  "b04a12f6483e": {
+    "en": "compute",
+    "text": "computación"
+  },
+  "8aebee2ead40": {
+    "en": "No. The miner sends work to unMineable's pool.",
+    "text": "No. El minero envía trabajo al pool de unMineable."
+  },
+  "93b1e63a16f9": {
+    "en": "Your payout address, coin, worker name, hashrate and IP address go to unMineable.",
+    "text": "Tu dirección de cobro, la moneda, el nombre del worker, la tasa de hash y tu dirección IP llegan a unMineable."
+  },
+  "6e2ea365730d": {
+    "en": "Some networks and DNS resolvers block mining pool connections.",
+    "text": "Algunas redes y resolutores DNS bloquean las conexiones a pools de minería."
+  },
+  "1e3669950a46": {
+    "en": "No account is needed. The address and coin are the identity, and anyone can read their stats on unmineable.com.",
+    "text": "No hace falta cuenta. La dirección y la moneda son la identidad, y cualquiera puede ver sus estadísticas en unmineable.com."
+  },
+  "490f58bdea80": {
+    "en": "Set per coin by unMineable (0.03 XMR on 2026-11-26)",
+    "text": "Lo fija unMineable para cada moneda (0.03 XMR el 2026-11-26)"
+  },
+  "6132dc539a14": {
+    "en": "When the coin's payment threshold is reached",
+    "text": "Cuando se alcanza el umbral de pago de la moneda"
+  },
+  "cd671ac34b5a": {
+    "en": "Platform fee lowered from 1% to 0.75%",
+    "text": "Comisión de la plataforma reducida del 1 % al 0,75 %"
+  },
+  "8896f33e3cc8": {
+    "en": "This machine reports a hosting connection. Check your provider's terms before mining. Some providers, including Hetzner Cloud, prohibit it. Check your actual power costs before relying on a profit estimate.",
+    "text": "Esta máquina indica una conexión de alojamiento (hosting). Revisa las condiciones de tu proveedor antes de minar. Algunos proveedores, como Hetzner Cloud, lo prohíben. Comprueba tu coste real de electricidad antes de fiarte de una estimación de beneficios."
+  },
+  "7b6fa0f071ee": {
+    "en": "Unclaimed rewards can be forfeited after six months without a mining or referral reward.",
+    "text": "Las recompensas no reclamadas pueden perderse tras seis meses sin ninguna recompensa de minería ni de referido."
+  },
+  "571212bf8503": {
+    "en": "unMineable reserves the right to change payout thresholds and other withdrawal limits.",
+    "text": "unMineable se reserva el derecho a cambiar los umbrales de pago y otros límites de retirada."
+  },
+  "a64eb19765e6": {
+    "en": "The extra electricity can cost more than the coins earned.",
+    "text": "La electricidad adicional puede costar más que las monedas obtenidas."
+  },
+  "59719921c793": {
+    "en": "Address stats, including the balance, are public to anyone who knows the address.",
+    "text": "Las estadísticas de la dirección, saldo incluido, son públicas para cualquiera que conozca la dirección."
+  },
+  "d6386d0b0e11": {
+    "en": "The privacy policy describes activity logs, analytics, and worker and reward records.",
+    "text": "La política de privacidad describe registros de actividad, analíticas y registros de workers y de recompensas."
+  },
+  "3c5c891429c1": {
+    "en": "An ordinary mining setup uses a payout address. The terms allow extra identity verification before payout.",
+    "text": "Una configuración de minería normal usa una dirección de cobro. Las condiciones permiten una verificación de identidad adicional antes del pago."
+  },
+  "4e06e9ea4b28": {
+    "en": "unMineable’s terms leave container use unspecified.",
+    "text": "Las condiciones de unMineable no especifican nada sobre el uso de contenedores."
+  },
+  "717be3799617": {
+    "en": "The miner sends hashes to the pool and does not relay anyone else's traffic.",
+    "text": "El minero envía hashes al pool y no retransmite el tráfico de nadie más."
+  },
+  "c0b45001dc5c": {
+    "en": "You can mine to a public address in the coin you choose without creating an account.",
+    "text": "Puedes minar a una dirección pública en la moneda que elijas sin crear una cuenta."
+  },
+  "b859255bfdb7": {
+    "en": "Trustpilot has both reports of payments arriving and older missing-payment reports. We did not find a consistent current pattern for the address-based pool.",
+    "text": "En Trustpilot hay tanto testimonios de pagos recibidos como testimonios más antiguos de pagos que no llegaron. No encontramos un patrón actual coherente para el pool basado en direcciones."
+  },
+  "3377852601f3": {
+    "en": "The coin’s threshold still applies. The terms allow unMineable to clear rewards after six months without a new credit.",
+    "text": "El umbral de la moneda sigue aplicándose. Las condiciones permiten a unMineable eliminar las recompensas tras seis meses sin un nuevo abono."
+  },
+  "7b862f26f9d1": {
+    "en": "The terms permit account suspensions and payout reviews. We did not find terms or repeated reports showing what happens to earned funds after a ban.",
+    "text": "Las condiciones permiten suspender cuentas y revisar pagos. No encontramos condiciones ni testimonios repetidos que muestren qué ocurre con los fondos ganados tras un bloqueo."
+  },
+  "05e4007a4045": {
+    "en": "CashPilot runs XMRig on Linux. unMineable’s Linux setup guide lists XMRig as supported.",
+    "text": "CashPilotClub ejecuta XMRig en Linux. La guía de instalación para Linux de unMineable indica que XMRig es compatible."
+  },
+  "f4b484da6307": {
+    "en": "The miner submits shares to unMineable over one outbound connection.",
+    "text": "El minero envía shares a unMineable a través de una única conexión saliente."
+  },
+  "8cc9b443fe33": {
+    "en": "XMRig is open source. The pool’s published policy covers mining records, monitoring, and site analytics.",
+    "text": "XMRig es de código abierto. La política publicada del pool cubre los registros de minería, la monitorización y las analíticas del sitio web."
+  },
+  "a90b97d6aa69": {
+    "en": "Address-based mining is available. Payouts can require additional checks under the platform terms.",
+    "text": "Se puede minar solo con una dirección. Los cobros pueden requerir verificaciones adicionales según las condiciones de la plataforma."
+  },
+  "6663b12c4b1f": {
+    "en": "The support site lists a direct channel and Trustpilot shows public replies. We found too few current reports about actual ticket response times.",
+    "text": "El sitio de soporte indica un canal directo y Trustpilot muestra respuestas públicas. Encontramos muy pocos testimonios actuales sobre los tiempos reales de respuesta a los tickets."
+  },
+  "eabf7e8aff13": {
+    "en": "Hashrate, electricity prices and unMineable's conversion rate vary.",
+    "text": "La tasa de hash, el precio de la electricidad y el tipo de conversión de unMineable varían."
+  },
+  "1fec74ad2a1f": {
+    "en": "The pool has published guides since 2022. Its platform terms name the brand without identifying a legal entity.",
+    "text": "El pool publica guías desde 2022. Sus condiciones de la plataforma nombran la marca sin identificar ninguna entidad jurídica."
+  },
+  "1df0eef6b4db": {
+    "en": "Payout coin",
+    "text": "Moneda de cobro"
+  },
+  "219728b39fdb": {
+    "en": "Ticker of a coin unMineable pays, such as SHIB, DOGE or XMR",
+    "text": "Ticker de una moneda que paga unMineable, como SHIB, DOGE o XMR"
+  },
+  "a611868d7f79": {
+    "en": "Payout address",
+    "text": "Dirección de cobro"
+  },
+  "8f546391732c": {
+    "en": "Your public address for that coin. Coins that need a memo or tag are not supported.",
+    "text": "Tu dirección pública para esa moneda. No se admiten monedas que necesitan memo o etiqueta (tag)."
+  },
+  "73f1a739a9a5": {
+    "en": "Worker name",
+    "text": "Nombre del worker"
+  },
+  "be64e751afbf": {
+    "en": "Max CPU threads (%)",
+    "text": "Máximo de hilos de CPU (%)"
+  },
+  "bbfb4f45c178": {
+    "en": "RandomX mode",
+    "text": "Modo RandomX"
+  }
+}

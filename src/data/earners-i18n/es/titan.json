@@ -1,0 +1,90 @@
+{
+  "7ef239b466dd": {
+    "en": "Browser extension and native nodes for resource sharing",
+    "text": "Extensión de navegador y nodos nativos para compartir recursos"
+  },
+  "e39d432eaf43": {
+    "en": "Titan Network uses idle bandwidth and computing resources for web data and infrastructure tasks. The browser extension earns Points and USDC on eligible tasks. Titan also offers native apps. The referral link is for the extension.",
+    "text": "Titan Network usa el ancho de banda y los recursos de computación ociosos para tareas de datos web y de infraestructura. La extensión de navegador gana puntos (Points) y USDC en las tareas que cumplen los requisitos. Titan también ofrece aplicaciones nativas. El enlace de referido es para la extensión."
+  },
+  "55a76f1b70c8": {
+    "en": "Depends on the program and task",
+    "text": "Depende del programa y de la tarea"
+  },
+  "ff1b6fe92d90": {
+    "en": "Titan's Galileo testnet paid node rewards in TNT4. An online node earned nothing without an assigned task.",
+    "text": "La red de pruebas (testnet) Galileo de Titan pagaba las recompensas de los nodos en TNT4. Un nodo en línea no ganaba nada si no tenía una tarea asignada."
+  },
+  "3d5453027936": {
+    "en": "Titan’s terms let it keep accrued unpaid rewards when it closes an account.",
+    "text": "Las condiciones de Titan le permiten quedarse con las recompensas acumuladas no pagadas cuando cierra una cuenta."
+  },
+  "afc1662234f5": {
+    "en": "Titan documents withdrawals in TNT to compatible crypto wallets.",
+    "text": "Titan documenta retiradas en TNT a carteras de criptomonedas compatibles."
+  },
+  "abedb9155371": {
+    "en": "Titan can close accounts and keep accrued unpaid or locked rewards.",
+    "text": "Titan puede cerrar cuentas y quedarse con las recompensas acumuladas no pagadas o bloqueadas."
+  },
+  "6dd78d83fd73": {
+    "en": "Titan lists enterprise uses such as content delivery and web data collection. Its terms leave general buyer checks unexplained.",
+    "text": "Titan enumera usos empresariales como la distribución de contenidos y la recogida de datos web. Sus condiciones no explican cómo verifica en general a los compradores."
+  },
+  "c210e3a411fb": {
+    "en": "Titan’s app privacy notice covers device details, location, diagnostics and network activity.",
+    "text": "El aviso de privacidad de la aplicación de Titan abarca los datos del dispositivo, la ubicación, los diagnósticos y la actividad de red."
+  },
+  "5dc815875ec7": {
+    "en": "Titan’s terms list servers among the devices on which its software can run.",
+    "text": "Las condiciones de Titan incluyen los servidores entre los dispositivos en los que puede ejecutarse su software."
+  },
+  "1e823f6b4d7a": {
+    "en": "Titan traces the project to 2021, when it began building a Filecoin retrieval and delivery layer.",
+    "text": "Titan sitúa el origen del proyecto en 2021, cuando empezó a construir una capa de recuperación y distribución para Filecoin."
+  },
+  "6e2b5f89af87": {
+    "en": "Titan’s terms identify Titan Network as a company incorporated in the Cayman Islands.",
+    "text": "Las condiciones de Titan identifican a Titan Network como una empresa constituida en las Islas Caimán."
+  },
+  "58b23f6af625": {
+    "en": "We checked Titan’s reward guide and looked for confirmed withdrawals. We found no pattern of timely or missed payments.",
+    "text": "Revisamos la guía de recompensas de Titan y buscamos retiradas confirmadas. No encontramos un patrón de pagos puntuales ni de pagos no recibidos."
+  },
+  "66d1c6c34989": {
+    "en": "Titan lists token withdrawals to compatible wallets. Its terms also allow unpaid rewards to be forfeited.",
+    "text": "Titan indica retiradas de tokens a carteras compatibles. Sus condiciones también permiten que se pierdan las recompensas no pagadas."
+  },
+  "467e205ed0c3": {
+    "en": "Titan can keep unpaid or locked rewards when it terminates an account.",
+    "text": "Titan puede quedarse con las recompensas no pagadas o bloqueadas cuando cancela una cuenta."
+  },
+  "b36987d914c0": {
+    "en": "CashPilot does not run Titan. Set up the official app or node yourself.",
+    "text": "CashPilotClub no ejecuta Titan. Instala tú mismo la aplicación o el nodo oficiales."
+  },
+  "2b217de08cff": {
+    "en": "Titan’s whitepaper describes checks for distributed crawler applications. The published general buyer checks are incomplete.",
+    "text": "El whitepaper de Titan describe comprobaciones para las aplicaciones de rastreo distribuido. Las comprobaciones generales de compradores publicadas están incompletas."
+  },
+  "f26749c6d07d": {
+    "en": "Titan’s app privacy notice lists hardware details, location, usage and network activity.",
+    "text": "El aviso de privacidad de la aplicación de Titan enumera datos del hardware, la ubicación, el uso y la actividad de red."
+  },
+  "914bc77345b2": {
+    "en": "Titan’s terms permit risk-based identity checks. We could not verify what a standard withdrawal requires.",
+    "text": "Las condiciones de Titan permiten comprobaciones de identidad basadas en el riesgo. No pudimos verificar qué exige una retirada normal."
+  },
+  "a007d5f977c1": {
+    "en": "Titan lists community and direct support channels. We found no pattern of response times.",
+    "text": "Titan indica canales de soporte de la comunidad y directos. No encontramos un patrón de tiempos de respuesta."
+  },
+  "4bd84c426ca5": {
+    "en": "Galileo testnet nodes earned TNT4 only by completing assigned tasks.",
+    "text": "Los nodos de la testnet Galileo solo ganaban TNT4 al completar las tareas asignadas."
+  },
+  "7a1f5354bb6e": {
+    "en": "Titan dates its project to 2021 and names the Cayman Islands operator in its terms.",
+    "text": "Titan sitúa el inicio de su proyecto en 2021 y nombra en sus condiciones al operador de las Islas Caimán."
+  }
+}
