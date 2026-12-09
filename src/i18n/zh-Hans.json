@@ -250,8 +250,8 @@
     },
     "compare": {
       "title": "CashPilotClub 与同类工具对比",
-      "lead": "关于其他能同时运行多个此类服务的开源工具的事实，核实于 {date}。",
-      "caption": "CashPilotClub 与其他开源工具的逐项功能对比",
+      "lead": "关于其他可同时运行多个此类服务的工具的事实。核对日期：{date}。",
+      "caption": "CashPilotClub 与其他工具的逐项功能对比",
       "feature": "功能",
       "rows": {
         "license": "许可证",
@@ -262,7 +262,8 @@
         "fleet": "一个仪表盘管理多台服务器",
         "desktop": "桌面应用",
         "android": "Android 应用",
-        "gpu": "GPU 算力和挖矿"
+        "gpu": "GPU 算力和挖矿",
+        "deadApps": "仍包含服务已关闭的应用"
       },
       "values": {
         "gpl": "GPL-3.0",
@@ -274,10 +275,16 @@
         "betaMining": "是，挖矿为测试版",
         "lanReachable": "否，你的网络仍可被访问",
         "partly": "部分",
-        "updaterHardened": "否，但其更新组件受到严格限制"
+        "igmGuard": "是，自 3.0.0-beta.10 起的新安装",
+        "deadPawns": "是：IPRoyal Pawns",
+        "deadIgm": "是：7 个，包括 IPRoyal Pawns",
+        "deadIi": "是：4 个，包括 IPRoyal Pawns",
+        "deadCf": "是：IPRoyal Pawns 和 Peer2Profit"
       },
-      "security": "CashPilotClub 把安全放在首位。它启动的每个服务都在严格受限的容器中运行，并且 CashPilotClub 可以把这些应用与你的家庭网络隔开，让它们只能访问互联网，别的都访问不了。<a href=\"{securityUrl}\">阅读安全默认设置</a>。",
-      "more": "完整对比，每一项都附有来源"
+      "security": "CashPilotClub 把安全放在第一位。它启动的每个目录应用都在受限状态下运行，镜像按 digest 固定。在新的 Docker 安装中，CashPilotClub 会把这些应用与你的家庭网络隔开，只能访问互联网，别的都访问不了。<a href=\"{securityUrl}\">阅读默认安全设置</a>。",
+      "more": "完整对比，每一项都附有来源",
+      "igmNote": "income-generator 在 3.0.0-beta.10 版本中加入了 Guard。<a href=\"{releaseUrl}\">发行说明</a>称，Guard 在受支持的新安装中默认开启，已有安装可以自行开启。",
+      "maintained": "IPRoyal Pawns 已于 2026 年停止带宽共享。服务关闭后，CashPilotClub 会移除对应的应用，并把每一个列在<a href=\"{discontinuedUrl}\">已停止的服务</a>页面上。"
     },
     "faq": {
       "title": "常见问题",

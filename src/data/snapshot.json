@@ -2269,8 +2269,8 @@
       "priority": null,
       "website": "https://unmineable.com",
       "shortDescription": "Mine with your CPU and get paid in the coin you choose",
-      "signupUrl": "https://unmineable.com/?ref=awk6-j1z0",
-      "code": "awk6-j1z0",
+      "signupUrl": "https://unmineable.com/?ref=cashpilot-club",
+      "code": "cashpilot-club",
       "codeEntry": null,
       "bonusReferee": "Platform fee lowered from 1% to 0.75%",
       "bonusReferrer": "0.25% of each referred miner's mining rewards",
@@ -3686,24 +3686,24 @@
   },
   "releases": {
     "web": {
-      "tag": "v3.5.0",
-      "publishedAt": "2026-12-04T22:40:08Z",
+      "tag": "v3.6.0",
+      "publishedAt": "2026-12-08T15:54:25Z",
       "assets": [
         {
           "name": "attestation.sigstore.json",
-          "size": 11153
+          "size": 11102
         },
         {
           "name": "docker-compose.fleet.yml",
-          "size": 24074
+          "size": 24073
         },
         {
           "name": "docker-compose.worker.yml",
-          "size": 18955
+          "size": 18954
         },
         {
           "name": "docker-compose.yml",
-          "size": 24369
+          "size": 24368
         },
         {
           "name": "SHA256SUMS",
@@ -3793,8 +3793,8 @@
     "CashPilot-Desktop-windows-amd64.exe": "6a6797e1f35b11761ee8d70fad1354c43d5b39257f240ff7166404733db9a2a1"
   },
   "images": {
-    "ui": "drumsergio/cashpilot:3.4",
-    "worker": "drumsergio/cashpilot-worker:3.4"
+    "ui": "drumsergio/cashpilot:3.6",
+    "worker": "drumsergio/cashpilot-worker:3.6"
   },
   "agentsDoc": true
 }

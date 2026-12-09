@@ -250,8 +250,8 @@
     },
     "compare": {
       "title": "Ang CashPilotClub kumpara sa iba",
-      "lead": "Mga katotohanan tungkol sa ibang open-source tool na nagpapatakbo ng ilan sa mga service na ito. Sinuri noong {date}.",
-      "caption": "Ang CashPilotClub at ibang open-source tool, isa-isang feature",
+      "lead": "Mga totoong detalye tungkol sa ibang tool na nagpapatakbo ng ilan sa mga service na ito. Sinuri noong {date}.",
+      "caption": "CashPilotClub at ibang tool, bawat feature",
       "feature": "Feature",
       "rows": {
         "license": "Lisensya",
@@ -262,7 +262,8 @@
         "fleet": "Iisang dashboard para sa maraming server",
         "desktop": "Desktop app",
         "android": "Android app",
-        "gpu": "GPU compute at mining"
+        "gpu": "GPU compute at mining",
+        "deadApps": "May kasama pa ring app na sarado na ang service"
       },
       "values": {
         "gpl": "GPL-3.0",
@@ -274,10 +275,16 @@
         "betaMining": "Oo, nasa beta ang mining",
         "lanReachable": "Hindi, naaabot pa rin ang network mo",
         "partly": "Bahagya",
-        "updaterHardened": "Hindi, pero hinigpitan ang updater nito"
+        "igmGuard": "Oo, sa mga bagong install mula 3.0.0-beta.10",
+        "deadPawns": "Oo: IPRoyal Pawns",
+        "deadIgm": "Oo: 7, kasama ang IPRoyal Pawns",
+        "deadIi": "Oo: 4, kasama ang IPRoyal Pawns",
+        "deadCf": "Oo: IPRoyal Pawns at Peer2Profit"
       },
-      "security": "Inuuna ng CashPilotClub ang seguridad. Hinihigpitan ang bawat service na pinapatakbo nito, at kaya ng CashPilotClub na ihiwalay ang mga app na ito sa home network mo, para internet lang ang maabot nila at wala nang iba. <a href=\"{securityUrl}\">Basahin ang mga default na setting sa seguridad</a>.",
-      "more": "Buong paghahambing, may source sa bawat cell"
+      "security": "Una ang seguridad sa CashPilotClub. Bawat catalog app na pinapatakbo nito ay naka-lock down, mula sa image na naka-pin sa digest. Sa mga bagong Docker install, inihihiwalay ng CashPilotClub ang mga app na ito sa home network mo, para internet lang ang maabot nila. <a href=\"{securityUrl}\">Basahin ang mga default sa seguridad</a>.",
+      "more": "Buong paghahambing, may source sa bawat cell",
+      "igmNote": "Idinagdag ng income-generator ang Guard nito sa release 3.0.0-beta.10. Ayon sa <a href=\"{releaseUrl}\">release notes</a>, naka-on bilang default ang Guard sa mga bagong suportadong install, at puwede itong i-on sa mga dati nang install.",
+      "maintained": "Itinigil ng IPRoyal Pawns ang bandwidth sharing noong 2026. Inaalis ng CashPilotClub ang isang app kapag nagsara ang service nito, at inililista ang bawat isa sa page ng <a href=\"{discontinuedUrl}\">mga itinigil na service</a>."
     },
     "faq": {
       "title": "Mga madalas itanong",

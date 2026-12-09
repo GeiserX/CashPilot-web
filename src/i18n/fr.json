@@ -250,8 +250,8 @@
     },
     "compare": {
       "title": "CashPilotClub face aux autres outils",
-      "lead": "Des faits sur les autres outils open source qui font tourner plusieurs de ces services. Vérifié le {date}.",
-      "caption": "CashPilotClub et d'autres outils open source, point par point",
+      "lead": "Des faits sur d’autres outils qui font tourner plusieurs de ces services. Vérifié le {date}.",
+      "caption": "CashPilotClub et d’autres outils, fonction par fonction",
       "feature": "Fonctionnalité",
       "rows": {
         "license": "Licence",
@@ -262,7 +262,8 @@
         "fleet": "Un seul tableau de bord pour plusieurs serveurs",
         "desktop": "Application de bureau",
         "android": "Application Android",
-        "gpu": "Calcul GPU et minage"
+        "gpu": "Calcul GPU et minage",
+        "deadApps": "Inclut encore des apps dont le service a fermé"
       },
       "values": {
         "gpl": "GPL-3.0",
@@ -274,10 +275,16 @@
         "betaMining": "Oui, minage en bêta",
         "lanReachable": "Non, votre réseau reste accessible",
         "partly": "En partie",
-        "updaterHardened": "Non, mais son outil de mise à jour est verrouillé"
+        "igmGuard": "Oui, sur les nouvelles installations depuis 3.0.0-beta.10",
+        "deadPawns": "Oui: IPRoyal Pawns",
+        "deadIgm": "Oui: 7, dont IPRoyal Pawns",
+        "deadIi": "Oui: 4, dont IPRoyal Pawns",
+        "deadCf": "Oui: IPRoyal Pawns et Peer2Profit"
       },
-      "security": "La sécurité passe en premier dans CashPilotClub. Chaque service qu'il lance tourne dans un conteneur verrouillé, et CashPilotClub peut isoler ces applications de votre réseau domestique, pour qu'elles atteignent Internet et rien d'autre. <a href=\"{securityUrl}\">Lisez les réglages de sécurité par défaut</a>.",
-      "more": "Comparaison complète avec une source pour chaque case"
+      "security": "Dans CashPilotClub, la sécurité passe en premier. Chaque app du catalogue qu’il démarre tourne verrouillée, depuis une image épinglée par digest. Sur les nouvelles installations Docker, CashPilotClub isole ces apps de votre réseau domestique, pour qu’elles atteignent internet et rien d’autre. <a href=\"{securityUrl}\">Lire les réglages de sécurité par défaut</a>.",
+      "more": "Comparaison complète avec une source pour chaque case",
+      "igmNote": "income-generator a ajouté son Guard dans la version 3.0.0-beta.10. Les <a href=\"{releaseUrl}\">notes de version</a> indiquent que Guard est activé par défaut sur les nouvelles installations prises en charge, et que les installations existantes peuvent l’activer.",
+      "maintained": "IPRoyal Pawns a arrêté le partage de bande passante en 2026. CashPilotClub retire une app quand son service ferme, et la liste sur la page des <a href=\"{discontinuedUrl}\">services arrêtés</a>."
     },
     "faq": {
       "title": "Questions",

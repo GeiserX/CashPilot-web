@@ -250,8 +250,8 @@
     },
     "compare": {
       "title": "CashPilotClub ve diğer araçlar",
-      "lead": "Bu hizmetlerden birkaçını çalıştıran diğer açık kaynaklı araçlarla ilgili gerçekler. {date} tarihinde kontrol edildi.",
-      "caption": "CashPilotClub ve diğer açık kaynaklı araçlar, özellik özellik",
+      "lead": "Bu hizmetlerden birkaçını çalıştıran diğer araçlar hakkında bilgiler. Kontrol tarihi: {date}.",
+      "caption": "CashPilotClub ve diğer araçlar, özellik özellik",
       "feature": "Özellik",
       "rows": {
         "license": "Lisans",
@@ -262,7 +262,8 @@
         "fleet": "Birçok sunucu için tek panel",
         "desktop": "Masaüstü uygulaması",
         "android": "Android uygulaması",
-        "gpu": "GPU hesaplama ve madencilik"
+        "gpu": "GPU hesaplama ve madencilik",
+        "deadApps": "Kapanmış hizmetlerin uygulamalarını hâlâ içeriyor"
       },
       "values": {
         "gpl": "GPL-3.0",
@@ -274,10 +275,16 @@
         "betaMining": "Evet, madencilik beta aşamasında",
         "lanReachable": "Hayır, ev ağınız erişilebilir kalır",
         "partly": "Kısmen",
-        "updaterHardened": "Hayır, ama güncelleyicisi kısıtlanmış"
+        "igmGuard": "Evet, 3.0.0-beta.10'dan beri yeni kurulumlarda",
+        "deadPawns": "Evet: IPRoyal Pawns",
+        "deadIgm": "Evet: IPRoyal Pawns dahil 7 tane",
+        "deadIi": "Evet: IPRoyal Pawns dahil 4 tane",
+        "deadCf": "Evet: IPRoyal Pawns ve Peer2Profit"
       },
-      "security": "CashPilotClub'da güvenlik her şeyden önce gelir. Başlattığı her hizmet kısıtlanmış olarak çalışır ve CashPilotClub bu uygulamaları ev ağınızdan yalıtabilir; böylece internete erişirler ve başka hiçbir yere erişemezler. <a href=\"{securityUrl}\">Varsayılan güvenlik ayarlarını okuyun</a>.",
-      "more": "Her hücre için kaynak içeren tam karşılaştırma"
+      "security": "CashPilotClub'da güvenlik önce gelir. Başlattığı her katalog uygulaması, digest ile sabitlenmiş bir imajdan kısıtlanmış olarak çalışır. Yeni Docker kurulumlarında CashPilotClub bu uygulamaları ev ağınızdan yalıtır; böylece yalnızca internete erişirler. <a href=\"{securityUrl}\">Varsayılan güvenlik ayarlarını okuyun</a>.",
+      "more": "Her hücre için kaynak içeren tam karşılaştırma",
+      "igmNote": "income-generator, Guard özelliğini 3.0.0-beta.10 sürümünde ekledi. <a href=\"{releaseUrl}\">Sürüm notları</a>, Guard'ın desteklenen yeni kurulumlarda varsayılan olarak açık olduğunu ve mevcut kurulumların onu açabileceğini söylüyor.",
+      "maintained": "IPRoyal Pawns 2026'da bant genişliği paylaşımını bıraktı. CashPilotClub, hizmeti kapanan bir uygulamayı kaldırır ve her birini <a href=\"{discontinuedUrl}\">sonlandırılan hizmetler</a> sayfasında listeler."
     },
     "faq": {
       "title": "Sorular",

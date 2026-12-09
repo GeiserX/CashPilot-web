@@ -250,8 +250,8 @@
     },
     "compare": {
       "title": "CashPilotClub vergeleken",
-      "lead": "Feiten over de andere opensourcetools die meerdere van deze diensten draaien. Gecontroleerd op {date}.",
-      "caption": "CashPilotClub en andere opensourcetools, functie voor functie",
+      "lead": "Feiten over andere tools die meerdere van deze diensten draaien. Gecontroleerd op {date}.",
+      "caption": "CashPilotClub en andere tools, functie voor functie",
       "feature": "Functie",
       "rows": {
         "license": "Licentie",
@@ -262,7 +262,8 @@
         "fleet": "Eén dashboard voor veel servers",
         "desktop": "Desktop-app",
         "android": "Android-app",
-        "gpu": "GPU-rekenkracht en mining"
+        "gpu": "GPU-rekenkracht en mining",
+        "deadApps": "Levert nog apps waarvan de dienst is gestopt"
       },
       "values": {
         "gpl": "GPL-3.0",
@@ -274,10 +275,16 @@
         "betaMining": "Ja, mining in bèta",
         "lanReachable": "Nee, je thuisnetwerk blijft bereikbaar",
         "partly": "Deels",
-        "updaterHardened": "Nee, maar de updater is beveiligd"
+        "igmGuard": "Ja, bij nieuwe installaties sinds 3.0.0-beta.10",
+        "deadPawns": "Ja: IPRoyal Pawns",
+        "deadIgm": "Ja: 7, waaronder IPRoyal Pawns",
+        "deadIi": "Ja: 4, waaronder IPRoyal Pawns",
+        "deadCf": "Ja: IPRoyal Pawns en Peer2Profit"
       },
-      "security": "Veiligheid staat bij CashPilotClub voorop. Elke dienst die het start, draait beveiligd, en CashPilotClub kan deze apps afschermen van je thuisnetwerk, zodat ze het internet bereiken en verder niets. <a href=\"{securityUrl}\">Lees de standaard beveiligingsinstellingen</a>.",
-      "more": "Volledige vergelijking met een bron voor elke cel"
+      "security": "Bij CashPilotClub komt veiligheid op de eerste plaats. Elke catalogus-app die het start, draait afgeschermd, vanaf een image die op digest is vastgezet. Bij nieuwe Docker-installaties schermt CashPilotClub deze apps af van je thuisnetwerk, zodat ze het internet bereiken en verder niets. <a href=\"{securityUrl}\">Lees de standaard beveiligingsinstellingen</a>.",
+      "more": "Volledige vergelijking met een bron voor elke cel",
+      "igmNote": "income-generator voegde zijn Guard toe in release 3.0.0-beta.10. Volgens de <a href=\"{releaseUrl}\">release notes</a> staat Guard standaard aan bij nieuwe ondersteunde installaties, en kunnen bestaande installaties hem aanzetten.",
+      "maintained": "IPRoyal Pawns stopte in 2026 met het delen van bandbreedte. CashPilotClub haalt een app weg zodra de dienst stopt, en zet elke app op de pagina met <a href=\"{discontinuedUrl}\">gestopte diensten</a>."
     },
     "faq": {
       "title": "Vragen",
