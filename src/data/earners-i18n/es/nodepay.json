@@ -1,0 +1,78 @@
+{
+  "d36c6ad6cc43": {
+    "en": "Market sentiment and prediction signals",
+    "text": "Sentimiento del mercado y señales de predicción"
+  },
+  "8b3b3511fe2a": {
+    "en": "Nodepay V2 gathers market predictions and user sentiment. Participants earn points and token rewards through signals and campaigns.",
+    "text": "Nodepay V2 recoge predicciones de mercado y el sentimiento de los usuarios. Los participantes ganan puntos y recompensas en tokens mediante señales y campañas."
+  },
+  "7cf3a711108d": {
+    "en": "Participation cycles",
+    "text": "Ciclos de participación"
+  },
+  "dd770aea7b63": {
+    "en": "Nodepay’s current documentation ties signal rewards to active contributions such as answering prompts and sharing signals.",
+    "text": "La documentación actual de Nodepay vincula las recompensas por señales a contribuciones activas, como responder a preguntas y compartir señales."
+  },
+  "d97fddce3502": {
+    "en": "In its first season review Nodepay removed more than 300,000 accounts it judged to be bots and cancelled 17 billion points.",
+    "text": "En su revisión de la primera temporada, Nodepay eliminó más de 300 000 cuentas que consideró bots y anuló 17 000 millones de puntos."
+  },
+  "f803f818d24c": {
+    "en": "Nodepay gives examples of personal data it may collect and says it measures bandwidth shared. It does not describe the traffic it routes.",
+    "text": "Nodepay da ejemplos de datos personales que puede recoger y dice que mide el ancho de banda compartido. No describe el tráfico que enruta."
+  },
+  "4251bb75fc83": {
+    "en": "Signal rewards convert to NC after monthly activity and verification checks. Cashing out uses a Solana wallet.",
+    "text": "Las recompensas por señales se convierten en NC tras comprobaciones mensuales de actividad y de verificación. Para cobrar se usa una cartera de Solana."
+  },
+  "71e80f356492": {
+    "en": "Nodepay relaunched with a market-signals platform and new ways to earn.",
+    "text": "Nodepay se relanzó con una plataforma de señales de mercado y nuevas formas de ganar."
+  },
+  "13a8bac3d69f": {
+    "en": "We could not find terms that address servers or containers.",
+    "text": "No encontramos condiciones que traten los servidores o los contenedores."
+  },
+  "5a04ef768c47": {
+    "en": "The NC token launched in January 2025; we found no pattern of reports about claims either way.",
+    "text": "El token NC se lanzó en enero de 2025; no encontramos un patrón de informes sobre las reclamaciones en ningún sentido."
+  },
+  "6dc7d4b29c66": {
+    "en": "Signal rewards use NC on Solana. Monthly checks determine who can claim a share of the pool.",
+    "text": "Las recompensas por señales usan NC en Solana. Unas comprobaciones mensuales determinan quién puede reclamar una parte del fondo."
+  },
+  "3dce2803df41": {
+    "en": "Removed 300,000+ bot accounts, cancelled 17 billion points",
+    "text": "Eliminó más de 300 000 cuentas de bots y anuló 17 000 millones de puntos"
+  },
+  "f18dec4d1863": {
+    "en": "Nodepay V2 runs on the web, Android, and iOS. CashPilot cannot deploy or update it. We could not find current terms covering servers or containers.",
+    "text": "Nodepay V2 funciona en la web, Android e iOS. CashPilotClub no puede desplegarlo ni actualizarlo. No encontramos condiciones actuales que cubran servidores o contenedores."
+  },
+  "421110861425": {
+    "en": "The privacy policy mentions bandwidth shared, and the docs say Node Collect gathers public market and social data, but neither says who uses your connection.",
+    "text": "La política de privacidad menciona el ancho de banda compartido, y la documentación dice que Node Collect recoge datos públicos de mercado y de redes sociales, pero ninguna de las dos dice quién usa tu conexión."
+  },
+  "e3582680e418": {
+    "en": "The privacy policy gives examples of personal data and reports bandwidth collected as a usage measure. We found no public source for the client.",
+    "text": "La política de privacidad da ejemplos de datos personales e informa del ancho de banda recogido como medida de uso. No encontramos código fuente público del cliente."
+  },
+  "3bdbb1aad998": {
+    "en": "Claims go to a Solana wallet. The reward docs refer to monthly verification, and the relaunch mentions Verification Pro. We did not confirm what identification claiming requires.",
+    "text": "Las reclamaciones van a una cartera de Solana. La documentación de recompensas habla de una verificación mensual, y el relanzamiento menciona Verification Pro. No confirmamos qué identificación exige reclamar."
+  },
+  "0ee2cc0e4d08": {
+    "en": "No pattern found.",
+    "text": "No se encontró ningún patrón."
+  },
+  "7377ad6fae88": {
+    "en": "Signal rewards require active contributions. The current docs list bandwidth provision as a future role.",
+    "text": "Las recompensas por señales requieren contribuciones activas. La documentación actual presenta la aportación de ancho de banda como un papel futuro."
+  },
+  "013e6285a7d1": {
+    "en": "Nodepay announced a relaunched platform for predictive market signals. Its privacy policy names Nodepay Network.",
+    "text": "Nodepay anunció una plataforma relanzada de señales predictivas de mercado. Su política de privacidad nombra a Nodepay Network."
+  }
+}

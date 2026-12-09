@@ -1,0 +1,110 @@
+{
+  "a124538d51cc": {
+    "en": "GPU marketplace - rent out NVIDIA GPUs, paid in CLORE, BTC or USD stablecoins",
+    "text": "Mercado de GPU: alquila GPU de NVIDIA y cobra en CLORE, BTC o stablecoins en USD"
+  },
+  "186ede6ca89e": {
+    "en": "Clore.ai is a peer-to-peer GPU marketplace. You list a Linux machine with NVIDIA GPUs, set your own spot and on-demand prices, and renters run their own Docker containers on it. You are paid only for the minutes it is rented, in CLORE, BTC, USDT or USDC. Hosting needs an x86_64 machine on Ubuntu 22.04 or newer (or HiveOS), a working NVIDIA driver and at least 100 Mbps up and down. AMD GPUs are not supported.",
+    "text": "Clore.ai es un mercado de GPU entre particulares. Publicas una máquina Linux con GPU de NVIDIA, fijas tus propios precios spot y bajo demanda, y los inquilinos ejecutan en ella sus propios contenedores de Docker. Solo cobras por los minutos en que está alquilada, en CLORE, BTC, USDT o USDC. Para alojar hace falta una máquina x86_64 con Ubuntu 22.04 o posterior (o HiveOS), un controlador de NVIDIA que funcione y al menos 100 Mbps de subida y de bajada. Las GPU de AMD no son compatibles."
+  },
+  "502ae194879a": {
+    "en": "GPU compute time on your machine.",
+    "text": "Tiempo de cómputo de GPU en tu máquina."
+  },
+  "5b8b36ea210e": {
+    "en": "Yes. Renters run their own Docker containers on your machine, and their traffic leaves from your connection; SSH and application ports are forwarded to the internet.",
+    "text": "Sí. Los inquilinos ejecutan sus propios contenedores de Docker en tu máquina y su tráfico sale por tu conexión; los puertos SSH y de aplicación se redirigen a internet."
+  },
+  "c17be18a1dd4": {
+    "en": "Clore's privacy policy covers account data and your IP address with an approximate location; identity documents only if Clore asks for KYC.",
+    "text": "La política de privacidad de Clore abarca los datos de la cuenta y tu dirección IP con una ubicación aproximada; documentos de identidad solo si Clore pide KYC."
+  },
+  "e46ffae26d51": {
+    "en": "Inbound ports must be reachable from the internet (22, 8080 and 3000-4000 by default) and strangers' workloads run on your line. Clore's own network guide says some ISPs block hosting.",
+    "text": "Los puertos de entrada deben ser accesibles desde internet (22, 8080 y 3000-4000 por defecto) y en tu línea se ejecutan cargas de trabajo de desconocidos. La propia guía de red de Clore dice que algunos proveedores de internet (ISP) bloquean el alojamiento."
+  },
+  "8bd6f65077a2": {
+    "en": "18 or older, not in a sanctioned country. Clore may suspend or close an account at its sole discretion, and a prohibited use can cost the funds.",
+    "text": "Mayor de 18 años y no residir en un país sancionado. Clore puede suspender o cerrar una cuenta a su entera discreción, y un uso prohibido puede costar los fondos."
+  },
+  "c1424a955e0e": {
+    "en": "200 CLORE",
+    "text": "200 CLORE"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "4085fd9eadf6": {
+    "en": "Neither the terms nor the privacy policy name a legal entity, and the terms leave the governing jurisdiction to a later version.",
+    "text": "Ni las condiciones ni la política de privacidad nombran una entidad jurídica, y las condiciones dejan la jurisdicción aplicable para una versión posterior."
+  },
+  "951c5c13d3bd": {
+    "en": "Clore may suspend or close an account at its sole discretion, and a prohibited use can lead to forfeiture of funds.",
+    "text": "Clore puede suspender o cerrar una cuenta a su entera discreción, y un uso prohibido puede conllevar la pérdida de los fondos."
+  },
+  "3c92c0ec25bd": {
+    "en": "Payouts are crypto only (CLORE, BTC, USDT or USDC), and Clore takes an extra 15% of a rental the renter pays in BTC, USDT or USDC, unless the host locks CLORE to cut it.",
+    "text": "Los cobros son solo en cripto (CLORE, BTC, USDT o USDC), y Clore se queda un 15 % adicional del alquiler que el inquilino paga en BTC, USDT o USDC, salvo que el anfitrión bloquee CLORE para reducirlo."
+  },
+  "7c9e0446e764": {
+    "en": "A host is paid only for rented minutes, and Clore's figure for an RTX 4090 is a ceiling (\"up to ~$490/month\") for a single card.",
+    "text": "Un anfitrión solo cobra los minutos alquilados, y la cifra de Clore para una RTX 4090 es un máximo («hasta ~$490/mes») para una sola tarjeta."
+  },
+  "273c4f99bf2e": {
+    "en": "Basic use needs no KYC, but Clore may ask for identity verification for large withdrawals or compliance cases.",
+    "text": "El uso básico no requiere KYC, pero Clore puede pedir verificación de identidad para retiradas grandes o casos de cumplimiento normativo."
+  },
+  "a6bf958765ab": {
+    "en": "Renters run any public Docker image on your machine. The terms list forbidden uses (malware, DDoS, CSAM and more), but we found no description of how renters are checked.",
+    "text": "Los inquilinos ejecutan cualquier imagen pública de Docker en tu máquina. Las condiciones enumeran usos prohibidos (malware, DDoS, CSAM y más), pero no encontramos ninguna descripción de cómo se comprueba a los inquilinos."
+  },
+  "699adf0a2179": {
+    "en": "Clore keeps 5% of an on-demand rental (1.25% on spot) when the renter pays in CLORE, with no extra fee.",
+    "text": "Clore se queda un 5 % de un alquiler bajo demanda (1,25 % en spot) cuando el inquilino paga en CLORE, sin comisión adicional."
+  },
+  "d1a415db26bb": {
+    "en": "Clore documents installing its hosting agent on an Ubuntu GPU server.",
+    "text": "Clore documenta cómo instalar su agente de alojamiento en un servidor Ubuntu con GPU."
+  },
+  "5a7b878d19fb": {
+    "en": "We checked Clore’s host fee guide and user reports. The reports we found concerned deposits or staking, with too little evidence about withdrawals of host earnings.",
+    "text": "Revisamos la guía de comisiones para anfitriones de Clore y opiniones de usuarios. Las opiniones que encontramos trataban de depósitos o staking, con muy pocas pruebas sobre retiradas de ganancias de anfitriones."
+  },
+  "5968180be41b": {
+    "en": "Crypto only, low minimums, an extra 15% fee on non-CLORE rentals",
+    "text": "Solo cripto, mínimos bajos, comisión adicional del 15 % en alquileres que no son en CLORE"
+  },
+  "905ede827021": {
+    "en": "Sole-discretion termination; forfeiture on prohibited use; no pattern of reports found",
+    "text": "Cierre a su entera discreción; pérdida de fondos por uso prohibido; no encontramos un patrón en las opiniones"
+  },
+  "b922326aab04": {
+    "en": "CashPilot does not run Clore.ai. Install Clore’s hosting agent on your GPU server.",
+    "text": "CashPilotClub no ejecuta Clore.ai. Instala el agente de alojamiento de Clore en tu servidor con GPU."
+  },
+  "ce477e7dc0d4": {
+    "en": "Forbidden uses listed; how renters are checked is not described",
+    "text": "Usos prohibidos enumerados; no se describe cómo se comprueba a los inquilinos"
+  },
+  "3a87e96e05ed": {
+    "en": "Clore’s public agent repository describes hardware monitoring. We could not verify an open-source licence or a complete list of data the agent collects.",
+    "text": "El repositorio público del agente de Clore describe la monitorización del hardware. No pudimos verificar una licencia de código abierto ni una lista completa de los datos que recoge el agente."
+  },
+  "1112c2b81508": {
+    "en": "No KYC for basic use; identity checks possible for large withdrawals",
+    "text": "Sin KYC para el uso básico; posibles comprobaciones de identidad en retiradas grandes"
+  },
+  "351d5a5547f6": {
+    "en": "Clore offers direct and community support. The user reports we checked did not establish a pattern for host tickets.",
+    "text": "Clore ofrece soporte directo y de la comunidad. Las opiniones de usuarios que revisamos no establecieron un patrón en los tickets de soporte de anfitriones."
+  },
+  "7709f7965440": {
+    "en": "Earns only while rented; Clore publishes ceilings, not averages",
+    "text": "Solo genera ingresos mientras está alquilada; Clore publica máximos, no promedios"
+  },
+  "9ed84e17241c": {
+    "en": "No named legal entity in the terms or privacy policy",
+    "text": "Ninguna entidad jurídica nombrada en las condiciones ni en la política de privacidad"
+  }
+}

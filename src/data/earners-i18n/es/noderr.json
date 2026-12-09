@@ -1,0 +1,106 @@
+{
+  "4af1f130546f": {
+    "en": "Noderr micronode: Android, Windows, Mac, Linux (incl. Raspberry Pi), Chrome extension",
+    "text": "Micronodo de Noderr: Android, Windows, Mac, Linux (incluida Raspberry Pi), extensión de Chrome"
+  },
+  "248718cbc29d": {
+    "en": "Noderr Micronodes is the entry tier of the Noderr Protocol on Base. Turn a spare Android phone, your Windows PC, Mac or Linux box, or your browser into a micronode. A micronode can share part of your internet connection with the network and earn NODR. Sharing is off unless you turn it on. Sites others visit through it see your IP address.",
+    "text": "Noderr Micronodes es el nivel de entrada del Noderr Protocol en Base. Convierte un teléfono Android que no uses, tu PC con Windows, tu Mac o tu equipo Linux, o tu navegador, en un micronodo. Un micronodo puede compartir parte de tu conexión a internet con la red y ganar NODR. Compartir está desactivado salvo que lo actives. Los sitios que otros visitan a través de él ven tu dirección IP."
+  },
+  "c14333a5dbf9": {
+    "en": "Part of the device's internet connection. When sharing is on, other people's web traffic goes through the node and the sites they visit see its IP address. On Android, shared traffic over mobile data counts against the data plan. An Android phone set up as a full node also runs the provider's automation tasks, which need Accessibility and wireless debugging.",
+    "text": "Parte de la conexión a internet del dispositivo. Cuando compartir está activado, el tráfico web de otras personas pasa por el nodo y los sitios que visitan ven su dirección IP. En Android, el tráfico compartido por datos móviles cuenta para la tarifa de datos. Un teléfono Android configurado como nodo completo también ejecuta las tareas de automatización del proveedor, que necesitan Accesibilidad y la depuración inalámbrica."
+  },
+  "0f2f5f370988": {
+    "en": "Yes, when sharing is on. Other people's web traffic goes through the node and the sites they visit see your IP address. On Android the app asks for consent first, and shared traffic over mobile data uses the data allowance.",
+    "text": "Sí, cuando compartir está activado. El tráfico web de otras personas pasa por el nodo y los sitios que visitan ven tu dirección IP. En Android la aplicación pide primero tu consentimiento, y el tráfico compartido por datos móviles consume los datos de tu tarifa."
+  },
+  "b970b1b9ab58": {
+    "en": "The provider says: \"Your wallet keys stay on your device and are never sent to the network.\" Wallet addresses and TrustFingerprint scores are public on-chain. Noderr's design builds the score from uptime, success rate and stake; its docs say the on-chain scores are still starting values. Unless you turn off \"Send anonymous setup counts\", the app sends a random install ID, the platform and the app version. It also reports sharing consent if you grant it and whether the first node registration succeeds or fails.",
+    "text": "El proveedor dice: \"Las claves de tu cartera se quedan en tu dispositivo y nunca se envían a la red.\" Las direcciones de las carteras y las puntuaciones TrustFingerprint son públicas on-chain. El diseño de Noderr calcula la puntuación a partir del tiempo de actividad, la tasa de éxito y el stake; su documentación dice que las puntuaciones on-chain siguen siendo valores iniciales. Salvo que desactives \"Send anonymous setup counts\", la aplicación envía un ID de instalación aleatorio, la plataforma y la versión de la aplicación. También informa del consentimiento para compartir si lo das y de si el primer registro del nodo tiene éxito o falla."
+  },
+  "9b1b4ea7d939": {
+    "en": "On Android the shared connection is a carrier mobile plan: the provider's own docs warn that sharing may not be allowed under some carriers' acceptable-use policies, and shared traffic uses the plan's allowance. For the desktop and browser clients the provider says nothing about ISP terms.",
+    "text": "En Android la conexión compartida es una tarifa móvil de un operador: la propia documentación del proveedor advierte de que compartirla puede no estar permitido por las políticas de uso aceptable de algunos operadores, y el tráfico compartido consume los datos de la tarifa. Para los clientes de escritorio y de navegador, el proveedor no dice nada sobre las condiciones del proveedor de internet (ISP)."
+  },
+  "3180116d68ce": {
+    "en": "One node per device, each with its own Utility NFT; running several devices is allowed and encouraged. No per-IP limit is published. There is no account in the usual sense: the identity is a wallet the app generates on first launch.",
+    "text": "Un nodo por dispositivo, cada uno con su propio Utility NFT; se permite y se fomenta usar varios dispositivos. No se publica ningún límite por IP. No hay cuenta en el sentido habitual: la identidad es una cartera que la aplicación genera en el primer arranque."
+  },
+  "12beff868e58": {
+    "en": "In batches",
+    "text": "Por lotes"
+  },
+  "d4ead1aff2c7": {
+    "en": "Android connects over Wi-Fi or mobile data; sharing its carrier connection needs a SIM with mobile data. The other clients publish no IP requirement.",
+    "text": "Android se conecta por wifi o por datos móviles; compartir su conexión del operador necesita una SIM con datos móviles. Los demás clientes no publican ningún requisito de IP."
+  },
+  "2a77b9773f4f": {
+    "en": "Rewards are testnet NODR with no market value. The published cap is 0.1 NODR an hour and 2.4 NODR a day per wallet, paid in batches.",
+    "text": "Las recompensas son NODR de testnet sin valor de mercado. El tope publicado es de 0,1 NODR por hora y 2,4 NODR al día por cartera, pagados por lotes."
+  },
+  "240074368a59": {
+    "en": "With sharing on, other people's web traffic exits through your IP address. Noderr does not say who sends that traffic or how it checks them.",
+    "text": "Con compartir activado, el tráfico web de otras personas sale por tu dirección IP. Noderr no dice quién envía ese tráfico ni cómo lo comprueba."
+  },
+  "10a36d6f7704": {
+    "en": "Wallet keys stay on the device, but wallet addresses and TrustFingerprint scores are public on-chain, and the app sends anonymous setup counts unless you turn them off.",
+    "text": "Las claves de la cartera se quedan en el dispositivo, pero las direcciones de las carteras y las puntuaciones TrustFingerprint son públicas on-chain, y la aplicación envía recuentos anónimos de instalación salvo que los desactives."
+  },
+  "72109abffaf2": {
+    "en": "Still a testnet beta on Base Sepolia.",
+    "text": "Sigue siendo una beta en testnet en Base Sepolia."
+  },
+  "46885abb6180": {
+    "en": "Rewards are paid only in testnet NODR, sent directly to the node wallet on Base Sepolia in batches.",
+    "text": "Las recompensas se pagan solo en NODR de testnet, que se envían directamente a la cartera del nodo en Base Sepolia por lotes."
+  },
+  "bf85f2f80b20": {
+    "en": "No account: the app generates a wallet on first launch.",
+    "text": "No hay cuenta: la aplicación genera una cartera en el primer arranque."
+  },
+  "f2ee8a4fd0f0": {
+    "en": "Noderr's Linux micronode is built for PCs and servers and runs headless.",
+    "text": "El micronodo de Noderr para Linux está hecho para PC y servidores y funciona sin interfaz gráfica."
+  },
+  "3cf3f12129a4": {
+    "en": "Testnet beta: the provider says rewards are paid in batches; we have no payout reports yet.",
+    "text": "Beta en testnet: el proveedor dice que las recompensas se pagan por lotes; aún no tenemos informes de cobros."
+  },
+  "982bfbb806ab": {
+    "en": "Crypto only (testnet NODR on Base Sepolia), sent to the node wallet in batches designed to run weekly; no minimum published",
+    "text": "Solo en criptomonedas (NODR de testnet en Base Sepolia), enviados a la cartera del nodo en lotes pensados para ser semanales; no se publica un mínimo"
+  },
+  "bec4c5995012": {
+    "en": "There is no account in the usual sense; the identity is a wallet.",
+    "text": "No hay cuenta en el sentido habitual; la identidad es una cartera."
+  },
+  "65017b974dc0": {
+    "en": "CashPilot does not run Noderr; you use its own app, extension or Linux installer. Noderr says the Linux node runs on servers, headless.",
+    "text": "CashPilotClub no ejecuta Noderr; usas su propia aplicación, su extensión o su instalador para Linux. Noderr dice que el nodo de Linux funciona en servidores, sin interfaz gráfica."
+  },
+  "e2ea54a5af3e": {
+    "en": "Says others' web traffic exits through your IP when sharing is on, not who sends it or how they are checked",
+    "text": "Dice que, con compartir activado, el tráfico web de otros sale por tu IP, pero no quién lo envía ni cómo se le comprueba"
+  },
+  "c5347bd6841c": {
+    "en": "Wallet keys stay local; wallet address and score are public on-chain; setup counts on by default",
+    "text": "Las claves de la cartera se quedan en local; la dirección de la cartera y la puntuación son públicas on-chain; los recuentos de instalación están activados por defecto"
+  },
+  "15b61d5458a2": {
+    "en": "No account, the app generates a wallet",
+    "text": "No hay cuenta, la aplicación genera una cartera"
+  },
+  "38387272d52e": {
+    "en": "No reports found.",
+    "text": "No encontramos informes."
+  },
+  "918b835e1b7f": {
+    "en": "Testnet NODR with no market value, up to 2.4 a day",
+    "text": "NODR de testnet sin valor de mercado, hasta 2,4 al día"
+  },
+  "eba03afeeef2": {
+    "en": "Noderr Foundation is named in the terms; its governance timelock on Base Sepolia dates from 13 Nov 2025; still a testnet, mainnet planned for Q4 2027",
+    "text": "Las condiciones nombran a Noderr Foundation; su timelock de gobernanza en Base Sepolia data del 13 de noviembre de 2025; sigue siendo una testnet, con la mainnet prevista para el cuarto trimestre de 2027 (Q4 2027)"
+  }
+}

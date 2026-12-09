@@ -1,0 +1,118 @@
+{
+  "b3aaf4cfb5aa": {
+    "en": "DePIN bandwidth sharing for AI data",
+    "text": "Compartir ancho de banda DePIN para datos de IA"
+  },
+  "b9dec368820e": {
+    "en": "Grass is a decentralized network that lets you sell your unused bandwidth for AI training data. It operates as a browser extension and desktop app, routing web scraping requests through your connection to build structured datasets. With 8.5M+ users, it is one of the largest DePIN bandwidth networks. Earlier rewards paid in GRASS. Stage 2 pays in USDC.",
+    "text": "Grass es una red descentralizada que te permite vender tu ancho de banda sin usar para datos de entrenamiento de IA. Funciona como extensión de navegador y como aplicación de escritorio, y dirige solicitudes de web scraping a través de tu conexión para crear conjuntos de datos estructurados. Con más de 8,5 millones de usuarios, es una de las mayores redes DePIN de ancho de banda. Las recompensas anteriores se pagaban en GRASS. La Stage 2 paga en USDC."
+  },
+  "da10595ee245": {
+    "en": "Bandwidth for web scraping. Grass routes public web-scraping requests through your residential connection to build datasets for AI training.",
+    "text": "Ancho de banda para web scraping. Grass dirige solicitudes de scraping de webs públicas a través de tu conexión residencial para crear conjuntos de datos de entrenamiento de IA."
+  },
+  "81ac8a3b6709": {
+    "en": "Yes. Grass routes web-scraping requests through your residential IP address. Its network policy describes business customer verification and reviews of proposed uses.",
+    "text": "Sí. Grass dirige solicitudes de web scraping a través de tu dirección IP residencial. Su política de red describe la verificación de los clientes empresariales y la revisión de los usos que proponen."
+  },
+  "1b080c886638": {
+    "en": "Your account credentials and session token, IP address, network quality metrics, and uptime. The browser extension and desktop apps are closed source.",
+    "text": "Las credenciales y el token de sesión de tu cuenta, tu dirección IP, las métricas de calidad de la red y el tiempo de actividad. La extensión de navegador y las aplicaciones de escritorio son de código cerrado."
+  },
+  "7e9ee9a65ad0": {
+    "en": "Moderate to real on home connections. Automated web scraping from your IP can trigger CAPTCHAs, rate limits, or site blocks on your home line, and may conflict with consumer ISP terms.",
+    "text": "Entre moderado y real en conexiones domésticas. El web scraping automatizado desde tu IP puede provocar CAPTCHAs, límites de frecuencia o bloqueos de sitios en tu línea doméstica, y puede chocar con las condiciones de los proveedores de internet (ISP) para particulares."
+  },
+  "a6b71e4a7bb6": {
+    "en": "Residential IPs only; Grass distributes rewards through periodic epoch-based airdrops rather than continuous cashouts, and unclaimed Stage 2 allocations expire on 22 January 2027.",
+    "text": "Solo IP residenciales; Grass reparte las recompensas mediante airdrops periódicos por épocas en lugar de cobros continuos, y las asignaciones de la Stage 2 no reclamadas caducan el 22 de enero de 2027."
+  },
+  "4feb7a217efd": {
+    "en": "Epoch-based airdrop",
+    "text": "Airdrop por épocas"
+  },
+  "ebf2e9c97963": {
+    "en": "Rewards come only through airdrop seasons. Long-running node operators reported season 2 estimates in the single to low double-digit dollar range.",
+    "text": "Las recompensas llegan solo mediante temporadas de airdrop. Operadores de nodos con mucho tiempo en la red indicaron estimaciones de la temporada 2 de entre unos pocos dólares y pocas decenas de dólares."
+  },
+  "9ff2dd4985d5": {
+    "en": "The first airdrop drew a backlash over small rewards per point, diluted across more than two million users.",
+    "text": "El primer airdrop provocó una reacción negativa por las pequeñas recompensas por punto, diluidas entre más de dos millones de usuarios."
+  },
+  "67316956f9c0": {
+    "en": "Grass retains Stage 2 rewards that go unclaimed after 22 January 2027.",
+    "text": "Grass se queda con las recompensas de la Stage 2 que no se reclamen después del 22 de enero de 2027."
+  },
+  "1c31b886f901": {
+    "en": "Grass pays Stage 2 rewards in USDC. On-chain claims can incur network fees.",
+    "text": "Grass paga las recompensas de la Stage 2 en USDC. Las reclamaciones on-chain pueden conllevar comisiones de red."
+  },
+  "ff1516588dab": {
+    "en": "Grass's terms say users may lose earned rewards when an account is suspended or deleted.",
+    "text": "Las condiciones de Grass dicen que los usuarios pueden perder las recompensas obtenidas cuando se suspende o elimina una cuenta."
+  },
+  "4c1276d972f1": {
+    "en": "Grass's privacy policy allows collection of account data, device identifiers, usage details and crash analytics.",
+    "text": "La política de privacidad de Grass permite recopilar datos de la cuenta, identificadores del dispositivo, detalles de uso y analíticas de fallos."
+  },
+  "3b95729fc64f": {
+    "en": "Grass previously operated under the name GetGrass.",
+    "text": "Grass operaba antes con el nombre GetGrass."
+  },
+  "f4ed6635b64e": {
+    "en": "Grass's general terms do not address running its app in a container or on a server.",
+    "text": "Las condiciones generales de Grass no tratan la ejecución de su aplicación en un contenedor o en un servidor."
+  },
+  "a4c55e10affa": {
+    "en": "The first airdrop reached nearly 1.5 million claiming addresses.",
+    "text": "El primer airdrop llegó a casi 1,5 millones de direcciones que lo reclamaron."
+  },
+  "b96af41e2c19": {
+    "en": "Grass verifies business customers and reviews their proposed uses before granting access.",
+    "text": "Grass verifica a los clientes empresariales y revisa los usos que proponen antes de darles acceso."
+  },
+  "2af150f41e1b": {
+    "en": "Grass's network policy limits traffic to approved uses and bans unlawful activity.",
+    "text": "La política de red de Grass limita el tráfico a los usos aprobados y prohíbe la actividad ilegal."
+  },
+  "0d2d2e65c8ef": {
+    "en": "Grass OpCo Ltd. is the app's named legal entity.",
+    "text": "Grass OpCo Ltd. es la entidad legal que figura en la aplicación."
+  },
+  "39a20fc73f2b": {
+    "en": "First airdrop reached nearly 1.5 million claiming addresses",
+    "text": "El primer airdrop llegó a casi 1,5 millones de direcciones que lo reclamaron"
+  },
+  "1b9269b829ca": {
+    "en": "Stage 2 pays in USDC and unclaimed rewards expire.",
+    "text": "La Stage 2 paga en USDC y las recompensas no reclamadas caducan."
+  },
+  "a06d46893177": {
+    "en": "We did not establish a recurring pattern of forfeitures at cash-out.",
+    "text": "No establecimos un patrón recurrente de pérdida de ganancias al cobrar."
+  },
+  "1f377d03c331": {
+    "en": "CashPilot does not run Grass. Use the app or browser extension.",
+    "text": "CashPilotClub no ejecuta Grass. Usa la aplicación o la extensión de navegador."
+  },
+  "9d26c486e802": {
+    "en": "Grass describes on-chain claims and checks by third-party cash-out services. We did not confirm what checks Grass itself requires for a claim.",
+    "text": "Grass describe reclamaciones on-chain y comprobaciones de servicios de cobro de terceros. No confirmamos qué comprobaciones exige la propia Grass para una reclamación."
+  },
+  "8c2dd0adba56": {
+    "en": "The public Grass reviews we checked did not establish a pattern of unanswered tickets.",
+    "text": "Las reseñas públicas de Grass que revisamos no establecieron un patrón de tickets sin responder."
+  },
+  "0677ed67b7c3": {
+    "en": "Season 2 estimates in single to low double-digit dollars",
+    "text": "Estimaciones de la temporada 2 de entre unos pocos dólares y pocas decenas de dólares"
+  },
+  "f9db72ced1ee": {
+    "en": "Access Token",
+    "text": "Token de acceso"
+  },
+  "635dbccffc75": {
+    "en": "Log in at <a href=\"https://app.grass.io\">app.grass.io</a>, press F12 → Application → Local Storage → click <code>https://app.grass.io</code> → copy the <code>token</code> value",
+    "text": "Inicia sesión en <a href=\"https://app.grass.io\">app.grass.io</a>, pulsa F12 → Application → Local Storage → haz clic en <code>https://app.grass.io</code> → copia el valor de <code>token</code>"
+  }
+}

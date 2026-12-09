@@ -1,0 +1,98 @@
+{
+  "74bf0bdf465f": {
+    "en": "GPU marketplace - set your own prices, RTX 3090 ~$0.20-0.40/hr",
+    "text": "Mercado de GPU: fijas tus propios precios, RTX 3090 a ~$0.20-0.40/h"
+  },
+  "c1d571d048bb": {
+    "en": "Vast.ai is a GPU cloud marketplace where you rent out your NVIDIA GPU to AI/ML researchers and developers. Docker-native platform where you set your own hourly prices. Requires an NVIDIA GPU with recent drivers and a stable internet connection. Revenue depends heavily on GPU model, pricing strategy, and market demand.",
+    "text": "Vast.ai es un mercado de GPU en la nube en el que alquilas tu GPU NVIDIA a investigadores y desarrolladores de IA y aprendizaje automático (AI/ML). Es una plataforma nativa de Docker en la que fijas tus propios precios por hora. Requiere una GPU NVIDIA con controladores recientes y una conexión a internet estable. Los ingresos dependen mucho del modelo de GPU, la estrategia de precios y la demanda del mercado."
+  },
+  "1f67972ce8b9": {
+    "en": "$20",
+    "text": "$20"
+  },
+  "08d2916f2ff6": {
+    "en": "Weekly (Fridays)",
+    "text": "Semanal (los viernes)"
+  },
+  "e9c6b2047b24": {
+    "en": "A host earns only while rented, and Vast's own figures for a consumer GPU depend on rental type and reliability score.",
+    "text": "Un anfitrión solo gana mientras está alquilado, y las cifras de la propia Vast para una GPU de consumo dependen del tipo de alquiler y de la puntuación de fiabilidad."
+  },
+  "b394dc607ca3": {
+    "en": "Vast.ai describes how customers rent GPUs. Its marketplace guide does not explain how it screens renters.",
+    "text": "Vast.ai describe cómo alquilan GPU los clientes. Su guía del mercado no explica cómo filtra a los arrendatarios."
+  },
+  "00e0dbd16521": {
+    "en": "Vast.ai’s marketplace privacy policy lists broad contact, demographic, and payment data collection.",
+    "text": "La política de privacidad del mercado de Vast.ai enumera una recogida amplia de datos de contacto, demográficos y de pago."
+  },
+  "39b6fa5c3a17": {
+    "en": "Vast.ai’s publicly filed hosting agreement does not give hosts access to the host software source code.",
+    "text": "El acuerdo de alojamiento de Vast.ai presentado públicamente no da a los anfitriones acceso al código fuente del software de anfitrión."
+  },
+  "2e288660e2a6": {
+    "en": "Vast.ai requires a verified account with a payout provider that can receive business payments.",
+    "text": "Vast.ai exige una cuenta verificada con un proveedor de cobros que pueda recibir pagos de empresa."
+  },
+  "e9df8f26a4cc": {
+    "en": "Vast.ai sends hosts to other operators on Discord for machine setup and troubleshooting.",
+    "text": "Vast.ai remite a los anfitriones a otros operadores en Discord para la configuración de las máquinas y la resolución de problemas."
+  },
+  "ebd16d43c26a": {
+    "en": "Vast says the rate a host sets is the rate it receives, with no fee deducted.",
+    "text": "Vast dice que la tarifa que fija un anfitrión es la que recibe, sin descontar ninguna comisión."
+  },
+  "1f51b1d2ddac": {
+    "en": "Payouts go by Wise, PayPal or Stripe from a $20 minimum, invoiced weekly; a smaller balance rolls forward to the next week.",
+    "text": "Los cobros se hacen por Wise, PayPal o Stripe desde un mínimo de $20, con facturación semanal; un saldo inferior pasa a la semana siguiente."
+  },
+  "626288ea8c79": {
+    "en": "Vast.ai documents hosting from a Linux server.",
+    "text": "Vast.ai documenta el alojamiento desde un servidor Linux."
+  },
+  "1e272b09755a": {
+    "en": "Vast.ai incorporated in 2016 and launched the marketplace in 2018.",
+    "text": "Vast.ai se constituyó en 2016 y lanzó el mercado en 2018."
+  },
+  "e7d528f59830": {
+    "en": "Three Trustpilot reviewers who host on Vast.ai report, in July and August 2026, that support answered them about a problem with a hosted machine. One says the first answer took some back and forth.",
+    "text": "Tres usuarios de Trustpilot que alojan máquinas en Vast.ai cuentan, en julio y agosto de 2026, que el soporte les respondió sobre un problema con una máquina alojada. Uno dice que la primera respuesta requirió algunas idas y venidas."
+  },
+  "0cb8c0c34a31": {
+    "en": "The payout guide gives the invoicing schedule. We could not verify how regularly funds arrive on time.",
+    "text": "La guía de cobros indica el calendario de facturación. No pudimos verificar con qué regularidad llegan los fondos a tiempo."
+  },
+  "3608c3386564": {
+    "en": "No fee, Wise, PayPal or Stripe from $20, smaller balances roll forward",
+    "text": "Sin comisión; Wise, PayPal o Stripe desde $20; los saldos inferiores pasan a la semana siguiente"
+  },
+  "25b0bc4b332e": {
+    "en": "The filed hosting agreement allows withholding for breaches and preserves accrued payment obligations after termination. We did not find a matching pattern of cash-out bans.",
+    "text": "El acuerdo de alojamiento presentado permite retener pagos por incumplimientos y mantiene las obligaciones de pago acumuladas tras la rescisión. No encontramos un patrón coincidente de bloqueos al cobrar."
+  },
+  "eaf8fbce1823": {
+    "en": "Install Vast.ai’s host software separately.",
+    "text": "Instala por separado el software de anfitrión de Vast.ai."
+  },
+  "5f6a87eb5514": {
+    "en": "Verification requirements depend on the payout provider and country.",
+    "text": "Los requisitos de verificación dependen del proveedor de cobros y del país."
+  },
+  "2aaa8f6d26f6": {
+    "en": "Three hosts on Trustpilot report that support answered a problem with their machine, once after a slow first reply. Two hosts report payout problems that support had not solved.",
+    "text": "Tres anfitriones en Trustpilot cuentan que el soporte respondió a un problema con su máquina, en un caso tras una primera respuesta lenta. Dos anfitriones informan de problemas con los cobros que el soporte no había resuelto."
+  },
+  "2a3f5cc154f2": {
+    "en": "Earns only while rented, depends on rental type and reliability",
+    "text": "Solo gana mientras está alquilado; depende del tipo de alquiler y de la fiabilidad"
+  },
+  "23189d55f697": {
+    "en": "API Key",
+    "text": "Clave de API"
+  },
+  "434902a5680d": {
+    "en": "Vast.ai host API key from dashboard",
+    "text": "Clave de API de anfitrión de Vast.ai, desde el panel"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "317724b762f3": {
+    "en": "GPU compute on Solana - NOS tokens, RTX 3060 ~$0.048/hr",
+    "text": "Cómputo de GPU en Solana: tokens NOS, RTX 3060 ~$0.048/h"
+  },
+  "1ab412e88f99": {
+    "en": "Nosana is a decentralized GPU compute marketplace built on Solana. It connects GPU owners with AI workload demand, paying in NOS tokens. An RTX 3060 earns approximately $0.048/hr. The platform focuses on AI inference workloads and uses the Solana blockchain for job scheduling and payment settlement. Nodes run containerized workloads via the Nosana CLI.",
+    "text": "Nosana es un mercado descentralizado de cómputo de GPU construido sobre Solana. Conecta a los propietarios de GPU con la demanda de cargas de trabajo de IA y paga en tokens NOS. Una RTX 3060 gana aproximadamente $0.048/h. La plataforma se centra en cargas de trabajo de inferencia de IA y usa la blockchain de Solana para programar los trabajos y liquidar los pagos. Los nodos ejecutan cargas de trabajo en contenedores mediante la CLI de Nosana."
+  },
+  "4d299a0eeedb": {
+    "en": "Per job completion",
+    "text": "Al completar cada trabajo"
+  },
+  "6271b4473eff": {
+    "en": "Each host must lock a NOS stake sized to its GPU's hourly price.",
+    "text": "Cada anfitrión debe bloquear un stake de NOS proporcional al precio por hora de su GPU."
+  },
+  "f8836492f010": {
+    "en": "Hosts are paid in NOS, so dollar earnings move with the token and with demand for their card.",
+    "text": "Los anfitriones cobran en NOS, así que las ganancias en dólares varían con el token y con la demanda de su tarjeta."
+  },
+  "5a8f447fbf09": {
+    "en": "Nosana describes how customers submit GPU jobs. Its terms do not explain how it screens clients.",
+    "text": "Nosana describe cómo los clientes envían trabajos de GPU. Sus condiciones no explican cómo filtra a los clientes."
+  },
+  "2c25cabb564d": {
+    "en": "Nosana opened its public GPU marketplace in January 2025.",
+    "text": "Nosana abrió su mercado público de GPU en enero de 2025."
+  },
+  "6d62c57f2c47": {
+    "en": "Nosana documents a container image for the standalone GPU node.",
+    "text": "Nosana documenta una imagen de contenedor para el nodo de GPU independiente."
+  },
+  "2fa79986d603": {
+    "en": "Nosana describes Solana wallet payments and says it does not currently verify identities.",
+    "text": "Nosana describe pagos a carteras de Solana y dice que actualmente no verifica identidades."
+  },
+  "6dd0a4dd9ba9": {
+    "en": "We checked Nosana’s launch and rewards documentation and searched host reports. We could not establish how regularly payouts arrive on time.",
+    "text": "Revisamos la documentación de lanzamiento y de recompensas de Nosana y buscamos opiniones de anfitriones. No pudimos establecer con qué regularidad llegan los cobros a tiempo."
+  },
+  "b73c07a6b7e4": {
+    "en": "Each host locks a NOS stake sized to its GPU price",
+    "text": "Cada anfitrión bloquea un stake de NOS proporcional al precio de su GPU"
+  },
+  "97a62e8d9127": {
+    "en": "Nosana’s terms list grounds for suspension. We found no matching host reports or clear evidence on earned rewards after suspension.",
+    "text": "Las condiciones de Nosana enumeran motivos de suspensión. No encontramos opiniones de anfitriones al respecto ni pruebas claras sobre las recompensas ya ganadas tras una suspensión."
+  },
+  "5b1b9b7658f5": {
+    "en": "Set up the GPU host separately. Nosana now recommends its host service, which replaces the standalone container setup.",
+    "text": "Configura el anfitrión de GPU por separado. Nosana recomienda ahora su servicio para anfitriones, que sustituye a la configuración con contenedor independiente."
+  },
+  "8c21180d24e4": {
+    "en": "We checked the privacy policy and the public host agent and node repositories. We could review the source, but could not verify the licenses for the current host agent and node.",
+    "text": "Revisamos la política de privacidad y los repositorios públicos del agente de anfitrión y del nodo. Pudimos revisar el código fuente, pero no pudimos verificar las licencias del agente de anfitrión y del nodo actuales."
+  },
+  "5e54f0f00e18": {
+    "en": "Nosana directs hosts to Discord for claims and staking issues. Its support page and our ticket records do not establish how often tickets are answered.",
+    "text": "Nosana remite a los anfitriones a Discord para reclamaciones y problemas de staking. Su página de soporte y nuestros registros de tickets no establecen con qué frecuencia se responden los tickets."
+  },
+  "d78c635a3876": {
+    "en": "Paid in NOS, dollar value moves with token and demand",
+    "text": "Pago en NOS; el valor en dólares varía con el token y la demanda"
+  }
+}

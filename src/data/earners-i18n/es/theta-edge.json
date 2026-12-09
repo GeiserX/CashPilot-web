@@ -1,0 +1,70 @@
+{
+  "aa7432c1c003": {
+    "en": "Decentralized CDN + AI compute - TFUEL rewards, established project",
+    "text": "CDN descentralizada + cómputo de IA: recompensas en TFUEL, proyecto consolidado"
+  },
+  "05c5f0f737aa": {
+    "en": "Theta Network is an established decentralized video delivery and AI compute network (since 2018). Users run Edge Nodes sharing bandwidth, storage, and compute power. Major content partnerships. Earns TFUEL tokens.",
+    "text": "Theta Network es una red descentralizada y consolidada de distribución de vídeo y cómputo de IA (desde 2018). Los usuarios ejecutan Edge Nodes que comparten ancho de banda, almacenamiento y capacidad de cómputo. Grandes acuerdos de contenido. Genera tokens TFUEL."
+  },
+  "04f13cecbc50": {
+    "en": "Continuous",
+    "text": "Continuo"
+  },
+  "454427152bbc": {
+    "en": "Theta pays Edge Node operators in TFUEL.",
+    "text": "Theta paga a los operadores de Edge Node en TFUEL."
+  },
+  "f0804e80a1dc": {
+    "en": "Theta describes video relaying, transcoding and rendering jobs. The Edge Node release gives no details about screening the buyers of that work.",
+    "text": "Theta describe trabajos de retransmisión, transcodificación y renderizado de vídeo. La versión de Edge Node no da detalles sobre cómo se filtra a los compradores de ese trabajo."
+  },
+  "0afa29a0e154": {
+    "en": "Theta Labs publishes an official Docker image for running Edge Node on Linux.",
+    "text": "Theta Labs publica una imagen oficial de Docker para ejecutar Edge Node en Linux."
+  },
+  "c3011b799b08": {
+    "en": "Theta’s setup and wallet documentation show how node operators send TFUEL to another wallet.",
+    "text": "La documentación de configuración y de la cartera de Theta muestra cómo los operadores de nodos envían TFUEL a otra cartera."
+  },
+  "813d867325e7": {
+    "en": "Theta Labs published Edge Node v3.0.6 in 2021.",
+    "text": "Theta Labs publicó Edge Node v3.0.6 en 2021."
+  },
+  "1fbfad379e0c": {
+    "en": "Theta Labs, Inc. is the named company behind Theta’s edge computing technology.",
+    "text": "Theta Labs, Inc. es la empresa nombrada detrás de la tecnología de edge computing de Theta."
+  },
+  "ebf5609da623": {
+    "en": "Theta Labs moved the same Edge Node client out of beta in 2026.",
+    "text": "Theta Labs sacó de la beta ese mismo cliente de Edge Node en 2026."
+  },
+  "668413c31361": {
+    "en": "Theta documents monthly distributions. We found beta-era reports of delayed or partial transfers, but not enough current reports to grade the production client.",
+    "text": "Theta documenta repartos mensuales. Encontramos opiniones de la época beta sobre transferencias retrasadas o parciales, pero no suficientes opiniones actuales para valorar el cliente de producción."
+  },
+  "d0614b0b0346": {
+    "en": "Standard node work earns TFUEL. Staking is optional and applies to Elite nodes.",
+    "text": "El trabajo estándar del nodo genera TFUEL. El staking es opcional y se aplica a los nodos Elite."
+  },
+  "bd5dd6bfa110": {
+    "en": "We checked the Edge Node setup and searched operator reports. We found no clear current evidence about account closures and unpaid earnings.",
+    "text": "Revisamos la configuración de Edge Node y buscamos opiniones de operadores. No encontramos pruebas actuales claras sobre cierres de cuentas y ganancias no pagadas."
+  },
+  "6830e8a97d95": {
+    "en": "CashPilot does not run Theta Edge Node. Theta Labs offers its own desktop app and Linux container.",
+    "text": "CashPilotClub no ejecuta Theta Edge Node. Theta Labs ofrece su propia app de escritorio y su contenedor para Linux."
+  },
+  "11448853e666": {
+    "en": "Theta documents its local wallet. We did not find a data policy specific to Edge Node or published source for the client.",
+    "text": "Theta documenta su cartera local. No encontramos una política de datos específica de Edge Node ni el código fuente publicado del cliente."
+  },
+  "ed1568b627fd": {
+    "en": "Theta has a support form. We found too few reports to assess response times.",
+    "text": "Theta tiene un formulario de soporte. Encontramos muy pocas opiniones para valorar los tiempos de respuesta."
+  },
+  "85b76a076eee": {
+    "en": "We checked the Edge Node job and reward documentation. One forum report fell below the evidence threshold, and we found no representative comparison for a home node.",
+    "text": "Revisamos la documentación de trabajos y recompensas de Edge Node. Una opinión en un foro no alcanzó el umbral de pruebas, y no encontramos ninguna comparación representativa para un nodo doméstico."
+  }
+}

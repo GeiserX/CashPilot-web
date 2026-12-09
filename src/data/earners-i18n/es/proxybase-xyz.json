@@ -1,0 +1,118 @@
+{
+  "818327893d5b": {
+    "en": "proxybase.xyz - SOCKS5 marketplace for AI agents, USDC payout. Generates a wallet whose volume holds the only copy of the key",
+    "text": "proxybase.xyz: mercado de SOCKS5 para agentes de IA, cobro en USDC. Genera una cartera cuya única copia de la clave está en el volumen"
+  },
+  "6537bf1c5e87": {
+    "en": "ProxyBase Markets is a SOCKS5 proxy marketplace built for AI agents. Sellers run a lightweight Rust CLI daemon that connects via WebSocket to relay buyer traffic through their internet connection, earning USDC on Tempo Chain per GB sold. Supports both direct (own bandwidth) and upstream (resell external proxies) modes with auto-reconnect. Buyers purchase proxy sessions by country, ISP, and bandwidth. Payments flow through the Machine Payments Protocol (MPP) on Tempo Chain. The referral link is for buyers: a buyer who opens the console through it gets 10% extra on their first deposit.",
+    "text": "ProxyBase Markets es un mercado de proxies SOCKS5 creado para agentes de IA. Los vendedores ejecutan un ligero daemon de línea de comandos (CLI) escrito en Rust que se conecta por WebSocket para retransmitir el tráfico de los compradores a través de su conexión a internet, y ganan USDC en Tempo Chain por cada GB vendido. Admite los modos directo (ancho de banda propio) y upstream (reventa de proxies externos), con reconexión automática. Los compradores adquieren sesiones de proxy por país, ISP y ancho de banda. Los pagos pasan por el Machine Payments Protocol (MPP) en Tempo Chain. El enlace de referido es para compradores: un comprador que abre la consola a través de él recibe un 10 % extra en su primer depósito."
+  },
+  "515b89c5bf43": {
+    "en": "Bandwidth, as a SOCKS5 proxy sold to buyers on the ProxyBase marketplace.",
+    "text": "Ancho de banda, como proxy SOCKS5 que se vende a los compradores del mercado de ProxyBase."
+  },
+  "4b867536efdb": {
+    "en": "Yes. Buyers route their traffic through your connection — that is exactly what is being sold.",
+    "text": "Sí. Los compradores dirigen su tráfico a través de tu conexión: eso es exactamente lo que se vende."
+  },
+  "1434152ba77c": {
+    "en": "A wallet address generated on your machine, plus the traffic volume you relay.",
+    "text": "Una dirección de cartera generada en tu máquina, más el volumen de tráfico que retransmites."
+  },
+  "686837157681": {
+    "en": "Real, and it applies directly to home connections. Proxy traffic from unknown buyers exits under your IP, so abuse complaints arrive at your door. Nothing in this catalog restricts the service to datacentre addresses, and residential IPs earn more, so the incentive points the wrong way here: read your ISP's terms before running it at home.",
+    "text": "Real, y afecta directamente a las conexiones domésticas. El tráfico de proxy de compradores desconocidos sale con tu IP, así que las quejas por abuso llegan a ti. Nada en este catálogo limita el servicio a direcciones de centro de datos, y las IP residenciales ganan más, así que aquí el incentivo apunta en la dirección equivocada: lee las condiciones de tu ISP antes de ejecutarlo en casa."
+  },
+  "761e9afbecd3": {
+    "en": "unknown - the provider does not publish a per-account or per-IP device limit, and the catalog does not declare one.",
+    "text": "desconocido: el proveedor no publica un límite de dispositivos por cuenta ni por IP, y el catálogo no declara ninguno."
+  },
+  "c1b43b36df09": {
+    "en": "$1",
+    "text": "$1"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "A petición"
+  },
+  "6bae1a2e30d6": {
+    "en": "+10% on a buyer's first deposit",
+    "text": "+10 % en el primer depósito de un comprador"
+  },
+  "6b7b169b2235": {
+    "en": "The container auto-bootstraps on first start: generates a secp256k1 wallet (BIP-39), authenticates via ECDSA challenge-response, and starts selling bandwidth in direct-only mode. All state (wallet, session token, seller config) is persisted in the <code>proxybase-data</code> volume. Check container logs on first run for the wallet address. Use <code>--upstream</code> to add external proxy resell paths.",
+    "text": "El contenedor se configura solo en el primer arranque: genera una cartera secp256k1 (BIP-39), se autentica mediante desafío-respuesta ECDSA y empieza a vender ancho de banda en modo solo directo. Todo el estado (cartera, token de sesión, configuración del vendedor) se guarda en el volumen <code>proxybase-data</code>. Consulta los registros del contenedor en el primer arranque para ver la dirección de la cartera. Usa <code>--upstream</code> para añadir rutas de reventa de proxies externos."
+  },
+  "349f93fcfa2b": {
+    "en": "Payouts are USDC on Tempo Chain, to any EVM address whose key you hold.",
+    "text": "Los cobros son en USDC en Tempo Chain, a cualquier dirección EVM cuya clave tengas."
+  },
+  "2dec55ca610f": {
+    "en": "Your connection is sold as a SOCKS5 proxy to marketplace buyers; we found no description of how buyers are checked.",
+    "text": "Tu conexión se vende como proxy SOCKS5 a los compradores del mercado; no encontramos ninguna descripción de cómo se comprueba a los compradores."
+  },
+  "25b6dc3b4608": {
+    "en": "Its own earn page is titled as needing no KYC, with a $1 payout.",
+    "text": "El título de su propia página para ganar dice que no hace falta KYC, con un cobro de $1."
+  },
+  "ae81d006093f": {
+    "en": "ProxyBase publishes its own client image and accepts datacentre connections.",
+    "text": "ProxyBase publica su propia imagen del cliente y acepta conexiones de centro de datos."
+  },
+  "9f89bdbac70f": {
+    "en": "The official CLI that sells bandwidth has publicly inspectable source code.",
+    "text": "El CLI oficial que vende ancho de banda tiene código fuente que se puede inspeccionar públicamente."
+  },
+  "5ead3defa05f": {
+    "en": "The seller CLI declares the MIT license.",
+    "text": "El CLI del vendedor declara la licencia MIT."
+  },
+  "e565dfea9423": {
+    "en": "The marketplace advertises on-chain withdrawals. We found no independent confirmation of a seller payout.",
+    "text": "El mercado anuncia retiradas on-chain. No encontramos ninguna confirmación independiente de un cobro de un vendedor."
+  },
+  "9708b28a18d9": {
+    "en": "USDC on Tempo Chain, to an EVM address whose key you hold",
+    "text": "USDC en Tempo Chain, a una dirección EVM cuya clave tengas"
+  },
+  "5d7ee47ee931": {
+    "en": "There is no account to create. The seller CLI creates a wallet. The buyer terms discuss suspending access, but we found no policy on what happens to a seller’s earnings.",
+    "text": "No hay que crear ninguna cuenta. El CLI del vendedor crea una cartera. Las condiciones para compradores hablan de suspender el acceso, pero no encontramos ninguna política sobre qué pasa con las ganancias de un vendedor."
+  },
+  "0488064449d0": {
+    "en": "Own client image, accepts datacentre connections",
+    "text": "Imagen propia del cliente, acepta conexiones de centro de datos"
+  },
+  "8ff23647f1c7": {
+    "en": "Sold as a SOCKS5 proxy, no buyer checks described",
+    "text": "Se vende como proxy SOCKS5, no se describen comprobaciones de compradores"
+  },
+  "22ea6ef9e1c8": {
+    "en": "The official bandwidth-seller CLI publishes its Rust source under the MIT license.",
+    "text": "El CLI oficial para vender ancho de banda publica su código fuente en Rust con la licencia MIT."
+  },
+  "77b9541023ea": {
+    "en": "Earn page says no KYC, $1 payout",
+    "text": "La página para ganar dice que no hace falta KYC, cobro de $1"
+  },
+  "38387272d52e": {
+    "en": "No reports found.",
+    "text": "No encontramos informes."
+  },
+  "40d794d6f6a1": {
+    "en": "The marketplace lists its seller rates. We found no independent home usage figures to compare with those rates.",
+    "text": "El mercado publica sus tarifas para vendedores. No encontramos cifras independientes de uso doméstico para compararlas con esas tarifas."
+  },
+  "5ccf55a2d8b4": {
+    "en": "The terms identify ProxyBase XYZ LLC. We could not verify when its marketplace began operating.",
+    "text": "Las condiciones identifican a ProxyBase XYZ LLC. No pudimos verificar cuándo empezó a funcionar su mercado."
+  },
+  "b5e52c6b16d5": {
+    "en": "Backend API URL",
+    "text": "URL de la API del backend"
+  },
+  "c86a425db04b": {
+    "en": "Override the backend API URL (defaults to https://api.proxybase.xyz)",
+    "text": "Sustituye la URL de la API del backend (por defecto, https://api.proxybase.xyz)"
+  }
+}

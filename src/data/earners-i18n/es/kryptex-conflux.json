@@ -1,0 +1,102 @@
+{
+  "ab31a9a76453": {
+    "en": "Run lolMiner on your own GPU to mine Conflux.",
+    "text": "Ejecuta lolMiner en tu propia GPU para minar Conflux."
+  },
+  "be4e58506f6a": {
+    "en": "Run lolMiner on your own GPU to mine Conflux. Check your balance in the Kryptex dashboard.",
+    "text": "Ejecuta lolMiner en tu propia GPU para minar Conflux. Consulta tu saldo en el panel de Kryptex."
+  },
+  "134616d8ae98": {
+    "en": "0.00001 BTC via Lightning (other methods vary)",
+    "text": "0.00001 BTC vía Lightning (otros métodos varían)"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "0db9298f665a": {
+    "en": "Kryptex can delete accounts after a year without login or mining. Its terms warn that funds can be lost.",
+    "text": "Kryptex puede eliminar cuentas tras un año sin inicio de sesión ni minería. Sus condiciones advierten de que se pueden perder fondos."
+  },
+  "e051b62a4a15": {
+    "en": "Kryptex lists crypto and Volet for account payouts. Conventional bank or PayPal payouts are absent from its fee schedule.",
+    "text": "Kryptex ofrece criptomonedas y Volet para los cobros desde la cuenta. Las transferencias bancarias convencionales y PayPal no aparecen en su tabla de comisiones."
+  },
+  "17cf3446b5af": {
+    "en": "Kryptex identifies its pool as the destination for mining shares. Its setup guide gives no details about buyers or vetting.",
+    "text": "Kryptex indica que su pool es el destino de las shares de minería. Su guía de configuración no da detalles sobre compradores ni sobre cómo los verifica."
+  },
+  "f2a083a64db0": {
+    "en": "The developer publishes lolMiner binaries without miner source code in the release repository.",
+    "text": "El desarrollador publica los binarios de lolMiner sin el código fuente del minero en el repositorio de versiones."
+  },
+  "cd9be1e23f22": {
+    "en": "Kryptex's website privacy policy covers browsing activity, device identifiers and diagnostics.",
+    "text": "La política de privacidad del sitio web de Kryptex cubre la actividad de navegación, los identificadores del dispositivo y los datos de diagnóstico."
+  },
+  "e292fa4b5cd3": {
+    "en": "Kryptex’s terms give no guidance on running a miner on a server or in a container.",
+    "text": "Las condiciones de Kryptex no dan indicaciones sobre ejecutar un minero en un servidor o en un contenedor."
+  },
+  "464376797028": {
+    "en": "Kryptex pays directly to a mining wallet without requiring a Kryptex account.",
+    "text": "Kryptex paga directamente a una cartera de minería sin exigir una cuenta de Kryptex."
+  },
+  "ca7a556ef722": {
+    "en": "Kryptex documents email confirmation for withdrawals from an auto-convert account.",
+    "text": "Kryptex documenta la confirmación por correo electrónico para las retiradas desde una cuenta con conversión automática."
+  },
+  "d325c4bfeaf6": {
+    "en": "Kryptex Pool answered our support message in about five hours.",
+    "text": "Kryptex Pool respondió a nuestro mensaje de soporte en unas cinco horas."
+  },
+  "0ecb2a6e1f90": {
+    "en": "xBlock Ventures OÜ identifies itself as the company behind the Kryptex mining platform in a U.S. trademark filing.",
+    "text": "xBlock Ventures OÜ se identifica como la empresa detrás de la plataforma de minería Kryptex en una solicitud de marca registrada en EE. UU."
+  },
+  "3c8d6d513ec6": {
+    "en": "Kryptex opened its mining pools for direct access in August 2022.",
+    "text": "Kryptex abrió sus pools de minería al acceso directo en agosto de 2022."
+  },
+  "dbc8c683ba15": {
+    "en": "We checked Kryptex Pool’s payout guide and public reports. They did not establish a pattern of on-time payouts.",
+    "text": "Revisamos la guía de cobros de Kryptex Pool y los informes públicos. No establecieron un patrón de cobros puntuales."
+  },
+  "d9a74b3daca5": {
+    "en": "This setup credits auto-converted Bitcoin to a Kryptex account. Account withdrawal fees vary, and funds can be lost if the account is deleted for inactivity.",
+    "text": "Esta configuración abona el Bitcoin convertido automáticamente a una cuenta de Kryptex. Las comisiones de retirada de la cuenta varían, y se pueden perder los fondos si la cuenta se elimina por inactividad."
+  },
+  "aed33850913b": {
+    "en": "We checked the account suspension and inactivity terms and found no policy on paying the balance of a banned account.",
+    "text": "Revisamos las condiciones de suspensión e inactividad de cuentas y no encontramos ninguna política sobre el pago del saldo de una cuenta bloqueada."
+  },
+  "724135ad1308": {
+    "en": "CashPilot tracks Conflux on Kryptex Pool. You set up its miner separately.",
+    "text": "CashPilotClub hace seguimiento de Conflux en Kryptex Pool. El minero lo configuras por separado."
+  },
+  "c1eb523b6d00": {
+    "en": "Kryptex publishes its Stratum endpoints for Conflux shares.",
+    "text": "Kryptex publica sus endpoints Stratum para las shares de Conflux."
+  },
+  "2c147ed262b2": {
+    "en": "This setup uses lolMiner. The developer publishes binaries, and we found no miner source code in the release repository.",
+    "text": "Esta configuración usa lolMiner. El desarrollador publica binarios, y no encontramos el código fuente del minero en el repositorio de versiones."
+  },
+  "26f91520d953": {
+    "en": "A direct wallet payout does not require a Kryptex account. Account withdrawals use email confirmation.",
+    "text": "Un cobro directo a la cartera no requiere una cuenta de Kryptex. Las retiradas desde la cuenta usan confirmación por correo electrónico."
+  },
+  "d64f261188ae": {
+    "en": "Kryptex Pool offers direct support. It answered our message the same day.",
+    "text": "Kryptex Pool ofrece soporte directo. Respondió a nuestro mensaje el mismo día."
+  },
+  "42aa862403c8": {
+    "en": "We checked Kryptex's Conflux mining and revenue figures. We did not find measured home earnings to compare with its calculator.",
+    "text": "Revisamos las cifras de minería e ingresos de Kryptex para Conflux. No encontramos ganancias domésticas medidas con las que comparar su calculadora."
+  },
+  "4e3826e1604a": {
+    "en": "Kryptex Pool has operated under its current brand since opening direct access in 2022.",
+    "text": "Kryptex Pool opera con su marca actual desde que abrió el acceso directo en 2022."
+  }
+}

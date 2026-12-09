@@ -1,0 +1,82 @@
+{
+  "ba2bca8449db": {
+    "en": "Decentralized compute - requires FLUX token stake",
+    "text": "Computación descentralizada: requiere hacer staking de tokens FLUX"
+  },
+  "b972fbcc8ed1": {
+    "en": "Flux is a globally distributed compute infrastructure. Node operators stake FLUX tokens and provide server resources. Three tiers: Cumulus (1,000 FLUX), Nimbus (12,500 FLUX), Stratus (40,000 FLUX). Official Docker images available.",
+    "text": "Flux es una infraestructura de computación distribuida a escala mundial. Los operadores de nodos hacen staking de tokens FLUX y aportan recursos de servidor. Tres niveles: Cumulus (1000 FLUX), Nimbus (12 500 FLUX) y Stratus (40 000 FLUX). Hay imágenes de Docker oficiales disponibles."
+  },
+  "590433237f8a": {
+    "en": "Block rewards",
+    "text": "Recompensas de bloque"
+  },
+  "a69f2d39e25d": {
+    "en": "The smallest node tier needs 1,000 FLUX locked as collateral.",
+    "text": "El nivel de nodo más pequeño necesita 1000 FLUX bloqueados como garantía."
+  },
+  "1d37f3333e5f": {
+    "en": "The block reward drops 10% every year, and a 2026 guide found small-tier rewards weak in dollar terms.",
+    "text": "La recompensa por bloque baja un 10 % cada año, y una guía de 2026 consideró flojas en dólares las recompensas de los niveles pequeños."
+  },
+  "c0dd02e56959": {
+    "en": "Flux says developers and businesses deploy applications to FluxNodes. We found no description of how it screens customers.",
+    "text": "Flux dice que desarrolladores y empresas despliegan aplicaciones en FluxNodes. No encontramos ninguna descripción de cómo evalúa a sus clientes."
+  },
+  "b5bbc5eca4da": {
+    "en": "Zel rebranded to Flux in 2021.",
+    "text": "Zel cambió su marca a Flux en 2021."
+  },
+  "1d44e028b43d": {
+    "en": "The Flux daemon is open source under the MIT licence.",
+    "text": "El daemon de Flux es de código abierto con licencia MIT."
+  },
+  "7a15bca5ad99": {
+    "en": "Flux documents running a FluxNode on physical hardware or a virtual server.",
+    "text": "Flux documenta cómo ejecutar un FluxNode en hardware físico o en un servidor virtual."
+  },
+  "7e637f582fe8": {
+    "en": "The documented self-hosted setup uses a wallet and node credentials without a separate identity check.",
+    "text": "La instalación autoalojada documentada usa una cartera y credenciales del nodo sin una verificación de identidad aparte."
+  },
+  "43053d0ec0db": {
+    "en": "Flux publishes its on-chain reward schedule. We found too few reports to verify whether eligible nodes are consistently paid on time.",
+    "text": "Flux publica su calendario de recompensas en la cadena. Encontramos muy pocos testimonios para verificar si los nodos que cumplen los requisitos cobran puntualmente de forma constante."
+  },
+  "c72282d0db67": {
+    "en": "Smallest node tier locks 1,000 FLUX as collateral",
+    "text": "El nivel de nodo más pequeño bloquea 1000 FLUX como garantía"
+  },
+  "432484837da0": {
+    "en": "Flux documents automatic deactivation for nodes below the availability or performance threshold. We did not establish how often it happens.",
+    "text": "Flux documenta la desactivación automática de los nodos que quedan por debajo del umbral de disponibilidad o de rendimiento. No hemos determinado con qué frecuencia ocurre."
+  },
+  "1fea2fb70fc8": {
+    "en": "CashPilot does not run Flux. Operators set up their own FluxNode.",
+    "text": "CashPilotClub no ejecuta Flux. Los operadores instalan su propio FluxNode."
+  },
+  "982123ff0c98": {
+    "en": "Flux describes what customers deploy. We found no published description of screening customers.",
+    "text": "Flux describe lo que despliegan sus clientes. No encontramos ninguna descripción publicada de cómo evalúa a los clientes."
+  },
+  "7018483d2a97": {
+    "en": "Open-source daemon (MIT)",
+    "text": "Daemon de código abierto (MIT)"
+  },
+  "8a9b896bd769": {
+    "en": "The FluxNode setup uses a Flux wallet and node credentials.",
+    "text": "La instalación de FluxNode usa una cartera de Flux y credenciales del nodo."
+  },
+  "0ee2cc0e4d08": {
+    "en": "No pattern found.",
+    "text": "No se encontró ningún patrón."
+  },
+  "676905703002": {
+    "en": "Block reward drops 10% a year, small tiers weak in dollars",
+    "text": "La recompensa por bloque baja un 10 % al año; niveles pequeños flojos en dólares"
+  },
+  "807db24eea36": {
+    "en": "The project started as Zel and rebranded to Flux in 2021.",
+    "text": "El proyecto empezó como Zel y cambió su marca a Flux en 2021."
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "9ed1674242c5": {
+    "en": "Bandwidth sharing - decentralized network monitoring, works on VPS",
+    "text": "Compartir ancho de banda: monitorización de red descentralizada, funciona en VPS"
+  },
+  "7e3b22045b9d": {
+    "en": "Bitping is a decentralized network monitoring platform that pays you for running a node. Your node performs website monitoring, latency testing, and network quality checks for Bitping's customers. Works on both residential and VPS connections. The Docker image logs in with the BITPING_EMAIL and BITPING_PASSWORD environment variables on first start (\"Attempting login with environment variables\" in its own log), then persists the session in the volume mount so restarts do not re-authenticate.",
+    "text": "Bitping es una plataforma descentralizada de monitorización de red que te paga por ejecutar un nodo. Tu nodo monitoriza sitios web, mide la latencia y comprueba la calidad de la red para los clientes de Bitping. Funciona tanto con conexiones residenciales como con VPS. La imagen de Docker inicia sesión con las variables de entorno BITPING_EMAIL y BITPING_PASSWORD en el primer arranque (\"Attempting login with environment variables\" en su propio registro) y después guarda la sesión en el volumen montado, así que los reinicios no vuelven a autenticarse."
+  },
+  "afaa79b54343": {
+    "en": "Network monitoring probes. Your node runs website uptime checks, latency measurements, and network quality probes for Bitping's customers.",
+    "text": "Sondeos de monitorización de red. Tu nodo comprueba la disponibilidad de sitios web, mide la latencia y sondea la calidad de la red para los clientes de Bitping."
+  },
+  "fe0f6cf3e1dd": {
+    "en": "Yes. Your node sends HTTP, ping, and traceroute-style probes to target hosts chosen by Bitping's customers, though it is not a general-purpose exit proxy.",
+    "text": "Sí. Tu nodo envía sondeos HTTP, de ping y de tipo traceroute a hosts de destino elegidos por los clientes de Bitping, aunque no es un proxy de salida de uso general."
+  },
+  "3a06ab000646": {
+    "en": "Your account email, persisted session credentials, IP address, and probe results. Withdrawals require only a Solana address; the daemon is closed source.",
+    "text": "El correo electrónico de tu cuenta, las credenciales de sesión guardadas, tu dirección IP y los resultados de los sondeos. Para cobrar solo hace falta una dirección de Solana; el daemon es de código cerrado."
+  },
+  "6853d744d74f": {
+    "en": "Lower than full residential proxies, since traffic is bounded monitoring probes rather than arbitrary browsing, but outbound probes still originate from your IP. Both residential and VPS/datacenter IPs are accepted.",
+    "text": "Menor que con los proxies residenciales completos, porque el tráfico son sondeos de monitorización acotados y no navegación arbitraria, pero los sondeos salientes siguen saliendo desde tu IP. Se aceptan tanto IP residenciales como de VPS o centro de datos."
+  },
+  "073d273d3355": {
+    "en": "Servers and Docker containers are explicitly supported; no per-account or per-IP limit is published. Earnings left unclaimed for more than 12 months may be forfeited after 30 days' email notice.",
+    "text": "Los servidores y los contenedores de Docker están admitidos de forma explícita; no se publica ningún límite por cuenta ni por IP. Las ganancias que no se reclaman durante más de 12 meses pueden perderse tras un aviso por correo electrónico con 30 días de antelación."
+  },
+  "489dc96ec700": {
+    "en": "> $0.05",
+    "text": "> $0.05"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "A petición"
+  },
+  "e339ed3b3d01": {
+    "en": "Withdrawals are paid in Solana (SOL), to an address you type into each request.",
+    "text": "Los cobros se pagan en Solana (SOL), a una dirección que escribes en cada solicitud."
+  },
+  "c805fc86ffe4": {
+    "en": "Bitping's help says a withdrawal to a new, empty Solana wallet may fail until you fund that wallet with a little SOL yourself.",
+    "text": "La ayuda de Bitping dice que un cobro a una cartera de Solana nueva y vacía puede fallar hasta que tú mismo deposites un poco de SOL en esa cartera."
+  },
+  "fb7b7b75d024": {
+    "en": "Bitping can forfeit earnings left unclaimed for more than a year after giving at least 30 days’ notice.",
+    "text": "Bitping puede quedarse con las ganancias que no se reclamen durante más de un año, tras avisar con al menos 30 días de antelación."
+  },
+  "1b9a1f8eeb5a": {
+    "en": "Bitping collects node location, bandwidth and hardware details. It can retrieve diagnostic logs remotely.",
+    "text": "Bitping recopila la ubicación del nodo, el ancho de banda y los datos del hardware. Puede obtener registros de diagnóstico de forma remota."
+  },
+  "bcb8d948c1e9": {
+    "en": "UptimeSV rebranded to Bitping in 2020.",
+    "text": "UptimeSV pasó a llamarse Bitping en 2020."
+  },
+  "e472a4936057": {
+    "en": "Bitping's help says servers and Docker containers are supported.",
+    "text": "La ayuda de Bitping dice que se admiten servidores y contenedores de Docker."
+  },
+  "57f0e1d81433": {
+    "en": "A withdrawal needs only a Solana address typed into the request.",
+    "text": "Para cobrar solo hace falta escribir una dirección de Solana en la solicitud."
+  },
+  "b1b4e7652ee2": {
+    "en": "Bitping markets its network to development and IT teams for services such as uptime monitoring and browser testing.",
+    "text": "Bitping ofrece su red a equipos de desarrollo y de TI para servicios como la monitorización de disponibilidad y las pruebas en navegador."
+  },
+  "ed18d77e904e": {
+    "en": "Bitping can verify new or high-volume customers’ identities or businesses. Its terms prohibit spam, phishing and unauthorized testing.",
+    "text": "Bitping puede verificar la identidad o la empresa de los clientes nuevos o de gran volumen. Sus condiciones prohíben el spam, el phishing y las pruebas no autorizadas."
+  },
+  "27bc1a45150b": {
+    "en": "We checked the node payout help, the Solana transition and user discussions. We found too few reports of cashing out under the current system.",
+    "text": "Revisamos la ayuda sobre los cobros de los nodos, la transición a Solana y debates de usuarios. Encontramos muy pocos casos de cobro con el sistema actual."
+  },
+  "009ca5f76f37": {
+    "en": "Crypto only, and unclaimed earnings can expire after 12 months.",
+    "text": "Solo en criptomonedas, y las ganancias no reclamadas pueden caducar a los 12 meses."
+  },
+  "d9670a641ca7": {
+    "en": "The terms allow withholding rewards obtained through a breach. We found no pattern of bans at cash-out or a rule guaranteeing payment of the remaining earnings.",
+    "text": "Las condiciones permiten retener las recompensas obtenidas mediante un incumplimiento. No encontramos un patrón de bloqueos al cobrar ni una norma que garantice el pago de las ganancias pendientes."
+  },
+  "1e0f71d265b7": {
+    "en": "Help says servers and Docker containers are supported",
+    "text": "La ayuda dice que se admiten servidores y contenedores de Docker"
+  },
+  "5303533a750f": {
+    "en": "Bitping identifies its customers’ uses and explains its checks and restrictions.",
+    "text": "Bitping identifica los usos de sus clientes y explica sus controles y restricciones."
+  },
+  "886f8f487b0a": {
+    "en": "The node privacy policy covers a broad set of device data and diagnostics.",
+    "text": "La política de privacidad del nodo abarca un conjunto amplio de datos y diagnósticos del dispositivo."
+  },
+  "6676fc06ffde": {
+    "en": "Only a Solana address per withdrawal",
+    "text": "Solo una dirección de Solana por cobro"
+  },
+  "b539a9f98ccf": {
+    "en": "We checked the help site and public user discussions. We found no pattern of support replies or unanswered tickets.",
+    "text": "Revisamos el sitio de ayuda y debates públicos de usuarios. No encontramos un patrón en las respuestas del soporte ni en los tickets sin responder."
+  },
+  "3d5a378ce94c": {
+    "en": "The node help explains how rates and demand vary by location. We found no recent typical earnings for one home connection.",
+    "text": "La ayuda del nodo explica cómo varían las tarifas y la demanda según la ubicación. No encontramos ganancias típicas recientes para una conexión doméstica."
+  },
+  "8d06bed90628": {
+    "en": "Bitping Pte. Ltd. operates the service, which started as UptimeSV.",
+    "text": "Bitping Pte. Ltd. opera el servicio, que empezó como UptimeSV."
+  },
+  "969ccbd3cf63": {
+    "en": "Email",
+    "text": "Correo electrónico"
+  },
+  "3b8f428e73bc": {
+    "en": "Your Bitping account email (same login as <a href='https://app.bitping.com' target='_blank'>app.bitping.com</a>)",
+    "text": "El correo electrónico de tu cuenta de Bitping (el mismo inicio de sesión que en <a href='https://app.bitping.com' target='_blank'>app.bitping.com</a>)"
+  },
+  "e7cf3ef4f17c": {
+    "en": "Password",
+    "text": "Contraseña"
+  },
+  "acb49b137850": {
+    "en": "Your Bitping account password. Used once to create the node session, which then persists in the data volume.",
+    "text": "La contraseña de tu cuenta de Bitping. Se usa una sola vez para crear la sesión del nodo, que después se guarda en el volumen de datos."
+  }
+}

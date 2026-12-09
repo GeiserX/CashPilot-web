@@ -1,0 +1,98 @@
+{
+  "279a5545f4bc": {
+    "en": "Outbound-only DePIN beacon node (points only, self-managed; no RELAY)",
+    "text": "Nodo baliza DePIN solo de salida (solo puntos, autogestionado; sin RELAY)"
+  },
+  "90939cf8addf": {
+    "en": "Blockcast BEACON is an outbound-only telemetry and reachability node for the Blockcast broadcast CDN network. It earns points only — Blockcast's docs state that earning and tracking rewards are coming soon and no token has launched. CashPilot lists BEACON only (never RELAY, which requires a stake and inbound ports 53, 80, 443, and 2268 that break the LAN fence). CashPilot does not deploy Blockcast directly because its official Docker Compose stack mounts /var/run/docker.sock as root to spawn sibling containers, which conflicts with CashPilot's socket-proxy security baseline.",
+    "text": "Blockcast BEACON es un nodo de telemetría y alcanzabilidad solo de salida para la red CDN de difusión de Blockcast. Solo gana puntos: la documentación de Blockcast indica que la obtención y el seguimiento de recompensas llegarán pronto y que todavía no se ha lanzado ningún token. CashPilotClub solo incluye BEACON (nunca RELAY, que exige un depósito en staking y abrir los puertos de entrada 53, 80, 443 y 2268, lo que rompe el aislamiento de la LAN). CashPilotClub no despliega Blockcast directamente porque su stack oficial de Docker Compose monta /var/run/docker.sock como root para lanzar contenedores hermanos, lo que choca con la base de seguridad de CashPilotClub basada en un proxy del socket."
+  },
+  "b4d93bb03f41": {
+    "en": "Network reachability and CDN telemetry signals (BEACON mode only).",
+    "text": "Señales de alcanzabilidad de red y telemetría de CDN (solo en modo BEACON)."
+  },
+  "bf2e250b93cc": {
+    "en": "No. BEACON is an outbound-only node that reports network telemetry and reachability; it does not route third-party web traffic through your IP. Never enable Blockcast RELAY mode on a home network.",
+    "text": "No. BEACON es un nodo solo de salida que informa de la telemetría y la alcanzabilidad de la red; no enruta tráfico web de terceros a través de tu IP. No actives NUNCA el modo RELAY de Blockcast en una red doméstica."
+  },
+  "5f069ec926b1": {
+    "en": "Node Hardware ID, Challenge Key registration, the browser's location (the registration page asks for location access), public IP address, and outbound network measurement telemetry sent to Blockcast's controller.",
+    "text": "El ID de hardware del nodo, el registro de la clave de desafío (Challenge Key), la ubicación del navegador (la página de registro pide acceso a la ubicación), la dirección IP pública y la telemetría de mediciones de red salientes que se envía al controlador de Blockcast."
+  },
+  "7ddb7b883bf9": {
+    "en": "Low in BEACON-only mode (outbound-only, no inbound ports). RELAY mode opens ports 53, 80, 443, and 2268 and serves CDN traffic, so CashPilot refuses it.",
+    "text": "Bajo en el modo solo BEACON (solo de salida, sin puertos de entrada). El modo RELAY abre los puertos 53, 80, 443 y 2268 y sirve tráfico de CDN, por lo que CashPilotClub lo rechaza."
+  },
+  "51c8a4248e24": {
+    "en": "Register each BEACON in app.blockcast.network using the Hardware ID and Challenge Key printed by `blockcastd init`. Points start after 24 hours online.",
+    "text": "Registra cada BEACON en app.blockcast.network con el ID de hardware (Hardware ID) y la clave de desafío (Challenge Key) que muestra `blockcastd init`. Los puntos empiezan a contar tras 24 horas en línea."
+  },
+  "9be47fd6f0a1": {
+    "en": "Points only (no token yet)",
+    "text": "Solo puntos (aún sin token)"
+  },
+  "9ae6dd78f204": {
+    "en": "Points only (rewards coming soon)",
+    "text": "Solo puntos (recompensas próximamente)"
+  },
+  "695e731cfe82": {
+    "en": "BEACON only (outbound-only, no inbound ports; NEVER enable RELAY mode). Self-managed via Blockcast/beacon-docker-compose because blockcastd mounts /var/run/docker.sock as root to launch beacond and control-proxy, which conflicts with CashPilot's unprivileged container baseline. Requires a one-time browser registration with the Hardware ID and Challenge Key from `blockcastd init`.",
+    "text": "Solo BEACON (solo de salida, sin puertos de entrada; no actives NUNCA el modo RELAY). Autogestionado mediante Blockcast/beacon-docker-compose, porque blockcastd monta /var/run/docker.sock como root para lanzar beacond y control-proxy, lo que choca con la base de contenedores sin privilegios de CashPilotClub. Requiere un registro único en el navegador con el ID de hardware (Hardware ID) y la clave de desafío (Challenge Key) que da `blockcastd init`."
+  },
+  "72e4c2cc9d27": {
+    "en": "The BEACON documentation lists rewards as coming soon and gives no cash-out method or schedule.",
+    "text": "La documentación de BEACON indica que las recompensas llegarán pronto y no da ningún método ni calendario de cobro."
+  },
+  "518ea366a4ac": {
+    "en": "Blockcast’s BEACON documentation gives no monetary value for its rewards.",
+    "text": "La documentación de BEACON de Blockcast no asigna ningún valor monetario a sus recompensas."
+  },
+  "76d70cf44204": {
+    "en": "Blockcast describes delivery for streaming and gaming services. Its participation guide does not explain how those customers are screened.",
+    "text": "Blockcast describe la distribución para servicios de streaming y videojuegos. Su guía de participación no explica cómo se filtra a esos clientes."
+  },
+  "babb796293d6": {
+    "en": "Blockcast’s BEACON container repository dates to March 2025.",
+    "text": "El repositorio del contenedor BEACON de Blockcast data de marzo de 2025."
+  },
+  "c5115599c760": {
+    "en": "Blockcast publishes a Docker image and a Compose file for its BEACON node.",
+    "text": "Blockcast publica una imagen de Docker y un archivo de Compose para su nodo BEACON."
+  },
+  "4674470d50b2": {
+    "en": "The BEACON guide still lists rewards as coming soon. We found no verified cash-out record.",
+    "text": "La guía de BEACON sigue indicando que las recompensas llegarán pronto. No encontramos ningún cobro verificado."
+  },
+  "8e8b2918ca4b": {
+    "en": "The BEACON documentation does not list methods or a redemption schedule.",
+    "text": "La documentación de BEACON no indica métodos ni un calendario de canje."
+  },
+  "d9e67446e877": {
+    "en": "We looked for BEACON terms and reports of bans or withheld rewards. We found no clear policy or matching reports.",
+    "text": "Buscamos condiciones de BEACON e informes de bloqueos o recompensas retenidas. No encontramos ninguna política clara ni informes que coincidan."
+  },
+  "23321398690b": {
+    "en": "Set up Blockcast’s official Compose stack separately. It mounts the host Docker socket.",
+    "text": "Instala por separado el stack oficial de Compose de Blockcast. Monta el socket de Docker del anfitrión."
+  },
+  "f793f9f44df9": {
+    "en": "BEACON monitors network performance and verifies delivery metrics.",
+    "text": "BEACON supervisa el rendimiento de la red y verifica las métricas de distribución."
+  },
+  "442b6b77d9b6": {
+    "en": "The BEACON FAQ describes coarse location collection. We could not verify the node’s full data collection and retention.",
+    "text": "Las preguntas frecuentes (FAQ) de BEACON describen la recogida de una ubicación aproximada. No pudimos verificar toda la recogida y conservación de datos del nodo."
+  },
+  "1f88df81a78c": {
+    "en": "We checked the node registration and rewards documentation. Registration details are published, but requirements for future reward redemptions remain unclear.",
+    "text": "Revisamos la documentación de registro del nodo y de recompensas. Los detalles del registro están publicados, pero los requisitos para canjear recompensas en el futuro siguen sin estar claros."
+  },
+  "5b6dd8f2de1a": {
+    "en": "The provider lists Discord and a direct support address. We found too little evidence about how its support tickets are answered.",
+    "text": "El proveedor indica Discord y una dirección de soporte directo. Encontramos muy pocas pruebas de cómo responde a sus tickets de soporte."
+  },
+  "77569d8adaa5": {
+    "en": "The BEACON documentation lists rewards as coming soon.",
+    "text": "La documentación de BEACON indica que las recompensas llegarán pronto."
+  }
+}
