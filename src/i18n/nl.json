@@ -277,14 +277,16 @@
         "partly": "Deels",
         "igmGuard": "Ja, bij nieuwe installaties sinds 3.0.0-beta.10",
         "deadPawns": "Ja: IPRoyal Pawns",
-        "deadIgm": "Ja: 7, waaronder IPRoyal Pawns",
-        "deadIi": "Ja: 4, waaronder IPRoyal Pawns",
-        "deadCf": "Ja: IPRoyal Pawns en Peer2Profit"
+        "deadIgm": "Ja: 5, waaronder IPRoyal Pawns",
+        "deadIi": "Ja: IPRoyal Pawns en Peer2Profit",
+        "deadCf": "Ja: IPRoyal Pawns en Peer2Profit",
+        "cpFence": "Ja, bij nieuwe Docker-installaties; bijgewerkte installaties kunnen het aanzetten"
       },
       "security": "Bij CashPilotClub komt veiligheid op de eerste plaats. Elke catalogus-app die het start, draait afgeschermd, vanaf een image die op digest is vastgezet. Bij nieuwe Docker-installaties schermt CashPilotClub deze apps af van je thuisnetwerk, zodat ze het internet bereiken en verder niets. <a href=\"{securityUrl}\">Lees de standaard beveiligingsinstellingen</a>.",
       "more": "Volledige vergelijking met een bron voor elke cel",
       "igmNote": "income-generator voegde zijn Guard toe in release 3.0.0-beta.10. Volgens de <a href=\"{releaseUrl}\">release notes</a> staat Guard standaard aan bij nieuwe ondersteunde installaties, en kunnen bestaande installaties hem aanzetten.",
-      "maintained": "IPRoyal Pawns stopte in 2026 met het delen van bandbreedte. CashPilotClub haalt een app weg zodra de dienst stopt, en zet elke app op de pagina met <a href=\"{discontinuedUrl}\">gestopte diensten</a>."
+      "maintained": "IPRoyal Pawns stopte in 2026 met het delen van bandbreedte. Deze rij telt de dode apps die je in elk project nog kunt kiezen of instellen. CashPilotClub markeert een app als dood zodra de dienst stopt, en weigert hem daarna uit te rollen. De pagina met <a href=\"{discontinuedUrl}\">gestopte diensten</a> noemt diensten die gestopt zijn, en waarom.",
+      "fenceNote": "CashPilotClub schermt de apps standaard af bij nieuwe Docker-installaties. Een bijgewerkte installatie houdt haar oude netwerk tot je de afscherming aanzet op de Vloot-pagina. Podman wordt niet afgeschermd."
     },
     "faq": {
       "title": "Vragen",
@@ -423,7 +425,7 @@
       "step1": "Download het compose-bestand en start CashPilotClub:",
       "step2": "Toon het installatietoken:",
       "step3": "Open {url} en voer het token in. De installatiewizard doet de rest.",
-      "viewSource": "Lees het compose-bestand voordat je het uitvoert",
+      "viewSource": "Download het compose-bestand om het te lezen voordat je het uitvoert",
       "images": "Het compose-bestand legt de images {ui} en {worker} vast.",
       "guide": "Volledige handleiding: Aan de slag"
     },

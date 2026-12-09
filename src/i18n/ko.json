@@ -277,14 +277,16 @@
         "partly": "일부",
         "igmGuard": "예, 3.0.0-beta.10부터 새 설치에서",
         "deadPawns": "예: IPRoyal Pawns",
-        "deadIgm": "예: IPRoyal Pawns 포함 7개",
-        "deadIi": "예: IPRoyal Pawns 포함 4개",
-        "deadCf": "예: IPRoyal Pawns 및 Peer2Profit"
+        "deadIgm": "예: IPRoyal Pawns 포함 5개",
+        "deadIi": "예: IPRoyal Pawns 및 Peer2Profit",
+        "deadCf": "예: IPRoyal Pawns 및 Peer2Profit",
+        "cpFence": "예, 새 Docker 설치에서. 업그레이드한 설치는 직접 켤 수 있습니다"
       },
       "security": "CashPilotClub은 보안을 가장 먼저 생각합니다. 실행하는 모든 카탈로그 앱은 digest로 고정된 이미지에서 제한된 상태로 실행됩니다. 새 Docker 설치에서는 CashPilotClub이 이 앱들을 홈 네트워크와 분리해 인터넷에만 연결되게 합니다. <a href=\"{securityUrl}\">기본 보안 설정 읽기</a>.",
       "more": "모든 항목에 출처를 단 전체 비교",
       "igmNote": "income-generator는 3.0.0-beta.10 릴리스에서 Guard를 추가했습니다. <a href=\"{releaseUrl}\">릴리스 노트</a>에 따르면 Guard는 지원되는 새 설치에서 기본으로 켜지며, 기존 설치에서도 켤 수 있습니다.",
-      "maintained": "IPRoyal Pawns는 2026년에 대역폭 공유를 중단했습니다. CashPilotClub은 서비스가 종료된 앱을 제거하고, 각각을 <a href=\"{discontinuedUrl}\">중단된 서비스</a> 페이지에 기록합니다."
+      "maintained": "IPRoyal Pawns는 2026년에 대역폭 공유를 중단했습니다. 이 행은 각 프로젝트에서 아직 선택하거나 설정할 수 있는 종료된 앱의 수입니다. CashPilotClub은 서비스가 종료된 앱을 종료됨으로 표시하고, 그 후에는 배포를 거부합니다. <a href=\"{discontinuedUrl}\">종료된 서비스</a> 페이지에 종료된 서비스와 그 이유가 나와 있습니다.",
+      "fenceNote": "CashPilotClub은 새 Docker 설치에서 기본적으로 앱을 홈 네트워크와 분리합니다. 업그레이드한 설치는 플릿 페이지에서 분리를 켤 때까지 이전 네트워크를 유지합니다. Podman은 분리되지 않습니다."
     },
     "faq": {
       "title": "자주 묻는 질문",
@@ -423,7 +425,7 @@
       "step1": "compose 파일을 다운로드하고 CashPilotClub을 시작하세요:",
       "step2": "설정 토큰을 표시하세요:",
       "step3": "{url} 주소를 열고 토큰을 입력하세요. 나머지는 설정 마법사가 처리합니다.",
-      "viewSource": "실행하기 전에 compose 파일 읽어 보기",
+      "viewSource": "실행하기 전에 compose 파일을 내려받아 읽어 보세요",
       "images": "compose 파일은 {ui} 이미지와 {worker} 이미지를 고정해서 사용합니다.",
       "guide": "전체 가이드: 시작하기"
     },

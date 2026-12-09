@@ -277,14 +277,16 @@
         "partly": "Một phần",
         "igmGuard": "Có, trên bản cài mới từ 3.0.0-beta.10",
         "deadPawns": "Có: IPRoyal Pawns",
-        "deadIgm": "Có: 7, trong đó có IPRoyal Pawns",
-        "deadIi": "Có: 4, trong đó có IPRoyal Pawns",
-        "deadCf": "Có: IPRoyal Pawns và Peer2Profit"
+        "deadIgm": "Có: 5, trong đó có IPRoyal Pawns",
+        "deadIi": "Có: IPRoyal Pawns và Peer2Profit",
+        "deadCf": "Có: IPRoyal Pawns và Peer2Profit",
+        "cpFence": "Có, với bản cài Docker mới; bản cài đã nâng cấp có thể bật lên"
       },
       "security": "Với CashPilotClub, bảo mật là ưu tiên hàng đầu. Mỗi ứng dụng trong danh mục mà nó khởi chạy đều bị khóa chặt, từ một image được ghim bằng digest. Trên các bản cài Docker mới, CashPilotClub tách các ứng dụng này khỏi mạng gia đình của bạn, để chúng chỉ ra được internet. <a href=\"{securityUrl}\">Đọc các mặc định bảo mật</a>.",
       "more": "Bảng so sánh đầy đủ, mỗi ô đều có nguồn",
       "igmNote": "income-generator đã thêm Guard trong bản phát hành 3.0.0-beta.10. <a href=\"{releaseUrl}\">Ghi chú phát hành</a> cho biết Guard được bật mặc định trên các bản cài mới được hỗ trợ, và các bản cài hiện có có thể tự bật.",
-      "maintained": "IPRoyal Pawns đã ngừng chia sẻ băng thông vào năm 2026. CashPilotClub gỡ một ứng dụng khi dịch vụ của nó ngừng hoạt động, và ghi từng ứng dụng vào trang <a href=\"{discontinuedUrl}\">dịch vụ đã ngừng</a>."
+      "maintained": "IPRoyal Pawns đã ngừng chia sẻ băng thông vào năm 2026. Hàng này đếm các ứng dụng đã chết mà bạn vẫn có thể chọn hoặc cấu hình trong từng dự án. CashPilotClub đánh dấu một ứng dụng là đã chết khi dịch vụ của nó đóng cửa, và từ đó từ chối triển khai nó. Trang <a href=\"{discontinuedUrl}\">dịch vụ đã ngừng</a> liệt kê các dịch vụ đã ngừng và lý do.",
+      "fenceNote": "CashPilotClub mặc định cô lập các ứng dụng trên bản cài Docker mới. Bản cài đã nâng cấp giữ mạng cũ cho đến khi bạn bật cô lập trong trang Đội máy. Podman không được cô lập."
     },
     "faq": {
       "title": "Câu hỏi thường gặp",
@@ -423,7 +425,7 @@
       "step1": "Tải tệp compose và khởi chạy CashPilotClub:",
       "step2": "Hiển thị mã thiết lập (token):",
       "step3": "Mở {url} và nhập mã. Trình hướng dẫn cài đặt sẽ lo phần còn lại.",
-      "viewSource": "Đọc tệp compose trước khi chạy",
+      "viewSource": "Tải tệp compose về để đọc trước khi chạy",
       "images": "Tệp compose cố định các image {ui} và {worker}.",
       "guide": "Hướng dẫn đầy đủ: Bắt đầu"
     },

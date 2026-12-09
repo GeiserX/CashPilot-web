@@ -277,14 +277,16 @@
         "partly": "部分",
         "igmGuard": "是，自 3.0.0-beta.10 起的新安装",
         "deadPawns": "是：IPRoyal Pawns",
-        "deadIgm": "是：7 个，包括 IPRoyal Pawns",
-        "deadIi": "是：4 个，包括 IPRoyal Pawns",
-        "deadCf": "是：IPRoyal Pawns 和 Peer2Profit"
+        "deadIgm": "是：5 个，包括 IPRoyal Pawns",
+        "deadIi": "是：IPRoyal Pawns 和 Peer2Profit",
+        "deadCf": "是：IPRoyal Pawns 和 Peer2Profit",
+        "cpFence": "是，新的 Docker 安装默认开启；升级的安装可以手动开启"
       },
       "security": "CashPilotClub 把安全放在第一位。它启动的每个目录应用都在受限状态下运行，镜像按 digest 固定。在新的 Docker 安装中，CashPilotClub 会把这些应用与你的家庭网络隔开，只能访问互联网，别的都访问不了。<a href=\"{securityUrl}\">阅读默认安全设置</a>。",
       "more": "完整对比，每一项都附有来源",
       "igmNote": "income-generator 在 3.0.0-beta.10 版本中加入了 Guard。<a href=\"{releaseUrl}\">发行说明</a>称，Guard 在受支持的新安装中默认开启，已有安装可以自行开启。",
-      "maintained": "IPRoyal Pawns 已于 2026 年停止带宽共享。服务关闭后，CashPilotClub 会移除对应的应用，并把每一个列在<a href=\"{discontinuedUrl}\">已停止的服务</a>页面上。"
+      "maintained": "IPRoyal Pawns 已于 2026 年停止带宽共享。这一行统计的是在各个项目中仍可选择或配置的已停运应用。服务关闭后，CashPilotClub 会把该应用标记为已停运，此后拒绝部署它。<a href=\"{discontinuedUrl}\">已停运服务</a>页面列出了停运的服务及原因。",
+      "fenceNote": "在新的 Docker 安装中，CashPilotClub 默认把应用与家庭网络隔离。升级的安装会保留原来的网络，直到你在“机群”页面开启隔离。Podman 不做隔离。"
     },
     "faq": {
       "title": "常见问题",
@@ -423,7 +425,7 @@
       "step1": "下载 compose 文件并启动 CashPilotClub：",
       "step2": "显示设置令牌：",
       "step3": "打开 {url} 并输入令牌。设置向导会完成剩下的步骤。",
-      "viewSource": "运行之前先阅读 compose 文件",
+      "viewSource": "下载 compose 文件，运行前先读一遍",
       "images": "compose 文件固定使用镜像 {ui} 和 {worker}。",
       "guide": "完整指南：快速入门"
     },

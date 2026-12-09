@@ -277,14 +277,16 @@
         "partly": "Sebagian",
         "igmGuard": "Ya, pada instalasi baru sejak 3.0.0-beta.10",
         "deadPawns": "Ya: IPRoyal Pawns",
-        "deadIgm": "Ya: 7, termasuk IPRoyal Pawns",
-        "deadIi": "Ya: 4, termasuk IPRoyal Pawns",
-        "deadCf": "Ya: IPRoyal Pawns dan Peer2Profit"
+        "deadIgm": "Ya: 5, termasuk IPRoyal Pawns",
+        "deadIi": "Ya: IPRoyal Pawns dan Peer2Profit",
+        "deadCf": "Ya: IPRoyal Pawns dan Peer2Profit",
+        "cpFence": "Ya, pada instalasi Docker baru; instalasi yang diperbarui bisa menyalakannya"
       },
       "security": "Di CashPilotClub, keamanan nomor satu. Setiap aplikasi katalog yang dijalankannya berjalan terkunci, dari image yang dipatok dengan digest. Pada instalasi Docker baru, CashPilotClub memisahkan aplikasi ini dari jaringan rumah Anda, sehingga hanya bisa menjangkau internet. <a href=\"{securityUrl}\">Baca pengaturan keamanan bawaan</a>.",
       "more": "Perbandingan lengkap dengan sumber untuk setiap sel",
       "igmNote": "income-generator menambahkan Guard pada rilis 3.0.0-beta.10. <a href=\"{releaseUrl}\">Catatan rilisnya</a> menyebut Guard aktif secara bawaan pada instalasi baru yang didukung, dan instalasi lama bisa mengaktifkannya.",
-      "maintained": "IPRoyal Pawns berhenti berbagi bandwidth pada 2026. CashPilotClub menghapus aplikasi saat layanannya tutup, dan mencatat masing-masing di halaman <a href=\"{discontinuedUrl}\">layanan yang dihentikan</a>."
+      "maintained": "IPRoyal Pawns berhenti berbagi bandwidth pada 2026. Baris ini menghitung aplikasi mati yang masih bisa Anda pilih atau atur di setiap proyek. CashPilotClub menandai aplikasi sebagai mati saat layanannya tutup, lalu menolak memasangnya. Halaman <a href=\"{discontinuedUrl}\">layanan yang dihentikan</a> mencantumkan layanan yang berhenti, beserta alasannya.",
+      "fenceNote": "CashPilotClub memagari aplikasi secara bawaan pada instalasi Docker baru. Instalasi yang diperbarui tetap memakai jaringan lamanya sampai Anda menyalakan pagar di halaman Armada. Podman tidak dipagari."
     },
     "faq": {
       "title": "Tanya jawab",
@@ -423,7 +425,7 @@
       "step1": "Unduh file compose lalu jalankan CashPilotClub:",
       "step2": "Tampilkan token penyiapan:",
       "step3": "Buka {url} lalu masukkan token. Wizard penyiapan akan mengurus sisanya.",
-      "viewSource": "Baca file compose sebelum menjalankannya",
+      "viewSource": "Unduh file compose untuk membacanya sebelum Anda menjalankannya",
       "images": "File compose memakai versi tetap image {ui} dan {worker}.",
       "guide": "Panduan lengkap: Memulai"
     },

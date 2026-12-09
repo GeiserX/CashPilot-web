@@ -277,14 +277,16 @@
         "partly": "Partly",
         "igmGuard": "Yes, on new installs since 3.0.0-beta.10",
         "deadPawns": "Yes: IPRoyal Pawns",
-        "deadIgm": "Yes: 7, including IPRoyal Pawns",
-        "deadIi": "Yes: 4, including IPRoyal Pawns",
-        "deadCf": "Yes: IPRoyal Pawns and Peer2Profit"
+        "deadIgm": "Yes: 5, including IPRoyal Pawns",
+        "deadIi": "Yes: IPRoyal Pawns and Peer2Profit",
+        "deadCf": "Yes: IPRoyal Pawns and Peer2Profit",
+        "cpFence": "Yes, on new Docker installs; upgraded installs can turn it on"
       },
       "security": "Security comes first in CashPilotClub. Every catalog app it starts runs locked down, from an image pinned by digest. On new Docker installs, CashPilotClub fences these apps off from your home network, so they reach the internet and nothing else. <a href=\"{securityUrl}\">Read the security defaults</a>.",
       "more": "Full comparison with a source for every cell",
       "igmNote": "income-generator added its Guard in release 3.0.0-beta.10. The <a href=\"{releaseUrl}\">release notes</a> say Guard is on by default for fresh supported installs, and existing installs can turn it on.",
-      "maintained": "IPRoyal Pawns stopped bandwidth sharing in 2026. CashPilotClub removes an app when its service shuts down, and lists each one on the <a href=\"{discontinuedUrl}\">discontinued services</a> page."
+      "maintained": "IPRoyal Pawns stopped bandwidth sharing in 2026. This row counts the dead apps that you can still select or configure in each project. CashPilotClub marks an app as dead when its service shuts down, and then refuses to deploy it. The <a href=\"{discontinuedUrl}\">discontinued services</a> page lists services that stopped, and why.",
+      "fenceNote": "CashPilotClub fences the apps off by default on new Docker installs. An upgraded install keeps its old network until you turn the fence on in the Fleet page. Podman is not fenced."
     },
     "faq": {
       "title": "Questions",
@@ -423,7 +425,7 @@
       "step1": "Download the compose file and start CashPilotClub:",
       "step2": "Show the setup token:",
       "step3": "Open {url} and enter the token. The setup wizard does the rest.",
-      "viewSource": "Read the compose file before you run it",
+      "viewSource": "Download the compose file to read it before you run it",
       "images": "The compose file pins the images {ui} and {worker}.",
       "guide": "Full guide: Getting started"
     },

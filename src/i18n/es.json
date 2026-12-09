@@ -277,14 +277,16 @@
         "partly": "En parte",
         "igmGuard": "Sí, en instalaciones nuevas desde 3.0.0-beta.10",
         "deadPawns": "Sí: IPRoyal Pawns",
-        "deadIgm": "Sí: 7, entre ellas IPRoyal Pawns",
-        "deadIi": "Sí: 4, entre ellas IPRoyal Pawns",
-        "deadCf": "Sí: IPRoyal Pawns y Peer2Profit"
+        "deadIgm": "Sí: 5, entre ellas IPRoyal Pawns",
+        "deadIi": "Sí: IPRoyal Pawns y Peer2Profit",
+        "deadCf": "Sí: IPRoyal Pawns y Peer2Profit",
+        "cpFence": "Sí, en instalaciones nuevas con Docker; las actualizadas pueden activarlo"
       },
       "security": "En CashPilotClub la seguridad va primero. Cada app del catálogo que inicia se ejecuta restringida, desde una imagen fijada por digest. En las instalaciones nuevas con Docker, CashPilotClub aísla estas apps de tu red doméstica, para que lleguen a internet y a nada más. <a href=\"{securityUrl}\">Lee los ajustes de seguridad por defecto</a>.",
       "more": "Comparativa completa con una fuente para cada celda",
       "igmNote": "income-generator añadió su Guard en la versión 3.0.0-beta.10. Las <a href=\"{releaseUrl}\">notas de la versión</a> dicen que Guard viene activado por defecto en las instalaciones nuevas compatibles, y que las instalaciones existentes pueden activarlo.",
-      "maintained": "IPRoyal Pawns dejó de compartir ancho de banda en 2026. CashPilotClub retira una app cuando su servicio cierra, y la anota en la página de <a href=\"{discontinuedUrl}\">servicios discontinuados</a>."
+      "maintained": "IPRoyal Pawns dejó de compartir ancho de banda en 2026. Esta fila cuenta las apps muertas que aún puedes elegir o configurar en cada proyecto. CashPilotClub marca una app como muerta cuando su servicio cierra, y desde entonces se niega a desplegarla. La página de <a href=\"{discontinuedUrl}\">servicios discontinuados</a> lista servicios que cerraron, y por qué.",
+      "fenceNote": "CashPilotClub aísla los servicios por defecto en las instalaciones nuevas con Docker. Una instalación actualizada mantiene su red anterior hasta que activas el aislamiento en la página Flota. Podman no se aísla."
     },
     "faq": {
       "title": "Preguntas",
@@ -423,7 +425,7 @@
       "step1": "Descarga el archivo compose y arranca CashPilotClub:",
       "step2": "Muestra el token de configuración:",
       "step3": "Abre {url} e introduce el token. El asistente de configuración hace el resto.",
-      "viewSource": "Lee el archivo compose antes de ejecutarlo",
+      "viewSource": "Descarga el archivo compose para leerlo antes de ejecutarlo",
       "images": "El archivo compose fija las imágenes {ui} y {worker}.",
       "guide": "Guía completa: primeros pasos"
     },

@@ -277,14 +277,16 @@
         "partly": "Teilweise",
         "igmGuard": "Ja, bei neuen Installationen seit 3.0.0-beta.10",
         "deadPawns": "Ja: IPRoyal Pawns",
-        "deadIgm": "Ja: 7, darunter IPRoyal Pawns",
-        "deadIi": "Ja: 4, darunter IPRoyal Pawns",
-        "deadCf": "Ja: IPRoyal Pawns und Peer2Profit"
+        "deadIgm": "Ja: 5, darunter IPRoyal Pawns",
+        "deadIi": "Ja: IPRoyal Pawns und Peer2Profit",
+        "deadCf": "Ja: IPRoyal Pawns und Peer2Profit",
+        "cpFence": "Ja, bei neuen Docker-Installationen; aktualisierte Installationen können es einschalten"
       },
       "security": "Bei CashPilotClub steht Sicherheit an erster Stelle. Jede Katalog-App, die es startet, läuft abgeschottet, aus einem per Digest festgelegten Image. Bei neuen Docker-Installationen schottet CashPilotClub diese Apps von deinem Heimnetz ab, sodass sie das Internet erreichen und sonst nichts. <a href=\"{securityUrl}\">Lies die Sicherheits-Standards</a>.",
       "more": "Vollständiger Vergleich mit einer Quelle für jede Zelle",
       "igmNote": "income-generator hat seinen Guard mit Release 3.0.0-beta.10 eingeführt. Laut den <a href=\"{releaseUrl}\">Release Notes</a> ist Guard bei neuen unterstützten Installationen standardmäßig an, und bestehende Installationen können ihn einschalten.",
-      "maintained": "IPRoyal Pawns hat das Teilen von Bandbreite 2026 eingestellt. CashPilotClub entfernt eine App, sobald ihr Dienst eingestellt wird, und führt jede auf der Seite der <a href=\"{discontinuedUrl}\">eingestellten Dienste</a>."
+      "maintained": "IPRoyal Pawns hat das Teilen von Bandbreite 2026 eingestellt. Diese Zeile zählt die toten Apps, die du in jedem Projekt noch auswählen oder konfigurieren kannst. CashPilotClub markiert eine App als tot, sobald ihr Dienst eingestellt wird, und verweigert danach ihre Bereitstellung. Die Seite der <a href=\"{discontinuedUrl}\">eingestellten Dienste</a> führt eingestellte Dienste und die Gründe auf.",
+      "fenceNote": "CashPilotClub schirmt die Apps bei neuen Docker-Installationen standardmäßig ab. Eine aktualisierte Installation behält ihr altes Netzwerk, bis du die Abschirmung auf der Flotten-Seite einschaltest. Podman wird nicht abgeschirmt."
     },
     "faq": {
       "title": "Fragen",
@@ -423,7 +425,7 @@
       "step1": "Lade die Compose-Datei herunter und starte CashPilotClub:",
       "step2": "Zeige das Setup-Token an:",
       "step3": "Öffne {url} und gib das Token ein. Der Einrichtungsassistent erledigt den Rest.",
-      "viewSource": "Lies die Compose-Datei, bevor du sie ausführst",
+      "viewSource": "Lade die Compose-Datei herunter, um sie vor dem Ausführen zu lesen",
       "images": "Die Compose-Datei legt die Images {ui} und {worker} fest.",
       "guide": "Vollständige Anleitung: Erste Schritte"
     },

@@ -277,14 +277,16 @@
         "partly": "Częściowo",
         "igmGuard": "Tak, w nowych instalacjach od 3.0.0-beta.10",
         "deadPawns": "Tak: IPRoyal Pawns",
-        "deadIgm": "Tak: 7, w tym IPRoyal Pawns",
-        "deadIi": "Tak: 4, w tym IPRoyal Pawns",
-        "deadCf": "Tak: IPRoyal Pawns i Peer2Profit"
+        "deadIgm": "Tak: 5, w tym IPRoyal Pawns",
+        "deadIi": "Tak: IPRoyal Pawns i Peer2Profit",
+        "deadCf": "Tak: IPRoyal Pawns i Peer2Profit",
+        "cpFence": "Tak, w nowych instalacjach Dockera; zaktualizowane instalacje mogą to włączyć"
       },
       "security": "W CashPilotClub bezpieczeństwo jest na pierwszym miejscu. Każda aplikacja z katalogu, którą uruchamia, działa z ograniczeniami, z obrazu przypiętego przez digest. W nowych instalacjach Dockera CashPilotClub odgradza te aplikacje od twojej sieci domowej, tak by miały dostęp do internetu i do niczego więcej. <a href=\"{securityUrl}\">Przeczytaj domyślne ustawienia bezpieczeństwa</a>.",
       "more": "Pełne porównanie ze źródłem dla każdej komórki",
       "igmNote": "income-generator dodał swój Guard w wydaniu 3.0.0-beta.10. <a href=\"{releaseUrl}\">Informacje o wydaniu</a> mówią, że Guard jest domyślnie włączony w nowych obsługiwanych instalacjach, a istniejące instalacje mogą go włączyć.",
-      "maintained": "IPRoyal Pawns przestał udostępniać łącze w 2026 roku. CashPilotClub usuwa aplikację, gdy jej usługa zostaje zamknięta, i wymienia każdą na stronie <a href=\"{discontinuedUrl}\">wycofanych usług</a>."
+      "maintained": "IPRoyal Pawns zakończył udostępnianie pasma w 2026 roku. Ten wiersz liczy martwe aplikacje, które nadal można wybrać lub skonfigurować w każdym projekcie. CashPilotClub oznacza aplikację jako martwą, gdy jej usługa zostaje zamknięta, i od tej chwili odmawia jej wdrożenia. Strona <a href=\"{discontinuedUrl}\">zakończonych usług</a> wymienia usługi, które przestały działać, i powody.",
+      "fenceNote": "CashPilotClub domyślnie odgradza aplikacje w nowych instalacjach Dockera. Zaktualizowana instalacja zachowuje starą sieć, dopóki nie włączysz izolacji na stronie Flota. Podman nie jest odgradzany."
     },
     "faq": {
       "title": "Pytania",
@@ -423,7 +425,7 @@
       "step1": "Pobierz plik compose i uruchom CashPilotClub:",
       "step2": "Wyświetl token konfiguracji:",
       "step3": "Otwórz {url} i wpisz token. Kreator konfiguracji zrobi resztę.",
-      "viewSource": "Przeczytaj plik compose, zanim go uruchomisz",
+      "viewSource": "Pobierz plik compose, aby go przeczytać przed uruchomieniem",
       "images": "Plik compose wskazuje konkretne wersje obrazów: {ui} i {worker}.",
       "guide": "Pełny poradnik: Pierwsze kroki"
     },

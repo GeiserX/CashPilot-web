@@ -277,14 +277,16 @@
         "partly": "Bahagya",
         "igmGuard": "Oo, sa mga bagong install mula 3.0.0-beta.10",
         "deadPawns": "Oo: IPRoyal Pawns",
-        "deadIgm": "Oo: 7, kasama ang IPRoyal Pawns",
-        "deadIi": "Oo: 4, kasama ang IPRoyal Pawns",
-        "deadCf": "Oo: IPRoyal Pawns at Peer2Profit"
+        "deadIgm": "Oo: 5, kasama ang IPRoyal Pawns",
+        "deadIi": "Oo: IPRoyal Pawns at Peer2Profit",
+        "deadCf": "Oo: IPRoyal Pawns at Peer2Profit",
+        "cpFence": "Oo, sa mga bagong install sa Docker; mabubuksan ito ng mga in-upgrade na install"
       },
       "security": "Una ang seguridad sa CashPilotClub. Bawat catalog app na pinapatakbo nito ay naka-lock down, mula sa image na naka-pin sa digest. Sa mga bagong Docker install, inihihiwalay ng CashPilotClub ang mga app na ito sa home network mo, para internet lang ang maabot nila. <a href=\"{securityUrl}\">Basahin ang mga default sa seguridad</a>.",
       "more": "Buong paghahambing, may source sa bawat cell",
       "igmNote": "Idinagdag ng income-generator ang Guard nito sa release 3.0.0-beta.10. Ayon sa <a href=\"{releaseUrl}\">release notes</a>, naka-on bilang default ang Guard sa mga bagong suportadong install, at puwede itong i-on sa mga dati nang install.",
-      "maintained": "Itinigil ng IPRoyal Pawns ang bandwidth sharing noong 2026. Inaalis ng CashPilotClub ang isang app kapag nagsara ang service nito, at inililista ang bawat isa sa page ng <a href=\"{discontinuedUrl}\">mga itinigil na service</a>."
+      "maintained": "Itinigil ng IPRoyal Pawns ang pagbabahagi ng bandwidth noong 2026. Binibilang ng hanay na ito ang mga patay na app na mapipili o maise-set up mo pa sa bawat proyekto. Minamarkahan ng CashPilotClub na patay ang isang app kapag nagsara ang serbisyo nito, at pagkatapos ay tumatanggi itong i-deploy ito. Inililista ng pahina ng <a href=\"{discontinuedUrl}\">mga itinigil na serbisyo</a> ang mga serbisyong huminto, at kung bakit.",
+      "fenceNote": "Bilang default, ibinubukod ng CashPilotClub ang mga app sa mga bagong install sa Docker. Pinananatili ng in-upgrade na install ang dati nitong network hanggang buksan mo ang pagbubukod sa pahina ng Fleet. Hindi ibinubukod ang Podman."
     },
     "faq": {
       "title": "Mga madalas itanong",
@@ -423,7 +425,7 @@
       "step1": "I-download ang compose file at simulan ang CashPilotClub:",
       "step2": "Ipakita ang setup token:",
       "step3": "Buksan ang {url} at ilagay ang token. Ang setup wizard na ang bahala sa iba.",
-      "viewSource": "Basahin ang compose file bago ito patakbuhin",
+      "viewSource": "I-download ang compose file para basahin ito bago patakbuhin",
       "images": "Naka-pin sa compose file ang mga image na {ui} at {worker}.",
       "guide": "Buong guide: Getting started"
     },
