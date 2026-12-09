@@ -1,0 +1,130 @@
+{
+  "ad1413ac81fa": {
+    "en": "Decentralized VPN node - blockchain-based, works on VPS",
+    "text": "Nodo VPN descentralizado: basado en blockchain, funciona en VPS"
+  },
+  "bdd0150047a3": {
+    "en": "MystNodes (Mysterium Network) is a decentralized VPN and proxy network built on blockchain technology. You earn MYST tokens by running a node that provides VPN, proxy, and data scraping services to users. Requires NET_ADMIN, SETUID and SETGID capabilities and a TUN device, which it uses inside its own network namespace on the fenced earner bridge. Includes a built-in web UI for node management. Works on both residential and VPS connections, but the referral bonus is paid only for nodes on a residential IP.",
+    "text": "MystNodes (Mysterium Network) es una red descentralizada de VPN y proxy basada en tecnología blockchain. Ganas tokens MYST ejecutando un nodo que ofrece a los usuarios servicios de VPN, proxy y extracción de datos (scraping). Requiere las capacidades NET_ADMIN, SETUID y SETGID y un dispositivo TUN, que usa dentro de su propio espacio de nombres de red en el puente de red aislado de los servicios de ingresos. Incluye una interfaz web integrada para gestionar el nodo. Funciona tanto en conexiones residenciales como en VPS, pero el bono de referido solo se paga por nodos con IP residencial."
+  },
+  "004fea96f9af": {
+    "en": "Bandwidth. Your connection is used as an exit node for the Mysterium network, which sells VPN, proxy AND data-scraping services. Scraping traffic leaving a residential IP is the use most likely to draw complaints, and you cannot choose which of the three your node carries.",
+    "text": "Ancho de banda. Tu conexión se usa como nodo de salida de la red Mysterium, que vende servicios de VPN, de proxy Y de extracción de datos (scraping). El tráfico de scraping que sale de una IP residencial es el uso con más probabilidades de provocar quejas, y no puedes elegir cuál de los tres transporta tu nodo."
+  },
+  "7ba94dcdb6fd": {
+    "en": "Yes. Strangers route their traffic through your IP address — that is the product.",
+    "text": "Sí. Desconocidos enrutan su tráfico a través de tu dirección IP: ese es el producto."
+  },
+  "4a84822767e1": {
+    "en": "Node identity (a blockchain address), your IP, and coarse location (country/city/ISP), which the node publishes to the network so buyers can select it.",
+    "text": "La identidad del nodo (una dirección de blockchain), tu IP y tu ubicación aproximada (país, ciudad y proveedor de internet o ISP), que el nodo publica en la red para que los compradores puedan seleccionarlo."
+  },
+  "cc0999704d14": {
+    "en": "Real and worth understanding. Traffic from other people leaves your connection attributed to you, so anything they do appears to originate from your line. Many consumer ISP contracts prohibit this. Check yours before running it.",
+    "text": "Real, y conviene entenderlo. El tráfico de otras personas sale por tu conexión atribuido a ti, así que todo lo que hagan parece originarse en tu línea. Muchos contratos de proveedores de internet (ISP) para particulares lo prohíben. Revisa el tuyo antes de ejecutarlo."
+  },
+  "04181838cbbc": {
+    "en": "Unlimited devices per account and per IP.",
+    "text": "Dispositivos ilimitados por cuenta y por IP."
+  },
+  "6295c6ec8d64": {
+    "en": "5 MYST",
+    "text": "5 MYST"
+  },
+  "a30a1b9140d0": {
+    "en": "Automatic on-chain settlement each time a node holds 5 MYST unsettled",
+    "text": "Liquidación automática en la cadena cada vez que un nodo acumula 5 MYST sin liquidar"
+  },
+  "0368a5944c49": {
+    "en": "5 MYST once your node earns its first 5 MYST (residential IP, node claimed on mystnodes.com)",
+    "text": "5 MYST cuando tu nodo gana sus primeros 5 MYST (IP residencial, nodo reclamado en mystnodes.com)"
+  },
+  "b1995e485858": {
+    "en": "About 21% of every settlement goes in fees, the 20% Hermes fee plus a transaction fee, and earnings are paid in the MYST token.",
+    "text": "Alrededor del 21 % de cada liquidación se va en comisiones, la comisión de Hermes del 20 % más una comisión de transacción, y las ganancias se pagan en el token MYST."
+  },
+  "a7285bfe1bcd": {
+    "en": "Public traffic is open to anyone if an operator enables it.",
+    "text": "El tráfico público está abierto a cualquiera si un operador lo activa."
+  },
+  "35cdbfdd396b": {
+    "en": "The node software is open source under the GPL-3.0.",
+    "text": "El software del nodo es de código abierto con licencia GPL-3.0."
+  },
+  "9d195a76812c": {
+    "en": "Mysterium publishes its own Docker image, mysteriumnetwork/myst.",
+    "text": "Mysterium publica su propia imagen de Docker, mysteriumnetwork/myst."
+  },
+  "5de52ab5bcc5": {
+    "en": "Settlement goes to a wallet you own; no phone number or ID is needed.",
+    "text": "La liquidación va a una cartera de tu propiedad; no se necesita número de teléfono ni documento de identidad."
+  },
+  "f4e75acc2227": {
+    "en": "The node project has run since 2017.",
+    "text": "El proyecto del nodo funciona desde 2017."
+  },
+  "7764b2d4ac85": {
+    "en": "Mysterium's site says the network is developed by Blockdev AG, Zug, Switzerland.",
+    "text": "El sitio web de Mysterium dice que la red la desarrolla Blockdev AG, de Zug (Suiza)."
+  },
+  "1d8ce67189d4": {
+    "en": "One of our nodes completed eight automatic settlements from September through November 2026, with no failures.",
+    "text": "Uno de nuestros nodos completó ocho liquidaciones automáticas entre septiembre y noviembre de 2026, sin ningún fallo."
+  },
+  "974ffcaf50bc": {
+    "en": "One of our nodes completed eight automatic settlements between September and November 2026.",
+    "text": "Uno de nuestros nodos completó ocho liquidaciones automáticas entre septiembre y noviembre de 2026."
+  },
+  "695529257de9": {
+    "en": "About 21% of each settlement goes in fees, paid in MYST",
+    "text": "Alrededor del 21 % de cada liquidación se va en comisiones; pago en MYST"
+  },
+  "ededfdeec5f5": {
+    "en": "The node terms let MystNodes end an account. We found no rule on what happens to unsettled traffic earnings.",
+    "text": "Las condiciones del nodo permiten a MystNodes cerrar una cuenta. No encontramos ninguna norma sobre qué ocurre con las ganancias por tráfico sin liquidar."
+  },
+  "1e120d0c60bd": {
+    "en": "Own Docker image, mysteriumnetwork/myst",
+    "text": "Imagen de Docker propia, mysteriumnetwork/myst"
+  },
+  "ca2a926d6a96": {
+    "en": "Operators can limit traffic to vetted business partners. Public traffic is open to anyone if enabled.",
+    "text": "Los operadores pueden limitar el tráfico a socios comerciales verificados. El tráfico público está abierto a cualquiera si se activa."
+  },
+  "b46859c7291b": {
+    "en": "Open-source node software (GPL-3.0)",
+    "text": "Software del nodo de código abierto (GPL-3.0)"
+  },
+  "48170abc38fc": {
+    "en": "Paid to your own wallet, no phone or ID needed",
+    "text": "Se paga a tu propia cartera, sin teléfono ni documento de identidad"
+  },
+  "5ecb56053b31": {
+    "en": "Trustpilot has 16 reviews and none in the last year; not enough to judge.",
+    "text": "Trustpilot tiene 16 reseñas y ninguna del último año; no basta para valorarlo."
+  },
+  "f9944d4ac5cf": {
+    "en": "The help center describes regional demand and traffic settings. We found no typical home-node earnings figure to check.",
+    "text": "El centro de ayuda describe la demanda regional y los ajustes de tráfico. No encontramos ninguna cifra de ganancias típicas de un nodo doméstico que poder comprobar."
+  },
+  "27aec6011c63": {
+    "en": "Developed by Blockdev AG in Zug, node project running since 2017",
+    "text": "Desarrollado por Blockdev AG en Zug; el proyecto del nodo funciona desde 2017"
+  },
+  "785ea576cfed": {
+    "en": "WebUI address",
+    "text": "Dirección de la WebUI"
+  },
+  "45c712be523e": {
+    "en": "The host addresses the node's WebUI (port 4449) is published on. 127.0.0.1 keeps it on this machine. To reach it through a reverse proxy, add the address the proxy connects to, comma separated with no spaces: 127.0.0.1,172.18.0.1.",
+    "text": "Las direcciones del host en las que se publica la WebUI del nodo (puerto 4449). 127.0.0.1 la mantiene en esta máquina. Para acceder a ella a través de un proxy inverso, añade la dirección a la que se conecta el proxy, separadas por comas y sin espacios: 127.0.0.1,172.18.0.1."
+  },
+  "531a2e328ce3": {
+    "en": "UDP port range",
+    "text": "Rango de puertos UDP"
+  },
+  "530524e2e718": {
+    "en": "The UDP ports the node uses for VPN sessions, as start:end. Forward this same range on your router. Each session takes about two ports, so the default 30 carry about 15 sessions at once, more than a home node gets. A wider range fixes nothing and costs more: every published port slows the node's start and removal (300 ports take about 12 s to start), CashPilot accepts at most 300, and with Docker's default userland proxy each port also takes about 2.5 MB of memory. Sessions that all fail are a router problem, not too few ports: see \"Routers that rewrite UDP source ports\" in the Mysterium guide. Keep it below 32768: ports 32768-60999 are Linux's ephemeral range, where any program on the host can hold one for a moment, and one taken port fails the node's start. A node that already has a range keeps it.",
+    "text": "Los puertos UDP que usa el nodo para las sesiones VPN, en formato start:end (inicio:fin). Redirige este mismo rango en tu router. Cada sesión ocupa unos dos puertos, así que los 30 predeterminados admiten unas 15 sesiones a la vez, más de las que recibe un nodo doméstico. Un rango más amplio no arregla nada y cuesta más: cada puerto publicado ralentiza el arranque y la eliminación del nodo (300 puertos tardan unos 12 s en arrancar), CashPilotClub acepta como máximo 300 y, con el proxy de espacio de usuario predeterminado de Docker, cada puerto ocupa además unos 2,5 MB de memoria. Si todas las sesiones fallan, el problema es del router, no de que falten puertos: consulta «Routers that rewrite UDP source ports» en la guía de Mysterium. Mantenlo por debajo de 32768: los puertos 32768-60999 son el rango efímero de Linux, donde cualquier programa del host puede ocupar uno durante un momento, y un solo puerto ocupado hace fallar el arranque del nodo. Un nodo que ya tiene un rango lo conserva."
+  }
+}

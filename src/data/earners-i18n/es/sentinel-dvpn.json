@@ -1,0 +1,70 @@
+{
+  "d67d845ed44c": {
+    "en": "Decentralized VPN on Cosmos - node operators sell bandwidth",
+    "text": "VPN descentralizada en Cosmos: los operadores de nodos venden ancho de banda"
+  },
+  "ea885c724e96": {
+    "en": "Sentinel is a Layer 1 Cosmos blockchain for decentralized VPN. Node operators sell bandwidth to VPN users with flexible pricing (per-GB or hourly). Official Docker deployment guide available. Long-running project with active community.",
+    "text": "Sentinel es una blockchain de capa 1 en Cosmos para VPN descentralizada. Los operadores de nodos venden ancho de banda a los usuarios de la VPN con precios flexibles (por GB o por hora). Hay una guía oficial de despliegue con Docker. Proyecto con mucha trayectoria y una comunidad activa."
+  },
+  "02466db591a8": {
+    "en": "Per session",
+    "text": "Por sesión"
+  },
+  "8f438c673bed": {
+    "en": "Payments are in the P2P token, and 20% of every bandwidth payment goes to stakers rather than the node host.",
+    "text": "Los pagos son en el token P2P, y el 20 % de cada pago por ancho de banda va a quienes hacen staking, no al operador del nodo."
+  },
+  "fe00f1052e84": {
+    "en": "The token was renamed from SENT to DVPN in 2021 and from DVPN to P2P in 2025.",
+    "text": "El token pasó a llamarse DVPN en lugar de SENT en 2021, y P2P en lugar de DVPN en 2025."
+  },
+  "1a3f8e30dfe9": {
+    "en": "Subscribers and users of Sentinel-based VPN apps use the node. The earnings guide leaves user screening unexplained.",
+    "text": "Usan el nodo los suscriptores y los usuarios de aplicaciones de VPN basadas en Sentinel. La guía de ganancias no explica cómo se examina a los usuarios."
+  },
+  "1978c7c77fb4": {
+    "en": "Sentinel directs node operators to community groups on Telegram and Discord for help.",
+    "text": "Sentinel remite a los operadores de nodos a grupos de la comunidad en Telegram y Discord para recibir ayuda."
+  },
+  "1ec84f6772aa": {
+    "en": "Sentinel publishes its node source code under its own open source licence.",
+    "text": "Sentinel publica el código fuente de su nodo con su propia licencia de código abierto."
+  },
+  "494c32621c8e": {
+    "en": "Sentinel publishes an official Docker image for its dVPN node.",
+    "text": "Sentinel publica una imagen de Docker oficial para su nodo dVPN."
+  },
+  "d39c559d7482": {
+    "en": "Sentinel’s documented node setup uses a locally generated or imported key for on-chain payments.",
+    "text": "La configuración del nodo que documenta Sentinel usa una clave generada en local o importada para los pagos on-chain."
+  },
+  "11f1cdb4dcb4": {
+    "en": "Sentinel documents hourly rewards. We searched for node-operator payout reports and found too few to assess reliability.",
+    "text": "Sentinel documenta recompensas por hora. Buscamos informes de cobros de operadores de nodos y encontramos muy pocos para evaluar su fiabilidad."
+  },
+  "e2c086255edf": {
+    "en": "Paid in P2P token, 20% of each payment goes to stakers",
+    "text": "Se paga en el token P2P; el 20 % de cada pago va a quienes hacen staking"
+  },
+  "c5f51b5bf3a5": {
+    "en": "No signup is required. Nodes can lose future subscription traffic after a failed health check. We found no evidence that Sentinel keeps accrued payouts.",
+    "text": "No hace falta registrarse. Los nodos pueden perder tráfico de suscripciones futuras tras fallar una comprobación de estado. No encontramos pruebas de que Sentinel se quede con los cobros acumulados."
+  },
+  "466d2b4fc149": {
+    "en": "CashPilot does not run Sentinel. Use the provider’s node software.",
+    "text": "CashPilotClub no ejecuta Sentinel. Usa el software de nodo del proveedor."
+  },
+  "6b36ae374850": {
+    "en": "Node source code published under its own licence",
+    "text": "Código fuente del nodo publicado con su propia licencia"
+  },
+  "dd862cc1c985": {
+    "en": "Sentinel documents market-dependent prices and partly subsidized revenue. We found no representative home-node earnings.",
+    "text": "Sentinel documenta precios que dependen del mercado e ingresos subvencionados en parte. No encontramos ganancias representativas de un nodo doméstico."
+  },
+  "3d856032c29c": {
+    "en": "Token renamed SENT to DVPN in 2021, then P2P in 2025",
+    "text": "Token renombrado de SENT a DVPN en 2021 y después a P2P en 2025"
+  }
+}

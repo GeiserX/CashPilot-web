@@ -1,0 +1,98 @@
+{
+  "9addded0c933": {
+    "en": "Monero mining pool, tracked by your payout address",
+    "text": "Pool de minería de Monero, con seguimiento por tu dirección de cobro"
+  },
+  "9153eb8d00f9": {
+    "en": "SupportXMR is a Monero mining pool with no account: your miner logs in with your Monero address as its username, and the pool pays that address. CashPilot does not run a miner here. It reads the balance SupportXMR holds for your address, so you see what your CPU miner has earned next to your other income. The balance is earned but not received: the pool pays it once it passes your payout threshold.",
+    "text": "SupportXMR es un pool de minería de Monero sin cuenta: tu minero inicia sesión con tu dirección de Monero como nombre de usuario, y el pool paga a esa dirección. Aquí CashPilotClub no ejecuta ningún minero. Lee el saldo que SupportXMR guarda para tu dirección, para que veas lo que ha ganado tu minero de CPU junto al resto de tus ingresos. El saldo está ganado pero no recibido: el pool lo paga cuando supera tu umbral de cobro."
+  },
+  "b04a12f6483e": {
+    "en": "compute",
+    "text": "computación"
+  },
+  "7239118f749a": {
+    "en": "No. Your miner sends hashes to the pool; nobody routes traffic through your connection.",
+    "text": "No. Tu minero envía hashes al pool; nadie enruta tráfico a través de tu conexión."
+  },
+  "996b8412a2a2": {
+    "en": "Your Monero address, the worker names you choose, your hashrate and your miner's IP address as the pool sees it.",
+    "text": "Tu dirección de Monero, los nombres de worker que elijas, tu tasa de hash y la dirección IP de tu minero tal como la ve el pool."
+  },
+  "7bf5f9f6b028": {
+    "en": "A miner keeps one connection open to the pool and uses little bandwidth. The cost to watch is electricity, not your ISP.",
+    "text": "Un minero mantiene una conexión abierta con el pool y usa poco ancho de banda. El coste que hay que vigilar es la electricidad, no tu ISP."
+  },
+  "6435e3dd0df8": {
+    "en": "There is no account. The address is the identity, and anyone can read its stats on supportxmr.com.",
+    "text": "No hay cuenta. La dirección es la identidad, y cualquiera puede leer sus estadísticas en supportxmr.com."
+  },
+  "766cf858f810": {
+    "en": "0.1 XMR (automatic), 0.01 XMR on request",
+    "text": "0.1 XMR (automático), 0.01 XMR bajo petición"
+  },
+  "a7d739013f98": {
+    "en": "When your balance passes your threshold, or on request",
+    "text": "Cuando tu saldo supera tu umbral, o bajo petición"
+  },
+  "f5cc305b8e5e": {
+    "en": "Needs a Monero miner (XMRig) pointed at pool.supportxmr.com",
+    "text": "Necesita un minero de Monero (XMRig) apuntando a pool.supportxmr.com"
+  },
+  "77a1f0ce4c3b": {
+    "en": "Paid in Monero only, with a 0.6% pool fee and a 0.1 XMR default threshold before an automatic payout.",
+    "text": "Paga solo en Monero, con una comisión del pool del 0,6 % y un umbral predeterminado de 0.1 XMR antes de un pago automático."
+  },
+  "c51c216e5137": {
+    "en": "SupportXMR describes how it groups work for rewards. Its help page does not explain in detail how the pool validates submitted work.",
+    "text": "SupportXMR describe cómo agrupa el trabajo para las recompensas. Su página de ayuda no explica en detalle cómo valida el pool el trabajo enviado."
+  },
+  "3b98e16b6041": {
+    "en": "We could not find SupportXMR terms that address servers or containers.",
+    "text": "No encontramos condiciones de SupportXMR que traten los servidores o los contenedores."
+  },
+  "f54e5334cb91": {
+    "en": "SupportXMR’s setup asks for a Monero payout address as the mining username.",
+    "text": "La configuración de SupportXMR pide una dirección de cobro de Monero como nombre de usuario de minería."
+  },
+  "74428852d95d": {
+    "en": "The help page describes payouts and the pool lists payment activity. We found no repeated reports of completed or failed requests that could establish a current track record.",
+    "text": "La página de ayuda describe los cobros y el pool muestra la actividad de pagos. No encontramos informes repetidos de solicitudes completadas o fallidas que permitan establecer un historial actual."
+  },
+  "1997d9f24ed8": {
+    "en": "Monero only, a 0.6% pool fee, and 0.1 XMR before an automatic payout (0.01 XMR on request, for a 0.001 XMR fee).",
+    "text": "Solo Monero, una comisión del pool del 0,6 % y 0.1 XMR antes de un pago automático (0.01 XMR bajo petición, con una comisión de 0.001 XMR)."
+  },
+  "5c94a142d8bd": {
+    "en": "The pool matches work to a payout address. We found neither written balance-hold terms nor a repeated pattern of confiscation.",
+    "text": "El pool asocia el trabajo a una dirección de cobro. No encontramos ni condiciones escritas sobre retención de saldos ni un patrón repetido de confiscaciones."
+  },
+  "807019718e99": {
+    "en": "CashPilot tracks the pool balance. You run the miner yourself.",
+    "text": "CashPilotClub sigue el saldo del pool. El minero lo ejecutas tú."
+  },
+  "8d3b690eb43c": {
+    "en": "The pool uses miners’ work to mine Monero and allocates resulting payouts to contributors.",
+    "text": "El pool usa el trabajo de los mineros para minar Monero y reparte los pagos resultantes entre quienes contribuyen."
+  },
+  "f047b71961eb": {
+    "en": "The operator publishes the dashboard source. We found no policy on logging or retention that covers the live pool.",
+    "text": "El operador publica el código fuente del panel. No encontramos ninguna política de registros (logs) o de conservación de datos que cubra el pool en funcionamiento."
+  },
+  "e23de210edd4": {
+    "en": "The setup uses the payout address as the mining username.",
+    "text": "La configuración usa la dirección de cobro como nombre de usuario de minería."
+  },
+  "f2994489c14e": {
+    "en": "The help page lists a direct operator address and a chat channel. We found no dependable record of response times.",
+    "text": "La página de ayuda indica una dirección directa del operador y un canal de chat. No encontramos un historial fiable de tiempos de respuesta."
+  },
+  "40de7d3378be": {
+    "en": "The site shows hashrate and projected rewards. We found no comparison with actual earnings at the same hashrate.",
+    "text": "El sitio muestra la tasa de hash y las recompensas previstas. No encontramos ninguna comparación con las ganancias reales a la misma tasa de hash."
+  },
+  "951388ef76be": {
+    "en": "The project’s public dashboard source dates to 2019. We did not verify a named legal operator for the live pool.",
+    "text": "El código fuente público del panel del proyecto data de 2019. No verificamos un operador legal identificado para el pool en funcionamiento."
+  }
+}

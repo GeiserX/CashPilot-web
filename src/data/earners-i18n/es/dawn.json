@@ -1,0 +1,78 @@
+{
+  "3cf2793b3b2a": {
+    "en": "DePIN validator - browser extension earns DAWN points",
+    "text": "Validador DePIN: la extensión del navegador gana puntos DAWN"
+  },
+  "8ad3a81adde4": {
+    "en": "DAWN runs a validator network that checks bandwidth and coverage for the AI infrastructure financed through the DAWN protocol. The DAWN Validator browser extension takes part in these proof-of-bandwidth and coverage checks and earns DAWN rewards while it runs. The rewards have no settled cash value yet. Create the account in the extension and enter referral code 2QLQV97F when it asks.",
+    "text": "DAWN gestiona una red de validadores que comprueba el ancho de banda y la cobertura de la infraestructura de IA financiada a través del protocolo DAWN. La extensión de navegador DAWN Validator participa en estas comprobaciones de prueba de ancho de banda (proof-of-bandwidth) y de cobertura, y gana recompensas DAWN mientras está en funcionamiento. Las recompensas aún no tienen un valor en efectivo establecido. Crea la cuenta en la extensión e introduce el código de referido 2QLQV97F cuando te lo pida."
+  },
+  "73bb8600bb37": {
+    "en": "Token airdrop (TBA)",
+    "text": "Airdrop de tokens (TBA, por anunciar)"
+  },
+  "db9270240861": {
+    "en": "Dawn's terms give validator points no guaranteed path to redemption or a token distribution.",
+    "text": "Las condiciones de Dawn no garantizan que los puntos de validador puedan canjearse ni que den lugar a una distribución de tokens."
+  },
+  "0e634a358a3f": {
+    "en": "Dawn's validator points have no settled monetary value.",
+    "text": "Los puntos de validador de Dawn no tienen un valor monetario establecido."
+  },
+  "4ab305582577": {
+    "en": "Dawn can end rewards participation without settling what is outstanding if it considers the user's conduct inappropriate.",
+    "text": "Dawn puede poner fin a la participación en las recompensas sin liquidar lo pendiente si considera inapropiada la conducta del usuario."
+  },
+  "b1e040c2fcd3": {
+    "en": "Dawn says the extension tests its network operators' connectivity. It does not explain how it screens those operators.",
+    "text": "Dawn dice que la extensión prueba la conectividad de los operadores de su red. No explica cómo evalúa a esos operadores."
+  },
+  "098dc1a3a92a": {
+    "en": "Dawn's extension handles identifying information, authentication data and location.",
+    "text": "La extensión de Dawn trata información identificativa, datos de autenticación y la ubicación."
+  },
+  "5e596e40f74b": {
+    "en": "Dawn's privacy policy lists device, logging and network usage data.",
+    "text": "La política de privacidad de Dawn enumera datos del dispositivo, de registro y de uso de la red."
+  },
+  "83706a8909bc": {
+    "en": "Dawn launched the validator extension in August 2024, less than three years ago.",
+    "text": "Dawn lanzó la extensión de validador en agosto de 2024, hace menos de tres años."
+  },
+  "163624a54473": {
+    "en": "Dawn's terms do not address running the extension on a server or in a container.",
+    "text": "Las condiciones de Dawn no dicen nada sobre ejecutar la extensión en un servidor o en un contenedor."
+  },
+  "0a77027c659f": {
+    "en": "The extension's developer is Andrena, Inc.",
+    "text": "El desarrollador de la extensión es Andrena, Inc."
+  },
+  "5695d2164b15": {
+    "en": "Dawn's validator documentation and rewards terms do not establish that validator points have been paid out.",
+    "text": "La documentación de validadores y las condiciones de recompensas de Dawn no demuestran que se hayan pagado puntos de validador."
+  },
+  "c0da43e5f529": {
+    "en": "Validator rewards are points with no guaranteed redemption.",
+    "text": "Las recompensas de validador son puntos sin canje garantizado."
+  },
+  "88f1269e8319": {
+    "en": "We did not establish a pattern of account closures with rewards withheld.",
+    "text": "No hemos constatado un patrón de cierres de cuentas con recompensas retenidas."
+  },
+  "8784507fb090": {
+    "en": "CashPilot does not run Dawn. Use the browser extension.",
+    "text": "CashPilotClub no ejecuta Dawn. Usa la extensión del navegador."
+  },
+  "52d1dba5d0b0": {
+    "en": "Dawn's general terms describe feature-specific verification. We did not find a published validator cash-out process to check.",
+    "text": "Las condiciones generales de Dawn describen verificaciones específicas de cada función. No encontramos ningún proceso de cobro publicado para validadores que poder comprobar."
+  },
+  "1d02aa060699": {
+    "en": "The Chrome Web Store listing and public reviews did not establish how often Dawn answers tickets.",
+    "text": "La ficha de Chrome Web Store y las reseñas públicas no permitieron determinar con qué frecuencia responde Dawn a los tickets de soporte."
+  },
+  "2b835f0be743": {
+    "en": "Validator points have no settled monetary value.",
+    "text": "Los puntos de validador no tienen un valor monetario establecido."
+  }
+}

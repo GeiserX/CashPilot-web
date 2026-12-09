@@ -1,0 +1,78 @@
+{
+  "d0736e0a0920": {
+    "en": "Decentralized wireless network - requires hardware, HNT tokens",
+    "text": "Red inalámbrica descentralizada: requiere hardware, tokens HNT"
+  },
+  "50fe2ec086a9": {
+    "en": "Helium is an established decentralized wireless network. Originally LoRaWAN hotspots, now expanded to 5G. Requires dedicated hardware ($500+). Earns HNT/MOBILE tokens.",
+    "text": "Helium es una red inalámbrica descentralizada consolidada. Empezó con hotspots LoRaWAN y ahora se ha ampliado al 5G. Requiere hardware específico ($500+). Gana tokens HNT/MOBILE."
+  },
+  "75743e03bad2": {
+    "en": "Epoch-based",
+    "text": "Por épocas"
+  },
+  "e05c0111696f": {
+    "en": "HIP 149 retired Proof-of-Coverage rewards on 6 July 2026; IoT hotspots now earn only for data they carry, and more than 114,000 of them carried none.",
+    "text": "La HIP 149 retiró las recompensas de Proof-of-Coverage el 6 de julio de 2026; los hotspots IoT ahora solo ganan por los datos que transportan, y más de 114.000 de ellos no transportaron ninguno."
+  },
+  "4a7f931ec013": {
+    "en": "Helium's reward model has changed by vote several times, its CEO stepped down, and HNT fell about 96%.",
+    "text": "El modelo de recompensas de Helium ha cambiado varias veces por votación, su CEO dimitió y HNT cayó alrededor de un 96 %."
+  },
+  "2e66e7948638": {
+    "en": "Helium documents data transfer on its IoT and Mobile networks but gives limited detail on how it vets network customers.",
+    "text": "Helium documenta la transferencia de datos en sus redes IoT y Mobile, pero da pocos detalles sobre cómo examina a los clientes de la red."
+  },
+  "37d6c41d0797": {
+    "en": "Helium network rewards are paid in HNT on Solana.",
+    "text": "Las recompensas de la red Helium se pagan en HNT en Solana."
+  },
+  "0bfd3d74c093": {
+    "en": "The hotspot gateway software is open source under the Apache-2.0 licence.",
+    "text": "El software de pasarela del hotspot es de código abierto con la licencia Apache-2.0."
+  },
+  "5b8501af73da": {
+    "en": "Helium publishes a server setup for running multiple LoRaWAN gateways as reward-earning hotspots.",
+    "text": "Helium publica una configuración de servidor para ejecutar varias pasarelas LoRaWAN como hotspots que ganan recompensas."
+  },
+  "52cc2c72500f": {
+    "en": "Rewards are paid on-chain; we found no pattern of missing rewards.",
+    "text": "Las recompensas se pagan on-chain; no encontramos un patrón de recompensas que no llegaran."
+  },
+  "7fe0e312f9cc": {
+    "en": "Network rewards are paid in HNT. Claiming them is a Solana transaction with a small fee.",
+    "text": "Las recompensas de la red se pagan en HNT. Reclamarlas es una transacción de Solana con una pequeña comisión."
+  },
+  "da1c8769f4c8": {
+    "en": "Helium's terms say a Hotspot suspected of gaming can be put on a ban list that stops it earning rewards. They do not say what happens to rewards earned before; we found no pattern of balances kept.",
+    "text": "Las condiciones de Helium dicen que un Hotspot sospechoso de hacer trampas puede entrar en una lista de bloqueo que le impide ganar recompensas. No dicen qué pasa con las recompensas ganadas antes; no encontramos un patrón de saldos retenidos."
+  },
+  "b2a07dd1322d": {
+    "en": "CashPilot does not run Helium. Set up hotspot hardware yourself. Helium also documents a server that manages multiple IoT gateways.",
+    "text": "CashPilotClub no ejecuta Helium. Configura tú mismo el hardware del hotspot. Helium también documenta un servidor que gestiona varias pasarelas IoT."
+  },
+  "6b4eb2bee841": {
+    "en": "Helium names LoRaWAN and mobile carrier offload. It documents how mobile clients authenticate, with less detail on vetting IoT buyers.",
+    "text": "Helium menciona LoRaWAN y la descarga de tráfico de operadores móviles. Documenta cómo se autentican los clientes móviles, con menos detalle sobre cómo examina a los compradores IoT."
+  },
+  "0284d516f994": {
+    "en": "Open-source gateway software (Apache-2.0)",
+    "text": "Software de pasarela de código abierto (Apache-2.0)"
+  },
+  "bd3b84a137d5": {
+    "en": "The wallet docs describe self-custody. Helium Plus can request identification and tax forms, and we did not verify a single rule for all hotspot payouts.",
+    "text": "La documentación de la cartera describe la autocustodia. Helium Plus puede pedir identificación y formularios fiscales, y no verificamos una norma única para todos los cobros de los hotspots."
+  },
+  "0ee2cc0e4d08": {
+    "en": "No pattern found.",
+    "text": "No encontramos ningún patrón."
+  },
+  "978e42960f86": {
+    "en": "PoC rewards retired 6 July 2026, now paid only for data carried",
+    "text": "Recompensas PoC retiradas el 6 de julio de 2026; ahora solo se paga por los datos transportados"
+  },
+  "c4790e922581": {
+    "en": "Reward model changed by vote, CEO left, HNT fell about 96%",
+    "text": "Modelo de recompensas cambiado por votación, el CEO se fue, HNT cayó alrededor de un 96 %"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "c9850d1746b0": {
+    "en": "Ethereum Swarm Bee storage node - official Docker image, earn xBZZ on Gnosis Chain",
+    "text": "Nodo de almacenamiento Ethereum Swarm Bee: imagen de Docker oficial, gana xBZZ en Gnosis Chain"
+  },
+  "c4129baebce2": {
+    "en": "Swarm is a decentralized storage and content distribution network on Gnosis Chain. Run the official Ethereum Swarm Bee full node to store encrypted chunks and participate in storage redistribution rounds for xBZZ rewards. You must supply a Gnosis Chain RPC endpoint and stake at least 10 xBZZ (non-refundable) before the node can earn, and keep a small amount of xDAI in the node's wallet for gas. In Swarm's July 2026 State of the Network report, active staking nodes averaged 11.14 xBZZ per month (under $1/month at observed prices).",
+    "text": "Swarm es una red descentralizada de almacenamiento y distribución de contenidos sobre Gnosis Chain. Ejecuta el nodo completo oficial Ethereum Swarm Bee para guardar fragmentos (chunks) cifrados y participar en las rondas de redistribución del almacenamiento a cambio de recompensas en xBZZ. Antes de que el nodo pueda ganar, tienes que aportar un endpoint RPC de Gnosis Chain y hacer staking de al menos 10 xBZZ (no reembolsables), y mantener una pequeña cantidad de xDAI en la cartera del nodo para el gas. Según el informe State of the Network de Swarm de julio de 2026, los nodos activos con staking ganaron de media 11.14 xBZZ al mes (menos de $1 al mes a los precios observados)."
+  },
+  "69076864ac29": {
+    "en": "Disk space and bandwidth for Swarm's decentralized chunk store.",
+    "text": "Espacio en disco y ancho de banda para el almacén descentralizado de fragmentos de Swarm."
+  },
+  "c7b03b0c35ca": {
+    "en": "No. Peers store and retrieve encrypted Swarm chunks; third parties do not route arbitrary web traffic through your IP.",
+    "text": "No. Los pares guardan y recuperan fragmentos cifrados de Swarm; ningún tercero enruta tráfico web arbitrario a través de tu IP."
+  },
+  "031dc14916ba": {
+    "en": "Your node's overlay address, Gnosis Chain address, and public IP:1634 announced to the Swarm P2P network.",
+    "text": "La dirección overlay de tu nodo, tu dirección de Gnosis Chain y tu IP:1634 pública, anunciadas a la red P2P de Swarm."
+  },
+  "b7b6499a45ab": {
+    "en": "Sustained P2P storage and chunk-sync traffic similar to other decentralized storage nodes; no anonymised third-party web traffic is attributed to you.",
+    "text": "Tráfico P2P sostenido de almacenamiento y sincronización de fragmentos, como el de otros nodos de almacenamiento descentralizado; no se te atribuye tráfico web anonimizado de terceros."
+  },
+  "ee3ab4ea9b2d": {
+    "en": "Permissionless: no signup or account. Full nodes must lock a non-refundable 10 xBZZ stake on Gnosis Chain to participate in storage incentives; frozen or slashed stakes occur on protocol violations.",
+    "text": "Sin permiso previo: sin registro ni cuenta. Los nodos completos deben bloquear un stake no reembolsable de 10 xBZZ en Gnosis Chain para participar en los incentivos de almacenamiento; los stakes se congelan o se recortan (slashing) cuando se incumple el protocolo."
+  },
+  "ce66470e18f3": {
+    "en": "$0",
+    "text": "$0"
+  },
+  "2c4965eaa578": {
+    "en": "On request (redistribution rounds)",
+    "text": "Bajo petición (rondas de redistribución)"
+  },
+  "5974616f0633": {
+    "en": "Requires a Gnosis Chain RPC endpoint, a 10 xBZZ non-refundable stake plus xDAI for gas on Gnosis Chain, and TCP/UDP port 1634 reachable from the internet.",
+    "text": "Requiere un endpoint RPC de Gnosis Chain, un stake no reembolsable de 10 xBZZ más xDAI para el gas en Gnosis Chain, y el puerto TCP/UDP 1634 accesible desde internet."
+  },
+  "260f392e0062": {
+    "en": "After deploying, read the node's Gnosis Chain address from its startup logs or local API (http://127.0.0.1:1633/addresses over an SSH tunnel), fund it with at least 10 xBZZ (non-refundable stake) and a small amount of xDAI for gas, then submit the stake via the local Bee API.",
+    "text": "Después de desplegar, lee la dirección de Gnosis Chain del nodo en sus registros de arranque o en la API local (http://127.0.0.1:1633/addresses a través de un túnel SSH), deposita en ella al menos 10 xBZZ (stake no reembolsable) y una pequeña cantidad de xDAI para el gas, y luego envía el stake mediante la API local de Bee."
+  },
+  "97f78e741fbb": {
+    "en": "Requires a non-refundable 10 xBZZ stake plus xDAI gas on Gnosis Chain, and pays in xBZZ only.",
+    "text": "Requiere un stake no reembolsable de 10 xBZZ más xDAI para el gas en Gnosis Chain, y paga solo en xBZZ."
+  },
+  "7dde48c65b88": {
+    "en": "The 10 xBZZ stake cannot be withdrawn once locked, and protocol violations can freeze or slash rewards.",
+    "text": "El stake de 10 xBZZ no se puede retirar una vez bloqueado, y los incumplimientos del protocolo pueden congelar o recortar las recompensas."
+  },
+  "230a0412e3df": {
+    "en": "Uploaders on Swarm are permissionless; nodes store encrypted chunks without uploader vetting.",
+    "text": "En Swarm cualquiera puede subir contenido sin permiso previo; los nodos guardan fragmentos cifrados sin comprobar a quien los sube."
+  },
+  "7b4ae6811874": {
+    "en": "Swarm directs Bee node troubleshooting to the community Discord.",
+    "text": "Swarm remite la resolución de problemas de los nodos Bee al Discord de la comunidad."
+  },
+  "2dc45ca1577c": {
+    "en": "Fewer than half of active staking nodes won a reward in November 2026, according to Swarm's report.",
+    "text": "Menos de la mitad de los nodos activos con staking ganó una recompensa en noviembre de 2026, según el informe de Swarm."
+  },
+  "b05938966a22": {
+    "en": "Ethereum Swarm publishes official multi-arch Docker images (amd64, arm64, arm/v7) for Bee.",
+    "text": "Ethereum Swarm publica imágenes de Docker oficiales multiarquitectura (amd64, arm64, arm/v7) para Bee."
+  },
+  "4025f5a66041": {
+    "en": "Bee is open source under the BSD-3-Clause licence.",
+    "text": "Bee es de código abierto bajo la licencia BSD-3-Clause."
+  },
+  "83bfca4a6656": {
+    "en": "Permissionless node with no signup, account, or identity checks.",
+    "text": "Nodo sin permiso previo, sin registro, cuenta ni comprobaciones de identidad."
+  },
+  "48bc1f309888": {
+    "en": "Developed in the open by the Swarm Foundation since 2020.",
+    "text": "Desarrollado de forma abierta por la Swarm Foundation desde 2020."
+  },
+  "03d92faa0e9a": {
+    "en": "Swarm reports network-wide staking payouts. We checked the November report and payout docs but could not verify our own receipt or a pattern in individual payout experiences.",
+    "text": "Swarm informa de los pagos de staking de toda la red. Revisamos el informe de noviembre y la documentación de pagos, pero no pudimos verificar un cobro propio ni un patrón en las experiencias individuales de cobro."
+  },
+  "bbf447753512": {
+    "en": "Pays xBZZ on Gnosis Chain; you swap and off-ramp yourself, and the 10 xBZZ stake is non-refundable.",
+    "text": "Paga en xBZZ en Gnosis Chain; el intercambio y la conversión a dinero corriente corren de tu cuenta, y el stake de 10 xBZZ no es reembolsable."
+  },
+  "c91125cb1456": {
+    "en": "Permissionless protocol, but the 10 xBZZ stake is non-refundable and can be frozen/slashed on misbehavior.",
+    "text": "Protocolo sin permiso previo, pero el stake de 10 xBZZ no es reembolsable y puede congelarse o recortarse si el nodo se comporta mal."
+  },
+  "e75157194cd7": {
+    "en": "Ethereum Swarm publishes official multi-arch Docker images for Bee.",
+    "text": "Ethereum Swarm publica imágenes de Docker oficiales multiarquitectura para Bee."
+  },
+  "0305dc66e282": {
+    "en": "Encrypted chunk storage with no IP proxying, though uploaders are permissionless and unvetted.",
+    "text": "Almacenamiento de fragmentos cifrados sin hacer de proxy de tu IP, aunque cualquiera puede subir contenido sin permiso previo ni comprobación."
+  },
+  "985c593ec785": {
+    "en": "Permissionless node; no signup, account, or KYC required.",
+    "text": "Nodo sin permiso previo; no requiere registro, cuenta ni KYC."
+  },
+  "5b3eebeb20d0": {
+    "en": "Swarm directs node operators to community support on Discord.",
+    "text": "Swarm remite a los operadores de nodos al soporte de la comunidad en Discord."
+  },
+  "a5406e24085b": {
+    "en": "The November report counts 1,843 winning nodes out of 4,079 active staking nodes.",
+    "text": "El informe de noviembre cuenta 1843 nodos ganadores de 4079 nodos activos con staking."
+  },
+  "c18e1a7495bf": {
+    "en": "Ethereum Swarm has developed Bee in the open since 2020.",
+    "text": "Ethereum Swarm desarrolla Bee de forma abierta desde 2020."
+  },
+  "45da6071f485": {
+    "en": "Gnosis Chain RPC endpoint",
+    "text": "Endpoint RPC de Gnosis Chain"
+  },
+  "233b926182a9": {
+    "en": "HTTPS or WSS RPC URL for Gnosis Chain (your own Gnosis node or an RPC provider). Required for staking and storage incentives.",
+    "text": "URL RPC HTTPS o WSS de Gnosis Chain (tu propio nodo de Gnosis o un proveedor de RPC). Necesaria para el staking y los incentivos de almacenamiento."
+  },
+  "dec1732491b1": {
+    "en": "Keystore password",
+    "text": "Contraseña del keystore"
+  },
+  "2af96f3f0a9e": {
+    "en": "Passphrase that encrypts the Bee node's local Gnosis Chain keystore in /home/bee/.bee. Keep a backup; losing it locks the node's keys.",
+    "text": "Frase de contraseña que cifra el keystore local de Gnosis Chain del nodo Bee en /home/bee/.bee. Guarda una copia de seguridad; si la pierdes, las claves del nodo quedan bloqueadas."
+  },
+  "30c9b3244cf6": {
+    "en": "Full node mode",
+    "text": "Modo de nodo completo"
+  },
+  "52696b069f5b": {
+    "en": "Run as a full node so it can stake xBZZ and join storage redistribution rounds.",
+    "text": "Ejecútalo como nodo completo para que pueda hacer staking de xBZZ y participar en las rondas de redistribución del almacenamiento."
+  },
+  "23b4803f3d70": {
+    "en": "Mainnet",
+    "text": "Mainnet"
+  },
+  "a79c85b11fed": {
+    "en": "Connect to Swarm mainnet on Gnosis Chain.",
+    "text": "Conectar a la mainnet de Swarm en Gnosis Chain."
+  },
+  "069c6a09a753": {
+    "en": "Enable SWAP accounting",
+    "text": "Activar la contabilidad SWAP"
+  },
+  "9d542adb1cb7": {
+    "en": "Enable SWAP chequebook accounting on Gnosis Chain.",
+    "text": "Activa la contabilidad con chequera (chequebook) SWAP en Gnosis Chain."
+  },
+  "0ea4c74564b1": {
+    "en": "Enable storage incentives",
+    "text": "Activar los incentivos de almacenamiento"
+  },
+  "e914607b45f5": {
+    "en": "Participate in Swarm storage redistribution rounds (requires 10 xBZZ stake).",
+    "text": "Participar en las rondas de redistribución del almacenamiento de Swarm (requiere un stake de 10 xBZZ)."
+  },
+  "1594eb8f85e6": {
+    "en": "HTTP API listen address",
+    "text": "Dirección de escucha de la API HTTP"
+  },
+  "ef2d1c39aa9a": {
+    "en": "Listens on all container interfaces. The published port is restricted to host loopback. Other containers on the same Docker network can reach this API, which controls staking and chequebook withdrawals.",
+    "text": "Escucha en todas las interfaces del contenedor. El puerto publicado se limita al loopback del host. Otros contenedores de la misma red de Docker pueden llegar a esta API, que controla el staking y las retiradas de la chequera."
+  },
+  "afefefcbc758": {
+    "en": "Public NAT address (optional)",
+    "text": "Dirección NAT pública (opcional)"
+  },
+  "f18cb2f332bb": {
+    "en": "Optional public IP:1634 if your router does not support automatic NAT discovery.",
+    "text": "IP:1634 pública opcional, si tu router no admite el descubrimiento automático de NAT."
+  },
+  "ed3ed277d36f": {
+    "en": "Withdrawal wallet address",
+    "text": "Dirección de la cartera de retirada"
+  },
+  "cc1c71635563": {
+    "en": "Your Gnosis Chain wallet (0x...) that may receive xBZZ and xDAI from the node. Bee refuses a withdrawal to any address not listed here. Separate several addresses with spaces. A change takes effect on redeploy; the keystore volume stays.",
+    "text": "Tu cartera de Gnosis Chain (0x...) que puede recibir xBZZ y xDAI del nodo. Bee rechaza una retirada a cualquier dirección que no figure aquí. Separa varias direcciones con espacios. Un cambio surte efecto al volver a desplegar; el volumen del keystore se conserva."
+  }
+}

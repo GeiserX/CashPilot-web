@@ -1,0 +1,138 @@
+{
+  "1b9f049172c9": {
+    "en": "Bandwidth sharing - backed by Bright Data",
+    "text": "Compartir ancho de banda, respaldado por Bright Data"
+  },
+  "7f171f0cd8b7": {
+    "en": "EarnApp by Bright Data lets you sell your unused bandwidth for passive income. Bright Data is the world's largest proxy network, powering data collection for Fortune 500 companies. CashPilot runs it from its own image, which downloads the pinned EarnApp build from Bright Data's CDN at first start, checks its sha256 and runs it in lite mode with only a UUID.",
+    "text": "EarnApp, de Bright Data, te permite vender el ancho de banda que no usas para obtener ingresos pasivos. Bright Data es la mayor red de proxies del mundo y da servicio a la recogida de datos de empresas de la lista Fortune 500. CashPilotClub lo ejecuta desde su propia imagen, que en el primer arranque descarga la versión fijada de EarnApp desde la CDN de Bright Data, comprueba su sha256 y la ejecuta en modo lite solo con un UUID."
+  },
+  "359fb8dbc4e0": {
+    "en": "Bandwidth. EarnApp is operated by Bright Data and resells your unused home bandwidth as part of its commercial proxy and web-data network.",
+    "text": "Ancho de banda. EarnApp lo opera Bright Data, que revende el ancho de banda doméstico que no usas como parte de su red comercial de proxies y datos web."
+  },
+  "e81038b31e66": {
+    "en": "Yes. Bright Data's commercial customers route traffic through your residential IP address.",
+    "text": "Sí. Los clientes comerciales de Bright Data enrutan tráfico a través de tu dirección IP residencial."
+  },
+  "8f491fa1c985": {
+    "en": "Your linked node UUID, IP address, connection availability, and account details. The EarnApp client binary is closed source.",
+    "text": "El UUID de tu nodo vinculado, la dirección IP, la disponibilidad de la conexión y los datos de la cuenta. El binario del cliente de EarnApp es de código cerrado."
+  },
+  "4e9e23a8a18b": {
+    "en": "Real on home connections. Third-party commercial proxy traffic exits under your residential IP, which many consumer ISP terms forbid and can affect IP reputation.",
+    "text": "Real en conexiones domésticas. El tráfico de proxy comercial de terceros sale con tu IP residencial, algo que prohíben muchas condiciones de proveedores de internet (ISP) domésticos y que puede afectar a la reputación de la IP."
+  },
+  "3db063b70a3c": {
+    "en": "EarnApp allows unlimited devices per account. Devices on the same public IP do not increase earnings. EarnApp's help centre strictly prohibits Docker containers, virtual machines, hosting services, and home servers, and states accounts found running that way are terminated without notice with pending payments cancelled.",
+    "text": "EarnApp permite dispositivos ilimitados por cuenta. Los dispositivos que comparten la misma IP pública no aumentan las ganancias. El centro de ayuda de EarnApp prohíbe de forma estricta los contenedores Docker, las máquinas virtuales, los servicios de alojamiento y los servidores domésticos, e indica que las cuentas que funcionen así se cancelan sin previo aviso y se anulan sus pagos pendientes."
+  },
+  "a5e5e8d362fb": {
+    "en": "$10",
+    "text": "$10"
+  },
+  "31879a4f4518": {
+    "en": "On request (auto-redeem available: PayPal $10 min, Wise $10 min, Amazon $50 min)",
+    "text": "Bajo petición (canje automático disponible: PayPal desde $10, Wise desde $10, Amazon desde $50)"
+  },
+  "f37a60bfdb30": {
+    "en": "EarnApp's help centre says installing it in Docker containers, virtual machines, hosting services or home servers is strictly prohibited, which is how CashPilot runs it.",
+    "text": "El centro de ayuda de EarnApp dice que está estrictamente prohibido instalarlo en contenedores Docker, máquinas virtuales, servicios de alojamiento o servidores domésticos, que es justo como lo ejecuta CashPilotClub."
+  },
+  "a800fa42ea79": {
+    "en": "The same help article says an account found running that way is terminated without notice and its pending payments are cancelled.",
+    "text": "El mismo artículo de ayuda dice que una cuenta que funcione así se cancela sin previo aviso y se anulan sus pagos pendientes."
+  },
+  "0be7b67a4c34": {
+    "en": "EarnApp’s privacy policy covers device usage, billing information and possible identity documents.",
+    "text": "La política de privacidad de EarnApp abarca el uso del dispositivo, los datos de facturación y posibles documentos de identidad."
+  },
+  "6ce7f86be66a": {
+    "en": "PayPal may ask for proof of identity and address if it limits the account.",
+    "text": "PayPal puede pedir prueba de identidad y de domicilio si limita la cuenta."
+  },
+  "0e6d3ec57d78": {
+    "en": "EarnApp took eight days to answer our October support ticket.",
+    "text": "EarnApp tardó ocho días en responder a nuestro ticket de soporte de octubre."
+  },
+  "832929b6b378": {
+    "en": "Earnings depend on demand in your country, and some days may earn nothing.",
+    "text": "Las ganancias dependen de la demanda en tu país, y algunos días pueden no generar nada."
+  },
+  "9f3df51b5e68": {
+    "en": "EarnApp publishes a low monthly ceiling that varies by country and requires demand for your connection.",
+    "text": "EarnApp publica un tope mensual bajo que varía según el país y requiere que haya demanda para tu conexión."
+  },
+  "9c8d5c20bc05": {
+    "en": "A $10 minimum for PayPal and Wise, with auto-redeem that pays out by itself.",
+    "text": "Un mínimo de $10 para PayPal y Wise, con canje automático que paga por sí solo."
+  },
+  "ead3e8e87bba": {
+    "en": "EarnApp belongs to Bright Data, and its PayPal payments arrive from Bright Data Ltd., a named company.",
+    "text": "EarnApp pertenece a Bright Data, y sus pagos por PayPal llegan de Bright Data Ltd., una empresa identificada."
+  },
+  "126a9ecfa5c7": {
+    "en": "Both of our PayPal auto-redeems arrived in about two days or less.",
+    "text": "Nuestros dos canjes automáticos por PayPal llegaron en unos dos días o menos."
+  },
+  "3e40750c5c29": {
+    "en": "EarnApp names banks, universities and e-commerce platforms among buyers accessing public web data.",
+    "text": "EarnApp nombra bancos, universidades y plataformas de comercio electrónico entre los compradores que acceden a datos web públicos."
+  },
+  "232a169a392b": {
+    "en": "Bright Data checks buyers by video, reviews intended use and names prohibited uses.",
+    "text": "Bright Data verifica a los compradores por videollamada, revisa el uso previsto y enumera los usos prohibidos."
+  },
+  "b145a7c2f609": {
+    "en": "The terms explain that devices can also support managed compute work, including AI inference.",
+    "text": "Las condiciones explican que los dispositivos también pueden dar soporte a trabajos de computación gestionada, incluida la inferencia de IA."
+  },
+  "d63e12433898": {
+    "en": "Both PayPal auto-redeems arrived in about two days or less.",
+    "text": "Los dos canjes automáticos por PayPal llegaron en unos dos días o menos."
+  },
+  "0b0d02b96e8c": {
+    "en": "$10 minimum for PayPal and Wise, with auto-redeem",
+    "text": "Mínimo de $10 para PayPal y Wise, con canje automático"
+  },
+  "07f9c4dbedbe": {
+    "en": "We found no repeated pattern of accounts banned at cash-out with the balance kept. Trustpilot withholds EarnApp's rating for a breach of its guidelines and says it removed fake reviews, so we did not count its reviews either way.",
+    "text": "No encontramos un patrón repetido de cuentas bloqueadas al cobrar quedándose el saldo. Trustpilot retiene la valoración de EarnApp por incumplir sus directrices y dice que eliminó reseñas falsas, así que tampoco tuvimos en cuenta sus reseñas ni a favor ni en contra."
+  },
+  "4848e1207f21": {
+    "en": "Help centre strictly prohibits Docker, VMs and home servers",
+    "text": "El centro de ayuda prohíbe de forma estricta Docker, las máquinas virtuales y los servidores domésticos"
+  },
+  "43ffff19b69e": {
+    "en": "Bright Data names its buyers and describes verification and use restrictions. The terms also disclose managed compute work.",
+    "text": "Bright Data nombra a sus compradores y describe la verificación y las restricciones de uso. Las condiciones también declaran los trabajos de computación gestionada."
+  },
+  "d1dd3f6c6a28": {
+    "en": "Closed-source client. Bright Data describes broad collection in EarnApp’s privacy policy.",
+    "text": "Cliente de código cerrado. Bright Data describe una recogida de datos amplia en la política de privacidad de EarnApp."
+  },
+  "bd8725f142ab": {
+    "en": "PayPal may ask for identity and address documents if it limits the account.",
+    "text": "PayPal puede pedir documentos de identidad y de domicilio si limita la cuenta."
+  },
+  "7a642f876a3f": {
+    "en": "Our October ticket took eight days to get a first answer.",
+    "text": "Nuestro ticket de octubre tardó ocho días en recibir una primera respuesta."
+  },
+  "696bf481b7b1": {
+    "en": "Earnings vary by local demand and can be zero on some days.",
+    "text": "Las ganancias varían según la demanda local y algunos días pueden ser cero."
+  },
+  "48b03f4e6a67": {
+    "en": "Owned by Bright Data, payments from Bright Data Ltd.",
+    "text": "Propiedad de Bright Data, pagos de Bright Data Ltd."
+  },
+  "085ebaea0cd9": {
+    "en": "Node UUID",
+    "text": "UUID del nodo"
+  },
+  "8338c981f36e": {
+    "en": "Your EarnApp node ID: sdk-node- followed by 32 lowercase hex characters, as 'earnapp showid' prints it. After deploying, link it once by opening https://earnapp.com/r/ followed by this UUID while signed in to EarnApp; an unlinked node earns, but nothing reaches your balance",
+    "text": "El ID de tu nodo de EarnApp: sdk-node- seguido de 32 caracteres hexadecimales en minúscula, tal como lo muestra 'earnapp showid'. Tras desplegarlo, vincúlalo una vez abriendo https://earnapp.com/r/ seguido de este UUID con la sesión de EarnApp iniciada; un nodo sin vincular gana, pero nada llega a tu saldo"
+  }
+}

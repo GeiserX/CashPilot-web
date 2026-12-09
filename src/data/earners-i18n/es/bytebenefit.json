@@ -1,0 +1,86 @@
+{
+  "dac3dc1a1dfa": {
+    "en": "Bandwidth sharing - PayPal/crypto payouts, desktop/Android app",
+    "text": "Compartir ancho de banda: cobros por PayPal o en cripto, app de escritorio y Android"
+  },
+  "1aace032602f": {
+    "en": "Bytebenefit is a bandwidth-sharing service that pays through PayPal and cryptocurrency. No official Docker image; the Windows desktop app and Android app are the clients. The service lives at bytebenefit.io -- the old bytebenefit.com domain was dropped and is parked on a marketplace, which is why it was once marked dead here.",
+    "text": "Bytebenefit es un servicio para compartir ancho de banda que paga por PayPal y en criptomonedas. No tiene imagen de Docker oficial; los clientes son la app de escritorio para Windows y la app de Android. El servicio está en bytebenefit.io: el antiguo dominio bytebenefit.com se abandonó y está aparcado en un mercado de dominios, motivo por el que aquí se marcó una vez como desaparecido."
+  },
+  "fe5fc5a67987": {
+    "en": "$3",
+    "text": "$3"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "e51d68265bf4": {
+    "en": "$1 (10,000 Coins) welcome bonus",
+    "text": "$1 (10 000 Coins) de bono de bienvenida"
+  },
+  "1dc7dddf70fe": {
+    "en": "The Android app left Google Play in April 2026 after 17 months.",
+    "text": "La app de Android salió de Google Play en abril de 2026, tras 17 meses."
+  },
+  "1fe6c658c1c7": {
+    "en": "We could not verify ByteBenefit’s terms for servers or containers.",
+    "text": "No pudimos verificar las condiciones de ByteBenefit para servidores o contenedores."
+  },
+  "4d73015b1a0d": {
+    "en": "ByteBenefit lists a minimum payout of 3 Coins.",
+    "text": "ByteBenefit indica un cobro mínimo de 3 Coins."
+  },
+  "44eaa7331a89": {
+    "en": "Infatica checks its proxy buyers’ identities and business use before granting access.",
+    "text": "Infatica comprueba la identidad y el uso empresarial de quienes compran sus proxies antes de darles acceso."
+  },
+  "6066634a7e73": {
+    "en": "Infatica names permitted uses including market research and brand protection. Its published rules bar fraud and unauthorized access.",
+    "text": "Infatica nombra usos permitidos como los estudios de mercado y la protección de marca. Sus normas publicadas prohíben el fraude y el acceso no autorizado."
+  },
+  "25601bf96e4c": {
+    "en": "ByteBenefit names Saler Pte. Ltd. as its operator.",
+    "text": "ByteBenefit nombra a Saler Pte. Ltd. como su operador."
+  },
+  "0cebfb45ee46": {
+    "en": "We found earlier reports of successful payouts and two newer reports of payout-page errors. The newer reports fall below our threshold for a recurring problem.",
+    "text": "Encontramos informes anteriores de cobros realizados con éxito y dos informes más recientes de errores en la página de cobro. Los informes recientes no llegan a nuestro umbral para considerarlo un problema recurrente."
+  },
+  "7e96ea543aa0": {
+    "en": "ByteBenefit advertises PayPal and cryptocurrency withdrawals from $3. Check the account dashboard for current options and thresholds. We could not verify current fees or the terms for earned funds.",
+    "text": "ByteBenefit anuncia retiradas por PayPal y en criptomonedas a partir de $3. Consulta el panel de tu cuenta para ver las opciones y umbrales actuales. No pudimos verificar las comisiones actuales ni las condiciones sobre los fondos ganados."
+  },
+  "459ad36bdf2b": {
+    "en": "No reports either way.",
+    "text": "No hay informes en ningún sentido."
+  },
+  "5d45c01420ba": {
+    "en": "CashPilot does not run ByteBenefit. You install its own app.",
+    "text": "CashPilotClub no ejecuta ByteBenefit. Instalas su propia app."
+  },
+  "b29b6608cff9": {
+    "en": "ByteBenefit says its bandwidth goes to Infatica’s web-intelligence clients.",
+    "text": "ByteBenefit dice que su ancho de banda va a los clientes de inteligencia web de Infatica."
+  },
+  "aab3a61bee41": {
+    "en": "The client is closed source; we did not review the privacy policy.",
+    "text": "El cliente es de código cerrado; no revisamos la política de privacidad."
+  },
+  "00e1477e13ed": {
+    "en": "Not documented on pages we read.",
+    "text": "No está documentado en las páginas que leímos."
+  },
+  "5d65fcd5cb47": {
+    "en": "One Trustpilot reviewer says ByteBenefit support did not reply and Infatica's support sent them back to it; one is not a pattern.",
+    "text": "Un usuario de Trustpilot dice que el soporte de ByteBenefit no le respondió y que el soporte de Infatica le remitió de nuevo a él; un caso no es un patrón."
+  },
+  "7f166dc3b947": {
+    "en": "ByteBenefit publishes a per-GB rate. We found too little measured home earnings data to check it.",
+    "text": "ByteBenefit publica una tarifa por GB. Encontramos muy pocos datos medidos de ganancias domésticas para comprobarla."
+  },
+  "685798f0247d": {
+    "en": "ByteBenefit names Saler Pte. Ltd. The Android app appeared in November 2024 and left Google Play in April 2026.",
+    "text": "ByteBenefit nombra a Saler Pte. Ltd. La app de Android apareció en noviembre de 2024 y salió de Google Play en abril de 2026."
+  }
+}

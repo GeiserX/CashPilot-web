@@ -1,0 +1,142 @@
+{
+  "5c10c688195c": {
+    "en": "Bandwidth sharing - residential IP only, token-based auth",
+    "text": "Compartir ancho de banda: solo IP residencial, autenticación por token"
+  },
+  "26a5e7bd2f55": {
+    "en": "Traffmonetizer lets you monetize your internet traffic by sharing bandwidth with verified businesses. Its terms allow only a residential IP and forbid servers, VPNs and proxies, so it does not belong on a VPS. Uses a simple token-based authentication passed via command-line arguments. Supports ARM architectures for Raspberry Pi and similar devices.",
+    "text": "Traffmonetizer te permite monetizar tu tráfico de internet compartiendo ancho de banda con empresas verificadas. Sus condiciones solo permiten una IP residencial y prohíben servidores, VPN y proxies, así que no es apto para un VPS. Usa una autenticación sencilla con un token que se pasa como argumento en la línea de comandos. Es compatible con arquitecturas ARM para Raspberry Pi y dispositivos similares."
+  },
+  "10ae45938f7e": {
+    "en": "Bandwidth. Traffmonetizer resells your unused residential internet traffic to business clients.",
+    "text": "Ancho de banda. Traffmonetizer revende a clientes empresariales el tráfico de internet residencial que no usas."
+  },
+  "7f2bfe2e8876": {
+    "en": "Yes. Buyers route traffic through your connection. Traffmonetizer says it verifies business buyers and checks destinations for compliance and security.",
+    "text": "Sí. Los compradores enrutan tráfico a través de tu conexión. Traffmonetizer dice que verifica a los compradores empresariales y comprueba los destinos por cumplimiento normativo y seguridad."
+  },
+  "fd382be98522": {
+    "en": "Your account token, device name, IP address, and bandwidth volume. The dashboard may ask for a messenger contact before your first payout; the client is closed source.",
+    "text": "Tu token de cuenta, el nombre del dispositivo, la dirección IP y el volumen de ancho de banda. El panel puede pedir un contacto de mensajería antes de tu primer cobro; el cliente es de código cerrado."
+  },
+  "fcfcb86cc939": {
+    "en": "Real on home connections. Commercial proxy traffic exits under your residential IP, which many consumer ISP contracts prohibit.",
+    "text": "Real en conexiones domésticas. El tráfico de proxy comercial sale con tu IP residencial, algo que prohíben muchos contratos de proveedores de internet (ISP) para particulares."
+  },
+  "eb54364684dc": {
+    "en": "Residential IPs only; Traffmonetizer's terms forbid servers, VPNs, and proxies. No per-IP device cap is imposed, though multiple devices on one IP share the same connection.",
+    "text": "Solo IP residenciales; las condiciones de Traffmonetizer prohíben servidores, VPN y proxies. No hay límite de dispositivos por IP, aunque varios dispositivos en una misma IP comparten la misma conexión."
+  },
+  "a5e5e8d362fb": {
+    "en": "$10",
+    "text": "$10"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "244e0ef5a792": {
+    "en": "Traffmonetizer's terms allow only a residential IP and forbid servers, VPNs and proxies.",
+    "text": "Las condiciones de Traffmonetizer solo permiten una IP residencial y prohíben servidores, VPN y proxies."
+  },
+  "67ac54d8eec2": {
+    "en": "Trustpilot rates it 1.9; reviewers from 2023 to November 2026 report payouts pending for weeks, or marked completed with no matching transaction.",
+    "text": "Trustpilot le da un 1,9; usuarios desde 2023 hasta noviembre de 2026 informan de cobros pendientes durante semanas, o marcados como completados sin ninguna transacción correspondiente."
+  },
+  "514323fc7b1f": {
+    "en": "The same reviewers report live chat and email support not answering, sometimes for weeks.",
+    "text": "Esos mismos usuarios informan de que el chat en directo y el soporte por correo no responden, a veces durante semanas."
+  },
+  "ad8194944e13": {
+    "en": "Crypto or a bank wire from $1,000 only; PayPal is gone, and a request pays whole dollars only.",
+    "text": "Cripto o transferencia bancaria solo a partir de $1,000; PayPal ya no está disponible, y una solicitud paga solo dólares enteros."
+  },
+  "16701da2a495": {
+    "en": "Four Trustpilot reviewers from 2023 to 2025 report very slow earnings, such as one cent a day across four devices, or almost two years to reach $10.",
+    "text": "Cuatro usuarios de Trustpilot entre 2023 y 2025 informan de ganancias muy lentas, como un céntimo al día con cuatro dispositivos, o casi dos años para llegar a $10."
+  },
+  "9c1973b88b5e": {
+    "en": "The terms let Traffmonetizer suspend accounts and cancel accrued earnings if it suspects the account information is inaccurate.",
+    "text": "Las condiciones permiten a Traffmonetizer suspender cuentas y anular las ganancias acumuladas si sospecha que la información de la cuenta no es exacta."
+  },
+  "ed7bdfd2c7f2": {
+    "en": "The privacy policy lists device model, charging state, location and app analytics.",
+    "text": "La política de privacidad enumera el modelo del dispositivo, el estado de carga, la ubicación y la analítica de la app."
+  },
+  "d858b41e4c11": {
+    "en": "Traffmonetizer's terms allow only a residential IP and forbid servers, VPNs and proxies, so a machine on a hosting connection breaks them.",
+    "text": "Las condiciones de Traffmonetizer solo permiten una IP residencial y prohíben servidores, VPN y proxies, así que una máquina en una conexión de hosting las incumple."
+  },
+  "8e85bb227772": {
+    "en": "A payout needs only a saved crypto address confirmed by email; the dashboard may ask for a messenger contact.",
+    "text": "Para cobrar solo hace falta una dirección cripto guardada y confirmada por correo electrónico; el panel puede pedir un contacto de mensajería."
+  },
+  "007cb0d9fa02": {
+    "en": "Traffmonetizer publishes its own Docker image, traffmonetizer/cli_v2.",
+    "text": "Traffmonetizer publica su propia imagen de Docker, traffmonetizer/cli_v2."
+  },
+  "abf1b5c9be47": {
+    "en": "Our USDT payout arrived on Arbitrum about two and a half days after we requested it.",
+    "text": "Nuestro cobro en USDT llegó por Arbitrum unos dos días y medio después de solicitarlo."
+  },
+  "aee07e2646e6": {
+    "en": "TraffMonetizer says it verifies marketing and advertising customers before granting access. Its compliance team approves destinations before routing traffic.",
+    "text": "TraffMonetizer dice que verifica a los clientes de marketing y publicidad antes de darles acceso. Su equipo de cumplimiento normativo aprueba los destinos antes de enrutar el tráfico."
+  },
+  "86e5fa286700": {
+    "en": "We received our USDT payout. Users have reported withdrawals that did not arrive.",
+    "text": "Recibimos nuestro cobro en USDT. Hay usuarios que han informado de retiradas que no llegaron."
+  },
+  "c92f9e3741cf": {
+    "en": "Crypto, or bank wire from $1,000, PayPal gone",
+    "text": "Cripto, o transferencia bancaria a partir de $1,000; sin PayPal"
+  },
+  "4798e32988ac": {
+    "en": "The terms permit suspension and forfeit of accrued earnings.",
+    "text": "Las condiciones permiten la suspensión y la pérdida de las ganancias acumuladas."
+  },
+  "2e8a7796b9c3": {
+    "en": "Terms allow only a residential IP and forbid servers, VPNs and proxies",
+    "text": "Las condiciones solo permiten una IP residencial y prohíben servidores, VPN y proxies"
+  },
+  "cfb4d5b48269": {
+    "en": "TraffMonetizer names marketing and advertising buyers and says it checks buyers and destinations before allowing traffic.",
+    "text": "TraffMonetizer nombra compradores de marketing y publicidad y dice que comprueba a los compradores y los destinos antes de permitir el tráfico."
+  },
+  "474469e653d7": {
+    "en": "The privacy policy lists device data and analytics and says customers may receive location and network information.",
+    "text": "La política de privacidad enumera datos del dispositivo y analítica, y dice que los clientes pueden recibir información de ubicación y de red."
+  },
+  "9e77ecf7c7f0": {
+    "en": "Only a crypto address confirmed by email",
+    "text": "Solo una dirección cripto confirmada por correo electrónico"
+  },
+  "e6212b7c6fde": {
+    "en": "Live chat and email not answering, sometimes for weeks",
+    "text": "El chat en directo y el correo no responden, a veces durante semanas"
+  },
+  "9376113ebe4c": {
+    "en": "Four reviewers from 2023 to 2025 report very slow earnings",
+    "text": "Cuatro usuarios entre 2023 y 2025 informan de ganancias muy lentas"
+  },
+  "80ad3b7a45e0": {
+    "en": "The official site names Bytemarket OÜ. Estonia's business register dates it to November 2021. We could not establish an uninterrupted operating history.",
+    "text": "El sitio oficial nombra a Bytemarket OÜ. El registro mercantil de Estonia la data en noviembre de 2021. No pudimos establecer una trayectoria de funcionamiento ininterrumpida."
+  },
+  "d2089be67295": {
+    "en": "Token",
+    "text": "Token"
+  },
+  "94912e2bae8a": {
+    "en": "Log in at <a href=\"https://app.traffmonetizer.io/sign-in?aff=2111758\">app.traffmonetizer.io</a>, press F12 → Application → Local Storage → click <code>https://app.traffmonetizer.io</code> → copy the <code>authToken</code> value (about 54 characters, digits, a <code>|</code>, then letters and digits)",
+    "text": "Inicia sesión en <a href=\"https://app.traffmonetizer.io/sign-in?aff=2111758\">app.traffmonetizer.io</a>, pulsa F12 → Application → Local Storage → haz clic en <code>https://app.traffmonetizer.io</code> → copia el valor de <code>authToken</code> (unos 54 caracteres: dígitos, un <code>|</code> y luego letras y dígitos)"
+  },
+  "155106be1173": {
+    "en": "Device name",
+    "text": "Nombre del dispositivo"
+  },
+  "89a674907060": {
+    "en": "Name displayed in dashboard for device management",
+    "text": "Nombre que se muestra en el panel para gestionar los dispositivos"
+  }
+}

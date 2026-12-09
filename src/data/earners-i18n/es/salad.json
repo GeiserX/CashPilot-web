@@ -1,0 +1,74 @@
+{
+  "4665796e0965": {
+    "en": "GPU sharing for AI - Windows only, gift card or cash payout",
+    "text": "Compartir GPU para IA: solo Windows, cobro en tarjetas regalo o en efectivo"
+  },
+  "fb9e4f9aae32": {
+    "en": "Salad.io lets you share your GPU for distributed AI workloads and earn Salad balance redeemable for gift cards, games, or cash. Windows only with a native desktop application. Requires a dedicated GPU (NVIDIA or AMD). The platform routes AI inference, rendering, and other compute tasks to your machine when idle. One of the more user-friendly GPU sharing platforms.",
+    "text": "Salad.io te permite compartir tu GPU para cargas de trabajo de IA distribuidas y ganar saldo de Salad canjeable por tarjetas regalo, juegos o dinero. Solo para Windows, con una aplicación de escritorio nativa. Requiere una GPU dedicada (NVIDIA o AMD). La plataforma envía a tu máquina, cuando está inactiva, inferencia de IA, renderizado y otras tareas de computación. Es una de las plataformas para compartir GPU más fáciles de usar."
+  },
+  "4879e9c95387": {
+    "en": "$5",
+    "text": "$5"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "2c4fd8eef4c5": {
+    "en": "Salad requires written permission to run its earning app in a virtual machine or emulator.",
+    "text": "Salad exige permiso por escrito para ejecutar su app de ganancias en una máquina virtual o un emulador."
+  },
+  "d5d6383270a0": {
+    "en": "If an account earns no Reward Points for 12 months in a row, its unredeemed balance may expire.",
+    "text": "Si una cuenta no gana Reward Points durante 12 meses seguidos, su saldo sin canjear puede caducar."
+  },
+  "cb0a956096d0": {
+    "en": "Salad blocks redemptions when an account is suspended or terminated.",
+    "text": "Salad bloquea los canjes cuando una cuenta está suspendida o cerrada."
+  },
+  "a97943780a5f": {
+    "en": "Salad relays video for streaming platforms. Its bandwidth guide does not explain how it screens those buyers.",
+    "text": "Salad retransmite vídeo para plataformas de streaming. Su guía de ancho de banda no explica cómo filtra a esos compradores."
+  },
+  "53ea2ac9c01f": {
+    "en": "Salad collects a persistent device identifier, hardware details, workloads, and performance data.",
+    "text": "Salad recoge un identificador persistente del dispositivo, detalles del hardware, las cargas de trabajo y datos de rendimiento."
+  },
+  "6ae1cfb34abf": {
+    "en": "Salad can require a mobile number or text verification before redemption.",
+    "text": "Salad puede exigir un número de móvil o una verificación por SMS antes de un canje."
+  },
+  "5e4fb7f03546": {
+    "en": "Salad says GPU earnings depend on job demand and bandwidth earnings vary with region.",
+    "text": "Salad dice que las ganancias con GPU dependen de la demanda de trabajos y que las de ancho de banda varían según la región."
+  },
+  "e3565cdbe4e7": {
+    "en": "Salad says low-end graphics cards can earn very little.",
+    "text": "Salad dice que las tarjetas gráficas de gama baja pueden ganar muy poco."
+  },
+  "b3e38d8e84a9": {
+    "en": "Several Trustpilot reviewers in October and November 2026 report PayPal cash-outs arriving quickly, some more than once; one reviewer in the same period says repeated cash-out attempts failed.",
+    "text": "Varios usuarios de Trustpilot cuentan en octubre y noviembre de 2026 que sus cobros por PayPal llegaron rápido, algunos más de una vez; un usuario del mismo periodo dice que sus repetidos intentos de cobro fallaron."
+  },
+  "93b86df8d5fc": {
+    "en": "Salad Technologies has operated since 2018 and launched its managed compute service in 2022.",
+    "text": "Salad Technologies opera desde 2018 y lanzó su servicio de computación gestionada en 2022."
+  },
+  "c5d9ae0988d9": {
+    "en": "Late-2026 reviews report quick PayPal cash-outs, one failed",
+    "text": "Opiniones de finales de 2026: cobros rápidos por PayPal, uno fallido"
+  },
+  "f7e1094fb559": {
+    "en": "PayPal is available through Tremendous in supported countries.",
+    "text": "PayPal está disponible a través de Tremendous en los países admitidos."
+  },
+  "7b764227586b": {
+    "en": "Run Salad’s desktop app separately. CashPilot can collect its earnings.",
+    "text": "Ejecuta la app de escritorio de Salad por separado. CashPilotClub puede recoger sus ganancias."
+  },
+  "236fb9fb2fe7": {
+    "en": "We checked Trustpilot and community reports. Some users describe helpful replies and others dispute how cases were handled, with too little evidence to grade the response record.",
+    "text": "Revisamos Trustpilot e informes de la comunidad. Algunos usuarios describen respuestas útiles y otros discuten cómo se gestionaron sus casos, con muy pocas pruebas para valorar el historial de respuestas."
+  }
+}
