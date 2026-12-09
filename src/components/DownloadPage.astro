@@ -8,6 +8,7 @@ import Icon from "./Icon.astro";
 import PlatformIcon from "./PlatformIcon.astro";
 import CodeBlock from "./CodeBlock.astro";
 import Checksums from "./Checksums.astro";
+import PaidLinks from "./PaidLinks.astro";
 import type { Translator } from "../i18n";
 import { getData } from "../data";
 import { downloadsFor, files, docs, repo, composeUrl, composeView } from "../lib/links";
@@ -50,12 +51,12 @@ const composeCmd = `curl -fsSLO ${composeUrl(tag)}\ndocker compose up -d`;
 const tokenCmd = `docker compose logs cashpilot-ui | grep -i "setup token"`;
 
 const homelab = [
-  { key: "unraid", url: docs.unraid },
+  { key: "unraid", url: docs.unraid, shop: "unraid" },
   { key: "truenas", url: docs.truenas },
   { key: "casaos", url: docs.casaos },
   { key: "pi", url: docs.arm },
   { key: "fleet", url: docs.fleet },
-];
+] as const;
 
 const verifyCmd: Record<string, (f: string) => string> = {
   windows: (f) => `Get-FileHash .\\${f} -Algorithm SHA256`,
@@ -340,6 +341,7 @@ const checksumFiles: Record<string, string[]> = {
                         <th scope="row">
                           <a href={h.url}>{t(`download.homelab.items.${h.key}.title`)}</a>
                           <span class="homelab__text">{t(`download.homelab.items.${h.key}.text`)}</span>
+                          {"shop" in h && <PaidLinks t={t} shops={[h.shop]} lead="download.homelab.licence" />}
                         </th>
                         <td data-label={t("download.homelab.skills")}>{t(`download.homelab.items.${h.key}.skills`)}</td>
                         <td data-label={t("download.homelab.tools")}>{t(`download.homelab.items.${h.key}.tools`)}</td>

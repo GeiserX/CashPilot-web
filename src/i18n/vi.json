@@ -431,6 +431,7 @@
       "caption": "Cài đặt trên máy chủ tại nhà, từ dễ nhất đến khó nhất",
       "skills": "Kỹ năng cần có",
       "tools": "Công cụ cần có",
+      "licence": "Bạn cần giấy phép Unraid?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Máy tính bạn đã có sẵn",
         "text": "Một chiếc laptop cũ, máy tính để bàn hoặc NAS vốn đã bật sẵn chỉ khiến bạn tốn thêm phần điện mà các ứng dụng kiếm tiền sử dụng. Đó thường là lựa chọn có lợi nhất. Trước tiên, hãy dựng hàng rào ngăn các ứng dụng kiếm tiền với mạng gia đình của bạn: <a href=\"{homeSecurityUrl}\">cách làm</a>."
+      },
+      "os": {
+        "title": "Hệ điều hành cho máy chủ tại nhà",
+        "text": "Unraid là hệ điều hành trả phí cho máy chủ tại nhà hoặc NAS. Nó chạy các ứng dụng Docker, và CashPilotClub cài đặt trên đó từ Community Applications. Một bản Linux miễn phí, như Debian hoặc Ubuntu, cũng chạy CashPilotClub bằng Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi và các bo mạch ARM khác",
@@ -601,6 +606,12 @@
       "network": "Kiểm tra xem sàn có niêm yết token trên mạng lưới mà bạn dùng để gửi không. Token gửi sai mạng lưới có thể bị mất.",
       "small": "Gửi một lượng nhỏ trước, và gửi phần còn lại sau khi lượng đó đã đến nơi.",
       "tax": "Ở nhiều quốc gia, việc bán token phải chịu thuế. CashPilotClub có thể <a href=\"{incomeExportUrl}\">xuất dữ liệu những gì bạn kiếm được</a> cho hồ sơ thuế của bạn."
+    },
+    "tax": {
+      "title": "Công cụ cho báo cáo thuế của bạn",
+      "text": "Các công cụ thuế crypto nhập lịch sử giao dịch từ sàn và ví của bạn, rồi tạo báo cáo thuế từ đó.",
+      "lead": "Công cụ thuế:",
+      "offers": "CoinLedger giảm 10% khi dùng mã CRYPTOTAX10. CoinTracking giảm 10% cho các gói trả phí qua liên kết trả phí của họ."
     },
     "eu": {
       "title": "Tại EU",

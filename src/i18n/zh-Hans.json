@@ -431,6 +431,7 @@
       "caption": "家用服务器安装方式，从易到难",
       "skills": "所需技能",
       "tools": "所需工具",
+      "licence": "需要 Unraid 许可证？",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "你已有的电脑",
         "text": "一台本来就开着的旧笔记本、台式机或 NAS，只会多花收益应用额外消耗的电费。这通常是最划算的选择。请先用隔离墙把收益应用与你的家庭网络隔开：<a href=\"{homeSecurityUrl}\">方法</a>。"
+      },
+      "os": {
+        "title": "家庭服务器的操作系统",
+        "text": "Unraid 是一款用于家庭服务器或 NAS 的付费操作系统。它可以运行 Docker 应用，CashPilotClub 可从 Community Applications 安装到它上面。Debian 或 Ubuntu 等免费 Linux 也能通过 Docker Compose 运行 CashPilotClub。"
       },
       "pi": {
         "title": "Raspberry Pi 及其他 ARM 开发板",
@@ -601,6 +606,12 @@
       "network": "请确认交易平台支持你发送代币所用的网络。通过错误网络发送的代币可能会丢失。",
       "small": "先发送少量代币，到账后再发送其余部分。",
       "tax": "在许多国家/地区，出售代币需要缴税。CashPilotClub 可以<a href=\"{incomeExportUrl}\">导出你的收益</a>，供你留作税务记录。"
+    },
+    "tax": {
+      "title": "用于税务申报的工具",
+      "text": "加密货币税务工具会导入你在交易所和钱包中的历史记录，并据此生成税务报告。",
+      "lead": "税务工具：",
+      "offers": "CoinLedger 使用优惠券 CRYPTOTAX10 可减免 10%。CoinTracking 通过其付费链接购买付费套餐可减免 10%。"
     },
     "eu": {
       "title": "在欧盟",
