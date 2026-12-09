@@ -431,6 +431,7 @@
       "caption": "ホームサーバーへのインストール方法（かんたんな順）",
       "skills": "必要なスキル",
       "tools": "必要なもの",
+      "licence": "Unraid のライセンスが必要ですか？",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "すでに持っているコンピューター",
         "text": "どのみち電源が入っている古いノートパソコン、デスクトップ、NAS なら、費用は収益アプリが使う追加の電力だけです。たいていはこれが最もお得です。まず収益アプリを自宅のネットワークからフェンスで隔ててください: <a href=\"{homeSecurityUrl}\">方法</a>。"
+      },
+      "os": {
+        "title": "ホームサーバー用のオペレーティングシステム",
+        "text": "Unraid は、ホームサーバーや NAS 向けの有料オペレーティングシステムです。Docker アプリを実行でき、CashPilotClub は Community Applications からインストールできます。Debian や Ubuntu などの無料の Linux でも、Docker Compose で CashPilotClub を実行できます。"
       },
       "pi": {
         "title": "Raspberry Pi などの ARM ボード",
@@ -601,6 +606,12 @@
       "network": "送金に使うネットワークでその取引所がトークンを扱っているか確認してください。誤ったネットワークで送ったトークンは失われることがあります。",
       "small": "まず少額を送り、着金を確認してから残りを送ってください。",
       "tax": "多くの国では、トークンの売却は課税対象です。CashPilotClub では、税務記録用に<a href=\"{incomeExportUrl}\">獲得した収益をエクスポート</a>できます。"
+    },
+    "tax": {
+      "title": "税務申告のためのツール",
+      "text": "暗号資産の税務ツールは、取引所やウォレットの履歴を取り込み、そこから税務レポートを作成します。",
+      "lead": "税務ツール:",
+      "offers": "CoinLedger はクーポン CRYPTOTAX10 で 10% 割引になります。CoinTracking は広告リンク経由で有料プランが 10% 割引になります。"
     },
     "eu": {
       "title": "EU の場合",

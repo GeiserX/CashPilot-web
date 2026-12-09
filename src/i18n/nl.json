@@ -431,6 +431,7 @@
       "caption": "Installaties op een thuisserver, van makkelijkst naar moeilijkst",
       "skills": "Benodigde kennis",
       "tools": "Benodigde middelen",
+      "licence": "Heb je een Unraid-licentie nodig?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Een computer die je al hebt",
         "text": "Een oude laptop, een desktop of een NAS die toch al aanstaat, kost je alleen de extra stroom die de verdien-apps gebruiken. Dat is meestal de beste deal. Scherm de verdien-apps eerst af van je thuisnetwerk: <a href=\"{homeSecurityUrl}\">zo doe je dat</a>."
+      },
+      "os": {
+        "title": "Een besturingssysteem voor een thuisserver",
+        "text": "Unraid is een betaald besturingssysteem voor een thuisserver of een NAS. Het draait Docker-apps, en CashPilotClub installeer je erop via Community Applications. Een gratis Linux, zoals Debian of Ubuntu, draait CashPilotClub ook, met Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi en andere ARM-borden",
@@ -601,6 +606,12 @@
       "network": "Controleer of het handelsplatform het token ondersteunt op het netwerk waarop je het verstuurt. Een token dat via het verkeerde netwerk is verstuurd, kan verloren gaan.",
       "small": "Stuur eerst een klein bedrag, en stuur de rest nadat dat is aangekomen.",
       "tax": "In veel landen is de verkoop van een token belastbaar. CashPilotClub kan <a href=\"{incomeExportUrl}\">exporteren wat je hebt verdiend</a> voor je belastingadministratie."
+    },
+    "tax": {
+      "title": "Tools voor je belastingaangifte",
+      "text": "Belastingtools voor crypto importeren de geschiedenis van je exchanges en wallets, en maken daar belastingrapporten van.",
+      "lead": "Belastingtools:",
+      "offers": "CoinLedger geeft 10% korting met de kortingscode CRYPTOTAX10. CoinTracking geeft 10% korting op zijn betaalde abonnementen via zijn betaalde link."
     },
     "eu": {
       "title": "In de EU",

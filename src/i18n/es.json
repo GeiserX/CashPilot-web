@@ -431,6 +431,7 @@
       "caption": "Instalación en un servidor casero, de la más fácil a la más difícil",
       "skills": "Conocimientos necesarios",
       "tools": "Lo que necesitas",
+      "licence": "¿Necesitas una licencia de Unraid?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Un ordenador que ya tienes",
         "text": "Un portátil viejo, un equipo de escritorio o un NAS que ya está encendido solo te cuesta la energía adicional que consumen las apps de ingresos. Suele ser la mejor opción. Primero aísla las apps de ingresos de tu red doméstica con una barrera: <a href=\"{homeSecurityUrl}\">cómo hacerlo</a>."
+      },
+      "os": {
+        "title": "Un sistema operativo para un servidor doméstico",
+        "text": "Unraid es un sistema operativo de pago para un servidor doméstico o un NAS. Ejecuta apps de Docker, y CashPilotClub se instala en él desde Community Applications. Un Linux gratuito, como Debian o Ubuntu, también ejecuta CashPilotClub con Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi y otras placas ARM",
@@ -601,6 +606,12 @@
       "network": "Comprueba que la plataforma admite el token en la red por la que lo envías. Un token enviado por la red equivocada puede perderse.",
       "small": "Envía primero una cantidad pequeña, y envía el resto cuando haya llegado.",
       "tax": "En muchos países, la venta de un token tributa. CashPilotClub puede <a href=\"{incomeExportUrl}\">exportar lo que has ganado</a> para tus registros fiscales."
+    },
+    "tax": {
+      "title": "Herramientas para tu declaración de impuestos",
+      "text": "Las herramientas fiscales para criptoactivos importan el historial de tus plataformas y monederos, y generan con él informes fiscales.",
+      "lead": "Herramientas fiscales:",
+      "offers": "CoinLedger ofrece un 10 % de descuento con el cupón CRYPTOTAX10. CoinTracking ofrece un 10 % de descuento en sus planes de pago a través de su enlace remunerado."
     },
     "eu": {
       "title": "En la UE",

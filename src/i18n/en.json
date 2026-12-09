@@ -431,6 +431,7 @@
       "caption": "Home server installs, from easiest to hardest",
       "skills": "Skills needed",
       "tools": "Tools needed",
+      "licence": "Need an Unraid licence?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "A computer you already own",
         "text": "An old laptop, a desktop or a NAS that is on anyway costs you only the extra power the earners use. That is usually the best deal. Fence the earners off from your home network first: <a href=\"{homeSecurityUrl}\">how</a>."
+      },
+      "os": {
+        "title": "An operating system for a home server",
+        "text": "Unraid is a paid operating system for a home server or a NAS. It runs Docker apps, and CashPilotClub installs on it from Community Applications. A free Linux, such as Debian or Ubuntu, runs CashPilotClub with Docker Compose too."
       },
       "pi": {
         "title": "Raspberry Pi and other ARM boards",
@@ -601,6 +606,12 @@
       "network": "Check that the venue lists the token on the network that you send it on. A token sent on the wrong network can be lost.",
       "small": "Send a small amount first, and send the rest after it arrives.",
       "tax": "In many countries a sale of a token is taxable. CashPilotClub can <a href=\"{incomeExportUrl}\">export what you earned</a> for your tax records."
+    },
+    "tax": {
+      "title": "Tools for your tax report",
+      "text": "Crypto tax tools import the history of your exchanges and wallets, and produce tax reports from it.",
+      "lead": "Tax tools:",
+      "offers": "CoinLedger gives 10% off with the coupon CRYPTOTAX10. CoinTracking gives 10% off its paid plans through its paid link."
     },
     "eu": {
       "title": "In the EU",

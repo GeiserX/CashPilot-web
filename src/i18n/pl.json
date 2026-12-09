@@ -431,6 +431,7 @@
       "caption": "Instalacja na serwerze domowym, od najłatwiejszej do najtrudniejszej",
       "skills": "Potrzebne umiejętności",
       "tools": "Potrzebny sprzęt",
+      "licence": "Potrzebujesz licencji Unraid?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Komputer, który już masz",
         "text": "Stary laptop, komputer stacjonarny lub NAS, który i tak jest włączony, kosztuje cię tylko dodatkowy prąd zużywany przez aplikacje zarobkowe. Zwykle to najlepsza opcja. Najpierw odgrodź aplikacje zarobkowe barierą od sieci domowej: <a href=\"{homeSecurityUrl}\">jak to zrobić</a>."
+      },
+      "os": {
+        "title": "System operacyjny dla serwera domowego",
+        "text": "Unraid to płatny system operacyjny dla serwera domowego lub NAS-a. Uruchamia aplikacje Docker, a CashPilotClub instaluje się na nim z Community Applications. Darmowy Linux, taki jak Debian lub Ubuntu, też uruchomi CashPilotClub z Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi i inne płytki ARM",
@@ -601,6 +606,12 @@
       "network": "Sprawdź, czy platforma obsługuje token w sieci, w której go wysyłasz. Token wysłany w niewłaściwej sieci może przepaść.",
       "small": "Najpierw wyślij małą kwotę, a resztę wyślij, gdy ta dotrze.",
       "tax": "W wielu krajach sprzedaż tokena podlega opodatkowaniu. CashPilotClub może <a href=\"{incomeExportUrl}\">wyeksportować twoje zarobki</a> do twojej dokumentacji podatkowej."
+    },
+    "tax": {
+      "title": "Narzędzia do zeznania podatkowego",
+      "text": "Narzędzia podatkowe dla kryptowalut importują historię twoich giełd i portfeli, a następnie tworzą na jej podstawie raporty podatkowe.",
+      "lead": "Narzędzia podatkowe:",
+      "offers": "CoinLedger daje 10% zniżki z kuponem CRYPTOTAX10. CoinTracking daje 10% zniżki na płatne plany przez swój link płatny."
     },
     "eu": {
       "title": "W UE",
