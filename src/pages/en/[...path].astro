@@ -8,7 +8,7 @@ import { liveEarners } from "../../lib/earners";
 
 export async function getStaticPaths() {
   const earners = liveEarners(await getData()).map((s) => `earners/${s.slug}`);
-  const routes = ["", "download", ...OSES.map((o) => `download/${o}`), "referrals", "privacy", "disclaimer", "hardware", "vps", "proxies", "cash-out", "pulse", "secure-setup", "is-this-a-botnet", "earners", ...earners];
+  const routes = ["", "download", ...OSES.map((o) => `download/${o}`), "security", "referrals", "privacy", "disclaimer", "hardware", "vps", "proxies", "cash-out", "pulse", "secure-setup", "is-this-a-botnet", "earners", ...earners];
   return routes.map((r) => ({ params: { path: r || undefined } }));
 }
 const target = Astro.params.path ? `/${Astro.params.path}/` : "/";

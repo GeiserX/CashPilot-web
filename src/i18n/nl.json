@@ -11,7 +11,8 @@
     "github": "GitHub",
     "download": "Downloaden",
     "main": "Hoofdmenu",
-    "stars": "sterren"
+    "stars": "sterren",
+    "security": "Beveiliging"
   },
   "lang": {
     "label": "Taal",
@@ -766,7 +767,8 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot heet nu CashPilotClub.",
-    "botnet": "Is this a botnet?"
+    "botnet": "Is this a botnet?",
+    "security": "Beveiliging"
   },
   "categories": {
     "bandwidth": "Bandbreedte delen",
@@ -962,6 +964,202 @@
     "report": {
       "title": "Found a problem?",
       "p1": "If you find a security issue in CashPilotClub, report it privately through a <a href=\"{advisoryUrl}\">GitHub security advisory</a>. For questions, use <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+    }
+  },
+  "security": {
+    "metaTitle": "Beveiliging",
+    "description": "Hoe CashPilotClub apps van derden isoleert, verhardt, per digest vastzet en ondertekent — met code, tests, eerlijke grenzen en vergelijking.",
+    "hero": {
+      "pill": "Afgeschermd, per digest vastgezet, ondertekend en open source",
+      "title": "Earners zijn closed-source apps van onbekenden. CashPilotClub draait ze alsof ze vijandig zijn.",
+      "lead": "Open source, GPL-3.0. Elke claim hieronder linkt naar de code en de test die hem waar houdt.",
+      "scope": "Dashboard standaard op loopback in Docker Compose (Unraid publiceert 8080 en 8081)."
+    },
+    "demo": {
+      "badge": "Live testdemo",
+      "title": "Dezelfde vijandige container, twee setups",
+      "lead": "Een onschadelijke canary met 10 probes test wat een earner kan bereiken onder CashPilotClub-standaarden vergeleken met een onbeveiligde stack.",
+      "comingSoon": "Democlip komt binnenkort",
+      "placeholderNote": "De opname en het openbare script om het zelf te draaien verschijnen hier zodra ze gepubliceerd zijn.",
+      "rerun": "Zelf uitvoeren"
+    },
+    "defaults": {
+      "title": "Wat vanaf de eerste start aan staat",
+      "lead": "Elke maatregel hieronder is actief bij een nieuwe Docker Compose-installatie zonder aanpassingen. Elke kaart linkt naar de code en test.",
+      "howWeTest": "Hoe we het testen",
+      "lastVerified": "Laatst geverifieerd op {date}",
+      "notYetVerified": "Nog niet geverifieerd",
+      "socket_proxy": {
+        "title": "Socket-proxy en geen privileged-modus",
+        "body": "In de Docker Compose-installatie raakt de worker nooit de ruwe Docker-socket aan. Een per digest vastgezette sockguard-proxy filtert elke API-aanroep en weigert privileged containers, host-namespaces en niet-vermelde mounts.",
+        "scope": "Bereik: Docker Compose (en nieuwe Unraid-proxy-installaties). Niet TrueNAS, niet Cosmos, niet de CasaOS-PR en niet oudere Unraid-installaties.",
+        "test": "CI controleert het proxybeleid van elk compose-bestand tegen de catalogus en bevestigt dat de worker-API privileged deploys weigert.",
+        "extra": "Weigering van privileged in worker-API"
+      },
+      "lan_fence": {
+        "title": "LAN-hek op nieuwe installaties",
+        "body": "Nieuwe installaties schermen earners af van je LAN, tailnet en cloudmetadata. Een nftables-tabel blokkeert RFC1918, CGNAT/tailnet, link-local metadata en de host zelf.",
+        "scope": "Bereik: nieuwe Docker-installaties. Bijgewerkte installaties behouden hun brug tot je het aanzet; Podman en niet-Docker-apps worden niet afgeschermd.",
+        "test": "Test het hek zelf vanuit het dashboard. Geautomatiseerde tests controleren de firewallregels en de moduskeuze bij nieuwe installaties.",
+        "extra": "Test het hek zelf vanuit het dashboard"
+      },
+      "min_capabilities": {
+        "title": "Minimale capabilities en verharding",
+        "body": "Elke earner verliest alle Linux-capabilities behalve die uit de catalogus, krijgt no-new-privileges en een proceslimiet.",
+        "scope": "Bereik: altijd actief voor elke uitgerolde earner-container, zonder uitschakelknop.",
+        "test": "Workertests dwingen cap_drop ALL, no-new-privileges, privileged=False en pids_limit af op elk deploy-pad."
+      },
+      "digest_pinning": {
+        "title": "Images vastgezet per digest",
+        "body": "Alle 30 uitrolbare catalogus-earner-images zijn vastgezet per digest.",
+        "scope": "Bereik: catalogus-images. Eigen aangepaste images worden verhard, maar niet door ons per digest vastgezet.",
+        "test": "CI faalt als een actieve of bèta catalogus-image geen @sha256-digest heeft."
+      },
+      "encrypted_logins": {
+        "title": "Inloggegevens versleuteld op schijf",
+        "body": "Providergegevens worden in rust versleuteld met Fernet in de UI-database. Je kunt de sleutel buiten de datamap plaatsen met CASHPILOT_ENCRYPTION_KEY_FILE.",
+        "scope": "Bereik: opgeslagen inloggegevens op schijf. Wachtwoorden uit docker inspect houden is opt-in via CASHPILOT_EARNER_SECRETS=file.",
+        "test": "Tests verifiëren sleutelopslag, privé-rechten, voorrang van externe sleutels en weigering bij opstarten met een verkeerde sleutel."
+      }
+    },
+    "layers": {
+      "title": "Lagen die je kunt toevoegen",
+      "lead": "Voeg gVisor of een Secure VM toe met één commando en maak het op dezelfde manier ongedaan. Niets wordt geforceerd op bestaande installaties.",
+      "gvisor": {
+        "title": "gVisor (user-space kernel per earner)",
+        "body": "Draait elke earner in een user-space kernel zodat een syscall-bug de hostkernel niet raakt. Eén commando om te installeren, controleren en ongedaan te maken.",
+        "cost": "Typische kosten: ongeveer 6× CPU-overhead bij syscall-intensieve workloads",
+        "scope": "Bereik: Docker op Linux. Niet ondersteund op Unraid of Docker Desktop.",
+        "link": "Lees de gVisor-gids"
+      },
+      "vm": {
+        "title": "Secure VM (één VM per computer)",
+        "body": "Plaatst de worker en zijn earners in een eigen virtuele machine met hardware-isolatie. Eén commando om te installeren, controleren en ongedaan te maken.",
+        "cost": "Typische kosten: 580 tot 810 MB RAM",
+        "scope": "Bereik: x86_64 Linux met KVM, of Windows 11 Pro Hyper-V op Desktop.",
+        "link": "Lees de Secure VM-gids"
+      }
+    },
+    "never": {
+      "title": "Wat we nooit zullen doen",
+      "lead": "Zes harde grenzen die we nooit overschrijden, zelfs niet voor gemak.",
+      "telemetry": {
+        "title": "Geen telemetrie",
+        "text": "Geen analytics, geen phone-home en de optionele versiecontrole stuurt geen identificatie."
+      },
+      "fee": {
+        "title": "Geen kosten",
+        "text": "Gratis GPL-3.0-software. CashPilotClub neemt geen deel van je opbrengst."
+      },
+      "keyServer": {
+        "title": "Geen sleutelserver",
+        "text": "We bewaren nooit je encryptiesleutels, wachtzinnen of seeds op een server onder ons beheer."
+      },
+      "keyRecovery": {
+        "title": "Geen sleutelherstel",
+        "text": "Als je je sleutel verliest, kunnen we je gegevens niet ontsleutelen. Maak een back-up van /data/.fernet_key."
+      },
+      "multiAccount": {
+        "title": "Geen multi-account-tooling",
+        "text": "We leveren nooit tools om accountlimieten per huishouden te omzeilen."
+      },
+      "paidRatings": {
+        "title": "Geen betaalde beoordelingen",
+        "text": "Providercijfers komen uit openbare criteria en zijn niet te koop."
+      },
+      "link": "Lees onze volledige belofte in SECURITY.md"
+    },
+    "verify": {
+      "title": "Verifieer ons",
+      "lead": "Onze images zijn ondertekend met Sigstore en bevatten een SBOM en build-provenance. Controleer de digest vóór gebruik.",
+      "cosignTitle": "Handtekeningen controleren met cosign",
+      "cosignText": "Los de tag eenmaal op naar een digest en verifieer die digest tegen onze GitHub Actions-buildworkflow.",
+      "signedScope": "Ondertekende images: cashpilot, cashpilot-worker, cashpilot-tunnel, xmrig, earnapp, anyone, krig en srbminer-multi. drumsergio/cashpilot-teneo-beacon is nog niet ondertekend.",
+      "sbomTitle": "Inspecteer SBOM en provenance",
+      "sbomText": "Elke CashPilotClub-image bevat een SPDX-SBOM en een build-provenance-attestatie.",
+      "guideLink": "Volledige verificatie-instructies in SECURITY.md",
+      "badgesTitle": "Openbare beveiligingscontroles",
+      "scorecardLabel": "OpenSSF Scorecard",
+      "bestPracticesLabel": "OpenSSF Best Practices",
+      "bestPracticesStatus": "In uitvoering",
+      "challengeTitle": "Breek door het hek",
+      "challengeText": "Vind in een labomgeving een omzeiling van het LAN-hek, het proxybeleid of de worker-API. Geldige meldingen krijgen een vermelding in onze Hall of Fame.",
+      "challengeLink": "Lees de regels en Hall of Fame in SECURITY.md"
+    },
+    "limits": {
+      "title": "Eerlijke grenzen",
+      "lead": "Vijf echte grenzen uit ons dreigingsmodel, zodat je met alle feiten kunt beslissen.",
+      "nestedPaths": "De socket-proxy is geen volledige root-grens als één toegestaan pad binnen een ander ligt (inclusief CASHPILOT_COMPOSE_DIR). Houd paden gescheiden.",
+      "rawSocket": "De ruwe Docker-socket bereikt nog de eenmalige cashpilot-migrate-container bij compose up en store-installaties zonder proxy (TrueNAS, Cosmos, oud Unraid).",
+      "compromisedWorker": "Een gecompromitteerde worker beheert nog zijn earners en kan een host-network NET_ADMIN-container starten, omdat de LAN-hek-helper die rechten nodig heeft.",
+      "sharedKernel": "Earners delen standaard de hostkernel. Kies voor gVisor of de Secure VM om die grens te sluiten.",
+      "hostRoot": "Root op de host kan alles lezen, en elke provider ziet het verkeer en IP dat hij huurt.",
+      "link": "Lees het volledige dreigingsmodel"
+    },
+    "compare": {
+      "title": "Hoe anderen vergelijken",
+      "lead": "Geen van de vier gecontroleerde concurrenten zet app-images per digest vast of ondertekent ze (money4band af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "igmCredit": "Ere wie ere toekomt: income-generator (IGM) voegde op 2026-12-04 een LAN-guard en sockguard-proxy toe in commit",
+      "colControl": "Maatregel",
+      "fullLink": "Lees de volledige vergelijking met bestandslinks",
+      "rows": {
+        "socket": {
+          "label": "Docker-socket",
+          "cp": "sockguard 3.0.0 (per digest); worker zonder ruwe socket. Eenmalige cashpilot-migrate bij compose up.",
+          "m4b": "Watchtower houdt ruwe socket vast",
+          "igm": "sockguard 2.4.6 (geen digest) via TCP 2375 als Guard aan staat; anders Watchtower met ruwe socket",
+          "ii": "4 docker:cli-helpers + Watchtower :nightly houden ruwe socket vast",
+          "cf": "Portainer CE :latest op alle interfaces + 2 Watchtowers"
+        },
+        "hardening": {
+          "label": "Earner-verharding",
+          "cp": "cap_drop ALL, no-new-privileges, pids 512, privileged geweigerd",
+          "m4b": "no-new-privileges op niet-privileged apps",
+          "igm": "Geen op app-services",
+          "ii": "Geen (Ebesucher seccomp=unconfined)",
+          "cf": "Geen"
+        },
+        "lan": {
+          "label": "LAN-isolatie",
+          "cp": "nftables-hek aan voor nieuwe Docker-installaties",
+          "m4b": "Eigen bridge-subnet (blokkeert LAN niet)",
+          "igm": "IGM Guard: aan voor nieuwe installaties, legacy voor upgrades",
+          "ii": "Geen",
+          "cf": "Geen"
+        },
+        "pinning": {
+          "label": "Image-pinning",
+          "cp": "30/30 uitrolbare catalogus-images per digest vastgezet",
+          "m4b": "14 :latest",
+          "igm": "Meestal zonder tag (:latest)",
+          "ii": "Meestal :latest",
+          "cf": ":latest of zonder tag"
+        },
+        "signing": {
+          "label": "Ondertekend / SBOM / provenance",
+          "cp": "Ja / Ja / Ja (Sigstore)",
+          "m4b": "Nee",
+          "igm": "Nee (SHA256SUMS uit dezelfde release)",
+          "ii": "Nee",
+          "cf": "Nee"
+        },
+        "reporting": {
+          "label": "Privé kwetsbaarheden melden",
+          "cp": "Aan (8 repo's + security.txt)",
+          "m4b": "Uit",
+          "igm": "Uit",
+          "ii": "Uit",
+          "cf": "Uit"
+        }
+      }
+    },
+    "report": {
+      "title": "Een probleem melden",
+      "lead": "Open geen openbare issue voor een beveiligingsfout. Gebruik onze privékanalen uit security.txt.",
+      "advisoryLabel": "CashPilotClub-meldingen (voorkeur)",
+      "siteAdvisoryLabel": "Website-meldingen",
+      "emailLabel": "E-mail",
+      "policyLabel": "Beleid en RFC 9116-bestand"
     }
   }
 }
