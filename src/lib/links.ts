@@ -69,6 +69,7 @@ export const docs = {
 export const social = {
   x: "https://x.com/CashPilotClub",
   xHandle: "@CashPilotClub",
+  discord: "https://discord.gg/UzsZYAh2yk",
 };
 
 export const feeds = {

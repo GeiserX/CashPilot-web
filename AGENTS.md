@@ -1,6 +1,6 @@
 # AGENTS.md: cashpilot.club
 
-The website of CashPilot. Astro, static, built by `.github/workflows/pages.yml` and served by GitHub Pages at https://cashpilot.club. The README explains the build, the checks, the 20 languages and the layout; read it first.
+The website of CashPilotClub (formerly CashPilot; the repos, images and identifiers keep the old name). Astro, static, built by `.github/workflows/pages.yml` and served by GitHub Pages at https://cashpilot.club. The README explains the build, the checks, the 20 languages and the layout; read it first.
 
 ## Commands
 

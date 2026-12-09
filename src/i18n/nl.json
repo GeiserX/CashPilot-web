@@ -1,12 +1,12 @@
 {
   "meta": {
-    "siteName": "CashPilot",
-    "titleSuffix": "CashPilot",
-    "ogImageAlt": "CashPilot: zet je ongebruikte hardware aan het werk en bekijk elke uitbetaling in één dashboard."
+    "siteName": "CashPilotClub",
+    "titleSuffix": "CashPilotClub",
+    "ogImageAlt": "CashPilotClub: zet je ongebruikte hardware aan het werk en bekijk elke uitbetaling in één dashboard."
   },
   "nav": {
     "skip": "Naar de inhoud",
-    "home": "CashPilot-startpagina",
+    "home": "CashPilotClub-startpagina",
     "docs": "Docs",
     "github": "GitHub",
     "download": "Downloaden",
@@ -33,13 +33,13 @@
     "more": "Zo werken verwijzingslinks"
   },
   "home": {
-    "title": "CashPilot: elke inkomstenbron, elke machine, één overzicht",
-    "description": "Gratis opensourcesoftware die diensten voor bandbreedte delen, DePIN, mining, GPU en opslag op je eigen machines draait en elke uitbetaling in één dashboard toont. CashPilot kan deze apps afschermen van je thuisnetwerk, zodat ze het internet bereiken en verder niets.",
+    "title": "CashPilotClub: elke inkomstenbron, elke machine, één overzicht",
+    "description": "Gratis opensourcesoftware die diensten voor bandbreedte delen, DePIN, mining, GPU en opslag op je eigen machines draait en elke uitbetaling in één dashboard toont. CashPilotClub kan deze apps afschermen van je thuisnetwerk, zodat ze het internet bereiken en verder niets.",
     "hero": {
       "pill": "Gratis en open source, GPL-3.0",
       "title": "Zet je ongebruikte hardware aan het werk.",
       "titleAccent": "Bekijk elke uitbetaling in één dashboard.",
-      "lead": "CashPilot richt apps voor bandbreedte delen, DePIN, mining, GPU en opslag in op de computers die je al hebt, en houdt bij wat elke app je uitbetaalt.",
+      "lead": "CashPilotClub richt apps voor bandbreedte delen, DePIN, mining, GPU en opslag in op de computers die je al hebt, en houdt bij wat elke app je uitbetaalt.",
       "claims": {
         "machines": "Al je machines in één overzicht",
         "fence": "Kan apps buiten je thuisnetwerk houden",
@@ -47,12 +47,12 @@
       },
       "download": "Downloaden",
       "selfhost": "Zelf hosten met Docker",
-      "expect": "CashPilot betaalt je niet. Dat doen de aanbieders. Je inkomsten hangen af van je land, je verbinding en je hardware.",
-      "imageAlt": "Het CashPilot-dashboard: het saldo, de inkomsten van vandaag en deze maand, de diensten op elke machine en de inkomsten per dag.",
-      "imageAltMobile": "Het CashPilot-dashboard op een telefoon: het saldo en de inkomsten van vandaag en deze maand."
+      "expect": "CashPilotClub betaalt je niet. Dat doen de aanbieders. Je inkomsten hangen af van je land, je verbinding en je hardware.",
+      "imageAlt": "Het CashPilotClub-dashboard: het saldo, de inkomsten van vandaag en deze maand, de diensten op elke machine en de inkomsten per dag.",
+      "imageAltMobile": "Het CashPilotClub-dashboard op een telefoon: het saldo en de inkomsten van vandaag en deze maand."
     },
     "stats": {
-      "label": "CashPilot in cijfers",
+      "label": "CashPilotClub in cijfers",
       "stars": "GitHub-sterren",
       "pulls": "Docker-pulls",
       "services": "ondersteunde diensten",
@@ -72,16 +72,16 @@
       "lead": "Drie stappen, en geen account bij ons.",
       "steps": {
         "install": {
-          "title": "Installeer CashPilot",
+          "title": "Installeer CashPilotClub",
           "text": "Gebruik de desktop-app op één computer. Of draai de server met Docker op een thuisserver, NAS of Raspberry Pi."
         },
         "pick": {
           "title": "Kies je diensten",
-          "text": "Kies uit de catalogus, meld je aan bij de aanbieder en plak je inloggegevens. Diensten met een Docker-image start CashPilot in een eigen container. Bij de andere leest het je saldo uit."
+          "text": "Kies uit de catalogus, meld je aan bij de aanbieder en plak je inloggegevens. Diensten met een Docker-image start CashPilotClub in een eigen container. Bij de andere leest het je saldo uit."
         },
         "watch": {
           "title": "Volg elke uitbetaling",
-          "text": "CashPilot leest je saldi elk uur uit en bewaart de geschiedenis. Daalt een saldo, dan vraagt het of je bent uitbetaald."
+          "text": "CashPilotClub leest je saldi elk uur uit en bewaart de geschiedenis. Daalt een saldo, dan vraagt het of je bent uitbetaald."
         }
       }
     },
@@ -120,10 +120,10 @@
     "tour": {
       "demo": {
         "title": "Rondleiding bij de eerste start",
-        "lead": "Een video zonder geluid van een nieuwe CashPilot-installatie met demogegevens.",
+        "lead": "Een video zonder geluid van een nieuwe CashPilotClub-installatie met demogegevens.",
         "transcript": "Lees de rondleiding",
         "steps": {
-          "welcome": "Open CashPilot na installatie en start de welkomstwizard.",
+          "welcome": "Open CashPilotClub na installatie en start de welkomstwizard.",
           "account": "Maak het eigenaarsaccount aan met het eenmalige configuratietoken uit de serverlogs.",
           "providers": "Bekijk de optionele aanmeldingen bij aanbieders en ga verder.",
           "services": "Open ‘Diensten toevoegen’ en kies welke categorieën je wilt instellen."
@@ -148,12 +148,12 @@
       },
       "desktop": {
         "title": "Desktop-app",
-        "text": "Het volledige dashboard in een venster op Windows, macOS of Linux. De app kan ook verbinden met een CashPilot-server die je al draait.",
-        "alt": "CashPilot Desktop op macOS, met het saldo en de inkomsten van vandaag en deze maand."
+        "text": "Het volledige dashboard in een venster op Windows, macOS of Linux. De app kan ook verbinden met een CashPilotClub-server die je al draait.",
+        "alt": "CashPilotClub Desktop op macOS, met het saldo en de inkomsten van vandaag en deze maand."
       },
       "android": {
         "title": "Begeleidende Android-app",
-        "text": "Houdt de verdien-apps op je telefoon in de gaten en meldt hun status aan je CashPilot-server of desktop-app.",
+        "text": "Houdt de verdien-apps op je telefoon in de gaten en meldt hun status aan je CashPilotClub-server of desktop-app.",
         "alt": "Het startscherm van de Android-app: alle zes verdien-apps draaien, met de data die elk in 24 uur gebruikte."
       }
     },
@@ -176,26 +176,26 @@
         "title": "Geen account bij ons",
         "text": "Geen registratie en geen e-mail. Je meldt je alleen aan bij de aanbieders die je kiest."
       },
-      "funding": "Hoe wordt het betaald? Sommige links naar aanbieders zijn verwijzingslinks. Als je je via zo'n link aanmeldt, kan de aanbieder het CashPilot-project een beloning betalen. Die gaat niet af van je inkomsten."
+      "funding": "Hoe wordt het betaald? Sommige links naar aanbieders zijn verwijzingslinks. Als je je via zo'n link aanmeldt, kan de aanbieder het CashPilotClub-project een beloning betalen. Die gaat niet af van je inkomsten."
     },
     "control": {
       "title": "Jij houdt de controle",
-      "lead": "CashPilot draait op je machines. Je ziet wat het doet en kunt het op elk moment stoppen.",
+      "lead": "CashPilotClub draait op je machines. Je ziet wat het doet en kunt het op elk moment stoppen.",
       "logins": {
         "title": "Je inloggegevens blijven op je machine",
-        "text": "CashPilot bewaart ze versleuteld in zijn eigen database. Elke login gaat alleen naar de dienst die hem nodig heeft."
+        "text": "CashPilotClub bewaart ze versleuteld in zijn eigen database. Elke login gaat alleen naar de dienst die hem nodig heeft."
       },
       "containers": {
         "title": "Elke dienst in een eigen container",
-        "text": "Elke dienst die CashPilot start, draait los van de andere, zonder extra rechten en met een limiet op het aantal processen."
+        "text": "Elke dienst die CashPilotClub start, draait los van de andere, zonder extra rechten en met een limiet op het aantal processen."
       },
       "lan": {
         "title": "Afgeschermd van je thuisnetwerk",
-        "text": "CashPilot kan de apps die het draait afschermen van je thuisnetwerk, zodat ze het internet bereiken en verder niets. <a href=\"{securityUrl}\">Je thuisnetwerk beschermen</a>."
+        "text": "CashPilotClub kan de apps die het draait afschermen van je thuisnetwerk, zodat ze het internet bereiken en verder niets. <a href=\"{securityUrl}\">Je thuisnetwerk beschermen</a>."
       },
       "stop": {
         "title": "Stop alles op elk moment",
-        "text": "Eén klik stopt of verwijdert een dienst. Een handleiding laat zien hoe je CashPilot volledig verwijdert."
+        "text": "Eén klik stopt of verwijdert een dienst. Een handleiding laat zien hoe je CashPilotClub volledig verwijdert."
       },
       "ratings": "Elke aanbieder krijgt een cijfer van A tot F op dezelfde tien vragen, en elk antwoord linkt naar de bron.",
       "ratingsLink": "Bekijk de cijfers van de aanbieders"
@@ -243,15 +243,15 @@
       "signup": "Aanmelden",
       "signupLabel": "Aanmelden bij {name} (verwijzingslink)",
       "signupLabelPlain": "Aanmelden bij {name}",
-      "guideLabel": "CashPilot-handleiding voor {name}",
+      "guideLabel": "CashPilotClub-handleiding voor {name}",
       "all": "Alle {count} diensten in de docs",
       "referrals": "Alle verwijzingslinks",
       "notStatedNote": "– betekent dat de catalogus het niet vermeldt."
     },
     "compare": {
-      "title": "CashPilot vergeleken",
+      "title": "CashPilotClub vergeleken",
       "lead": "Feiten over de andere opensourcetools die meerdere van deze diensten draaien. Gecontroleerd op {date}.",
-      "caption": "CashPilot en andere opensourcetools, functie voor functie",
+      "caption": "CashPilotClub en andere opensourcetools, functie voor functie",
       "feature": "Functie",
       "rows": {
         "license": "Licentie",
@@ -276,7 +276,7 @@
         "partly": "Deels",
         "updaterHardened": "Nee, maar de updater is beveiligd"
       },
-      "security": "Veiligheid staat bij CashPilot voorop. Elke dienst die het start, draait beveiligd, en CashPilot kan deze apps afschermen van je thuisnetwerk, zodat ze het internet bereiken en verder niets. <a href=\"{securityUrl}\">Lees de standaard beveiligingsinstellingen</a>.",
+      "security": "Veiligheid staat bij CashPilotClub voorop. Elke dienst die het start, draait beveiligd, en CashPilotClub kan deze apps afschermen van je thuisnetwerk, zodat ze het internet bereiken en verder niets. <a href=\"{securityUrl}\">Lees de standaard beveiligingsinstellingen</a>.",
       "more": "Volledige vergelijking met een bron voor elke cel"
     },
     "faq": {
@@ -284,7 +284,7 @@
       "items": {
         "slow": {
           "q": "Wordt mijn internet er trager van?",
-          "a": "Dat kan. Bandbreedtediensten sturen verkeer van andere bedrijven via je verbinding, dus ze gebruiken een deel van je upload en download. CashPilot toont het netwerkgebruik van elke machine, zodat je ziet wat het meest gebruikt en dat kunt stoppen."
+          "a": "Dat kan. Bandbreedtediensten sturen verkeer van andere bedrijven via je verbinding, dus ze gebruiken een deel van je upload en download. CashPilotClub toont het netwerkgebruik van elke machine, zodat je ziet wat het meest gebruikt en dat kunt stoppen."
         },
         "legal": {
           "q": "Is het legaal?",
@@ -292,7 +292,7 @@
         },
         "safe": {
           "q": "Is het veilig?",
-          "a": "Bandbreedtediensten laten verkeer van anderen je IP-adres gebruiken, dus lees eerst de voorwaarden van elke aanbieder. CashPilot draait elke dienst die het start in een eigen container en kan die afschermen van je thuisnetwerk, zodat die het internet bereikt en verder niets. Lees <a href=\"{securityUrl}\">Je thuisnetwerk beschermen</a> voordat je begint."
+          "a": "Bandbreedtediensten laten verkeer van anderen je IP-adres gebruiken, dus lees eerst de voorwaarden van elke aanbieder. CashPilotClub draait elke dienst die het start in een eigen container en kan die afschermen van je thuisnetwerk, zodat die het internet bereikt en verder niets. Lees <a href=\"{securityUrl}\">Je thuisnetwerk beschermen</a> voordat je begint."
         },
         "earn": {
           "q": "Hoeveel ga ik verdienen?",
@@ -300,19 +300,19 @@
         },
         "free": {
           "q": "Waarom is het gratis?",
-          "a": "CashPilot is vrije software onder de GPL-3.0-licentie, gemaakt door de bijdragers. Sommige links naar aanbieders zijn verwijzingslinks, en de beloningen daarvan helpen het project te financieren. <a href=\"{referralsUrl}\">Zo werken verwijzingslinks</a>."
+          "a": "CashPilotClub is vrije software onder de GPL-3.0-licentie, gemaakt door de bijdragers. Sommige links naar aanbieders zijn verwijzingslinks, en de beloningen daarvan helpen het project te financieren. <a href=\"{referralsUrl}\">Zo werken verwijzingslinks</a>."
         },
         "docker": {
           "q": "Heb ik Docker nodig?",
-          "a": "Ja, voor de diensten die CashPilot start, want die draaien in containers. De desktop-app werkt met Docker of Podman, en de installatiewizard helpt je Docker te installeren. De Android-app heeft geen Docker nodig, maar meldt zich bij een CashPilot-server of desktop-app."
+          "a": "Ja, voor de diensten die CashPilotClub start, want die draaien in containers. De desktop-app werkt met Docker of Podman, en de installatiewizard helpt je Docker te installeren. De Android-app heeft geen Docker nodig, maar meldt zich bij een CashPilotClub-server of desktop-app."
         },
         "pi": {
           "q": "Draait het op een Raspberry Pi?",
-          "a": "Ja, op een Pi 3, 4 of 5 met het 64-bitsysteem. De meeste diensten publiceren een versie voor ARM, en CashPilot controleert voor de installatie of een dienst op je CPU draait. <a href=\"{armUrl}\">Draaien op ARM</a>."
+          "a": "Ja, op een Pi 3, 4 of 5 met het 64-bitsysteem. De meeste diensten publiceren een versie voor ARM, en CashPilotClub controleert voor de installatie of een dienst op je CPU draait. <a href=\"{armUrl}\">Draaien op ARM</a>."
         },
         "data": {
-          "q": "Ziet het CashPilot-project mijn inloggegevens of inkomsten?",
-          "a": "Nee. CashPilot draait op je machines en stuurt niets naar het project. Je inloggegevens blijven in je eigen CashPilot, versleuteld in de database. <a href=\"{privacyUrl}\">Privacy</a>."
+          "q": "Ziet het CashPilotClub-project mijn inloggegevens of inkomsten?",
+          "a": "Nee. CashPilotClub draait op je machines en stuurt niets naar het project. Je inloggegevens blijven in je eigen CashPilotClub, versleuteld in de database. <a href=\"{privacyUrl}\">Privacy</a>."
         }
       }
     },
@@ -325,9 +325,9 @@
     }
   },
   "download": {
-    "title": "CashPilot downloaden",
-    "metaTitle": "CashPilot downloaden voor Windows, macOS, Linux, Android en Docker",
-    "description": "Gratis downloads van CashPilot voor Windows, macOS, Linux en Android, en de Docker-server voor thuisservers, NAS en Raspberry Pi. Geen account nodig.",
+    "title": "CashPilotClub downloaden",
+    "metaTitle": "CashPilotClub downloaden voor Windows, macOS, Linux, Android en Docker",
+    "description": "Gratis downloads van CashPilotClub voor Windows, macOS, Linux en Android, en de Docker-server voor thuisservers, NAS en Raspberry Pi. Geen account nodig.",
     "lead": "Kies je systeem. Elke download is gratis. Geen account, geen e-mail, geen registratie.",
     "pickerLabel": "Kies je systeem",
     "detected": "Jouw systeem",
@@ -363,8 +363,8 @@
     },
     "runtime": "De diensten draaien in containers. De app werkt met Docker of Podman, en de installatiewizard helpt je Docker te installeren als het ontbreekt.",
     "windows": {
-      "metaTitle": "CashPilot downloaden voor Windows",
-      "title": "CashPilot Desktop voor Windows",
+      "metaTitle": "CashPilotClub downloaden voor Windows",
+      "title": "CashPilotClub Desktop voor Windows",
       "installer": "Download het installatieprogramma",
       "installerType": "Installatieprogramma (.exe)",
       "portable": "Draagbare versie",
@@ -376,8 +376,8 @@
       "verify": "In PowerShell:"
     },
     "macos": {
-      "metaTitle": "CashPilot downloaden voor macOS",
-      "title": "CashPilot Desktop voor macOS",
+      "metaTitle": "CashPilotClub downloaden voor macOS",
+      "title": "CashPilotClub Desktop voor macOS",
       "button": "Downloaden voor Mac",
       "type": "Zip-bestand",
       "arch": "Apple silicon (M1 en nieuwer).",
@@ -387,33 +387,33 @@
       "verify": "In Terminal:"
     },
     "linux": {
-      "metaTitle": "CashPilot downloaden voor Linux",
-      "title": "CashPilot Desktop voor Linux",
+      "metaTitle": "CashPilotClub downloaden voor Linux",
+      "title": "CashPilotClub Desktop voor Linux",
       "button": "Downloaden voor Linux",
       "type": "tar.gz-archief",
       "arch": "x86_64 (64-bit pc).",
       "minimum": "Vereist glibc 2.34 of nieuwer: Ubuntu 22.04, Debian 12 of nieuwer.",
-      "requires": "Vereist GTK 3 en WebKitGTK 4.1. Pak het archief uit en start CashPilot Desktop.",
+      "requires": "Vereist GTK 3 en WebKitGTK 4.1. Pak het archief uit en start CashPilotClub Desktop.",
       "server": "Zet je een server of een Raspberry Pi op? <a href=\"{dockerUrl}\">Gebruik Docker</a>.",
       "verify": "In een terminal:"
     },
     "android": {
-      "metaTitle": "CashPilot downloaden voor Android",
-      "title": "CashPilot voor Android",
+      "metaTitle": "CashPilotClub downloaden voor Android",
+      "title": "CashPilotClub voor Android",
       "button": "Download de APK",
       "type": "APK-bestand",
       "requires": "Android 8.0 of nieuwer. Je telefoon vraagt je om installaties vanuit je browser toe te staan.",
-      "what": "De Android-app houdt de verdien-apps op je telefoon in de gaten en meldt hun status aan je CashPilot-server of desktop-app. De app heeft een van die twee nodig om zich bij te melden.",
+      "what": "De Android-app houdt de verdien-apps op je telefoon in de gaten en meldt hun status aan je CashPilotClub-server of desktop-app. De app heeft een van die twee nodig om zich bij te melden.",
       "qr": "Scan met je telefoon om de APK te downloaden.",
       "qrAlt": "QR-code voor de downloadlink van de Android-APK",
       "stores": "Niet in Google Play. F-Droid: binnenkort."
     },
     "docker": {
-      "metaTitle": "CashPilot zelf hosten met Docker",
-      "title": "CashPilot-server met Docker",
+      "metaTitle": "CashPilotClub zelf hosten met Docker",
+      "title": "CashPilotClub-server met Docker",
       "lead": "Voor een thuisserver, een NAS, een Raspberry Pi of elke machine die aan blijft. Je opent het dashboard in een browser.",
       "requires": "Vereist Docker met Compose, op Linux, macOS of Windows, amd64 of arm64.",
-      "step1": "Download het compose-bestand en start CashPilot:",
+      "step1": "Download het compose-bestand en start CashPilotClub:",
       "step2": "Toon het installatietoken:",
       "step3": "Open {url} en voer het token in. De installatiewizard doet de rest.",
       "viewSource": "Lees het compose-bestand voordat je het uitvoert",
@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Installeer de twee CashPilot-sjablonen uit Community Applications.",
+          "text": "Installeer de twee CashPilotClub-sjablonen uit Community Applications.",
           "skills": "Niets meer dan het tabblad Apps van Unraid",
           "tools": "Een Unraid-server"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Zoek CashPilot in Discover Apps, in de community-train.",
+          "text": "Zoek CashPilotClub in Discover Apps, in de community-train.",
           "skills": "Niets meer dan de apps-pagina van TrueNAS",
           "tools": "Een TrueNAS SCALE-server"
         },
@@ -471,13 +471,13 @@
       "tools": "Benodigde middelen",
       "desktop": {
         "title": "Desktop-app",
-        "text": "CashPilot in een venster op je computer. De app draait de diensten op die computer en toont het dashboard.",
+        "text": "CashPilotClub in een venster op je computer. De app draait de diensten op die computer en toont het dashboard.",
         "skills": "Geen",
         "tools": "Een Windows-, Mac- of Linux-computer die aan blijft"
       },
       "server": {
         "title": "Server met Docker",
-        "text": "CashPilot op een thuisserver, NAS of Raspberry Pi. De server kan meerdere machines beheren vanuit één dashboard.",
+        "text": "CashPilotClub op een thuisserver, NAS of Raspberry Pi. De server kan meerdere machines beheren vanuit één dashboard.",
         "skills": "Basiskennis van de terminal",
         "tools": "Een machine met Docker die aan blijft"
       },
@@ -485,30 +485,30 @@
         "title": "Begeleidende Android-app",
         "text": "Houdt de verdien-apps op je telefoon in de gaten en voegt de telefoon toe aan je dashboard.",
         "skills": "Geen",
-        "tools": "Een Android-telefoon en een CashPilot-server of desktop-app"
+        "tools": "Een Android-telefoon en een CashPilotClub-server of desktop-app"
       }
     },
     "more": {
       "title": "Meer manieren om te koppelen",
       "mcp": {
         "title": "MCP-server voor AI-assistenten",
-        "text": "Laat een AI-assistent je CashPilot-status en inkomsten lezen. Versie {version}, voor Windows, macOS en Linux."
+        "text": "Laat een AI-assistent je CashPilotClub-status en inkomsten lezen. Versie {version}, voor Windows, macOS en Linux."
       },
       "ha": {
         "title": "Home Assistant-integratie",
-        "text": "Toont je CashPilot-inkomsten en -diensten in Home Assistant."
+        "text": "Toont je CashPilotClub-inkomsten en -diensten in Home Assistant."
       }
     }
   },
   "hardware": {
-    "title": "Hardware voor CashPilot",
-    "metaTitle": "Hardware waarop CashPilot draait",
-    "description": "Op welke hardware CashPilot en zijn verdien-apps draaien, en hoe je controleert of een nieuw apparaat zichzelf kan terugverdienen.",
+    "title": "Hardware voor CashPilotClub",
+    "metaTitle": "Hardware waarop CashPilotClub draait",
+    "description": "Op welke hardware CashPilotClub en zijn verdien-apps draaien, en hoe je controleert of een nieuw apparaat zichzelf kan terugverdienen.",
     "lead": "Je hebt geen nieuwe hardware nodig. Een machine die toch al de hele dag aanstaat, is de goedkoopste plek om verdien-apps te draaien. Koop alleen een apparaat als de cijfers voor jou kloppen.",
     "buyAt": "Kopen bij:",
     "check": {
       "title": "Controleer de cijfers voordat je koopt",
-      "p1": "De meeste apparaten verdienen zichzelf nooit terug. CashPilot belooft geen inkomsten, en niets op deze pagina is een gangbaar resultaat.",
+      "p1": "De meeste apparaten verdienen zichzelf nooit terug. CashPilotClub belooft geen inkomsten, en niets op deze pagina is een gangbaar resultaat.",
       "p2": "Schat voordat je koopt de stroomkosten van het apparaat. Vermenigvuldig het verbruik aan het stopcontact in watt met 730 uur, deel door 1.000 en vermenigvuldig met je prijs per kWh. Een apparaat van 10 W verbruikt bijvoorbeeld 7,3 kWh per maand, wat 2,19 kost bij 0,30 per kWh. Vergelijk die kosten met wat je verwacht dat het apparaat verdient, en zie de inkomstencijfers van een verkoper als het beste geval. Zodra het apparaat draait, vul je het verbruik aan het stopcontact in op zijn rij in de tabel Machines op de Vloot-pagina. Het blok <a href=\"{runningCostsUrl}\">Lopende kosten</a> zet die kosten dan af tegen wat het apparaat echt heeft verdiend, en toont bij welke stroomprijs het quitte speelt."
     },
     "items": {
@@ -518,40 +518,40 @@
       },
       "pi": {
         "title": "Raspberry Pi en andere ARM-borden",
-        "text": "Een klein ARM-bord verbruikt weinig stroom en draait de CashPilot-worker. Niet elke verdien-app heeft een image voor ARM. Bekijk de <a href=\"{armUrl}\">lijst met diensten op ARM</a> voordat je koopt."
+        "text": "Een klein ARM-bord verbruikt weinig stroom en draait de CashPilotClub-worker. Niet elke verdien-app heeft een image voor ARM. Bekijk de <a href=\"{armUrl}\">lijst met diensten op ARM</a> voordat je koopt."
       },
       "minipc": {
         "title": "Een mini-pc met een x86-processor",
-        "text": "Een kleine mini-pc, bijvoorbeeld een met een Intel N100-processor, draait elke dienst die CashPilot uitrolt, behalve de diensten die een GPU nodig hebben. Meet het verbruik aan het stopcontact: dat hangt af van het model, de voeding en de schijven."
+        "text": "Een kleine mini-pc, bijvoorbeeld een met een Intel N100-processor, draait elke dienst die CashPilotClub uitrolt, behalve de diensten die een GPU nodig hebben. Meet het verbruik aan het stopcontact: dat hangt af van het model, de voeding en de schijven."
       },
       "bitaxe": {
         "title": "Bitaxe en andere kleine Bitcoin-miners",
-        "text": "Solo minen met een kleine miner is een loterij. Een miner met 1,2 TH/s heeft ongeveer 1 kans op 16.000 per jaar om een block te vinden. Dat cijfer deelt de hashes van de miner in een jaar door de hashes die één block nodig heeft (de difficulty × 2³²). Het gebruikt de netwerk-difficulty die <a href=\"https://mempool.space/mining\">mempool.space</a> op 27 november 2026 toonde (145,09 T). De meeste eigenaren vinden er nooit een. Een pool betaalt in plaats daarvan kleine, regelmatige bedragen. CashPilot leest <a href=\"{miningDevicesUrl}\">Bitaxe en andere AxeOS-miners</a> op je netwerk uit."
+        "text": "Solo minen met een kleine miner is een loterij. Een miner met 1,2 TH/s heeft ongeveer 1 kans op 16.000 per jaar om een block te vinden. Dat cijfer deelt de hashes van de miner in een jaar door de hashes die één block nodig heeft (de difficulty × 2³²). Het gebruikt de netwerk-difficulty die <a href=\"https://mempool.space/mining\">mempool.space</a> op 27 november 2026 toonde (145,09 T). De meeste eigenaren vinden er nooit een. Een pool betaalt in plaats daarvan kleine, regelmatige bedragen. CashPilotClub leest <a href=\"{miningDevicesUrl}\">Bitaxe en andere AxeOS-miners</a> op je netwerk uit."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Een Deeper Connect is een router die verdient op het Deeper Network. Je koopt eerst het apparaat, voor ongeveer $200 tot $500. CashPilot draait het niet en leest het niet uit. De CashPilot-catalogus verwacht dat het {low} tot {high} per maand verdient, uitbetaald in {token}, een token waarvan de prijs kan dalen. De beloningen hangen ook af van een kredietscore die langzaam groeit. Het verdient zichzelf misschien nooit terug."
+        "text": "Een Deeper Connect is een router die verdient op het Deeper Network. Je koopt eerst het apparaat, voor ongeveer $200 tot $500. CashPilotClub draait het niet en leest het niet uit. De CashPilotClub-catalogus verwacht dat het {low} tot {high} per maand verdient, uitbetaald in {token}, een token waarvan de prijs kan dalen. De beloningen hangen ook af van een kredietscore die langzaam groeit. Het verdient zichzelf misschien nooit terug."
       },
       "devices": {
         "title": "Apparaten voor andere netwerken",
-        "text": "Sommige netwerken betalen voor een apparaat dat je buiten of in een raam zet, zoals een WeatherXM-weerstation of een GEODNET-satellietbasisstation. CashPilot draait deze apparaten niet en leest ze niet uit. We hebben geen gemeten terugverdientijd voor ze. Hun beloningen hangen af van waar je het apparaat neerzet en hoeveel anderen er in de buurt staan. Ze worden uitbetaald in het eigen token van elk netwerk, en de prijs daarvan kan dalen."
+        "text": "Sommige netwerken betalen voor een apparaat dat je buiten of in een raam zet, zoals een WeatherXM-weerstation of een GEODNET-satellietbasisstation. CashPilotClub draait deze apparaten niet en leest ze niet uit. We hebben geen gemeten terugverdientijd voor ze. Hun beloningen hangen af van waar je het apparaat neerzet en hoeveel anderen er in de buurt staan. Ze worden uitbetaald in het eigen token van elk netwerk, en de prijs daarvan kan dalen."
       }
     },
     "deeperLink": "Deeper Connect-winkel",
     "deeperDisclosure": "Als je via deze link koopt, betaalt Deeper het project een commissie. Je betaalt daardoor niet meer.",
     "how": {
       "title": "Hoe we winkellinks kiezen",
-      "p1": "Elke winkellink gaat naar de eigen pagina van de winkel, en de winkels staan in alfabetische volgorde. Als het project een affiliatecode bij een winkel heeft, staat er bij de link \"Betaalde link\", met daarnaast een directe link zonder de code. Beide openen dezelfde pagina. Een link naar een dienst in de CashPilot-catalogus, zoals Deeper Network, bevat altijd de verwijzingscode van het project. De commissie verandert niets aan je prijs, de volgorde of wat er op deze pagina staat."
+      "p1": "Elke winkellink gaat naar de eigen pagina van de winkel, en de winkels staan in alfabetische volgorde. Als het project een affiliatecode bij een winkel heeft, staat er bij de link \"Betaalde link\", met daarnaast een directe link zonder de code. Beide openen dezelfde pagina. Een link naar een dienst in de CashPilotClub-catalogus, zoals Deeper Network, bevat altijd de verwijzingscode van het project. De commissie verandert niets aan je prijs, de volgorde of wat er op deze pagina staat."
     }
   },
   "vps": {
-    "title": "CashPilot op een VPS",
-    "metaTitle": "CashPilot draaien op een VPS",
+    "title": "CashPilotClub op een VPS",
+    "metaTitle": "CashPilotClub draaien op een VPS",
     "description": "Welke verdien-apps een VPS accepteren, hoe je de huur afzet tegen wat hij verdient, en wat je in de voorwaarden van de host moet controleren.",
-    "lead": "Een VPS is een virtuele server die je huurt bij een host. Hij kan de CashPilot-worker draaien. De meeste bandbreedte-verdien-apps weigeren datacenter-IP-adressen, dus maar een deel van de diensten verdient op een VPS.",
+    "lead": "Een VPS is een virtuele server die je huurt bij een host. Hij kan de CashPilotClub-worker draaien. De meeste bandbreedte-verdien-apps weigeren datacenter-IP-adressen, dus maar een deel van de diensten verdient op een VPS.",
     "rent": {
       "title": "Reken de huur mee",
-      "p1": "Een VPS kost elke maand een vast bedrag, en hij kan makkelijk minder verdienen dan dat. CashPilot belooft geen inkomsten, en niets op deze pagina is een gangbaar resultaat.",
+      "p1": "Een VPS kost elke maand een vast bedrag, en hij kan makkelijk minder verdienen dan dat. CashPilotClub belooft geen inkomsten, en niets op deze pagina is een gangbaar resultaat.",
       "p2": "Vul het bedrag in als huur van de machine op zijn rij op de Vloot-pagina. Het blok <a href=\"{runningCostsUrl}\">Lopende kosten</a> trekt de huur dan af van wat de machine verdiende en toont het nettobedrag."
     },
     "hosts": {
@@ -573,7 +573,7 @@
     },
     "services": {
       "title": "Diensten die een VPS accepteren",
-      "lead": "Op {date} vermeldt de CashPilot-catalogus {count} diensten die verdienen op een datacenter-IP-adres en geen GPU nodig hebben. Een opmerking onder een dienst komt uit de catalogus. De andere diensten hebben een thuisverbinding, een GPU of een app nodig die niet in Docker draait.",
+      "lead": "Op {date} vermeldt de CashPilotClub-catalogus {count} diensten die verdienen op een datacenter-IP-adres en geen GPU nodig hebben. Een opmerking onder een dienst komt uit de catalogus. De andere diensten hebben een thuisverbinding, een GPU of een app nodig die niet in Docker draait.",
       "link": "Aanmelden",
       "guide": "Handleiding"
     },
@@ -589,7 +589,7 @@
   "cashOut": {
     "title": "Je tokens uitbetalen",
     "metaTitle": "Waar je de verdiende tokens verkoopt",
-    "description": "Wat je moet controleren voordat je de tokens verkoopt die CashPilot-gebruikers verdienen, waar je ook woont, en welke handelsplatforms met een MiCA-vergunning ze in de EU verkopen.",
+    "description": "Wat je moet controleren voordat je de tokens verkoopt die CashPilotClub-gebruikers verdienen, waar je ook woont, en welke handelsplatforms met een MiCA-vergunning ze in de EU verkopen.",
     "lead": "Sommige verdien-apps betalen in hun eigen token of in Bitcoin. Deze pagina behandelt {tokens}: wat je moet controleren voordat je er een verkoopt, waar je ook woont, en welke handelsplatforms elk token in de EU verkopen.",
     "risk": {
       "title": "Risicowaarschuwing",
@@ -600,7 +600,7 @@
       "licensed": "Gebruik een handelsplatform dat in jouw land een vergunning voor cryptodiensten heeft. Je financiële toezichthouder houdt daar een openbaar register van bij.",
       "network": "Controleer of het handelsplatform het token ondersteunt op het netwerk waarop je het verstuurt. Een token dat via het verkeerde netwerk is verstuurd, kan verloren gaan.",
       "small": "Stuur eerst een klein bedrag, en stuur de rest nadat dat is aangekomen.",
-      "tax": "In veel landen is de verkoop van een token belastbaar. CashPilot kan <a href=\"{incomeExportUrl}\">exporteren wat je hebt verdiend</a> voor je belastingadministratie."
+      "tax": "In veel landen is de verkoop van een token belastbaar. CashPilotClub kan <a href=\"{incomeExportUrl}\">exporteren wat je hebt verdiend</a> voor je belastingadministratie."
     },
     "eu": {
       "title": "In de EU",
@@ -630,9 +630,9 @@
   },
   "referrals": {
     "title": "Verwijzingslinks",
-    "metaTitle": "CashPilot-verwijzingslinks en hoe ze werken",
-    "description": "Elke link naar een aanbieder met een CashPilot-verwijzingscode, en wat die voor jou betekent.",
-    "lead": "Deze pagina toont elke link naar een aanbieder met een CashPilot-verwijzingscode, en wat elke link voor jou betekent.",
+    "metaTitle": "CashPilotClub-verwijzingslinks en hoe ze werken",
+    "description": "Elke link naar een aanbieder met een CashPilotClub-verwijzingscode, en wat die voor jou betekent.",
+    "lead": "Deze pagina toont elke link naar een aanbieder met een CashPilotClub-verwijzingscode, en wat elke link voor jou betekent.",
     "howTitle": "Zo werken verwijzingslinks",
     "how2": "Sommige aanbieders geven jou ook een bonus als je je via de link aanmeldt. We tonen die als de catalogus hem vermeldt.",
     "count": "{count} aanbieders, uit de catalogus van {date}.",
@@ -644,8 +644,8 @@
     "codeEntry": "De link geeft de code niet door. Typ {code} als de app om een verwijzingscode vraagt.",
     "codeReferral": "Vraagt het aanmeldformulier om een verwijzingscode, typ dan {code}.",
     "codeCoupon": "Typ bij het afrekenen de kortingscode {code}.",
-    "guide": "CashPilot-handleiding",
-    "guideLabel": "CashPilot-handleiding voor {name}",
+    "guide": "CashPilotClub-handleiding",
+    "guideLabel": "CashPilotClub-handleiding voor {name}",
     "toc": "Ga naar een groep",
     "tocCount": "{count} met verwijzingslinks",
     "caption": "{group}: verwijzingslinks en wat elke link oplevert",
@@ -655,8 +655,8 @@
   "privacy": {
     "title": "Privacy",
     "metaTitle": "Privacy",
-    "description": "Deze site telt bezoeken met zelfgehoste Umami, zonder cookies. De CashPilot-apps sturen geen gebruiksgegevens naar het project.",
-    "lead": "Deze site telt bezoeken met zelfgehoste Umami, zonder cookies. De CashPilot-apps sturen geen gebruiksgegevens naar het project.",
+    "description": "Deze site telt bezoeken met zelfgehoste Umami, zonder cookies. De CashPilotClub-apps sturen geen gebruiksgegevens naar het project.",
+    "lead": "Deze site telt bezoeken met zelfgehoste Umami, zonder cookies. De CashPilotClub-apps sturen geen gebruiksgegevens naar het project.",
     "site": {
       "title": "Deze website",
       "p1": "Deze site telt bezoeken met zelfgehoste Umami, zonder cookies.",
@@ -664,14 +664,14 @@
       "p3": "GitHub Pages host deze site, en Cloudflare leidt het verkeer ernaartoe. Beide kunnen voor de beveiliging het IP-adres van elk bezoek loggen, en Cloudflare kan je browser vragen netwerkfouten aan Cloudflare te melden. Lees de <a href=\"{githubPrivacyUrl}\">privacyverklaring van GitHub</a> en het <a href=\"{cloudflarePrivacyUrl}\">privacybeleid van Cloudflare</a>."
     },
     "apps": {
-      "title": "De CashPilot-apps",
-      "p1": "De webserver, de desktop-app en de Android-app hebben geen telemetrie. Ze sturen niets naar het CashPilot-project.",
-      "p2": "Je inloggegevens en inkomsten blijven in je eigen CashPilot. De apps verbinden alleen met de diensten die ze nodig hebben: de aanbieders die je instelt, GitHub om te controleren op een nieuwe versie, openbare diensten voor IP-adressen en wisselkoersen, en blockchain-explorers voor saldi op de blockchain.",
+      "title": "De CashPilotClub-apps",
+      "p1": "De webserver, de desktop-app en de Android-app hebben geen telemetrie. Ze sturen niets naar het CashPilotClub-project.",
+      "p2": "Je inloggegevens en inkomsten blijven in je eigen CashPilotClub. De apps verbinden alleen met de diensten die ze nodig hebben: de aanbieders die je instelt, GitHub om te controleren op een nieuwe versie, openbare diensten voor IP-adressen en wisselkoersen, en blockchain-explorers voor saldi op de blockchain.",
       "p3": "Op dit moment laadt het webdashboard ook zijn lettertypen van Google Fonts en zijn grafiekbibliotheek van jsDelivr. De docs noemen <a href=\"{comparisonUrl}\">elke uitgaande verbinding</a> en hoe je de optionele uitzet."
     },
     "providers": {
       "title": "Aanbieders",
-      "p1": "Als je je bij een aanbieder aanmeldt, geldt het eigen privacybeleid van die aanbieder. Een verwijzingslink vertelt de aanbieder dat je via CashPilot komt."
+      "p1": "Als je je bij een aanbieder aanmeldt, geldt het eigen privacybeleid van die aanbieder. Een verwijzingslink vertelt de aanbieder dat je via CashPilotClub komt."
     },
     "contact": {
       "title": "Contact",
@@ -681,7 +681,7 @@
   "disclaimer": {
     "title": "Disclaimer",
     "metaTitle": "Disclaimer",
-    "description": "CashPilot geeft geen financieel of juridisch advies, belooft geen inkomsten en hoort niet bij de aanbieders waarvan het de diensten draait.",
+    "description": "CashPilotClub geeft geen financieel of juridisch advies, belooft geen inkomsten en hoort niet bij de aanbieders waarvan het de diensten draait.",
     "lead": "Lees dit voordat je begint.",
     "items": {
       "advice": {
@@ -698,15 +698,15 @@
       },
       "providers": {
         "title": "Onafhankelijke aanbieders",
-        "text": "De aanbieders zijn aparte bedrijven. CashPilot hoort niet bij hen en heeft geen invloed op hun voorwaarden, uitbetalingen of beslissingen over accounts. Sommige aanbieders betalen het project verwijzingsbeloningen."
+        "text": "De aanbieders zijn aparte bedrijven. CashPilotClub hoort niet bij hen en heeft geen invloed op hun voorwaarden, uitbetalingen of beslissingen over accounts. Sommige aanbieders betalen het project verwijzingsbeloningen."
       },
       "warranty": {
         "title": "Geen garantie",
-        "text": "CashPilot is vrije software onder de licentie GPL-3.0-or-later. Het wordt geleverd zonder enige garantie, zoals staat in artikel 15 en 16 van de licentie."
+        "text": "CashPilotClub is vrije software onder de licentie GPL-3.0-or-later. Het wordt geleverd zonder enige garantie, zoals staat in artikel 15 en 16 van de licentie."
       },
       "trademarks": {
         "title": "Handelsmerken",
-        "text": "Namen en logo's van aanbieders en platforms zijn van hun eigenaars. We noemen ze hier alleen om te laten zien waarmee CashPilot werkt."
+        "text": "Namen en logo's van aanbieders en platforms zijn van hun eigenaars. We noemen ze hier alleen om te laten zien waarmee CashPilotClub werkt."
       }
     }
   },
@@ -726,23 +726,26 @@
     "referrals": "Verwijzingslinks",
     "privacy": "Privacy",
     "disclaimer": "Disclaimer",
-    "web": "CashPilot-server",
-    "desktop": "CashPilot Desktop",
-    "android": "CashPilot voor Android",
+    "web": "CashPilotClub-server",
+    "desktop": "CashPilotClub Desktop",
+    "android": "CashPilotClub voor Android",
     "mcp": "MCP-server",
     "feed": "Releasefeed",
     "x": "X: {handle}",
     "agents": "Voor AI-agents",
     "contact": "Contact",
     "legal": "Controleer de lokale wetgeving en de voorwaarden van je internetprovider. Geen financieel advies.",
-    "credit": "Gemaakt door de bijdragers van CashPilot. Vrije software onder GPL-3.0-or-later.",
+    "credit": "Gemaakt door de bijdragers van CashPilotClub. Vrije software onder GPL-3.0-or-later.",
     "hardware": "Hardware",
     "vps": "VPS-hosting",
     "cashOut": "Uitbetalen",
     "pulse": "Provider Pulse",
     "secureSetup": "Veilige installatie",
     "trademark": "Handelsmerk",
-    "proxies": "Proxy's"
+    "proxies": "Proxy's",
+    "discussions": "GitHub Discussions",
+    "discord": "Discord",
+    "renamed": "CashPilot heet nu CashPilotClub."
   },
   "categories": {
     "bandwidth": "Bandbreedte delen",
@@ -768,7 +771,7 @@
   },
   "secureSetup": {
     "title": "Beveilig je installatie",
-    "metaTitle": "Hardware wallets en privacy voor CashPilot",
+    "metaTitle": "Hardware wallets en privacy voor CashPilotClub",
     "description": "Hoe je crypto-uitbetalingen op een hardware wallet bewaart, accounts bij aanbieders gescheiden houdt en VPN-bans op machines met verdien-apps voorkomt.",
     "lead": "Houd je verdiende crypto weg van exchanges, gebruik voor elke aanbieder aparte inloggegevens en scherm machines met verdien-apps af van je thuisnetwerk.",
     "vpnWarning": {
@@ -799,10 +802,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: betaalt het nog?",
-    "description": "Verificatiestatus van uitbetalingen, uitbetalingsmiddelen en beoordelingsdata voor elke actieve aanbieder in de catalogus van CashPilot.",
-    "lead": "Betaalt een aanbieder nog? Deze pagina toont de verificatiestatus van uitbetalingen, de soorten uitbetalingsmiddelen en de beoordelingsdata uit de catalogus van CashPilot. Er worden hier geen privé-inkomstencijfers of dollarbedragen gepubliceerd.",
+    "description": "Verificatiestatus van uitbetalingen, uitbetalingsmiddelen en beoordelingsdata voor elke actieve aanbieder in de catalogus van CashPilotClub.",
+    "lead": "Betaalt een aanbieder nog? Deze pagina toont de verificatiestatus van uitbetalingen, de soorten uitbetalingsmiddelen en de beoordelingsdata uit de catalogus van CashPilotClub. Er worden hier geen privé-inkomstencijfers of dollarbedragen gepubliceerd.",
     "scope": {
-      "projectPayout": "Een bevestigde uitbetaling aan CashPilot betekent dat het project de ontvangst van ten minste één betaling van de aanbieder heeft bevestigd.",
+      "projectPayout": "Een bevestigde uitbetaling aan CashPilotClub betekent dat het project de ontvangst van ten minste één betaling van de aanbieder heeft bevestigd.",
       "title": "Wat deze tabel toont",
       "p1": "Elke rij toont de beoordeling van uitbetalingen in de catalogus, het uitbetaalmiddel of de methode, en de datum van de laatste controle. Inkomsten variëren sterk per land en verbinding en worden nooit als typisch opgegeven.",
       "p2": "De statusoordelen volgen de gepubliceerde <a href=\"{ratingsUrl}\">beoordelingsmethode</a>. Heb je een recente bevestiging van een uitbetaling of een gemiste uitbetaling te melden? Deel het in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -821,8 +824,8 @@
       "unconfirmed": "Geen vermelding"
     },
     "table": {
-      "projectPayout": "Uitbetaling aan CashPilot",
-      "caption": "Verificatiestatus van uitbetalingen voor actieve aanbieders in CashPilot",
+      "projectPayout": "Uitbetaling aan CashPilotClub",
+      "caption": "Verificatiestatus van uitbetalingen voor actieve aanbieders in CashPilotClub",
       "provider": "Aanbieder",
       "status": "Uitbetalingsstatus",
       "asset": "Uitbetalingsmiddel / -methode",
@@ -838,29 +841,29 @@
     }
   },
   "proxies": {
-    "title": "Proxy's voor CashPilot",
-    "metaTitle": "Residentiële en ISP-proxy's voor CashPilot",
-    "description": "Wanneer je een residentiële of ISP-proxy met CashPilot gebruikt, welke bandbreedte-apps proxy's verbieden, en de afwegingen tussen kosten en blokkaderisico.",
-    "lead": "CashPilot kan extra kopieën van ondersteunde verdien-apps via een SOCKS5- of HTTP CONNECT-proxy of via een Tailscale-exitnode laten lopen. Controleer de voorwaarden van elke aanbieder en de maandelijkse kosten voordat je voor een proxy betaalt.",
+    "title": "Proxy's voor CashPilotClub",
+    "metaTitle": "Residentiële en ISP-proxy's voor CashPilotClub",
+    "description": "Wanneer je een residentiële of ISP-proxy met CashPilotClub gebruikt, welke bandbreedte-apps proxy's verbieden, en de afwegingen tussen kosten en blokkaderisico.",
+    "lead": "CashPilotClub kan extra kopieën van ondersteunde verdien-apps via een SOCKS5- of HTTP CONNECT-proxy of via een Tailscale-exitnode laten lopen. Controleer de voorwaarden van elke aanbieder en de maandelijkse kosten voordat je voor een proxy betaalt.",
     "warning": {
       "title": "Veel bandbreedte-apps verbieden proxy's",
-      "text": "Als je een commerciële proxy gebruikt met een verdien-app die proxy's of VPN's verbiedt, kan je account worden geschorst en kun je niet-uitbetaalde saldi kwijtraken. CashPilot beperkt proxy-kopieën met vlaggen in de catalogus (proxy_prohibited en proxy_risk) en weigert diensten waarvan de voorwaarden proxy's of containers verbieden."
+      "text": "Als je een commerciële proxy gebruikt met een verdien-app die proxy's of VPN's verbiedt, kan je account worden geschorst en kun je niet-uitbetaalde saldi kwijtraken. CashPilotClub beperkt proxy-kopieën met vlaggen in de catalogus (proxy_prohibited en proxy_risk) en weigert diensten waarvan de voorwaarden proxy's of containers verbieden."
     },
     "tos": {
       "title": "Welke apps proxy's verbieden of een blokkaderisico hebben",
-      "p1": "Diensten waarvan de voorwaarden Docker, virtuele machines of proxy's verbieden — zoals EarnApp — en diensten die inkomende poorten of een GPU nodig hebben — zoals Storj, Sia, Anyone Protocol en GPU-miners — zijn in CashPilot uitgesloten van proxy-kopieën.",
-      "p2": "Andere bandbreedte-apps verbieden VPN's en datacenter-IP-adressen en kunnen accounts schorsen die een proxyadres delen. Honeygain vereist in CashPilot bijvoorbeeld een uitdrukkelijke bevestiging van het risico voordat je het via een proxy kunt laten lopen of kopiëren, omdat één gedeeld exit-IP-adres meerdere accounts tegelijk geschorst kan laten worden.",
+      "p1": "Diensten waarvan de voorwaarden Docker, virtuele machines of proxy's verbieden — zoals EarnApp — en diensten die inkomende poorten of een GPU nodig hebben — zoals Storj, Sia, Anyone Protocol en GPU-miners — zijn in CashPilotClub uitgesloten van proxy-kopieën.",
+      "p2": "Andere bandbreedte-apps verbieden VPN's en datacenter-IP-adressen en kunnen accounts schorsen die een proxyadres delen. Honeygain vereist in CashPilotClub bijvoorbeeld een uitdrukkelijke bevestiging van het risico voordat je het via een proxy kunt laten lopen of kopiëren, omdat één gedeeld exit-IP-adres meerdere accounts tegelijk geschorst kan laten worden.",
       "p3": "Commerciële aanbieders van residentiële en ISP-proxy's bepalen ook zelf welk verkeer ze doorlaten. Veel blokkeren verbindingen met concurrerende netwerken voor het delen van bandbreedte of staan alleen poort 80 en 443 toe. Test altijd de verbinding en controleer de logboeken van de container voordat je op een proxy vertrouwt."
     },
     "cost": {
       "title": "Afwegingen tussen kosten en blokkaderisico",
       "p1": "Residentiële proxy's die per gigabyte worden gefactureerd, kosten per GB bijna altijd veel meer dan bandbreedte-verdien-apps uitbetalen. Per GB betalen om een bandbreedte-verdien-app te draaien, kost je geld.",
-      "p2": "Statische ISP-proxy's rekenen een vast maandbedrag per IP-adres. Net als bij een VPS kan een betaalde proxy gemakkelijk minder opbrengen dan de huur. CashPilot belooft geen inkomsten, en niets op deze pagina is een typisch resultaat.",
-      "p3": "Heb je een tweede thuisaansluiting of, met toestemming, de verbinding van een familielid? Dan vermijdt een Tailscale-exitnode zowel proxyhuur als de poortbeperkingen van commerciële proxy's. Zie de <a href=\"{proxiesDocUrl}\">handleiding voor proxy-kopieën</a> voor hoe CashPilot elke tunnel isoleert en bij een storing het verkeer blokkeert."
+      "p2": "Statische ISP-proxy's rekenen een vast maandbedrag per IP-adres. Net als bij een VPS kan een betaalde proxy gemakkelijk minder opbrengen dan de huur. CashPilotClub belooft geen inkomsten, en niets op deze pagina is een typisch resultaat.",
+      "p3": "Heb je een tweede thuisaansluiting of, met toestemming, de verbinding van een familielid? Dan vermijdt een Tailscale-exitnode zowel proxyhuur als de poortbeperkingen van commerciële proxy's. Zie de <a href=\"{proxiesDocUrl}\">handleiding voor proxy-kopieën</a> voor hoe CashPilotClub elke tunnel isoleert en bij een storing het verkeer blokkeert."
     },
     "providers": {
       "title": "Aanbieders van residentiële en ISP-proxy's",
-      "p1": "CashPilot werkt met elke standaard SOCKS5- of HTTP CONNECT-proxy; niets in CashPilot is aan een specifieke leverancier gebonden.",
+      "p1": "CashPilotClub werkt met elke standaard SOCKS5- of HTTP CONNECT-proxy; niets in CashPilotClub is aan een specifieke leverancier gebonden.",
       "p2": "Controleer het beleid voor aanvaardbaar gebruik, de poortbeperkingen en het factuurmodel van elke aanbieder voordat je een abonnement neemt.",
       "links": "Proxyaanbieders:"
     },

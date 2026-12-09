@@ -1,12 +1,12 @@
 {
   "meta": {
-    "siteName": "CashPilot",
-    "titleSuffix": "CashPilot",
-    "ogImageAlt": "CashPilot: tận dụng phần cứng đang để không và xem mọi khoản thanh toán trên một bảng điều khiển."
+    "siteName": "CashPilotClub",
+    "titleSuffix": "CashPilotClub",
+    "ogImageAlt": "CashPilotClub: tận dụng phần cứng đang để không và xem mọi khoản thanh toán trên một bảng điều khiển."
   },
   "nav": {
     "skip": "Chuyển đến nội dung",
-    "home": "Trang chủ CashPilot",
+    "home": "Trang chủ CashPilotClub",
     "docs": "Tài liệu",
     "github": "GitHub",
     "download": "Tải về",
@@ -33,13 +33,13 @@
     "more": "Cách hoạt động của liên kết giới thiệu"
   },
   "home": {
-    "title": "CashPilot: mọi dịch vụ kiếm tiền, mọi máy, một màn hình",
-    "description": "Phần mềm miễn phí, mã nguồn mở, chạy các dịch vụ chia sẻ băng thông, DePIN, đào coin, GPU và lưu trữ trên máy của chính bạn, và hiển thị mọi khoản thanh toán trên một bảng điều khiển. CashPilot có thể tách các ứng dụng này khỏi mạng gia đình của bạn, để chúng chỉ ra được internet và không vào được nơi nào khác.",
+    "title": "CashPilotClub: mọi dịch vụ kiếm tiền, mọi máy, một màn hình",
+    "description": "Phần mềm miễn phí, mã nguồn mở, chạy các dịch vụ chia sẻ băng thông, DePIN, đào coin, GPU và lưu trữ trên máy của chính bạn, và hiển thị mọi khoản thanh toán trên một bảng điều khiển. CashPilotClub có thể tách các ứng dụng này khỏi mạng gia đình của bạn, để chúng chỉ ra được internet và không vào được nơi nào khác.",
     "hero": {
       "pill": "Miễn phí và mã nguồn mở, GPL-3.0",
       "title": "Tận dụng phần cứng đang để không.",
       "titleAccent": "Xem mọi khoản thanh toán trên một bảng điều khiển.",
-      "lead": "CashPilot cài đặt các ứng dụng chia sẻ băng thông, DePIN, đào coin, GPU và lưu trữ trên những máy tính bạn đã có, và theo dõi số tiền mỗi ứng dụng trả cho bạn.",
+      "lead": "CashPilotClub cài đặt các ứng dụng chia sẻ băng thông, DePIN, đào coin, GPU và lưu trữ trên những máy tính bạn đã có, và theo dõi số tiền mỗi ứng dụng trả cho bạn.",
       "claims": {
         "machines": "Mọi máy của bạn trên một màn hình",
         "fence": "Có thể tách ứng dụng khỏi mạng gia đình",
@@ -47,12 +47,12 @@
       },
       "download": "Tải về",
       "selfhost": "Tự triển khai với Docker",
-      "expect": "CashPilot không trả tiền cho bạn. Các nhà cung cấp mới là bên trả. Thu nhập phụ thuộc vào quốc gia, kết nối và phần cứng của bạn.",
-      "imageAlt": "Bảng điều khiển CashPilot: số dư, thu nhập hôm nay và tháng này, các dịch vụ trên từng máy, và thu nhập theo ngày.",
-      "imageAltMobile": "Bảng điều khiển CashPilot trên điện thoại: số dư, cùng thu nhập hôm nay và tháng này."
+      "expect": "CashPilotClub không trả tiền cho bạn. Các nhà cung cấp mới là bên trả. Thu nhập phụ thuộc vào quốc gia, kết nối và phần cứng của bạn.",
+      "imageAlt": "Bảng điều khiển CashPilotClub: số dư, thu nhập hôm nay và tháng này, các dịch vụ trên từng máy, và thu nhập theo ngày.",
+      "imageAltMobile": "Bảng điều khiển CashPilotClub trên điện thoại: số dư, cùng thu nhập hôm nay và tháng này."
     },
     "stats": {
-      "label": "CashPilot qua các con số",
+      "label": "CashPilotClub qua các con số",
       "stars": "sao GitHub",
       "pulls": "lượt pull Docker",
       "services": "dịch vụ được hỗ trợ",
@@ -69,19 +69,19 @@
     },
     "how": {
       "title": "Cách hoạt động",
-      "lead": "Ba bước, không cần tài khoản CashPilot.",
+      "lead": "Ba bước, không cần tài khoản CashPilotClub.",
       "steps": {
         "install": {
-          "title": "Cài đặt CashPilot",
+          "title": "Cài đặt CashPilotClub",
           "text": "Dùng ứng dụng máy tính trên một máy. Hoặc chạy máy chủ bằng Docker trên máy chủ tại nhà, NAS hoặc Raspberry Pi."
         },
         "pick": {
           "title": "Chọn dịch vụ",
-          "text": "Chọn từ danh mục, đăng ký với nhà cung cấp rồi dán thông tin đăng nhập. Với dịch vụ có image Docker, CashPilot khởi chạy dịch vụ đó trong container riêng. Với các dịch vụ còn lại, CashPilot đọc số dư của bạn."
+          "text": "Chọn từ danh mục, đăng ký với nhà cung cấp rồi dán thông tin đăng nhập. Với dịch vụ có image Docker, CashPilotClub khởi chạy dịch vụ đó trong container riêng. Với các dịch vụ còn lại, CashPilotClub đọc số dư của bạn."
         },
         "watch": {
           "title": "Theo dõi mọi khoản thanh toán",
-          "text": "CashPilot đọc số dư của bạn mỗi giờ và lưu lịch sử. Khi số dư giảm, CashPilot sẽ hỏi bạn đã nhận được tiền chưa."
+          "text": "CashPilotClub đọc số dư của bạn mỗi giờ và lưu lịch sử. Khi số dư giảm, CashPilotClub sẽ hỏi bạn đã nhận được tiền chưa."
         }
       }
     },
@@ -120,10 +120,10 @@
     "tour": {
       "demo": {
         "title": "Hướng dẫn lần chạy đầu",
-        "lead": "Video không có âm thanh minh họa bản cài đặt CashPilot mới bằng dữ liệu mẫu.",
+        "lead": "Video không có âm thanh minh họa bản cài đặt CashPilotClub mới bằng dữ liệu mẫu.",
         "transcript": "Đọc hướng dẫn",
         "steps": {
-          "welcome": "Mở CashPilot sau khi cài đặt và khởi động trình hướng dẫn chào mừng.",
+          "welcome": "Mở CashPilotClub sau khi cài đặt và khởi động trình hướng dẫn chào mừng.",
           "account": "Tạo tài khoản chủ sở hữu bằng mã thiết lập dùng một lần trong nhật ký máy chủ.",
           "providers": "Xem các lựa chọn đăng ký nhà cung cấp rồi tiếp tục.",
           "services": "Mở Thêm dịch vụ và chọn các danh mục muốn thiết lập."
@@ -148,12 +148,12 @@
       },
       "desktop": {
         "title": "Ứng dụng máy tính",
-        "text": "Toàn bộ bảng điều khiển trong một cửa sổ trên Windows, macOS hoặc Linux. Ứng dụng cũng có thể kết nối với máy chủ CashPilot bạn đang chạy.",
-        "alt": "CashPilot Desktop trên macOS, hiển thị số dư cùng thu nhập hôm nay và tháng này."
+        "text": "Toàn bộ bảng điều khiển trong một cửa sổ trên Windows, macOS hoặc Linux. Ứng dụng cũng có thể kết nối với máy chủ CashPilotClub bạn đang chạy.",
+        "alt": "CashPilotClub Desktop trên macOS, hiển thị số dư cùng thu nhập hôm nay và tháng này."
       },
       "android": {
         "title": "Ứng dụng đồng hành Android",
-        "text": "Theo dõi các ứng dụng kiếm tiền trên điện thoại và báo trạng thái của chúng về máy chủ CashPilot hoặc ứng dụng máy tính của bạn.",
+        "text": "Theo dõi các ứng dụng kiếm tiền trên điện thoại và báo trạng thái của chúng về máy chủ CashPilotClub hoặc ứng dụng máy tính của bạn.",
         "alt": "Màn hình chính của ứng dụng Android: cả sáu ứng dụng kiếm tiền đang chạy, kèm lượng dữ liệu mỗi ứng dụng đã dùng trong 24 giờ."
       }
     },
@@ -173,29 +173,29 @@
         "text": "Máy của bạn và kết nối của bạn. Chúng tôi không vận hành máy chủ nào cho bạn."
       },
       "account": {
-        "title": "Không cần tài khoản CashPilot",
+        "title": "Không cần tài khoản CashPilotClub",
         "text": "Không đăng ký, không email. Bạn chỉ đăng ký với những nhà cung cấp bạn chọn."
       },
-      "funding": "Dự án lấy kinh phí từ đâu? Một số liên kết nhà cung cấp là liên kết giới thiệu. Nếu bạn đăng ký qua một liên kết như vậy, nhà cung cấp có thể trả thưởng cho dự án CashPilot. Khoản thưởng này không bị trừ vào thu nhập của bạn."
+      "funding": "Dự án lấy kinh phí từ đâu? Một số liên kết nhà cung cấp là liên kết giới thiệu. Nếu bạn đăng ký qua một liên kết như vậy, nhà cung cấp có thể trả thưởng cho dự án CashPilotClub. Khoản thưởng này không bị trừ vào thu nhập của bạn."
     },
     "control": {
       "title": "Bạn luôn nắm quyền kiểm soát",
-      "lead": "CashPilot chạy trên máy của bạn. Bạn có thể xem CashPilot đang làm gì và dừng nó bất cứ lúc nào.",
+      "lead": "CashPilotClub chạy trên máy của bạn. Bạn có thể xem CashPilotClub đang làm gì và dừng nó bất cứ lúc nào.",
       "logins": {
         "title": "Thông tin đăng nhập nằm trên máy của bạn",
-        "text": "CashPilot lưu chúng ở dạng mã hóa trong cơ sở dữ liệu riêng. Mỗi thông tin đăng nhập chỉ được gửi tới dịch vụ cần nó."
+        "text": "CashPilotClub lưu chúng ở dạng mã hóa trong cơ sở dữ liệu riêng. Mỗi thông tin đăng nhập chỉ được gửi tới dịch vụ cần nó."
       },
       "containers": {
         "title": "Mỗi dịch vụ một container riêng",
-        "text": "Mọi dịch vụ CashPilot khởi chạy đều tách biệt với các dịch vụ khác, bị tước các quyền không cần thiết và bị giới hạn số tiến trình."
+        "text": "Mọi dịch vụ CashPilotClub khởi chạy đều tách biệt với các dịch vụ khác, bị tước các quyền không cần thiết và bị giới hạn số tiến trình."
       },
       "lan": {
         "title": "Cách ly khỏi mạng gia đình",
-        "text": "CashPilot có thể tách các ứng dụng nó chạy khỏi mạng gia đình của bạn, để chúng chỉ ra được internet và không vào được nơi nào khác. <a href=\"{securityUrl}\">Bảo vệ mạng gia đình của bạn</a>."
+        "text": "CashPilotClub có thể tách các ứng dụng nó chạy khỏi mạng gia đình của bạn, để chúng chỉ ra được internet và không vào được nơi nào khác. <a href=\"{securityUrl}\">Bảo vệ mạng gia đình của bạn</a>."
       },
       "stop": {
         "title": "Dừng bất cứ thứ gì, bất cứ lúc nào",
-        "text": "Chỉ một cú nhấp là dừng hoặc gỡ được một dịch vụ. Có hướng dẫn cách gỡ CashPilot hoàn toàn."
+        "text": "Chỉ một cú nhấp là dừng hoặc gỡ được một dịch vụ. Có hướng dẫn cách gỡ CashPilotClub hoàn toàn."
       },
       "ratings": "Mỗi nhà cung cấp được chấm điểm từ A đến F theo cùng mười câu hỏi, và mỗi câu trả lời đều dẫn tới nguồn của nó.",
       "ratingsLink": "Xem điểm của các nhà cung cấp"
@@ -243,15 +243,15 @@
       "signup": "Đăng ký",
       "signupLabel": "Đăng ký {name} (liên kết giới thiệu)",
       "signupLabelPlain": "Đăng ký {name}",
-      "guideLabel": "Hướng dẫn CashPilot cho {name}",
+      "guideLabel": "Hướng dẫn CashPilotClub cho {name}",
       "all": "Cả {count} dịch vụ trong tài liệu",
       "referrals": "Tất cả liên kết giới thiệu",
       "notStatedNote": "– nghĩa là danh mục không nêu."
     },
     "compare": {
-      "title": "So sánh CashPilot",
+      "title": "So sánh CashPilotClub",
       "lead": "Thông tin về các công cụ mã nguồn mở khác cũng chạy nhiều dịch vụ như thế này. Kiểm tra ngày {date}.",
-      "caption": "CashPilot và các công cụ mã nguồn mở khác, so sánh từng tính năng",
+      "caption": "CashPilotClub và các công cụ mã nguồn mở khác, so sánh từng tính năng",
       "feature": "Tính năng",
       "rows": {
         "license": "Giấy phép",
@@ -276,15 +276,15 @@
         "partly": "Một phần",
         "updaterHardened": "Không, nhưng trình cập nhật bị giới hạn quyền"
       },
-      "security": "CashPilot đặt bảo mật lên hàng đầu. Mọi dịch vụ nó khởi chạy đều bị giới hạn quyền, và CashPilot có thể tách các ứng dụng này khỏi mạng gia đình của bạn, để chúng chỉ ra được internet và không vào được nơi nào khác. <a href=\"{securityUrl}\">Đọc về các thiết lập bảo mật mặc định</a>.",
+      "security": "CashPilotClub đặt bảo mật lên hàng đầu. Mọi dịch vụ nó khởi chạy đều bị giới hạn quyền, và CashPilotClub có thể tách các ứng dụng này khỏi mạng gia đình của bạn, để chúng chỉ ra được internet và không vào được nơi nào khác. <a href=\"{securityUrl}\">Đọc về các thiết lập bảo mật mặc định</a>.",
       "more": "Bảng so sánh đầy đủ, mỗi ô đều có nguồn"
     },
     "faq": {
       "title": "Câu hỏi thường gặp",
       "items": {
         "slow": {
-          "q": "CashPilot có làm chậm internet của tôi không?",
-          "a": "Có thể. Các dịch vụ băng thông chuyển lưu lượng của công ty khác qua kết nối của bạn, nên chúng dùng một phần băng thông tải lên và tải xuống. CashPilot hiển thị mức dùng mạng của từng máy, để bạn thấy cái gì dùng nhiều nhất và dừng nó."
+          "q": "CashPilotClub có làm chậm internet của tôi không?",
+          "a": "Có thể. Các dịch vụ băng thông chuyển lưu lượng của công ty khác qua kết nối của bạn, nên chúng dùng một phần băng thông tải lên và tải xuống. CashPilotClub hiển thị mức dùng mạng của từng máy, để bạn thấy cái gì dùng nhiều nhất và dừng nó."
         },
         "legal": {
           "q": "Việc này có hợp pháp không?",
@@ -292,7 +292,7 @@
         },
         "safe": {
           "q": "Có an toàn không?",
-          "a": "Các dịch vụ băng thông cho phép lưu lượng của người khác dùng địa chỉ IP của bạn, nên hãy đọc điều khoản của từng nhà cung cấp trước. CashPilot chạy mỗi dịch vụ nó khởi chạy trong container riêng và có thể tách nó khỏi mạng gia đình của bạn, để nó chỉ ra được internet và không vào được nơi nào khác. Hãy đọc <a href=\"{securityUrl}\">Bảo vệ mạng gia đình của bạn</a> trước khi bắt đầu."
+          "a": "Các dịch vụ băng thông cho phép lưu lượng của người khác dùng địa chỉ IP của bạn, nên hãy đọc điều khoản của từng nhà cung cấp trước. CashPilotClub chạy mỗi dịch vụ nó khởi chạy trong container riêng và có thể tách nó khỏi mạng gia đình của bạn, để nó chỉ ra được internet và không vào được nơi nào khác. Hãy đọc <a href=\"{securityUrl}\">Bảo vệ mạng gia đình của bạn</a> trước khi bắt đầu."
         },
         "earn": {
           "q": "Tôi sẽ kiếm được bao nhiêu?",
@@ -300,19 +300,19 @@
         },
         "free": {
           "q": "Tại sao lại miễn phí?",
-          "a": "CashPilot là phần mềm tự do theo giấy phép GPL-3.0, do những người đóng góp xây dựng. Một số liên kết nhà cung cấp là liên kết giới thiệu, và khoản thưởng từ chúng giúp tài trợ cho dự án. <a href=\"{referralsUrl}\">Cách hoạt động của liên kết giới thiệu</a>."
+          "a": "CashPilotClub là phần mềm tự do theo giấy phép GPL-3.0, do những người đóng góp xây dựng. Một số liên kết nhà cung cấp là liên kết giới thiệu, và khoản thưởng từ chúng giúp tài trợ cho dự án. <a href=\"{referralsUrl}\">Cách hoạt động của liên kết giới thiệu</a>."
         },
         "docker": {
           "q": "Tôi có cần Docker không?",
-          "a": "Có, cho các dịch vụ CashPilot khởi chạy, vì chúng chạy trong container. Ứng dụng máy tính dùng được với Docker hoặc Podman, và trình hướng dẫn cài đặt sẽ giúp bạn cài Docker. Ứng dụng Android không cần Docker, nhưng cần gửi báo cáo về một máy chủ CashPilot hoặc ứng dụng máy tính."
+          "a": "Có, cho các dịch vụ CashPilotClub khởi chạy, vì chúng chạy trong container. Ứng dụng máy tính dùng được với Docker hoặc Podman, và trình hướng dẫn cài đặt sẽ giúp bạn cài Docker. Ứng dụng Android không cần Docker, nhưng cần gửi báo cáo về một máy chủ CashPilotClub hoặc ứng dụng máy tính."
         },
         "pi": {
-          "q": "CashPilot có chạy trên Raspberry Pi không?",
-          "a": "Có, trên Pi 3, 4 hoặc 5 với hệ điều hành 64-bit. Hầu hết dịch vụ có bản build cho ARM, và trước khi triển khai, CashPilot kiểm tra xem dịch vụ có chạy được trên CPU của bạn không. <a href=\"{armUrl}\">Chạy trên ARM</a>."
+          "q": "CashPilotClub có chạy trên Raspberry Pi không?",
+          "a": "Có, trên Pi 3, 4 hoặc 5 với hệ điều hành 64-bit. Hầu hết dịch vụ có bản build cho ARM, và trước khi triển khai, CashPilotClub kiểm tra xem dịch vụ có chạy được trên CPU của bạn không. <a href=\"{armUrl}\">Chạy trên ARM</a>."
         },
         "data": {
-          "q": "Dự án CashPilot có thấy thông tin đăng nhập hay thu nhập của tôi không?",
-          "a": "Không. CashPilot chạy trên máy của bạn và không gửi gì cho dự án. Thông tin đăng nhập của bạn nằm trong CashPilot của chính bạn, được mã hóa trong cơ sở dữ liệu của nó. <a href=\"{privacyUrl}\">Quyền riêng tư</a>."
+          "q": "Dự án CashPilotClub có thấy thông tin đăng nhập hay thu nhập của tôi không?",
+          "a": "Không. CashPilotClub chạy trên máy của bạn và không gửi gì cho dự án. Thông tin đăng nhập của bạn nằm trong CashPilotClub của chính bạn, được mã hóa trong cơ sở dữ liệu của nó. <a href=\"{privacyUrl}\">Quyền riêng tư</a>."
         }
       }
     },
@@ -325,9 +325,9 @@
     }
   },
   "download": {
-    "title": "Tải CashPilot",
-    "metaTitle": "Tải CashPilot cho Windows, macOS, Linux, Android và Docker",
-    "description": "Tải CashPilot miễn phí cho Windows, macOS, Linux và Android, cùng máy chủ Docker cho máy chủ tại nhà, NAS và Raspberry Pi. Không cần tài khoản.",
+    "title": "Tải CashPilotClub",
+    "metaTitle": "Tải CashPilotClub cho Windows, macOS, Linux, Android và Docker",
+    "description": "Tải CashPilotClub miễn phí cho Windows, macOS, Linux và Android, cùng máy chủ Docker cho máy chủ tại nhà, NAS và Raspberry Pi. Không cần tài khoản.",
     "lead": "Chọn hệ điều hành của bạn. Mọi bản tải đều miễn phí. Không tài khoản, không email, không đăng ký.",
     "pickerLabel": "Chọn hệ điều hành của bạn",
     "detected": "Hệ điều hành của bạn",
@@ -363,8 +363,8 @@
     },
     "runtime": "Các dịch vụ chạy trong container. Ứng dụng dùng được với Docker hoặc Podman, và trình hướng dẫn cài đặt sẽ giúp bạn cài Docker nếu máy chưa có.",
     "windows": {
-      "metaTitle": "Tải CashPilot cho Windows",
-      "title": "CashPilot Desktop cho Windows",
+      "metaTitle": "Tải CashPilotClub cho Windows",
+      "title": "CashPilotClub Desktop cho Windows",
       "installer": "Tải trình cài đặt",
       "installerType": "Trình cài đặt (.exe)",
       "portable": "Bản portable",
@@ -376,8 +376,8 @@
       "verify": "Trong PowerShell:"
     },
     "macos": {
-      "metaTitle": "Tải CashPilot cho macOS",
-      "title": "CashPilot Desktop cho macOS",
+      "metaTitle": "Tải CashPilotClub cho macOS",
+      "title": "CashPilotClub Desktop cho macOS",
       "button": "Tải cho Mac",
       "type": "Tệp zip",
       "arch": "Apple silicon (M1 trở lên).",
@@ -387,33 +387,33 @@
       "verify": "Trong Terminal:"
     },
     "linux": {
-      "metaTitle": "Tải CashPilot cho Linux",
-      "title": "CashPilot Desktop cho Linux",
+      "metaTitle": "Tải CashPilotClub cho Linux",
+      "title": "CashPilotClub Desktop cho Linux",
       "button": "Tải cho Linux",
       "type": "Tệp nén tar.gz",
       "arch": "x86_64 (máy tính 64-bit).",
       "minimum": "Cần glibc 2.34 trở lên: Ubuntu 22.04, Debian 12 hoặc mới hơn.",
-      "requires": "Cần GTK 3 và WebKitGTK 4.1. Giải nén tệp rồi chạy CashPilot Desktop.",
+      "requires": "Cần GTK 3 và WebKitGTK 4.1. Giải nén tệp rồi chạy CashPilotClub Desktop.",
       "server": "Đang dựng máy chủ hoặc Raspberry Pi? <a href=\"{dockerUrl}\">Hãy dùng Docker</a>.",
       "verify": "Trong terminal:"
     },
     "android": {
-      "metaTitle": "Tải CashPilot cho Android",
-      "title": "CashPilot cho Android",
+      "metaTitle": "Tải CashPilotClub cho Android",
+      "title": "CashPilotClub cho Android",
       "button": "Tải APK",
       "type": "Tệp APK",
       "requires": "Android 8.0 trở lên. Điện thoại sẽ yêu cầu bạn cho phép cài đặt từ trình duyệt.",
-      "what": "Ứng dụng Android theo dõi các ứng dụng kiếm tiền trên điện thoại và báo trạng thái của chúng về máy chủ CashPilot hoặc ứng dụng máy tính của bạn. Ứng dụng cần có một trong hai để gửi báo cáo về.",
+      "what": "Ứng dụng Android theo dõi các ứng dụng kiếm tiền trên điện thoại và báo trạng thái của chúng về máy chủ CashPilotClub hoặc ứng dụng máy tính của bạn. Ứng dụng cần có một trong hai để gửi báo cáo về.",
       "qr": "Quét bằng điện thoại để tải APK.",
       "qrAlt": "Mã QR cho liên kết tải APK Android",
       "stores": "Không có trên Google Play. F-Droid: sắp có."
     },
     "docker": {
-      "metaTitle": "Tự triển khai CashPilot với Docker",
-      "title": "Máy chủ CashPilot với Docker",
+      "metaTitle": "Tự triển khai CashPilotClub với Docker",
+      "title": "Máy chủ CashPilotClub với Docker",
       "lead": "Dành cho máy chủ tại nhà, NAS, Raspberry Pi hoặc bất kỳ máy nào luôn bật. Bạn mở bảng điều khiển trong trình duyệt.",
       "requires": "Cần Docker kèm Compose, trên Linux, macOS hoặc Windows, amd64 hoặc arm64.",
-      "step1": "Tải tệp compose và khởi chạy CashPilot:",
+      "step1": "Tải tệp compose và khởi chạy CashPilotClub:",
       "step2": "Hiển thị mã thiết lập (token):",
       "step3": "Mở {url} và nhập mã. Trình hướng dẫn cài đặt sẽ lo phần còn lại.",
       "viewSource": "Đọc tệp compose trước khi chạy",
@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Cài hai template CashPilot từ Community Applications.",
+          "text": "Cài hai template CashPilotClub từ Community Applications.",
           "skills": "Chỉ cần biết dùng thẻ Apps của Unraid",
           "tools": "Một máy chủ Unraid"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Tìm CashPilot trong Discover Apps, ở train community.",
+          "text": "Tìm CashPilotClub trong Discover Apps, ở train community.",
           "skills": "Chỉ cần biết dùng trang ứng dụng của TrueNAS",
           "tools": "Một máy chủ TrueNAS SCALE"
         },
@@ -471,13 +471,13 @@
       "tools": "Công cụ cần có",
       "desktop": {
         "title": "Ứng dụng máy tính",
-        "text": "CashPilot trong một cửa sổ trên máy tính của bạn. Ứng dụng chạy các dịch vụ trên chính máy đó và hiển thị bảng điều khiển.",
+        "text": "CashPilotClub trong một cửa sổ trên máy tính của bạn. Ứng dụng chạy các dịch vụ trên chính máy đó và hiển thị bảng điều khiển.",
         "skills": "Không cần",
         "tools": "Một máy tính Windows, Mac hoặc Linux luôn bật"
       },
       "server": {
         "title": "Máy chủ với Docker",
-        "text": "CashPilot trên máy chủ tại nhà, NAS hoặc Raspberry Pi. Có thể quản lý nhiều máy từ một bảng điều khiển.",
+        "text": "CashPilotClub trên máy chủ tại nhà, NAS hoặc Raspberry Pi. Có thể quản lý nhiều máy từ một bảng điều khiển.",
         "skills": "Biết dùng terminal cơ bản",
         "tools": "Một máy luôn bật, có Docker"
       },
@@ -485,30 +485,30 @@
         "title": "Ứng dụng đồng hành Android",
         "text": "Theo dõi các ứng dụng kiếm tiền trên điện thoại và thêm điện thoại đó vào bảng điều khiển của bạn.",
         "skills": "Không cần",
-        "tools": "Một điện thoại Android và một máy chủ CashPilot hoặc ứng dụng máy tính"
+        "tools": "Một điện thoại Android và một máy chủ CashPilotClub hoặc ứng dụng máy tính"
       }
     },
     "more": {
       "title": "Thêm cách kết nối",
       "mcp": {
         "title": "Máy chủ MCP cho trợ lý AI",
-        "text": "Cho phép trợ lý AI đọc trạng thái và thu nhập CashPilot của bạn. Phiên bản {version}, cho Windows, macOS và Linux."
+        "text": "Cho phép trợ lý AI đọc trạng thái và thu nhập CashPilotClub của bạn. Phiên bản {version}, cho Windows, macOS và Linux."
       },
       "ha": {
         "title": "Tích hợp Home Assistant",
-        "text": "Hiển thị thu nhập và dịch vụ CashPilot của bạn trong Home Assistant."
+        "text": "Hiển thị thu nhập và dịch vụ CashPilotClub của bạn trong Home Assistant."
       }
     }
   },
   "hardware": {
-    "title": "Phần cứng cho CashPilot",
-    "metaTitle": "Phần cứng chạy CashPilot",
-    "description": "Phần cứng nào chạy được CashPilot và các ứng dụng kiếm tiền của nó, và cách kiểm tra xem một thiết bị mới có thể tự hoàn vốn hay không.",
+    "title": "Phần cứng cho CashPilotClub",
+    "metaTitle": "Phần cứng chạy CashPilotClub",
+    "description": "Phần cứng nào chạy được CashPilotClub và các ứng dụng kiếm tiền của nó, và cách kiểm tra xem một thiết bị mới có thể tự hoàn vốn hay không.",
     "lead": "Bạn không cần phần cứng mới. Một máy vốn đã bật cả ngày là nơi rẻ nhất để chạy các ứng dụng kiếm tiền. Chỉ mua thiết bị khi các con số có lợi cho bạn.",
     "buyAt": "Mua tại:",
     "check": {
       "title": "Kiểm tra các con số trước khi mua",
-      "p1": "Hầu hết các thiết bị không bao giờ tự hoàn vốn. CashPilot không hứa hẹn bất kỳ khoản thu nhập nào, và không có gì trên trang này là kết quả điển hình.",
+      "p1": "Hầu hết các thiết bị không bao giờ tự hoàn vốn. CashPilotClub không hứa hẹn bất kỳ khoản thu nhập nào, và không có gì trên trang này là kết quả điển hình.",
       "p2": "Trước khi mua, hãy ước tính chi phí điện của thiết bị. Nhân công suất tiêu thụ đo tại ổ cắm (tính bằng watt) với 730 giờ, chia cho 1.000 rồi nhân với giá mỗi kWh của bạn. Ví dụ, một thiết bị 10 W dùng 7,3 kWh mỗi tháng, tốn 2,19 với giá 0,30 mỗi kWh. Hãy so sánh chi phí đó với số tiền bạn dự kiến thiết bị kiếm được, và coi các số liệu thu nhập của người bán là trường hợp tốt nhất. Khi thiết bị đã chạy, hãy nhập công suất tiêu thụ tại ổ cắm của nó vào hàng của nó trong bảng Máy trên trang Đội máy. Khi đó, khối <a href=\"{runningCostsUrl}\">Chi phí vận hành</a> sẽ đặt chi phí đó cạnh số tiền thiết bị thực sự kiếm được, và cho biết mức giá điện mà tại đó thiết bị hòa vốn."
     },
     "items": {
@@ -518,40 +518,40 @@
       },
       "pi": {
         "title": "Raspberry Pi và các bo mạch ARM khác",
-        "text": "Một bo mạch ARM nhỏ tiêu thụ ít điện và chạy được worker CashPilot. Không phải ứng dụng kiếm tiền nào cũng có image cho ARM. Hãy xem <a href=\"{armUrl}\">danh sách dịch vụ trên ARM</a> trước khi mua."
+        "text": "Một bo mạch ARM nhỏ tiêu thụ ít điện và chạy được worker CashPilotClub. Không phải ứng dụng kiếm tiền nào cũng có image cho ARM. Hãy xem <a href=\"{armUrl}\">danh sách dịch vụ trên ARM</a> trước khi mua."
       },
       "minipc": {
         "title": "Mini PC với bộ xử lý x86",
-        "text": "Một mini PC nhỏ, ví dụ loại dùng bộ xử lý Intel N100, chạy được mọi dịch vụ mà CashPilot triển khai, trừ những dịch vụ cần GPU. Hãy đo công suất tiêu thụ tại ổ cắm: nó phụ thuộc vào mẫu máy, bộ nguồn và ổ đĩa."
+        "text": "Một mini PC nhỏ, ví dụ loại dùng bộ xử lý Intel N100, chạy được mọi dịch vụ mà CashPilotClub triển khai, trừ những dịch vụ cần GPU. Hãy đo công suất tiêu thụ tại ổ cắm: nó phụ thuộc vào mẫu máy, bộ nguồn và ổ đĩa."
       },
       "bitaxe": {
         "title": "Bitaxe và các máy đào Bitcoin nhỏ khác",
-        "text": "Đào coin solo bằng một máy đào nhỏ giống như xổ số. Một máy đào 1,2 TH/s có khoảng 1 trên 16.000 cơ hội mỗi năm để tìm được một khối. Con số đó được tính bằng cách chia số hash của máy đào trong một năm cho số hash mà một khối cần (độ khó × 2³²). Nó dùng độ khó của mạng mà <a href=\"https://mempool.space/mining\">mempool.space</a> hiển thị ngày 27 tháng 11 năm 2026 (145,09 T). Hầu hết chủ máy không bao giờ tìm được khối nào. Thay vào đó, một pool trả các khoản nhỏ và đều đặn. CashPilot đọc dữ liệu từ <a href=\"{miningDevicesUrl}\">Bitaxe và các máy đào AxeOS khác</a> trong mạng của bạn."
+        "text": "Đào coin solo bằng một máy đào nhỏ giống như xổ số. Một máy đào 1,2 TH/s có khoảng 1 trên 16.000 cơ hội mỗi năm để tìm được một khối. Con số đó được tính bằng cách chia số hash của máy đào trong một năm cho số hash mà một khối cần (độ khó × 2³²). Nó dùng độ khó của mạng mà <a href=\"https://mempool.space/mining\">mempool.space</a> hiển thị ngày 27 tháng 11 năm 2026 (145,09 T). Hầu hết chủ máy không bao giờ tìm được khối nào. Thay vào đó, một pool trả các khoản nhỏ và đều đặn. CashPilotClub đọc dữ liệu từ <a href=\"{miningDevicesUrl}\">Bitaxe và các máy đào AxeOS khác</a> trong mạng của bạn."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect là một bộ định tuyến kiếm tiền trên Deeper Network. Bạn phải mua thiết bị trước, với giá khoảng $200 đến $500. CashPilot không chạy hay đọc dữ liệu từ nó. Danh mục CashPilot dự kiến nó kiếm được {low} đến {high} mỗi tháng, trả bằng {token}, một token có thể giảm giá. Phần thưởng còn phụ thuộc vào điểm tín dụng tăng chậm. Thiết bị có thể không bao giờ tự hoàn vốn."
+        "text": "Deeper Connect là một bộ định tuyến kiếm tiền trên Deeper Network. Bạn phải mua thiết bị trước, với giá khoảng $200 đến $500. CashPilotClub không chạy hay đọc dữ liệu từ nó. Danh mục CashPilotClub dự kiến nó kiếm được {low} đến {high} mỗi tháng, trả bằng {token}, một token có thể giảm giá. Phần thưởng còn phụ thuộc vào điểm tín dụng tăng chậm. Thiết bị có thể không bao giờ tự hoàn vốn."
       },
       "devices": {
         "title": "Thiết bị cho các mạng khác",
-        "text": "Một số mạng trả tiền cho thiết bị bạn đặt ngoài trời hoặc ở cửa sổ, chẳng hạn trạm thời tiết WeatherXM hoặc trạm gốc vệ tinh GEODNET. CashPilot không chạy hay đọc dữ liệu từ các thiết bị này. Chúng tôi không có số liệu hoàn vốn đo được cho chúng. Phần thưởng của chúng phụ thuộc vào nơi bạn đặt thiết bị và số lượng thiết bị khác ở gần. Phần thưởng được trả bằng token riêng của từng mạng, và giá token có thể giảm."
+        "text": "Một số mạng trả tiền cho thiết bị bạn đặt ngoài trời hoặc ở cửa sổ, chẳng hạn trạm thời tiết WeatherXM hoặc trạm gốc vệ tinh GEODNET. CashPilotClub không chạy hay đọc dữ liệu từ các thiết bị này. Chúng tôi không có số liệu hoàn vốn đo được cho chúng. Phần thưởng của chúng phụ thuộc vào nơi bạn đặt thiết bị và số lượng thiết bị khác ở gần. Phần thưởng được trả bằng token riêng của từng mạng, và giá token có thể giảm."
       }
     },
     "deeperLink": "Cửa hàng Deeper Connect",
     "deeperDisclosure": "Nếu bạn mua qua liên kết này, Deeper sẽ trả hoa hồng cho dự án. Điều đó không làm tăng giá bạn phải trả.",
     "how": {
       "title": "Cách chúng tôi chọn liên kết cửa hàng",
-      "p1": "Mỗi liên kết cửa hàng dẫn đến trang riêng của cửa hàng đó, và các cửa hàng được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một cửa hàng, liên kết đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Cả hai đều mở cùng một trang. Liên kết đến một dịch vụ trong danh mục CashPilot, chẳng hạn Deeper Network, luôn kèm mã giới thiệu của dự án. Hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
+      "p1": "Mỗi liên kết cửa hàng dẫn đến trang riêng của cửa hàng đó, và các cửa hàng được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một cửa hàng, liên kết đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Cả hai đều mở cùng một trang. Liên kết đến một dịch vụ trong danh mục CashPilotClub, chẳng hạn Deeper Network, luôn kèm mã giới thiệu của dự án. Hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
     }
   },
   "vps": {
-    "title": "CashPilot trên VPS",
-    "metaTitle": "Chạy CashPilot trên VPS",
+    "title": "CashPilotClub trên VPS",
+    "metaTitle": "Chạy CashPilotClub trên VPS",
     "description": "Những ứng dụng kiếm tiền nào chấp nhận VPS, cách so tiền thuê với số tiền nó kiếm được, và những gì cần kiểm tra trong điều khoản của nhà cung cấp hosting.",
-    "lead": "VPS là một máy chủ ảo mà bạn thuê từ một nhà cung cấp hosting. Nó có thể chạy worker CashPilot. Hầu hết các ứng dụng kiếm tiền băng thông từ chối IP máy chủ, nên chỉ một số dịch vụ kiếm được tiền trên VPS.",
+    "lead": "VPS là một máy chủ ảo mà bạn thuê từ một nhà cung cấp hosting. Nó có thể chạy worker CashPilotClub. Hầu hết các ứng dụng kiếm tiền băng thông từ chối IP máy chủ, nên chỉ một số dịch vụ kiếm được tiền trên VPS.",
     "rent": {
       "title": "Tính tiền thuê",
-      "p1": "VPS tốn một khoản phí cố định mỗi tháng, và rất dễ kiếm được ít hơn số đó. CashPilot không hứa hẹn bất kỳ khoản thu nhập nào, và không có gì trên trang này là kết quả điển hình.",
+      "p1": "VPS tốn một khoản phí cố định mỗi tháng, và rất dễ kiếm được ít hơn số đó. CashPilotClub không hứa hẹn bất kỳ khoản thu nhập nào, và không có gì trên trang này là kết quả điển hình.",
       "p2": "Nhập khoản phí làm tiền thuê của máy trong hàng của nó trên trang Đội máy. Khi đó, khối <a href=\"{runningCostsUrl}\">Chi phí vận hành</a> sẽ trừ tiền thuê khỏi số tiền máy kiếm được và hiển thị phần thực nhận."
     },
     "hosts": {
@@ -573,7 +573,7 @@
     },
     "services": {
       "title": "Các dịch vụ chấp nhận VPS",
-      "lead": "Vào {date}, danh mục CashPilot liệt kê {count} dịch vụ kiếm tiền được trên IP trung tâm dữ liệu và không cần GPU. Ghi chú dưới một dịch vụ được lấy từ danh mục. Các dịch vụ khác cần kết nối internet gia đình, GPU hoặc một ứng dụng không chạy được trong Docker.",
+      "lead": "Vào {date}, danh mục CashPilotClub liệt kê {count} dịch vụ kiếm tiền được trên IP trung tâm dữ liệu và không cần GPU. Ghi chú dưới một dịch vụ được lấy từ danh mục. Các dịch vụ khác cần kết nối internet gia đình, GPU hoặc một ứng dụng không chạy được trong Docker.",
       "link": "Đăng ký",
       "guide": "Hướng dẫn"
     },
@@ -589,7 +589,7 @@
   "cashOut": {
     "title": "Rút tiền từ token của bạn",
     "metaTitle": "Nơi bán token bạn kiếm được",
-    "description": "Những điều cần kiểm tra trước khi bán token mà người dùng CashPilot kiếm được, dù bạn sống ở đâu, và những sàn có giấy phép MiCA nào bán chúng tại EU.",
+    "description": "Những điều cần kiểm tra trước khi bán token mà người dùng CashPilotClub kiếm được, dù bạn sống ở đâu, và những sàn có giấy phép MiCA nào bán chúng tại EU.",
     "lead": "Một số ứng dụng kiếm tiền trả bằng token riêng hoặc bằng Bitcoin. Trang này đề cập đến {tokens}: những điều cần kiểm tra trước khi bán, dù bạn sống ở đâu, và những sàn nào bán từng token tại EU.",
     "risk": {
       "title": "Cảnh báo rủi ro",
@@ -600,7 +600,7 @@
       "licensed": "Hãy dùng một sàn được quốc gia của bạn cấp phép cung cấp dịch vụ tiền mã hóa. Cơ quan quản lý tài chính của bạn có một sổ đăng ký công khai các sàn này.",
       "network": "Kiểm tra xem sàn có niêm yết token trên mạng lưới mà bạn dùng để gửi không. Token gửi sai mạng lưới có thể bị mất.",
       "small": "Gửi một lượng nhỏ trước, và gửi phần còn lại sau khi lượng đó đã đến nơi.",
-      "tax": "Ở nhiều quốc gia, việc bán token phải chịu thuế. CashPilot có thể <a href=\"{incomeExportUrl}\">xuất dữ liệu những gì bạn kiếm được</a> cho hồ sơ thuế của bạn."
+      "tax": "Ở nhiều quốc gia, việc bán token phải chịu thuế. CashPilotClub có thể <a href=\"{incomeExportUrl}\">xuất dữ liệu những gì bạn kiếm được</a> cho hồ sơ thuế của bạn."
     },
     "eu": {
       "title": "Tại EU",
@@ -630,9 +630,9 @@
   },
   "referrals": {
     "title": "Liên kết giới thiệu",
-    "metaTitle": "Liên kết giới thiệu của CashPilot và cách chúng hoạt động",
-    "description": "Mọi liên kết nhà cung cấp có mã giới thiệu CashPilot, và ý nghĩa của nó với bạn.",
-    "lead": "Trang này liệt kê mọi liên kết nhà cung cấp có mang mã giới thiệu CashPilot, và ý nghĩa của từng liên kết với bạn.",
+    "metaTitle": "Liên kết giới thiệu của CashPilotClub và cách chúng hoạt động",
+    "description": "Mọi liên kết nhà cung cấp có mã giới thiệu CashPilotClub, và ý nghĩa của nó với bạn.",
+    "lead": "Trang này liệt kê mọi liên kết nhà cung cấp có mang mã giới thiệu CashPilotClub, và ý nghĩa của từng liên kết với bạn.",
     "howTitle": "Cách hoạt động của liên kết giới thiệu",
     "how2": "Một số nhà cung cấp cũng tặng bạn tiền thưởng khi đăng ký qua liên kết. Chúng tôi hiển thị khoản này khi danh mục có ghi.",
     "count": "{count} nhà cung cấp, từ danh mục ngày {date}.",
@@ -644,8 +644,8 @@
     "codeEntry": "Liên kết không tự chuyển mã. Hãy nhập {code} khi ứng dụng hỏi mã giới thiệu.",
     "codeReferral": "Nếu biểu mẫu đăng ký hỏi mã giới thiệu, hãy nhập {code}.",
     "codeCoupon": "Khi thanh toán, hãy nhập mã giảm giá {code}.",
-    "guide": "Hướng dẫn CashPilot",
-    "guideLabel": "Hướng dẫn CashPilot cho {name}",
+    "guide": "Hướng dẫn CashPilotClub",
+    "guideLabel": "Hướng dẫn CashPilotClub cho {name}",
     "toc": "Chuyển đến một nhóm",
     "tocCount": "{count} có liên kết giới thiệu",
     "caption": "{group}: các liên kết giới thiệu và mỗi liên kết mang lại gì",
@@ -655,8 +655,8 @@
   "privacy": {
     "title": "Quyền riêng tư",
     "metaTitle": "Quyền riêng tư",
-    "description": "Trang web này đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie. Các ứng dụng CashPilot không gửi dữ liệu sử dụng về dự án.",
-    "lead": "Trang web này đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie. Các ứng dụng CashPilot không gửi dữ liệu sử dụng về dự án.",
+    "description": "Trang web này đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie. Các ứng dụng CashPilotClub không gửi dữ liệu sử dụng về dự án.",
+    "lead": "Trang web này đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie. Các ứng dụng CashPilotClub không gửi dữ liệu sử dụng về dự án.",
     "site": {
       "title": "Trang web này",
       "p1": "Trang web này đếm lượt truy cập bằng Umami trên máy chủ riêng mà không dùng cookie.",
@@ -664,14 +664,14 @@
       "p3": "GitHub Pages lưu trữ trang này, và Cloudflare chuyển lưu lượng đến trang. Cả hai có thể ghi lại địa chỉ IP của mỗi lượt truy cập vì lý do bảo mật, và Cloudflare có thể yêu cầu trình duyệt của bạn báo lỗi mạng cho họ. Hãy đọc <a href=\"{githubPrivacyUrl}\">tuyên bố quyền riêng tư của GitHub</a> và <a href=\"{cloudflarePrivacyUrl}\">chính sách quyền riêng tư của Cloudflare</a>."
     },
     "apps": {
-      "title": "Các ứng dụng CashPilot",
-      "p1": "Máy chủ web, ứng dụng máy tính và ứng dụng Android không có telemetry. Chúng không gửi gì cho dự án CashPilot.",
-      "p2": "Thông tin đăng nhập và thu nhập của bạn nằm trong CashPilot của chính bạn. Các ứng dụng chỉ kết nối tới những dịch vụ cần thiết: các nhà cung cấp bạn thiết lập, GitHub để kiểm tra phiên bản mới, các dịch vụ IP công khai và tỷ giá, và các trình khám phá blockchain cho số dư on-chain.",
+      "title": "Các ứng dụng CashPilotClub",
+      "p1": "Máy chủ web, ứng dụng máy tính và ứng dụng Android không có telemetry. Chúng không gửi gì cho dự án CashPilotClub.",
+      "p2": "Thông tin đăng nhập và thu nhập của bạn nằm trong CashPilotClub của chính bạn. Các ứng dụng chỉ kết nối tới những dịch vụ cần thiết: các nhà cung cấp bạn thiết lập, GitHub để kiểm tra phiên bản mới, các dịch vụ IP công khai và tỷ giá, và các trình khám phá blockchain cho số dư on-chain.",
       "p3": "Hiện tại, bảng điều khiển web còn tải phông chữ từ Google Fonts và thư viện biểu đồ từ jsDelivr. Tài liệu liệt kê <a href=\"{comparisonUrl}\">mọi kết nối ra ngoài</a> và cách tắt những kết nối không bắt buộc."
     },
     "providers": {
       "title": "Nhà cung cấp",
-      "p1": "Khi bạn đăng ký với một nhà cung cấp, chính sách quyền riêng tư của nhà cung cấp đó sẽ được áp dụng. Liên kết giới thiệu cho nhà cung cấp biết bạn đến từ CashPilot."
+      "p1": "Khi bạn đăng ký với một nhà cung cấp, chính sách quyền riêng tư của nhà cung cấp đó sẽ được áp dụng. Liên kết giới thiệu cho nhà cung cấp biết bạn đến từ CashPilotClub."
     },
     "contact": {
       "title": "Liên hệ",
@@ -681,7 +681,7 @@
   "disclaimer": {
     "title": "Tuyên bố miễn trừ trách nhiệm",
     "metaTitle": "Tuyên bố miễn trừ trách nhiệm",
-    "description": "CashPilot không đưa ra tư vấn tài chính hay pháp lý, không hứa hẹn thu nhập, và không trực thuộc các nhà cung cấp có dịch vụ mà nó chạy.",
+    "description": "CashPilotClub không đưa ra tư vấn tài chính hay pháp lý, không hứa hẹn thu nhập, và không trực thuộc các nhà cung cấp có dịch vụ mà nó chạy.",
     "lead": "Vui lòng đọc phần này trước khi bắt đầu.",
     "items": {
       "advice": {
@@ -698,15 +698,15 @@
       },
       "providers": {
         "title": "Nhà cung cấp độc lập",
-        "text": "Các nhà cung cấp là những công ty riêng biệt. CashPilot không trực thuộc họ và không thể kiểm soát điều khoản, việc thanh toán hay quyết định về tài khoản của họ. Một số nhà cung cấp trả thưởng giới thiệu cho dự án."
+        "text": "Các nhà cung cấp là những công ty riêng biệt. CashPilotClub không trực thuộc họ và không thể kiểm soát điều khoản, việc thanh toán hay quyết định về tài khoản của họ. Một số nhà cung cấp trả thưởng giới thiệu cho dự án."
       },
       "warranty": {
         "title": "Không có bảo đảm",
-        "text": "CashPilot là phần mềm tự do theo giấy phép GPL-3.0-or-later. Phần mềm được cung cấp không kèm bất kỳ bảo đảm nào, như mục 15 và 16 của giấy phép quy định."
+        "text": "CashPilotClub là phần mềm tự do theo giấy phép GPL-3.0-or-later. Phần mềm được cung cấp không kèm bất kỳ bảo đảm nào, như mục 15 và 16 của giấy phép quy định."
       },
       "trademarks": {
         "title": "Nhãn hiệu",
-        "text": "Tên và logo của các nhà cung cấp và nền tảng thuộc về chủ sở hữu của chúng. Việc dùng chúng ở đây chỉ để cho biết CashPilot hoạt động với những gì."
+        "text": "Tên và logo của các nhà cung cấp và nền tảng thuộc về chủ sở hữu của chúng. Việc dùng chúng ở đây chỉ để cho biết CashPilotClub hoạt động với những gì."
       }
     }
   },
@@ -726,23 +726,26 @@
     "referrals": "Liên kết giới thiệu",
     "privacy": "Quyền riêng tư",
     "disclaimer": "Miễn trừ trách nhiệm",
-    "web": "Máy chủ CashPilot",
-    "desktop": "CashPilot Desktop",
-    "android": "CashPilot cho Android",
+    "web": "Máy chủ CashPilotClub",
+    "desktop": "CashPilotClub Desktop",
+    "android": "CashPilotClub cho Android",
     "mcp": "Máy chủ MCP",
     "feed": "Nguồn cấp bản phát hành",
     "x": "X: {handle}",
     "agents": "Dành cho AI agent",
     "contact": "Liên hệ",
     "legal": "Hãy kiểm tra luật địa phương và điều khoản của nhà mạng. Không phải tư vấn tài chính.",
-    "credit": "Do những người đóng góp cho CashPilot xây dựng. Phần mềm tự do theo giấy phép GPL-3.0-or-later.",
+    "credit": "Do những người đóng góp cho CashPilotClub xây dựng. Phần mềm tự do theo giấy phép GPL-3.0-or-later.",
     "hardware": "Phần cứng",
     "vps": "Thuê VPS",
     "cashOut": "Rút tiền",
     "pulse": "Provider Pulse",
     "secureSetup": "Thiết lập an toàn",
     "trademark": "Nhãn hiệu",
-    "proxies": "Proxy"
+    "proxies": "Proxy",
+    "discussions": "GitHub Discussions",
+    "discord": "Discord",
+    "renamed": "CashPilot nay đã đổi tên thành CashPilotClub."
   },
   "categories": {
     "bandwidth": "Chia sẻ băng thông",
@@ -768,7 +771,7 @@
   },
   "secureSetup": {
     "title": "Bảo mật thiết lập của bạn",
-    "metaTitle": "Ví phần cứng và quyền riêng tư cho CashPilot",
+    "metaTitle": "Ví phần cứng và quyền riêng tư cho CashPilotClub",
     "description": "Cách lưu khoản thanh toán bằng crypto trên ví phần cứng, tách riêng tài khoản của từng nhà cung cấp và tránh bị cấm vì VPN trên máy chạy ứng dụng kiếm tiền.",
     "lead": "Giữ crypto bạn kiếm được ngoài sàn giao dịch, dùng thông tin đăng nhập riêng cho mỗi nhà cung cấp, và dựng hàng rào ngăn máy chạy ứng dụng kiếm tiền với mạng gia đình của bạn.",
     "vpnWarning": {
@@ -799,10 +802,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: còn trả tiền không?",
-    "description": "Trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá của mọi nhà cung cấp đang hoạt động trong danh mục CashPilot.",
-    "lead": "Nhà cung cấp còn trả tiền không? Trang này hiển thị trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá từ danh mục CashPilot. Không công bố số liệu thu nhập riêng tư hay số tiền đô la nào ở đây.",
+    "description": "Trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá của mọi nhà cung cấp đang hoạt động trong danh mục CashPilotClub.",
+    "lead": "Nhà cung cấp còn trả tiền không? Trang này hiển thị trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá từ danh mục CashPilotClub. Không công bố số liệu thu nhập riêng tư hay số tiền đô la nào ở đây.",
     "scope": {
-      "projectPayout": "Khoản thanh toán đã xác minh cho CashPilot nghĩa là dự án đã xác nhận nhận được ít nhất một khoản thanh toán từ nhà cung cấp.",
+      "projectPayout": "Khoản thanh toán đã xác minh cho CashPilotClub nghĩa là dự án đã xác nhận nhận được ít nhất một khoản thanh toán từ nhà cung cấp.",
       "title": "Bảng này hiển thị gì",
       "p1": "Mỗi hàng hiển thị đánh giá thanh toán trong danh mục, tài sản hoặc phương thức thanh toán và ngày xem xét gần nhất. Thu nhập thay đổi đáng kể theo quốc gia và kết nối, nên không được nêu như mức điển hình.",
       "p2": "Kết luận trạng thái tuân theo <a href=\"{ratingsUrl}\">phương pháp xếp hạng</a> đã công bố. Bạn có xác nhận thanh toán gần đây hoặc một khoản thanh toán bị lỡ cần báo cáo? Hãy chia sẻ trong <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -821,8 +824,8 @@
       "unconfirmed": "Chưa có ghi nhận"
     },
     "table": {
-      "projectPayout": "Khoản thanh toán cho CashPilot",
-      "caption": "Trạng thái xác minh thanh toán của các nhà cung cấp CashPilot đang hoạt động",
+      "projectPayout": "Khoản thanh toán cho CashPilotClub",
+      "caption": "Trạng thái xác minh thanh toán của các nhà cung cấp CashPilotClub đang hoạt động",
       "provider": "Nhà cung cấp",
       "status": "Trạng thái thanh toán",
       "asset": "Tài sản / phương thức thanh toán",
@@ -838,29 +841,29 @@
     }
   },
   "proxies": {
-    "title": "Proxy cho CashPilot",
-    "metaTitle": "Proxy dân cư và proxy ISP cho CashPilot",
-    "description": "Khi nào nên dùng proxy dân cư hoặc proxy ISP với CashPilot, những ứng dụng băng thông nào cấm proxy, cùng các đánh đổi về chi phí và nguy cơ bị cấm.",
-    "lead": "CashPilot có thể định tuyến các bản sao bổ sung của những ứng dụng kiếm tiền được hỗ trợ qua proxy SOCKS5 hoặc HTTP CONNECT, hoặc qua một exit node Tailscale. Hãy kiểm tra điều khoản của từng nhà cung cấp và chi phí hằng tháng trước khi bạn trả tiền cho một proxy.",
+    "title": "Proxy cho CashPilotClub",
+    "metaTitle": "Proxy dân cư và proxy ISP cho CashPilotClub",
+    "description": "Khi nào nên dùng proxy dân cư hoặc proxy ISP với CashPilotClub, những ứng dụng băng thông nào cấm proxy, cùng các đánh đổi về chi phí và nguy cơ bị cấm.",
+    "lead": "CashPilotClub có thể định tuyến các bản sao bổ sung của những ứng dụng kiếm tiền được hỗ trợ qua proxy SOCKS5 hoặc HTTP CONNECT, hoặc qua một exit node Tailscale. Hãy kiểm tra điều khoản của từng nhà cung cấp và chi phí hằng tháng trước khi bạn trả tiền cho một proxy.",
     "warning": {
       "title": "Nhiều ứng dụng băng thông cấm proxy",
-      "text": "Dùng proxy thương mại với một ứng dụng kiếm tiền cấm proxy hoặc VPN có thể khiến tài khoản của bạn bị đình chỉ và mất các số dư chưa được thanh toán. CashPilot kiểm soát các bản sao qua proxy bằng các cờ trong danh mục (proxy_prohibited và proxy_risk) và từ chối các dịch vụ có điều khoản cấm proxy hoặc container."
+      "text": "Dùng proxy thương mại với một ứng dụng kiếm tiền cấm proxy hoặc VPN có thể khiến tài khoản của bạn bị đình chỉ và mất các số dư chưa được thanh toán. CashPilotClub kiểm soát các bản sao qua proxy bằng các cờ trong danh mục (proxy_prohibited và proxy_risk) và từ chối các dịch vụ có điều khoản cấm proxy hoặc container."
     },
     "tos": {
       "title": "Những ứng dụng nào cấm proxy hoặc có nguy cơ bị cấm",
-      "p1": "Các dịch vụ có điều khoản cấm Docker, máy ảo hoặc proxy — chẳng hạn EarnApp — và các dịch vụ cần cổng đầu vào hoặc GPU — chẳng hạn Storj, Sia, Anyone Protocol và các trình đào coin GPU — đều bị chặn tạo bản sao qua proxy trong CashPilot.",
-      "p2": "Các ứng dụng băng thông khác cấm VPN và IP trung tâm dữ liệu, và có thể đình chỉ các tài khoản dùng chung một địa chỉ proxy. Ví dụ, Honeygain yêu cầu bạn xác nhận rõ ràng về rủi ro trong CashPilot trước khi có thể định tuyến hoặc sao chép nó qua proxy, vì một IP đầu ra dùng chung có thể khiến nhiều tài khoản bị đình chỉ cùng lúc.",
+      "p1": "Các dịch vụ có điều khoản cấm Docker, máy ảo hoặc proxy — chẳng hạn EarnApp — và các dịch vụ cần cổng đầu vào hoặc GPU — chẳng hạn Storj, Sia, Anyone Protocol và các trình đào coin GPU — đều bị chặn tạo bản sao qua proxy trong CashPilotClub.",
+      "p2": "Các ứng dụng băng thông khác cấm VPN và IP trung tâm dữ liệu, và có thể đình chỉ các tài khoản dùng chung một địa chỉ proxy. Ví dụ, Honeygain yêu cầu bạn xác nhận rõ ràng về rủi ro trong CashPilotClub trước khi có thể định tuyến hoặc sao chép nó qua proxy, vì một IP đầu ra dùng chung có thể khiến nhiều tài khoản bị đình chỉ cùng lúc.",
       "p3": "Các nhà cung cấp proxy dân cư và proxy ISP thương mại cũng tự quyết định họ cho phép lưu lượng nào đi qua. Nhiều nhà cung cấp chặn kết nối tới các mạng chia sẻ băng thông cạnh tranh hoặc chỉ cho phép cổng 80 và 443. Hãy luôn kiểm tra kết nối và xem nhật ký container trước khi dựa vào một proxy."
     },
     "cost": {
       "title": "Đánh đổi về chi phí và nguy cơ bị cấm",
       "p1": "Proxy dân cư tính phí theo gigabyte hầu như luôn đắt hơn rất nhiều trên mỗi GB so với số tiền mà các ứng dụng kiếm tiền băng thông trả. Trả tiền theo GB để chạy một ứng dụng kiếm tiền băng thông sẽ bị lỗ.",
-      "p2": "Proxy ISP tĩnh tính một khoản phí cố định hằng tháng cho mỗi IP. Giống như VPS, một proxy trả phí rất dễ kiếm được ít hơn tiền thuê của nó. CashPilot không hứa hẹn bất kỳ khoản thu nhập nào, và không có gì trên trang này là kết quả điển hình.",
-      "p3": "Nếu bạn có đường truyền internet gia đình thứ hai hoặc được người thân cho phép dùng kết nối của họ, một exit node Tailscale giúp bạn tránh cả tiền thuê proxy lẫn giới hạn cổng của proxy thương mại. Xem <a href=\"{proxiesDocUrl}\">hướng dẫn về bản sao qua proxy</a> để biết cách CashPilot cách ly từng đường hầm và chặn hoàn toàn lưu lượng khi có lỗi."
+      "p2": "Proxy ISP tĩnh tính một khoản phí cố định hằng tháng cho mỗi IP. Giống như VPS, một proxy trả phí rất dễ kiếm được ít hơn tiền thuê của nó. CashPilotClub không hứa hẹn bất kỳ khoản thu nhập nào, và không có gì trên trang này là kết quả điển hình.",
+      "p3": "Nếu bạn có đường truyền internet gia đình thứ hai hoặc được người thân cho phép dùng kết nối của họ, một exit node Tailscale giúp bạn tránh cả tiền thuê proxy lẫn giới hạn cổng của proxy thương mại. Xem <a href=\"{proxiesDocUrl}\">hướng dẫn về bản sao qua proxy</a> để biết cách CashPilotClub cách ly từng đường hầm và chặn hoàn toàn lưu lượng khi có lỗi."
     },
     "providers": {
       "title": "Nhà cung cấp proxy dân cư và proxy ISP",
-      "p1": "CashPilot hoạt động với mọi proxy SOCKS5 hoặc HTTP CONNECT tiêu chuẩn; không có gì trong CashPilot bị ràng buộc với một nhà cung cấp cụ thể.",
+      "p1": "CashPilotClub hoạt động với mọi proxy SOCKS5 hoặc HTTP CONNECT tiêu chuẩn; không có gì trong CashPilotClub bị ràng buộc với một nhà cung cấp cụ thể.",
       "p2": "Hãy kiểm tra chính sách sử dụng được chấp nhận, các giới hạn cổng và mô hình tính phí của từng nhà cung cấp trước khi bạn đăng ký.",
       "links": "Nhà cung cấp proxy:"
     },

@@ -10,4 +10,4 @@ You will get an answer within 72 hours. Include what you found, how to reproduce
 
 ## Supported versions
 
-Only the live site at https://cashpilot.club, built from `main`, receives fixes. A problem in the CashPilot app itself belongs in https://github.com/GeiserX/CashPilot/security/advisories/new.
+Only the live site at https://cashpilot.club, built from `main`, receives fixes. A problem in the CashPilotClub app itself belongs in https://github.com/GeiserX/CashPilot/security/advisories/new.

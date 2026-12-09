@@ -51,7 +51,7 @@ const ogImage = new URL("/og.png", SITE).href;
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="alternate" type="application/atom+xml" title={t("footer.feed")} href={feeds.releases} />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="CashPilot" />
+    <meta property="og:site_name" content={t("meta.siteName")} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     {!noindex && <meta property="og:url" content={canonical} />}

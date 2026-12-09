@@ -1,12 +1,12 @@
 {
   "meta": {
-    "siteName": "CashPilot",
-    "titleSuffix": "CashPilot",
-    "ogImageAlt": "CashPilot: paganahin ang hardware mong nakatengga at tingnan ang bawat payout sa iisang dashboard."
+    "siteName": "CashPilotClub",
+    "titleSuffix": "CashPilotClub",
+    "ogImageAlt": "CashPilotClub: paganahin ang hardware mong nakatengga at tingnan ang bawat payout sa iisang dashboard."
   },
   "nav": {
     "skip": "Lumaktaw sa nilalaman",
-    "home": "Home ng CashPilot",
+    "home": "Home ng CashPilotClub",
     "docs": "Docs",
     "github": "GitHub",
     "download": "I-download",
@@ -33,13 +33,13 @@
     "more": "Paano gumagana ang referral"
   },
   "home": {
-    "title": "CashPilot: bawat kumikitang service, bawat makina, iisang view",
+    "title": "CashPilotClub: bawat kumikitang service, bawat makina, iisang view",
     "description": "Libre at open-source na software na nagpapatakbo ng bandwidth sharing, DePIN, mining, GPU at storage service sa sarili mong mga makina, at ipinapakita ang bawat payout sa iisang dashboard. Kaya nitong ihiwalay ang mga app na ito sa home network mo, para internet lang ang maabot nila at wala nang iba.",
     "hero": {
       "pill": "Libre at open source, GPL-3.0",
       "title": "Paganahin ang hardware mong nakatengga.",
       "titleAccent": "Tingnan ang bawat payout sa iisang dashboard.",
-      "lead": "Sine-set up ng CashPilot ang mga bandwidth sharing, DePIN, mining, GPU at storage app sa mga computer na mayroon ka na, at sinusubaybayan kung magkano ang ibinabayad sa iyo ng bawat isa.",
+      "lead": "Sine-set up ng CashPilotClub ang mga bandwidth sharing, DePIN, mining, GPU at storage app sa mga computer na mayroon ka na, at sinusubaybayan kung magkano ang ibinabayad sa iyo ng bawat isa.",
       "claims": {
         "machines": "Lahat ng makina mo sa iisang view",
         "fence": "Kayang ilayo ang mga app sa home network mo",
@@ -47,12 +47,12 @@
       },
       "download": "I-download",
       "selfhost": "I-self-host gamit ang Docker",
-      "expect": "Hindi ang CashPilot ang nagbabayad sa iyo. Ang mga provider ang nagbabayad. Nakadepende ang kita sa iyong bansa, koneksyon at hardware.",
-      "imageAlt": "Ang dashboard ng CashPilot: ang balance, ang kita ngayong araw at ngayong buwan, ang mga service sa bawat makina, at ang kita bawat araw.",
-      "imageAltMobile": "Ang dashboard ng CashPilot sa phone: ang balance, at ang kita ngayong araw at ngayong buwan."
+      "expect": "Hindi ang CashPilotClub ang nagbabayad sa iyo. Ang mga provider ang nagbabayad. Nakadepende ang kita sa iyong bansa, koneksyon at hardware.",
+      "imageAlt": "Ang dashboard ng CashPilotClub: ang balance, ang kita ngayong araw at ngayong buwan, ang mga service sa bawat makina, at ang kita bawat araw.",
+      "imageAltMobile": "Ang dashboard ng CashPilotClub sa phone: ang balance, at ang kita ngayong araw at ngayong buwan."
     },
     "stats": {
-      "label": "Ang CashPilot sa mga numero",
+      "label": "Ang CashPilotClub sa mga numero",
       "stars": "GitHub star",
       "pulls": "Docker pull",
       "services": "suportadong service",
@@ -72,16 +72,16 @@
       "lead": "Tatlong hakbang lang, at hindi mo kailangan ng account sa amin.",
       "steps": {
         "install": {
-          "title": "I-install ang CashPilot",
+          "title": "I-install ang CashPilotClub",
           "text": "Gamitin ang desktop app sa isang computer. O patakbuhin ang server gamit ang Docker sa home server, NAS o Raspberry Pi."
         },
         "pick": {
           "title": "Piliin ang mga service mo",
-          "text": "Pumili sa catalog, mag-sign up sa provider at i-paste ang login mo. Para sa mga service na may Docker image, pinapatakbo ito ng CashPilot sa sarili nitong container. Para sa iba, binabasa nito ang balance mo."
+          "text": "Pumili sa catalog, mag-sign up sa provider at i-paste ang login mo. Para sa mga service na may Docker image, pinapatakbo ito ng CashPilotClub sa sarili nitong container. Para sa iba, binabasa nito ang balance mo."
         },
         "watch": {
           "title": "Bantayan ang bawat payout",
-          "text": "Binabasa ng CashPilot ang mga balance mo bawat oras at itinatabi ang history. Kapag bumaba ang isang balance, tatanungin ka nito kung nabayaran ka na."
+          "text": "Binabasa ng CashPilotClub ang mga balance mo bawat oras at itinatabi ang history. Kapag bumaba ang isang balance, tatanungin ka nito kung nabayaran ka na."
         }
       }
     },
@@ -120,10 +120,10 @@
     "tour": {
       "demo": {
         "title": "Gabay sa unang pagbukas",
-        "lead": "Isang video na walang tunog na nagpapakita ng bagong install ng CashPilot gamit ang demo data.",
+        "lead": "Isang video na walang tunog na nagpapakita ng bagong install ng CashPilotClub gamit ang demo data.",
         "transcript": "Basahin ang gabay",
         "steps": {
-          "welcome": "Buksan ang CashPilot pagkatapos itong i-install at simulan ang welcome wizard.",
+          "welcome": "Buksan ang CashPilotClub pagkatapos itong i-install at simulan ang welcome wizard.",
           "account": "Gumawa ng account ng may-ari gamit ang minsanang setup token mula sa mga log ng server.",
           "providers": "Tingnan ang mga opsyonal na pagpaparehistro sa provider at magpatuloy.",
           "services": "Buksan ang Add services at piliin kung aling mga kategorya ang ise-set up."
@@ -148,12 +148,12 @@
       },
       "desktop": {
         "title": "Desktop app",
-        "text": "Ang buong dashboard sa isang window sa Windows, macOS o Linux. Puwede rin itong kumonekta sa CashPilot server na pinapatakbo mo na.",
-        "alt": "Ang CashPilot Desktop sa macOS, ipinapakita ang balance at ang kita ngayong araw at ngayong buwan."
+        "text": "Ang buong dashboard sa isang window sa Windows, macOS o Linux. Puwede rin itong kumonekta sa CashPilotClub server na pinapatakbo mo na.",
+        "alt": "Ang CashPilotClub Desktop sa macOS, ipinapakita ang balance at ang kita ngayong araw at ngayong buwan."
       },
       "android": {
         "title": "Android companion",
-        "text": "Binabantayan ang mga earning app sa phone mo at nire-report ang status nila sa iyong CashPilot server o desktop app.",
+        "text": "Binabantayan ang mga earning app sa phone mo at nire-report ang status nila sa iyong CashPilotClub server o desktop app.",
         "alt": "Ang home screen ng Android app: tumatakbo ang lahat ng anim na earning app, kasama ang data na nagamit ng bawat isa sa loob ng 24 oras."
       }
     },
@@ -176,26 +176,26 @@
         "title": "Hindi kailangan ng account sa amin",
         "text": "Walang sign-up at walang email. Magsa-sign up ka lang sa mga provider na pinili mo."
       },
-      "funding": "Paano ito napopondohan? Referral link ang ilan sa mga link ng provider. Kung mag-sign up ka sa isa sa mga ito, maaaring magbigay ang provider ng reward sa CashPilot project. Hindi ito kinukuha sa kita mo."
+      "funding": "Paano ito napopondohan? Referral link ang ilan sa mga link ng provider. Kung mag-sign up ka sa isa sa mga ito, maaaring magbigay ang provider ng reward sa CashPilotClub project. Hindi ito kinukuha sa kita mo."
     },
     "control": {
       "title": "Ikaw pa rin ang may kontrol",
-      "lead": "Tumatakbo ang CashPilot sa mga makina mo. Makikita mo kung ano ang ginagawa nito at mapapahinto mo ito anumang oras.",
+      "lead": "Tumatakbo ang CashPilotClub sa mga makina mo. Makikita mo kung ano ang ginagawa nito at mapapahinto mo ito anumang oras.",
       "logins": {
         "title": "Nasa makina mo lang ang mga login mo",
-        "text": "Iniimbak ito ng CashPilot nang naka-encrypt sa sarili nitong database. Ipinapadala lang ang bawat login sa service na nangangailangan nito."
+        "text": "Iniimbak ito ng CashPilotClub nang naka-encrypt sa sarili nitong database. Ipinapadala lang ang bawat login sa service na nangangailangan nito."
       },
       "containers": {
         "title": "Bawat service sa sarili nitong container",
-        "text": "Hiwalay sa iba ang bawat service na pinapatakbo ng CashPilot, tinanggalan ng sobrang pahintulot at may limit sa mga proseso nito."
+        "text": "Hiwalay sa iba ang bawat service na pinapatakbo ng CashPilotClub, tinanggalan ng sobrang pahintulot at may limit sa mga proseso nito."
       },
       "lan": {
         "title": "Nakahiwalay sa home network mo",
-        "text": "Kaya ng CashPilot na ihiwalay sa home network mo ang mga app na pinapatakbo nito, para internet lang ang maabot nila at wala nang iba. <a href=\"{securityUrl}\">Pagprotekta sa home network mo</a>."
+        "text": "Kaya ng CashPilotClub na ihiwalay sa home network mo ang mga app na pinapatakbo nito, para internet lang ang maabot nila at wala nang iba. <a href=\"{securityUrl}\">Pagprotekta sa home network mo</a>."
       },
       "stop": {
         "title": "Ihinto ang kahit ano anumang oras",
-        "text": "Isang click lang para ihinto o alisin ang isang service. May guide kung paano tuluyang alisin ang CashPilot."
+        "text": "Isang click lang para ihinto o alisin ang isang service. May guide kung paano tuluyang alisin ang CashPilotClub."
       },
       "ratings": "Bawat provider ay may grade mula A hanggang F batay sa parehong sampung tanong, at may link sa source ang bawat sagot.",
       "ratingsLink": "Tingnan ang mga grade ng provider"
@@ -243,15 +243,15 @@
       "signup": "Mag-sign up",
       "signupLabel": "Mag-sign up sa {name} (referral link)",
       "signupLabelPlain": "Mag-sign up sa {name}",
-      "guideLabel": "CashPilot guide para sa {name}",
+      "guideLabel": "CashPilotClub guide para sa {name}",
       "all": "Lahat ng {count} service sa docs",
       "referrals": "Lahat ng referral link",
       "notStatedNote": "Ang – ay nangangahulugang hindi ito sinasabi ng catalog."
     },
     "compare": {
-      "title": "Ang CashPilot kumpara sa iba",
+      "title": "Ang CashPilotClub kumpara sa iba",
       "lead": "Mga katotohanan tungkol sa ibang open-source tool na nagpapatakbo ng ilan sa mga service na ito. Sinuri noong {date}.",
-      "caption": "Ang CashPilot at ibang open-source tool, isa-isang feature",
+      "caption": "Ang CashPilotClub at ibang open-source tool, isa-isang feature",
       "feature": "Feature",
       "rows": {
         "license": "Lisensya",
@@ -276,7 +276,7 @@
         "partly": "Bahagya",
         "updaterHardened": "Hindi, pero hinigpitan ang updater nito"
       },
-      "security": "Inuuna ng CashPilot ang seguridad. Hinihigpitan ang bawat service na pinapatakbo nito, at kaya ng CashPilot na ihiwalay ang mga app na ito sa home network mo, para internet lang ang maabot nila at wala nang iba. <a href=\"{securityUrl}\">Basahin ang mga default na setting sa seguridad</a>.",
+      "security": "Inuuna ng CashPilotClub ang seguridad. Hinihigpitan ang bawat service na pinapatakbo nito, at kaya ng CashPilotClub na ihiwalay ang mga app na ito sa home network mo, para internet lang ang maabot nila at wala nang iba. <a href=\"{securityUrl}\">Basahin ang mga default na setting sa seguridad</a>.",
       "more": "Buong paghahambing, may source sa bawat cell"
     },
     "faq": {
@@ -284,7 +284,7 @@
       "items": {
         "slow": {
           "q": "Babagal ba ang internet ko?",
-          "a": "Puwede. Pinapadaan ng mga bandwidth service ang traffic ng ibang kumpanya sa koneksyon mo, kaya gumagamit sila ng bahagi ng upload at download mo. Ipinapakita ng CashPilot ang paggamit ng network ng bawat makina, para makita mo kung ano ang pinakamalakas gumamit at maihinto ito."
+          "a": "Puwede. Pinapadaan ng mga bandwidth service ang traffic ng ibang kumpanya sa koneksyon mo, kaya gumagamit sila ng bahagi ng upload at download mo. Ipinapakita ng CashPilotClub ang paggamit ng network ng bawat makina, para makita mo kung ano ang pinakamalakas gumamit at maihinto ito."
         },
         "legal": {
           "q": "Legal ba ito?",
@@ -292,7 +292,7 @@
         },
         "safe": {
           "q": "Ligtas ba ito?",
-          "a": "Pinapagamit ng mga bandwidth service ang IP address mo sa traffic ng ibang tao, kaya basahin muna ang terms ng bawat provider. Pinapatakbo ng CashPilot ang bawat service na sinisimulan nito sa sarili nitong container at kaya nitong ihiwalay ito sa home network mo, para internet lang ang maabot nito at wala nang iba. Basahin ang <a href=\"{securityUrl}\">Pagprotekta sa home network mo</a> bago ka magsimula."
+          "a": "Pinapagamit ng mga bandwidth service ang IP address mo sa traffic ng ibang tao, kaya basahin muna ang terms ng bawat provider. Pinapatakbo ng CashPilotClub ang bawat service na sinisimulan nito sa sarili nitong container at kaya nitong ihiwalay ito sa home network mo, para internet lang ang maabot nito at wala nang iba. Basahin ang <a href=\"{securityUrl}\">Pagprotekta sa home network mo</a> bago ka magsimula."
         },
         "earn": {
           "q": "Magkano ang kikitain ko?",
@@ -300,19 +300,19 @@
         },
         "free": {
           "q": "Bakit ito libre?",
-          "a": "Ang CashPilot ay free software sa ilalim ng GPL-3.0 license, gawa ng mga contributor nito. Referral link ang ilan sa mga link ng provider, at nakakatulong ang mga reward mula rito na pondohan ang project. <a href=\"{referralsUrl}\">Paano gumagana ang referral</a>."
+          "a": "Ang CashPilotClub ay free software sa ilalim ng GPL-3.0 license, gawa ng mga contributor nito. Referral link ang ilan sa mga link ng provider, at nakakatulong ang mga reward mula rito na pondohan ang project. <a href=\"{referralsUrl}\">Paano gumagana ang referral</a>."
         },
         "docker": {
           "q": "Kailangan ko ba ng Docker?",
-          "a": "Oo, para sa mga service na pinapatakbo ng CashPilot, dahil tumatakbo sila sa mga container. Gumagana ang desktop app sa Docker o Podman, at tutulungan ka ng setup wizard nito na i-install ang Docker. Hindi kailangan ng Android app ang Docker, pero nagre-report ito sa isang CashPilot server o desktop app."
+          "a": "Oo, para sa mga service na pinapatakbo ng CashPilotClub, dahil tumatakbo sila sa mga container. Gumagana ang desktop app sa Docker o Podman, at tutulungan ka ng setup wizard nito na i-install ang Docker. Hindi kailangan ng Android app ang Docker, pero nagre-report ito sa isang CashPilotClub server o desktop app."
         },
         "pi": {
           "q": "Gumagana ba ito sa Raspberry Pi?",
-          "a": "Oo, sa Pi 3, 4 o 5 na may 64-bit na system. Karamihan ng service ay may build para sa ARM, at bago mag-deploy, sinusuri ng CashPilot kung tatakbo ang isang service sa CPU mo. <a href=\"{armUrl}\">Pagpapatakbo sa ARM</a>."
+          "a": "Oo, sa Pi 3, 4 o 5 na may 64-bit na system. Karamihan ng service ay may build para sa ARM, at bago mag-deploy, sinusuri ng CashPilotClub kung tatakbo ang isang service sa CPU mo. <a href=\"{armUrl}\">Pagpapatakbo sa ARM</a>."
         },
         "data": {
-          "q": "Nakikita ba ng CashPilot project ang mga login o kita ko?",
-          "a": "Hindi. Tumatakbo ang CashPilot sa mga makina mo at walang ipinapadala sa project. Nasa sarili mong CashPilot ang mga login mo, naka-encrypt sa database nito. <a href=\"{privacyUrl}\">Privacy</a>."
+          "q": "Nakikita ba ng CashPilotClub project ang mga login o kita ko?",
+          "a": "Hindi. Tumatakbo ang CashPilotClub sa mga makina mo at walang ipinapadala sa project. Nasa sarili mong CashPilotClub ang mga login mo, naka-encrypt sa database nito. <a href=\"{privacyUrl}\">Privacy</a>."
         }
       }
     },
@@ -325,9 +325,9 @@
     }
   },
   "download": {
-    "title": "I-download ang CashPilot",
-    "metaTitle": "I-download ang CashPilot para sa Windows, macOS, Linux, Android at Docker",
-    "description": "Libreng download ng CashPilot para sa Windows, macOS, Linux at Android, at ang Docker server para sa home server, NAS at Raspberry Pi. Walang kailangang account.",
+    "title": "I-download ang CashPilotClub",
+    "metaTitle": "I-download ang CashPilotClub para sa Windows, macOS, Linux, Android at Docker",
+    "description": "Libreng download ng CashPilotClub para sa Windows, macOS, Linux at Android, at ang Docker server para sa home server, NAS at Raspberry Pi. Walang kailangang account.",
     "lead": "Piliin ang system mo. Libre ang bawat download. Walang account, walang email, walang sign-up.",
     "pickerLabel": "Piliin ang system mo",
     "detected": "Ang system mo",
@@ -363,8 +363,8 @@
     },
     "runtime": "Tumatakbo ang mga service sa mga container. Gumagana ang app sa Docker o Podman, at tutulungan ka ng setup wizard nito na i-install ang Docker kung wala pa ito.",
     "windows": {
-      "metaTitle": "I-download ang CashPilot para sa Windows",
-      "title": "CashPilot Desktop para sa Windows",
+      "metaTitle": "I-download ang CashPilotClub para sa Windows",
+      "title": "CashPilotClub Desktop para sa Windows",
       "installer": "I-download ang installer",
       "installerType": "Installer (.exe)",
       "portable": "Portable na bersyon",
@@ -376,8 +376,8 @@
       "verify": "Sa PowerShell:"
     },
     "macos": {
-      "metaTitle": "I-download ang CashPilot para sa macOS",
-      "title": "CashPilot Desktop para sa macOS",
+      "metaTitle": "I-download ang CashPilotClub para sa macOS",
+      "title": "CashPilotClub Desktop para sa macOS",
       "button": "I-download para sa Mac",
       "type": "Zip file",
       "arch": "Apple silicon (M1 at mas bago).",
@@ -387,33 +387,33 @@
       "verify": "Sa Terminal:"
     },
     "linux": {
-      "metaTitle": "I-download ang CashPilot para sa Linux",
-      "title": "CashPilot Desktop para sa Linux",
+      "metaTitle": "I-download ang CashPilotClub para sa Linux",
+      "title": "CashPilotClub Desktop para sa Linux",
       "button": "I-download para sa Linux",
       "type": "tar.gz archive",
       "arch": "x86_64 (64-bit na PC).",
       "minimum": "Kailangan ng glibc 2.34 o mas bago: Ubuntu 22.04, Debian 12, o mas bago.",
-      "requires": "Kailangan ng GTK 3 at WebKitGTK 4.1. I-extract ang archive at patakbuhin ang CashPilot Desktop.",
+      "requires": "Kailangan ng GTK 3 at WebKitGTK 4.1. I-extract ang archive at patakbuhin ang CashPilotClub Desktop.",
       "server": "Magse-set up ng server o Raspberry Pi? <a href=\"{dockerUrl}\">Gamitin ang Docker</a>.",
       "verify": "Sa terminal:"
     },
     "android": {
-      "metaTitle": "I-download ang CashPilot para sa Android",
-      "title": "CashPilot para sa Android",
+      "metaTitle": "I-download ang CashPilotClub para sa Android",
+      "title": "CashPilotClub para sa Android",
       "button": "I-download ang APK",
       "type": "APK file",
       "requires": "Android 8.0 o mas bago. Hihilingin ng phone mo na payagan ang pag-install mula sa browser mo.",
-      "what": "Binabantayan ng Android app ang mga earning app sa phone mo at nire-report ang status nila sa iyong CashPilot server o desktop app. Kailangan nito ang isa sa dalawa para may mapag-reportan.",
+      "what": "Binabantayan ng Android app ang mga earning app sa phone mo at nire-report ang status nila sa iyong CashPilotClub server o desktop app. Kailangan nito ang isa sa dalawa para may mapag-reportan.",
       "qr": "I-scan gamit ang phone mo para i-download ang APK.",
       "qrAlt": "QR code para sa download link ng Android APK",
       "stores": "Wala sa Google Play. F-Droid: malapit na."
     },
     "docker": {
-      "metaTitle": "I-self-host ang CashPilot gamit ang Docker",
-      "title": "CashPilot server gamit ang Docker",
+      "metaTitle": "I-self-host ang CashPilotClub gamit ang Docker",
+      "title": "CashPilotClub server gamit ang Docker",
       "lead": "Para sa home server, NAS, Raspberry Pi o anumang makinang laging bukas. Bubuksan mo ang dashboard sa browser.",
       "requires": "Kailangan ng Docker na may Compose, sa Linux, macOS o Windows, amd64 o arm64.",
-      "step1": "I-download ang compose file at simulan ang CashPilot:",
+      "step1": "I-download ang compose file at simulan ang CashPilotClub:",
       "step2": "Ipakita ang setup token:",
       "step3": "Buksan ang {url} at ilagay ang token. Ang setup wizard na ang bahala sa iba.",
       "viewSource": "Basahin ang compose file bago ito patakbuhin",
@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "I-install ang dalawang CashPilot template mula sa Community Applications.",
+          "text": "I-install ang dalawang CashPilotClub template mula sa Community Applications.",
           "skills": "Marunong lang gumamit ng Apps tab ng Unraid",
           "tools": "Isang Unraid server"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Hanapin ang CashPilot sa Discover Apps, sa community train.",
+          "text": "Hanapin ang CashPilotClub sa Discover Apps, sa community train.",
           "skills": "Marunong lang gumamit ng apps page ng TrueNAS",
           "tools": "Isang TrueNAS SCALE server"
         },
@@ -471,13 +471,13 @@
       "tools": "Kailangang gamit",
       "desktop": {
         "title": "Desktop app",
-        "text": "Ang CashPilot sa isang window sa computer mo. Pinapatakbo nito ang mga service sa computer na iyon at ipinapakita ang dashboard.",
+        "text": "Ang CashPilotClub sa isang window sa computer mo. Pinapatakbo nito ang mga service sa computer na iyon at ipinapakita ang dashboard.",
         "skills": "Wala",
         "tools": "Isang Windows, Mac o Linux na computer na laging bukas"
       },
       "server": {
         "title": "Server gamit ang Docker",
-        "text": "Ang CashPilot sa home server, NAS o Raspberry Pi. Kaya nitong pamahalaan ang ilang makina mula sa iisang dashboard.",
+        "text": "Ang CashPilotClub sa home server, NAS o Raspberry Pi. Kaya nitong pamahalaan ang ilang makina mula sa iisang dashboard.",
         "skills": "Basic na paggamit ng terminal",
         "tools": "Isang makinang laging bukas, na may Docker"
       },
@@ -485,30 +485,30 @@
         "title": "Android companion",
         "text": "Binabantayan ang mga earning app sa phone mo at idinadagdag ang phone sa dashboard mo.",
         "skills": "Wala",
-        "tools": "Isang Android phone at isang CashPilot server o desktop app"
+        "tools": "Isang Android phone at isang CashPilotClub server o desktop app"
       }
     },
     "more": {
       "title": "Iba pang paraan para kumonekta",
       "mcp": {
         "title": "MCP server para sa AI assistant",
-        "text": "Hinahayaan ang isang AI assistant na basahin ang status at kita mo sa CashPilot. Bersyon {version}, para sa Windows, macOS at Linux."
+        "text": "Hinahayaan ang isang AI assistant na basahin ang status at kita mo sa CashPilotClub. Bersyon {version}, para sa Windows, macOS at Linux."
       },
       "ha": {
         "title": "Home Assistant integration",
-        "text": "Ipinapakita ang kita at mga service mo sa CashPilot sa Home Assistant."
+        "text": "Ipinapakita ang kita at mga service mo sa CashPilotClub sa Home Assistant."
       }
     }
   },
   "hardware": {
-    "title": "Hardware para sa CashPilot",
-    "metaTitle": "Hardware na nagpapatakbo ng CashPilot",
-    "description": "Aling hardware ang nagpapatakbo ng CashPilot at ng mga earner app nito, at paano tingnan kung kaya ng isang bagong device na bayaran ang sarili nito.",
+    "title": "Hardware para sa CashPilotClub",
+    "metaTitle": "Hardware na nagpapatakbo ng CashPilotClub",
+    "description": "Aling hardware ang nagpapatakbo ng CashPilotClub at ng mga earner app nito, at paano tingnan kung kaya ng isang bagong device na bayaran ang sarili nito.",
     "lead": "Hindi mo kailangan ng bagong hardware. Ang makinang bukas na buong araw ang pinakamurang lugar para patakbuhin ang mga earner app. Bumili lang ng device kapag pumapasok sa iyo ang kuwenta.",
     "buyAt": "Bilhin sa:",
     "check": {
       "title": "Kuwentahin muna bago bumili",
-      "p1": "Karamihan sa mga device ay hindi kailanman nababayaran ang sarili nila. Walang ipinapangakong kita ang CashPilot, at walang anuman sa page na ito ang karaniwang resulta.",
+      "p1": "Karamihan sa mga device ay hindi kailanman nababayaran ang sarili nila. Walang ipinapangakong kita ang CashPilotClub, at walang anuman sa page na ito ang karaniwang resulta.",
       "p2": "Bago bumili, tantiyahin ang gastos sa kuryente ng device. I-multiply ang konsumo nito sa saksakan (sa watts) sa 730 oras, i-divide sa 1,000 at i-multiply sa presyo mo kada kWh. Halimbawa, ang device na 10 W ay gumagamit ng 7.3 kWh kada buwan, na nagkakahalaga ng 2.19 sa 0.30 kada kWh. Ikumpara ang gastos na iyon sa inaasahan mong kikitain ng device, at ituring na pinakamagandang posibleng resulta ang mga numero ng kita mula sa nagbebenta. Kapag tumatakbo na ang device, ilagay ang konsumo nito sa saksakan sa hanay nito sa talahanayan ng mga makina sa page ng fleet. Pagkatapos, itatapat ng block na <a href=\"{runningCostsUrl}\">Gastos sa pagpapatakbo</a> ang gastos na iyon sa totoong kinita ng device, at ipapakita ang presyo ng kuryente kung saan ito break-even."
     },
     "items": {
@@ -518,40 +518,40 @@
       },
       "pi": {
         "title": "Raspberry Pi at iba pang ARM board",
-        "text": "Kaunti lang ang kuryenteng kinokonsumo ng maliit na ARM board at kaya nitong patakbuhin ang CashPilot worker. Hindi lahat ng earner app ay may image para sa ARM. Tingnan ang <a href=\"{armUrl}\">listahan ng mga serbisyo sa ARM</a> bago bumili."
+        "text": "Kaunti lang ang kuryenteng kinokonsumo ng maliit na ARM board at kaya nitong patakbuhin ang CashPilotClub worker. Hindi lahat ng earner app ay may image para sa ARM. Tingnan ang <a href=\"{armUrl}\">listahan ng mga serbisyo sa ARM</a> bago bumili."
       },
       "minipc": {
         "title": "Mini PC na may x86 processor",
-        "text": "Ang maliit na mini PC, halimbawa ang may Intel N100 processor, ay kayang patakbuhin ang bawat serbisyong dine-deploy ng CashPilot, maliban sa mga nangangailangan ng GPU. Sukatin ang konsumo nito sa saksakan: nakadepende ito sa modelo, sa power supply at sa mga disk."
+        "text": "Ang maliit na mini PC, halimbawa ang may Intel N100 processor, ay kayang patakbuhin ang bawat serbisyong dine-deploy ng CashPilotClub, maliban sa mga nangangailangan ng GPU. Sukatin ang konsumo nito sa saksakan: nakadepende ito sa modelo, sa power supply at sa mga disk."
       },
       "bitaxe": {
         "title": "Bitaxe at iba pang maliliit na Bitcoin miner",
-        "text": "Parang lotto ang solo mining gamit ang maliit na miner. Ang miner na 1.2 TH/s ay may humigit-kumulang 1 sa 16,000 na tsansa kada taon na makahanap ng block. Kinukuha ang numerong iyon sa pag-divide ng mga hash ng miner sa isang taon sa mga hash na kailangan ng isang block (ang difficulty × 2³²). Ginagamit nito ang network difficulty na ipinakita ng <a href=\"https://mempool.space/mining\">mempool.space</a> noong 27 Nobyembre 2026 (145.09 T). Karamihan sa mga may-ari ay hindi kailanman nakakahanap ng isa. Sa halip, ang pool ay nagbabayad ng maliliit at tuloy-tuloy na halaga. Binabasa ng CashPilot ang <a href=\"{miningDevicesUrl}\">Bitaxe at iba pang AxeOS miner</a> sa network mo."
+        "text": "Parang lotto ang solo mining gamit ang maliit na miner. Ang miner na 1.2 TH/s ay may humigit-kumulang 1 sa 16,000 na tsansa kada taon na makahanap ng block. Kinukuha ang numerong iyon sa pag-divide ng mga hash ng miner sa isang taon sa mga hash na kailangan ng isang block (ang difficulty × 2³²). Ginagamit nito ang network difficulty na ipinakita ng <a href=\"https://mempool.space/mining\">mempool.space</a> noong 27 Nobyembre 2026 (145.09 T). Karamihan sa mga may-ari ay hindi kailanman nakakahanap ng isa. Sa halip, ang pool ay nagbabayad ng maliliit at tuloy-tuloy na halaga. Binabasa ng CashPilotClub ang <a href=\"{miningDevicesUrl}\">Bitaxe at iba pang AxeOS miner</a> sa network mo."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Ang Deeper Connect ay router na kumikita sa Deeper Network. Bibilhin mo muna ang device, sa humigit-kumulang $200 hanggang $500. Hindi ito pinapatakbo o binabasa ng CashPilot. Inaasahan ng katalogo ng CashPilot na kikita ito ng {low} hanggang {high} kada buwan, na binabayaran sa {token}, isang token na puwedeng bumaba ang presyo. Nakadepende rin ang rewards sa isang credit score na mabagal tumaas. Posibleng hindi nito kailanman mabayaran ang sarili nito."
+        "text": "Ang Deeper Connect ay router na kumikita sa Deeper Network. Bibilhin mo muna ang device, sa humigit-kumulang $200 hanggang $500. Hindi ito pinapatakbo o binabasa ng CashPilotClub. Inaasahan ng katalogo ng CashPilotClub na kikita ito ng {low} hanggang {high} kada buwan, na binabayaran sa {token}, isang token na puwedeng bumaba ang presyo. Nakadepende rin ang rewards sa isang credit score na mabagal tumaas. Posibleng hindi nito kailanman mabayaran ang sarili nito."
       },
       "devices": {
         "title": "Mga device para sa ibang network",
-        "text": "May ilang network na nagbabayad para sa device na inilalagay mo sa labas o sa bintana, gaya ng WeatherXM weather station o GEODNET satellite base station. Hindi pinapatakbo o binabasa ng CashPilot ang mga device na ito. Wala kaming nasukat na payback para sa mga ito. Nakadepende ang rewards nila sa kung saan mo inilagay ang device at sa kung ilan pang iba ang malapit dito. Binabayaran ang mga ito sa sariling token ng bawat network, at puwedeng bumaba ang presyo nito."
+        "text": "May ilang network na nagbabayad para sa device na inilalagay mo sa labas o sa bintana, gaya ng WeatherXM weather station o GEODNET satellite base station. Hindi pinapatakbo o binabasa ng CashPilotClub ang mga device na ito. Wala kaming nasukat na payback para sa mga ito. Nakadepende ang rewards nila sa kung saan mo inilagay ang device at sa kung ilan pang iba ang malapit dito. Binabayaran ang mga ito sa sariling token ng bawat network, at puwedeng bumaba ang presyo nito."
       }
     },
     "deeperLink": "Shop ng Deeper Connect",
     "deeperDisclosure": "Kung bibili ka sa link na ito, magbabayad ang Deeper ng komisyon sa proyekto. Hindi nito tinataasan ang presyo mo.",
     "how": {
       "title": "Paano namin pinipili ang mga shop link",
-      "p1": "Bawat shop link ay papunta sa sariling page ng shop, at nakaayos ang mga shop ayon sa alpabeto. Kapag may affiliate code ang proyekto sa isang shop, nakasulat sa link nito ang \"Bayad na link\", at may direktang link na walang code sa tabi nito. Pareho silang nagbubukas ng parehong page. Ang link papunta sa isang serbisyo sa katalogo ng CashPilot, gaya ng Deeper Network, ay laging may referral code ng proyekto. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod o ang sinasabi ng page na ito."
+      "p1": "Bawat shop link ay papunta sa sariling page ng shop, at nakaayos ang mga shop ayon sa alpabeto. Kapag may affiliate code ang proyekto sa isang shop, nakasulat sa link nito ang \"Bayad na link\", at may direktang link na walang code sa tabi nito. Pareho silang nagbubukas ng parehong page. Ang link papunta sa isang serbisyo sa katalogo ng CashPilotClub, gaya ng Deeper Network, ay laging may referral code ng proyekto. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod o ang sinasabi ng page na ito."
     }
   },
   "vps": {
-    "title": "CashPilot sa isang VPS",
-    "metaTitle": "Patakbuhin ang CashPilot sa isang VPS",
+    "title": "CashPilotClub sa isang VPS",
+    "metaTitle": "Patakbuhin ang CashPilotClub sa isang VPS",
     "description": "Aling mga earner app ang tumatanggap ng VPS, paano ikumpara ang upa nito sa kinikita nito, at ano ang dapat tingnan sa terms ng host.",
-    "lead": "Ang VPS ay virtual server na inuupahan mo mula sa isang host. Kaya nitong patakbuhin ang CashPilot worker. Karamihan sa mga bandwidth earner app ay tumatanggi sa datacenter IP, kaya ilang serbisyo lang ang kumikita sa isang VPS.",
+    "lead": "Ang VPS ay virtual server na inuupahan mo mula sa isang host. Kaya nitong patakbuhin ang CashPilotClub worker. Karamihan sa mga bandwidth earner app ay tumatanggi sa datacenter IP, kaya ilang serbisyo lang ang kumikita sa isang VPS.",
     "rent": {
       "title": "Kuwentahin ang upa",
-      "p1": "May nakapirming bayad ang VPS kada buwan, at madali itong kumita nang mas mababa roon. Walang ipinapangakong kita ang CashPilot, at walang anuman sa page na ito ang karaniwang resulta.",
+      "p1": "May nakapirming bayad ang VPS kada buwan, at madali itong kumita nang mas mababa roon. Walang ipinapangakong kita ang CashPilotClub, at walang anuman sa page na ito ang karaniwang resulta.",
       "p2": "Ilagay ang bayad bilang upa ng makina sa hanay nito sa page ng fleet. Pagkatapos, ibabawas ng block na <a href=\"{runningCostsUrl}\">Gastos sa pagpapatakbo</a> ang upa sa kinita ng makina at ipapakita ang net."
     },
     "hosts": {
@@ -573,7 +573,7 @@
     },
     "services": {
       "title": "Mga serbisyong tumatanggap ng VPS",
-      "lead": "Noong {date}, may {count} serbisyo sa katalogo ng CashPilot na kumikita sa datacenter IP at hindi nangangailangan ng GPU. Galing sa katalogo ang tala sa ilalim ng isang serbisyo. Ang ibang serbisyo ay nangangailangan ng koneksyon sa bahay, ng GPU, o ng app na hindi tumatakbo sa Docker.",
+      "lead": "Noong {date}, may {count} serbisyo sa katalogo ng CashPilotClub na kumikita sa datacenter IP at hindi nangangailangan ng GPU. Galing sa katalogo ang tala sa ilalim ng isang serbisyo. Ang ibang serbisyo ay nangangailangan ng koneksyon sa bahay, ng GPU, o ng app na hindi tumatakbo sa Docker.",
       "link": "Mag-sign up",
       "guide": "Gabay"
     },
@@ -589,7 +589,7 @@
   "cashOut": {
     "title": "Mag-cash out ng mga token mo",
     "metaTitle": "Saan ibebenta ang mga token na kinikita mo",
-    "description": "Ano ang dapat suriin bago mo ibenta ang mga token na kinikita ng mga user ng CashPilot, saan ka man nakatira, at aling mga venue na may MiCA authorisation ang nagbebenta ng mga ito sa EU.",
+    "description": "Ano ang dapat suriin bago mo ibenta ang mga token na kinikita ng mga user ng CashPilotClub, saan ka man nakatira, at aling mga venue na may MiCA authorisation ang nagbebenta ng mga ito sa EU.",
     "lead": "May ilang earner app na nagbabayad gamit ang sarili nilang token o Bitcoin. Saklaw ng page na ito ang {tokens}: ano ang dapat suriin bago ka magbenta ng isa, saan ka man nakatira, at aling mga venue ang nagbebenta ng bawat isa sa EU.",
     "risk": {
       "title": "Babala sa panganib",
@@ -600,7 +600,7 @@
       "licensed": "Gumamit ng venue na may lisensya mula sa bansa mo para sa crypto services. May pampublikong rehistro ng mga ito ang financial regulator mo.",
       "network": "Tiyaking nakalista sa venue ang token sa network na gagamitin mo sa pagpapadala nito. Puwedeng mawala ang token na naipadala sa maling network.",
       "small": "Magpadala muna ng maliit na halaga, at ipadala ang natitira kapag dumating na ito.",
-      "tax": "Sa maraming bansa, may buwis ang pagbebenta ng token. Kaya ng CashPilot na <a href=\"{incomeExportUrl}\">i-export ang kinita mo</a> para sa mga tax record mo."
+      "tax": "Sa maraming bansa, may buwis ang pagbebenta ng token. Kaya ng CashPilotClub na <a href=\"{incomeExportUrl}\">i-export ang kinita mo</a> para sa mga tax record mo."
     },
     "eu": {
       "title": "Sa EU",
@@ -630,9 +630,9 @@
   },
   "referrals": {
     "title": "Mga referral link",
-    "metaTitle": "Mga referral link ng CashPilot at kung paano gumagana ang mga ito",
-    "description": "Bawat link ng provider na may CashPilot referral code, at ang ibig sabihin nito para sa iyo.",
-    "lead": "Nakalista sa page na ito ang bawat link ng provider na may CashPilot referral code, at ang ibig sabihin ng bawat isa para sa iyo.",
+    "metaTitle": "Mga referral link ng CashPilotClub at kung paano gumagana ang mga ito",
+    "description": "Bawat link ng provider na may CashPilotClub referral code, at ang ibig sabihin nito para sa iyo.",
+    "lead": "Nakalista sa page na ito ang bawat link ng provider na may CashPilotClub referral code, at ang ibig sabihin ng bawat isa para sa iyo.",
     "howTitle": "Paano gumagana ang referral",
     "how2": "May ilang provider na nagbibigay rin sa iyo ng bonus kapag nag-sign up ka sa link. Ipinapakita namin ito kung nakalista ito sa catalog.",
     "count": "{count} provider, mula sa catalog noong {date}.",
@@ -644,8 +644,8 @@
     "codeEntry": "Hindi ipinapasa ng link ang code. I-type ang {code} kapag humingi ang app ng referral code.",
     "codeReferral": "Kung humingi ang sign-up form ng referral code, i-type ang {code}.",
     "codeCoupon": "Sa checkout, i-type ang coupon code na {code}.",
-    "guide": "CashPilot guide",
-    "guideLabel": "CashPilot guide para sa {name}",
+    "guide": "CashPilotClub guide",
+    "guideLabel": "CashPilotClub guide para sa {name}",
     "toc": "Pumunta sa isang grupo",
     "tocCount": "{count} na may referral link",
     "caption": "{group}: mga referral link at ang ibinibigay ng bawat isa",
@@ -655,8 +655,8 @@
   "privacy": {
     "title": "Privacy",
     "metaTitle": "Privacy",
-    "description": "Binibilang ng site na ito ang mga pagbisita gamit ang sariling naka-host na Umami, nang walang cookies. Hindi nagpapadala ang mga app ng CashPilot ng datos ng paggamit sa proyekto.",
-    "lead": "Binibilang ng site na ito ang mga pagbisita gamit ang sariling naka-host na Umami, nang walang cookies. Hindi nagpapadala ang mga app ng CashPilot ng datos ng paggamit sa proyekto.",
+    "description": "Binibilang ng site na ito ang mga pagbisita gamit ang sariling naka-host na Umami, nang walang cookies. Hindi nagpapadala ang mga app ng CashPilotClub ng datos ng paggamit sa proyekto.",
+    "lead": "Binibilang ng site na ito ang mga pagbisita gamit ang sariling naka-host na Umami, nang walang cookies. Hindi nagpapadala ang mga app ng CashPilotClub ng datos ng paggamit sa proyekto.",
     "site": {
       "title": "Ang website na ito",
       "p1": "Binibilang ng site na ito ang mga pagbisita gamit ang sariling naka-host na Umami, nang walang cookies.",
@@ -664,14 +664,14 @@
       "p3": "Naka-host ang site na ito sa GitHub Pages, at dinadala ng Cloudflare ang traffic papunta rito. Maaaring i-log ng dalawa ang IP address ng bawat pagbisita para sa seguridad, at maaaring hilingin ng Cloudflare sa browser mo na mag-report dito ng mga network error. Basahin ang <a href=\"{githubPrivacyUrl}\">privacy statement ng GitHub</a> at ang <a href=\"{cloudflarePrivacyUrl}\">privacy policy ng Cloudflare</a>."
     },
     "apps": {
-      "title": "Ang mga CashPilot app",
-      "p1": "Walang telemetry ang web server, ang desktop app at ang Android app. Wala silang ipinapadala sa CashPilot project.",
-      "p2": "Nasa sarili mong CashPilot ang mga login at kita mo. Kumokonekta lang ang mga app sa mga service na kailangan nila: ang mga provider na sine-set up mo, ang GitHub para tumingin ng bagong bersyon, mga public IP at exchange-rate service, at mga blockchain explorer para sa mga on-chain balance.",
+      "title": "Ang mga CashPilotClub app",
+      "p1": "Walang telemetry ang web server, ang desktop app at ang Android app. Wala silang ipinapadala sa CashPilotClub project.",
+      "p2": "Nasa sarili mong CashPilotClub ang mga login at kita mo. Kumokonekta lang ang mga app sa mga service na kailangan nila: ang mga provider na sine-set up mo, ang GitHub para tumingin ng bagong bersyon, mga public IP at exchange-rate service, at mga blockchain explorer para sa mga on-chain balance.",
       "p3": "Sa ngayon, nilo-load din ng web dashboard ang mga font nito mula sa Google Fonts at ang chart library nito mula sa jsDelivr. Nakalista sa docs ang <a href=\"{comparisonUrl}\">bawat outbound call</a> at kung paano i-off ang mga opsyonal."
     },
     "providers": {
       "title": "Mga provider",
-      "p1": "Kapag nag-sign up ka sa isang provider, ang sariling privacy policy ng provider na iyon ang susundin. Sinasabi ng referral link sa provider na galing ka sa CashPilot."
+      "p1": "Kapag nag-sign up ka sa isang provider, ang sariling privacy policy ng provider na iyon ang susundin. Sinasabi ng referral link sa provider na galing ka sa CashPilotClub."
     },
     "contact": {
       "title": "Contact",
@@ -681,7 +681,7 @@
   "disclaimer": {
     "title": "Disclaimer",
     "metaTitle": "Disclaimer",
-    "description": "Hindi nagbibigay ang CashPilot ng payong pinansyal o legal, walang ipinapangakong kita, at hindi bahagi ng mga provider na pinapatakbo nito.",
+    "description": "Hindi nagbibigay ang CashPilotClub ng payong pinansyal o legal, walang ipinapangakong kita, at hindi bahagi ng mga provider na pinapatakbo nito.",
     "lead": "Pakibasa muna ito bago ka magsimula.",
     "items": {
       "advice": {
@@ -698,15 +698,15 @@
       },
       "providers": {
         "title": "Mga independiyenteng provider",
-        "text": "Hiwalay na mga kumpanya ang mga provider. Hindi bahagi nila ang CashPilot at hindi nito kontrolado ang kanilang terms, payout o desisyon sa account. May ilang provider na nagbibigay ng referral reward sa project."
+        "text": "Hiwalay na mga kumpanya ang mga provider. Hindi bahagi nila ang CashPilotClub at hindi nito kontrolado ang kanilang terms, payout o desisyon sa account. May ilang provider na nagbibigay ng referral reward sa project."
       },
       "warranty": {
         "title": "Walang warranty",
-        "text": "Ang CashPilot ay free software sa ilalim ng GPL-3.0-or-later license. Wala itong anumang warranty, ayon sa sections 15 at 16 ng license."
+        "text": "Ang CashPilotClub ay free software sa ilalim ng GPL-3.0-or-later license. Wala itong anumang warranty, ayon sa sections 15 at 16 ng license."
       },
       "trademarks": {
         "title": "Mga trademark",
-        "text": "Pag-aari ng kani-kanilang may-ari ang mga pangalan at logo ng mga provider at platform. Ginagamit lang ang mga ito rito para sabihin kung ano ang gumagana kasama ng CashPilot."
+        "text": "Pag-aari ng kani-kanilang may-ari ang mga pangalan at logo ng mga provider at platform. Ginagamit lang ang mga ito rito para sabihin kung ano ang gumagana kasama ng CashPilotClub."
       }
     }
   },
@@ -726,23 +726,26 @@
     "referrals": "Mga referral link",
     "privacy": "Privacy",
     "disclaimer": "Disclaimer",
-    "web": "CashPilot server",
-    "desktop": "CashPilot Desktop",
-    "android": "CashPilot para sa Android",
+    "web": "CashPilotClub server",
+    "desktop": "CashPilotClub Desktop",
+    "android": "CashPilotClub para sa Android",
     "mcp": "MCP server",
     "feed": "Releases feed",
     "x": "X: {handle}",
     "agents": "Para sa mga AI agent",
     "contact": "Contact",
     "legal": "Alamin ang batas sa lugar mo at ang terms ng internet provider mo. Hindi ito payong pinansyal.",
-    "credit": "Gawa ng mga contributor ng CashPilot. Free software sa ilalim ng GPL-3.0-or-later.",
+    "credit": "Gawa ng mga contributor ng CashPilotClub. Free software sa ilalim ng GPL-3.0-or-later.",
     "hardware": "Hardware",
     "vps": "VPS hosting",
     "cashOut": "Mag-cash out",
     "pulse": "Provider Pulse",
     "secureSetup": "Ligtas na setup",
     "trademark": "Trademark",
-    "proxies": "Mga proxy"
+    "proxies": "Mga proxy",
+    "discussions": "GitHub Discussions",
+    "discord": "Discord",
+    "renamed": "CashPilotClub na ang bagong pangalan ng CashPilot."
   },
   "categories": {
     "bandwidth": "Bandwidth sharing",
@@ -768,7 +771,7 @@
   },
   "secureSetup": {
     "title": "I-secure ang setup mo",
-    "metaTitle": "Mga hardware wallet at privacy para sa CashPilot",
+    "metaTitle": "Mga hardware wallet at privacy para sa CashPilotClub",
     "description": "Paano itago ang mga crypto payout sa isang hardware wallet, paghiwalayin ang mga account mo sa bawat provider, at iwasang ma-ban dahil sa VPN sa mga makinang may earner app.",
     "lead": "Ilayo sa mga exchange ang crypto na kinita mo, gumamit ng hiwalay na credentials para sa bawat provider, at lagyan ng bakod ang mga makinang may earner app para hiwalay sila sa home network mo.",
     "vpnWarning": {
@@ -799,10 +802,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: nagbabayad pa ba?",
-    "description": "Status ng beripikasyon ng payout, mga payout asset, at mga petsa ng review para sa bawat live na provider sa katalogo ng CashPilot.",
-    "lead": "Nagbabayad pa ba ang isang provider? Ipinapakita ng pahinang ito ang status ng beripikasyon ng payout, mga uri ng payout asset, at mga petsa ng review mula sa katalogo ng CashPilot. Walang pribadong numero ng kita o halaga sa dolyar na inilalathala rito.",
+    "description": "Status ng beripikasyon ng payout, mga payout asset, at mga petsa ng review para sa bawat live na provider sa katalogo ng CashPilotClub.",
+    "lead": "Nagbabayad pa ba ang isang provider? Ipinapakita ng pahinang ito ang status ng beripikasyon ng payout, mga uri ng payout asset, at mga petsa ng review mula sa katalogo ng CashPilotClub. Walang pribadong numero ng kita o halaga sa dolyar na inilalathala rito.",
     "scope": {
-      "projectPayout": "Ang beripikadong bayad sa CashPilot ay nangangahulugang nakumpirma ng proyekto na nakatanggap ito ng kahit isang bayad mula sa provider.",
+      "projectPayout": "Ang beripikadong bayad sa CashPilotClub ay nangangahulugang nakumpirma ng proyekto na nakatanggap ito ng kahit isang bayad mula sa provider.",
       "title": "Ano ang ipinapakita ng table na ito",
       "p1": "Ipinapakita ng bawat hilera ang rating ng bayad sa catalog, ang asset o paraan ng pagbabayad, at ang petsa ng huling pagsusuri. Malaki ang pagkakaiba ng kita ayon sa bansa at koneksyon at walang inilalahad bilang karaniwang kita.",
       "p2": "Sinusunod ng mga hatol sa status ang nakalathalang <a href=\"{ratingsUrl}\">paraan ng rating</a>. May bagong kumpirmasyon ng payout o hindi natanggap na payout na gusto mong i-report? Ibahagi ito sa <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -821,8 +824,8 @@
       "unconfirmed": "Walang tala"
     },
     "table": {
-      "projectPayout": "Bayad sa CashPilot",
-      "caption": "Status ng beripikasyon ng payout para sa mga live na provider ng CashPilot",
+      "projectPayout": "Bayad sa CashPilotClub",
+      "caption": "Status ng beripikasyon ng payout para sa mga live na provider ng CashPilotClub",
       "provider": "Provider",
       "status": "Status ng payout",
       "asset": "Asset / paraan ng payout",
@@ -838,29 +841,29 @@
     }
   },
   "proxies": {
-    "title": "Mga proxy para sa CashPilot",
-    "metaTitle": "Mga residential at ISP proxy para sa CashPilot",
-    "description": "Kailan gagamit ng residential o ISP proxy sa CashPilot, aling mga bandwidth app ang nagbabawal ng proxy, at ang mga tradeoff sa gastos at ban.",
-    "lead": "Kayang idaan ng CashPilot ang mga dagdag na kopya ng mga sinusuportahang earner app sa isang SOCKS5 o HTTP CONNECT proxy, o sa isang Tailscale exit node. Tingnan ang mga tuntunin ng bawat provider at ang buwanang gastos bago ka magbayad para sa isang proxy.",
+    "title": "Mga proxy para sa CashPilotClub",
+    "metaTitle": "Mga residential at ISP proxy para sa CashPilotClub",
+    "description": "Kailan gagamit ng residential o ISP proxy sa CashPilotClub, aling mga bandwidth app ang nagbabawal ng proxy, at ang mga tradeoff sa gastos at ban.",
+    "lead": "Kayang idaan ng CashPilotClub ang mga dagdag na kopya ng mga sinusuportahang earner app sa isang SOCKS5 o HTTP CONNECT proxy, o sa isang Tailscale exit node. Tingnan ang mga tuntunin ng bawat provider at ang buwanang gastos bago ka magbayad para sa isang proxy.",
     "warning": {
       "title": "Maraming bandwidth app ang nagbabawal ng proxy",
-      "text": "Kapag gumamit ka ng commercial proxy sa isang earner app na nagbabawal ng proxy o VPN, maaaring ma-suspend ang account mo at mawala ang mga balanseng hindi pa naibabayad. Kinokontrol ng CashPilot ang mga proxied copy gamit ang mga flag sa katalogo (proxy_prohibited at proxy_risk) at tinatanggihan nito ang mga serbisyong nagbabawal ng proxy o container sa kanilang mga tuntunin."
+      "text": "Kapag gumamit ka ng commercial proxy sa isang earner app na nagbabawal ng proxy o VPN, maaaring ma-suspend ang account mo at mawala ang mga balanseng hindi pa naibabayad. Kinokontrol ng CashPilotClub ang mga proxied copy gamit ang mga flag sa katalogo (proxy_prohibited at proxy_risk) at tinatanggihan nito ang mga serbisyong nagbabawal ng proxy o container sa kanilang mga tuntunin."
     },
     "tos": {
       "title": "Aling mga app ang nagbabawal ng proxy o may panganib ng ban",
-      "p1": "Naka-block sa mga proxied copy sa CashPilot ang mga serbisyong nagbabawal ng Docker, virtual machine o proxy sa kanilang mga tuntunin — gaya ng EarnApp — at ang mga serbisyong nangangailangan ng inbound port o GPU — gaya ng Storj, Sia, Anyone Protocol at mga GPU miner.",
-      "p2": "Ang ibang bandwidth app ay nagbabawal ng VPN at datacenter IP at maaaring mag-suspend ng mga account na gumagamit ng iisang proxy address. Halimbawa, kailangan ng Honeygain ng tahasang pagkilala sa panganib sa CashPilot bago mo ito maidaan o makopya sa isang proxy, dahil ang iisang shared exit IP ay maaaring magpa-suspend ng maraming account nang sabay-sabay.",
+      "p1": "Naka-block sa mga proxied copy sa CashPilotClub ang mga serbisyong nagbabawal ng Docker, virtual machine o proxy sa kanilang mga tuntunin — gaya ng EarnApp — at ang mga serbisyong nangangailangan ng inbound port o GPU — gaya ng Storj, Sia, Anyone Protocol at mga GPU miner.",
+      "p2": "Ang ibang bandwidth app ay nagbabawal ng VPN at datacenter IP at maaaring mag-suspend ng mga account na gumagamit ng iisang proxy address. Halimbawa, kailangan ng Honeygain ng tahasang pagkilala sa panganib sa CashPilotClub bago mo ito maidaan o makopya sa isang proxy, dahil ang iisang shared exit IP ay maaaring magpa-suspend ng maraming account nang sabay-sabay.",
       "p3": "Ang mga commercial na residential at ISP proxy provider din ang nagpapasya kung anong traffic ang dadalhin nila. Marami ang nagbo-block ng koneksyon sa mga kakumpitensyang bandwidth-sharing network o pinapayagan lang ang port 80 at 443. Laging subukan ang connectivity at tingnan ang logs ng container bago umasa sa isang proxy."
     },
     "cost": {
       "title": "Mga tradeoff sa gastos at ban",
       "p1": "Ang mga residential proxy na sinisingil kada gigabyte ay halos palaging mas mahal kada GB kaysa sa ibinabayad ng mga bandwidth earner app. Malulugi ka kung magbabayad ka kada GB para magpatakbo ng bandwidth earner app.",
-      "p2": "Ang mga static ISP proxy ay naniningil ng nakapirming buwanang bayad kada IP. Gaya ng VPS, madaling kumita ang isang bayad na proxy nang mas mababa sa upa nito. Walang ipinapangakong kita ang CashPilot, at walang anuman sa page na ito ang karaniwang resulta.",
-      "p3": "Kung may pangalawang linya ka sa bahay o koneksyon ng kamag-anak na may pahintulot nila, maiiwasan ng isang Tailscale exit node ang upa sa proxy at ang mga limitasyon sa port ng commercial proxy. Tingnan ang <a href=\"{proxiesDocUrl}\">gabay sa proxied copies</a> para malaman kung paano ini-isolate ng CashPilot ang bawat tunnel at kung paano ito nagfa-fail closed."
+      "p2": "Ang mga static ISP proxy ay naniningil ng nakapirming buwanang bayad kada IP. Gaya ng VPS, madaling kumita ang isang bayad na proxy nang mas mababa sa upa nito. Walang ipinapangakong kita ang CashPilotClub, at walang anuman sa page na ito ang karaniwang resulta.",
+      "p3": "Kung may pangalawang linya ka sa bahay o koneksyon ng kamag-anak na may pahintulot nila, maiiwasan ng isang Tailscale exit node ang upa sa proxy at ang mga limitasyon sa port ng commercial proxy. Tingnan ang <a href=\"{proxiesDocUrl}\">gabay sa proxied copies</a> para malaman kung paano ini-isolate ng CashPilotClub ang bawat tunnel at kung paano ito nagfa-fail closed."
     },
     "providers": {
       "title": "Mga residential at ISP proxy provider",
-      "p1": "Gumagana ang CashPilot sa anumang karaniwang SOCKS5 o HTTP CONNECT proxy; walang bahagi ng CashPilot na nakatali sa isang partikular na vendor.",
+      "p1": "Gumagana ang CashPilotClub sa anumang karaniwang SOCKS5 o HTTP CONNECT proxy; walang bahagi ng CashPilotClub na nakatali sa isang partikular na vendor.",
       "p2": "Tingnan ang acceptable-use policy, mga paghihigpit sa port at billing model ng bawat provider bago ka mag-subscribe.",
       "links": "Mga proxy provider:"
     },
