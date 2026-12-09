@@ -147,28 +147,122 @@ export function richParts(text: string): RichPart[] {
 const envDefault = (v: string | null) => (v ?? "").replace(/\{hostname\}/g, "my-device");
 
 /**
- * A compose file and its .env for running the earner without CashPilot, built
- * from the catalog's docker block. Only for entries whose block needs nothing
- * CashPilot's worker fills in (detail.handCompose).
+ * Earners let through a blocker of detail.composeBlockers, each checked by
+ * hand against the provider's own Docker instructions on 2026-12-09. The
+ * page says what the compose file leaves out. Any other blocked entry gets
+ * no compose file.
  */
-export function handCompose(s: Service): { compose: string; env: string } | null {
-  const d = s.detail;
-  if (!d.handCompose || !d.image) return null;
-  const q = (v: string) => (/^[\w./:@-]+$/.test(v) ? v : JSON.stringify(v));
-  const lines = [`services:`, `  ${s.slug}:`, `    image: ${d.image}`, `    restart: unless-stopped`];
-  if (d.env.length) {
-    lines.push(`    environment:`);
-    for (const e of d.env) lines.push(`      ${e.key}: \${${e.key}}`);
+export const COMPOSE_ALLOWED: Record<string, { blockers: string[]; note?: "storjStop" | "xmrigThreads"; firstRun?: "storjSetup" }> = {
+  // The wrapper only lets supervisord wait 270 s for the node to stop; the file
+  // keeps stop_grace_period. The notes are the identity and the one-time
+  // SETUP run, which the page's setup text covers.
+  storj: { blockers: ["entrypoint", "notes"], note: "storjStop", firstRun: "storjSetup" },
+  // The wrapper turns CPU_PERCENT into a thread count on ARM and small-cache
+  // CPUs. The command already carries XMRig's own --cpu-max-threads-hint.
+  xmrig: { blockers: ["entrypoint"], note: "xmrigThreads" },
+  // The notes only say how the daemon logs in from its environment.
+  bitping: { blockers: ["notes"] },
+};
+
+/**
+ * Splits a catalog command the way CashPilot's worker does (Python's
+ * shlex.split in app/orchestrator.py catalog_command_tokens): before any ${VAR}
+ * is filled, so a password with a space stays one argument.
+ */
+export function splitCommand(cmd: string): string[] {
+  const out: string[] = [];
+  let cur = "";
+  let started = false;
+  let quote: '"' | "'" | null = null;
+  for (let i = 0; i < cmd.length; i++) {
+    const c = cmd[i]!;
+    if (quote === "'") {
+      if (c === "'") quote = null;
+      else cur += c;
+    } else if (quote === '"') {
+      if (c === '"') quote = null;
+      else if (c === "\\" && i + 1 < cmd.length && '"\\$`'.includes(cmd[i + 1]!)) cur += cmd[++i];
+      else cur += c;
+    } else if (/\s/.test(c)) {
+      if (started) out.push(cur);
+      cur = "";
+      started = false;
+    } else {
+      started = true;
+      if (c === "'" || c === '"') quote = c;
+      else if (c === "\\" && i + 1 < cmd.length) cur += cmd[++i];
+      else cur += c;
+    }
   }
-  // An argument list, so a value with spaces or | (a Traffmonetizer token) stays one argument after interpolation.
-  if (d.command) lines.push(`    command: [${d.command.trim().split(/\s+/).map((a) => JSON.stringify(a)).join(", ")}]`);
+  if (quote) throw new Error(`[earners] unclosed quote in a catalog command: ${cmd}`);
+  if (started) out.push(cur);
+  return out;
+}
+
+const varsIn = (text: string) => new Set([...text.matchAll(/\$\{(\w+)\}/g)].map((m) => m[1]!));
+
+export interface HandCompose {
+  compose: string;
+  env: string;
+  /** Per-architecture images the catalog names (arm64, arm), for the page to show. */
+  imageByArch: Record<string, string>;
+  /** Set when the file leaves out a CashPilot wrapper (COMPOSE_ALLOWED). */
+  wrapperLeftOut: "storjStop" | "xmrigThreads" | null;
+  /** A one-time step before the first `docker compose up`. */
+  firstRun: "storjSetup" | null;
+  /** The image is built for amd64 alone, so the file pins platform: linux/amd64. */
+  amd64Only: boolean;
+}
+
+/**
+ * A compose file and its .env for running the earner without CashPilot, built
+ * from the catalog's docker block. It runs what CashPilot's own export
+ * (app/compose_generator.py) runs, minus the dashboard labels: the pinned
+ * image, the command split into one item per argument, init, the memory cap
+ * and the stop grace. A required setting left empty in .env stops
+ * `docker compose up` with its name. Only for entries whose block needs
+ * nothing CashPilot's worker fills in (detail.handCompose), or whose blockers were checked by hand
+ * (COMPOSE_ALLOWED).
+ */
+export function handCompose(s: Service): HandCompose | null {
+  const d = s.detail;
+  const allowed = COMPOSE_ALLOWED[s.slug];
+  // Snapshots older than composeBlockers lack it: then only detail.handCompose counts.
+  const through = Boolean(allowed && d.composeBlockers?.length && d.composeBlockers.every((b) => allowed.blockers.includes(b)));
+  if (!d.image || !(d.handCompose || through)) return null;
+  const wrapper = through && d.composeBlockers.includes("entrypoint") ? (allowed!.note ?? null) : null;
+  const q = (v: string) => (/^[\w./:@-]+$/.test(v) && !/^[-:]/.test(v) ? v : JSON.stringify(v));
+  const required = new Set(d.env.filter((e) => e.required && !e.default).map((e) => e.key));
+  const inCommand = d.command ? varsIn(d.command) : new Set<string>();
+  const inVolumes = new Set(d.volumes.flatMap((v) => [...varsIn(v)]));
+  // A required value, or a host path, that is empty makes Compose stop and name it.
+  const guard = (text: string, keys: Set<string>) =>
+    text.replace(/\$\{(\w+)\}/g, (all, k: string) => (keys.has(k) ? `\${${k}:?set ${k} in .env}` : all));
+
+  const lines = [`services:`, `  ${s.slug}:`, `    image: ${d.image}`];
+  // An image built for amd64 alone: say so, or Docker on ARM fails with "exec format error".
+  const amd64Only = d.imagePlatforms.length === 1 && d.imagePlatforms[0] === "linux/amd64" && !Object.keys(d.imageByArch ?? {}).length;
+  if (amd64Only) lines.push(`    platform: linux/amd64`);
+  lines.push(`    restart: unless-stopped`);
+  // Settings the image reads from its environment. One the command or a volume
+  // already carries is not repeated, so a password sits in one place.
+  const environment = d.env.filter((e) => !inCommand.has(e.key) && !inVolumes.has(e.key));
+  if (environment.length) {
+    lines.push(`    environment:`);
+    for (const e of environment) lines.push(`      ${e.key}: ${JSON.stringify(guard(`\${${e.key}}`, required))}`);
+  }
+  if (d.command) lines.push(`    command:`, ...splitCommand(d.command).map((a) => `      - ${JSON.stringify(guard(a, required))}`));
   if (d.networkMode) lines.push(`    network_mode: ${q(d.networkMode)}`);
   if (d.ports.length) lines.push(`    ports:`, ...d.ports.map((p) => `      - ${JSON.stringify(p)}`));
-  if (d.volumes.length) lines.push(`    volumes:`, ...d.volumes.map((v) => `      - ${JSON.stringify(v)}`));
+  if (d.volumes.length) lines.push(`    volumes:`, ...d.volumes.map((v) => `      - ${JSON.stringify(guard(v, inVolumes))}`));
   if (d.capAdd.length) lines.push(`    cap_add:`, ...d.capAdd.map((c) => `      - ${q(c)}`));
   if (d.devices.length) lines.push(`    devices:`, ...d.devices.map((v) => `      - ${JSON.stringify(v)}`));
+  // Snapshots older than these fields lack them: fall back to the worker's defaults.
+  lines.push(`    init: ${d.init !== false}`);
+  if (d.memLimit) lines.push(`    mem_limit: ${q(d.memLimit)}`);
+  if (d.stopTimeout && d.stopTimeout > 0) lines.push(`    stop_grace_period: ${d.stopTimeout}s`);
   const named = d.volumes.map((v) => v.split(":")[0]!).filter((h) => h && !h.startsWith("/") && !h.startsWith(".") && !h.startsWith("$") && !h.startsWith("~"));
   if (named.length) lines.push(`volumes:`, ...[...new Set(named)].map((n) => `  ${n}:`));
   const env = d.env.map((e) => `${e.key}=${envDefault(e.default)}`).join("\n");
-  return { compose: lines.join("\n"), env };
+  return { compose: lines.join("\n"), env, imageByArch: d.imageByArch ?? {}, wrapperLeftOut: wrapper, firstRun: (through && allowed!.firstRun) || null, amd64Only };
 }

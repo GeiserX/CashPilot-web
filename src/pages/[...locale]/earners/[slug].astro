@@ -14,6 +14,7 @@ import { EARNER_LOCALES, earnerCounts, grade, handCompose, liveEarners, oneClick
 import { earnerT, listOf } from "../../../lib/earners-copy";
 import { tr, trField } from "../../../lib/earners-i18n";
 import { oneLine, pageDescription } from "../../../lib/earner-text";
+import { composeTarget, payFor } from "../../../lib/earner-seo";
 import type { CatalogText } from "../../../lib/catalog-text";
 
 export async function getStaticPaths() {
@@ -52,15 +53,44 @@ const vmText = vm?.refused
     : e("page.vm.none");
 const ipText =
   s.vpsIp === true ? e("page.ip.vps") : s.residentialIp === true ? e("page.ip.homeOnly") : e("page.ip.any");
-const title = e(d.image ? "page.titleDocker" : "page.titleApp", { name });
-const h1 = e(d.image ? "page.h1Docker" : "page.h1App", { name });
+// One page per search: a compose target leads with "Docker Compose", and a pay
+// target also answers "how much does <name> pay" (src/lib/earner-seo.ts).
+const isCompose = composeTarget(s);
+const pay = payFor(s);
+const payAnswer = pay ? (lc === "es" ? pay.answer.es : pay.answer.en) : null;
+const title = isCompose
+  ? e(pay ? "page.seo.titleComposePay" : "page.seo.titleCompose", { name })
+  : e(d.image ? "page.titleDocker" : "page.titleApp", { name });
+const h1 = isCompose ? e("page.seo.h1Compose", { name }) : e(d.image ? "page.h1Docker" : "page.h1App", { name });
 const metaBits = [
   line.text.replace(/[.\s]*$/, "."),
   payout ? e("page.metaPayout", { payout: payout.text.replace(/\.$/, "") }) : null,
   s.residentialIp === true && s.vpsIp !== true ? e("page.metaHome") : s.vpsIp === true ? e("page.metaVps") : null,
 ].filter(Boolean);
-const description = metaBits.join(" ");
+const description =
+  isCompose && payAnswer
+    ? e("page.seo.metaComposePay", { answer: payAnswer.split(/(?<=\.)\s/)[0]! })
+    : isCompose
+      ? `${e("page.seo.metaCompose", { name })} ${metaBits.join(" ")}`
+      : metaBits.join(" ");
 const hand = handCompose(s);
+const pick = <T,>(v: { en: T; es: T }) => (lc === "es" ? v.es : v.en);
+// Questions the page answers in full in its own sections, for search engines.
+const faq =
+  isCompose || pay
+    ? {
+        "@type": "FAQPage",
+        inLanguage: lc,
+        mainEntity: [
+          ...(isCompose
+            ? [{ "@type": "Question", name: e("page.faq.composeQ", { name }), acceptedAnswer: { "@type": "Answer", text: e("page.faq.composeA", { name }) } }]
+            : []),
+          ...(pay
+            ? [{ "@type": "Question", name: e("page.faq.payQ", { name }), acceptedAnswer: { "@type": "Answer", text: `${payAnswer} ${e("page.pay.noReal")}` } }]
+            : []),
+        ],
+      }
+    : null;
 const guide = docs.guide(s.slug);
 const reviewed = d.rating?.reviewedOn ?? null;
 const freq = x(d.payFrequency);
@@ -95,6 +125,7 @@ const article = {
   <Fragment slot="head">
     <JsonLd data={breadcrumb} />
     <JsonLd data={article} />
+    {faq && <JsonLd data={faq} />}
   </Fragment>
   <section class="page-hero">
     <div class="container">
@@ -162,6 +193,34 @@ const article = {
         <p>{e("page.pays.noFigures")}</p>
       </section>
 
+      {pay && (
+        <section aria-labelledby="h-pay">
+          <h2 id="h-pay">{e("page.pay.title", { name })}</h2>
+          <p>{payAnswer}</p>
+          <h3>{e("page.pay.published", { name })}</h3>
+          <ul>
+            {pay.terms.map((f) => (
+              <li>{pick(f)} <a href={f.url} rel="noopener">{e("page.pay.source")}</a></li>
+            ))}
+          </ul>
+          <h3>{e("page.pay.factors")}</h3>
+          <ul>
+            {pay.factors.map((f) => (
+              <li>{pick(f)} <a href={f.url} rel="noopener">{e("page.pay.source")}</a></li>
+            ))}
+          </ul>
+          {pay.example && <p><strong>{e("page.pay.example")}</strong> {pick(pay.example)}</p>}
+          <p><strong>{e("page.pay.noReal")}</strong></p>
+          <p>{e("page.pay.read", { date: t.date(`${pay.readOn}T00:00:00Z`), name })}</p>
+          {ref.isReferral && ref.url && (
+            <>
+              <p><a href={ref.url} rel="sponsored noopener">{e("page.signup", { name })}</a></p>
+              <Disclosure t={t} />
+            </>
+          )}
+        </section>
+      )}
+
       <section aria-labelledby="h-where">
         <h2 id="h-where">{e("page.where.title")}</h2>
         <ul>
@@ -210,20 +269,40 @@ const article = {
       </section>
 
       <section aria-labelledby="h-hand">
-        <h2 id="h-hand">{e("page.hand.title")}</h2>
+        <h2 id="h-hand">{isCompose ? e("page.hand.titleCompose", { name }) : e("page.hand.title")}</h2>
         {
           !d.image ? (
             <p>{e("page.hand.noImage", { name })}</p>
           ) : hand ? (
             <>
               <p>{e("page.hand.lead")}</p>
+              <p>{e("page.hand.fromCatalog", { name })} {e("page.hand.guard")}</p>
+              {hand.wrapperLeftOut && <p>{e(`page.hand.wrapper.${hand.wrapperLeftOut}`)}</p>}
+              {hand.amd64Only && <p>{e("page.hand.amd64")}</p>}
+              {hand.firstRun && <p>{e(`page.hand.firstRun.${hand.firstRun}`)}</p>}
               <p class="earner__file">{e("page.hand.composeFile")}</p>
               <CodeBlock t={t} id={`compose-${s.slug}`} code={hand.compose} />
+              {Object.keys(hand.imageByArch).length > 0 && (
+                <>
+                  <p>{e("page.hand.archLead")}</p>
+                  <ul>
+                    {Object.entries(hand.imageByArch).map(([arch, image]) => (
+                      <li><code dir="ltr">{arch}</code>: <code dir="ltr" class="earner__image">{image}</code></li>
+                    ))}
+                  </ul>
+                </>
+              )}
               {hand.env && (
                 <>
                   <p class="earner__file">{e("page.hand.envFile")}</p>
                   <CodeBlock t={t} id={`env-${s.slug}`} code={hand.env} />
                 </>
+              )}
+              {isCompose && oneClick(s) && (
+                <p>
+                  {e(tracked(data, s) ? "page.hand.cpInsteadTracked" : "page.hand.cpInstead", { name })}{" "}
+                  <a href={t.href("/download/docker/")}>{e("page.cp.oneClick.link")}</a>
+                </p>
               )}
             </>
           ) : (

@@ -8,11 +8,15 @@
 //   es and x-default, and no hreflang for a locale it does not exist in;
 // - every internal link and every asset on these pages resolves to a file in dist/;
 // - every page is in the sitemap;
-// - no retired referral code is left, and no catalog markup shows as text.
+// - no retired referral code is left, and no catalog markup shows as text;
+// - a compose or pay target (src/lib/earner-seo.ts) has its FAQPage, its
+//   compose file or pay section, and Docker Compose in its title.
 //
 // Exit 1 on any failure, with each problem listed.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { COMPOSE_TARGETS } from "../src/lib/earner-targets";
+import { earnerPay } from "../src/data/earner-pay";
 
 const SITE = "https://cashpilot.club";
 const dist = new URL("../dist/", import.meta.url).pathname;
@@ -81,12 +85,26 @@ for (const page of pages) {
       if (j["@type"] === "BreadcrumbList")
         for (const it of j.itemListElement ?? []) if (!String(it.item).startsWith(SITE)) fail(page, `breadcrumb item ${it.item} is not on the site`);
       if (j["@type"] === "TechArticle" && !/^\d{4}-\d{2}-\d{2}$/.test(j.dateModified ?? "")) fail(page, "TechArticle without an ISO dateModified");
+      if (j["@type"] === "FAQPage") {
+        const qs = Array.isArray(j.mainEntity) ? j.mainEntity : [];
+        if (!qs.length) fail(page, "FAQPage without questions");
+        for (const q of qs)
+          if (q["@type"] !== "Question" || !q.name || q.acceptedAnswer?.["@type"] !== "Answer" || !q.acceptedAnswer.text)
+            fail(page, "FAQPage question without a name or an answer");
+      }
       if (j["@type"] === "ItemList" && j.numberOfItems !== en.length) fail(page, `ItemList has ${j.numberOfItems} items, ${en.length} pages exist`);
     } catch (err) {
       fail(page, `JSON-LD does not parse: ${(err as Error).message}`);
     }
   }
-  const expected = route === "/earners/" ? ["BreadcrumbList", "ItemList", "SoftwareApplication"] : ["BreadcrumbList", "TechArticle"];
+  const slug = route.match(/^\/earners\/([^/]+)\/$/)?.[1];
+  const seo = slug ? COMPOSE_TARGETS.has(slug) || slug in earnerPay : false;
+  const expected =
+    route === "/earners/"
+      ? ["BreadcrumbList", "ItemList", "SoftwareApplication"]
+      : seo
+        ? ["BreadcrumbList", "FAQPage", "TechArticle"]
+        : ["BreadcrumbList", "TechArticle"];
   if (types.slice().sort().join() !== expected.join()) fail(page, `JSON-LD types ${types.join(", ")}, expected ${expected.join(", ")}`);
 
   // Internal links and assets.
@@ -98,6 +116,11 @@ for (const page of pages) {
     if (local && !existsSync(fileFor(local))) fail(page, `link to ${ref} does not resolve in dist/`);
     if (ref.startsWith("#") && ref.length > 1 && !html.includes(`id="${ref.slice(1)}"`)) fail(page, `anchor ${ref} has no target`);
   }
+  if (slug && COMPOSE_TARGETS.has(slug)) {
+    if (!html.includes(`id="compose-${slug}"`)) fail(page, "compose target without a compose file: check COMPOSE_ALLOWED and the catalog entry");
+    if (!/<title>[^<]*Docker Compose/.test(html)) fail(page, "compose target without Docker Compose in its title");
+  }
+  if (slug && slug in earnerPay && !html.includes('id="h-pay"')) fail(page, "pay target without its pay section");
   for (const code of RETIRED) if (html.includes(code)) fail(page, `still shows the retired referral code ${code}`);
   const raw = html.match(/&lt;\/?(a|b|code)\b/);
   if (raw) fail(page, `shows catalog markup as text: ${raw[0]}`);

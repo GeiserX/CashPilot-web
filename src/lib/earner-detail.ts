@@ -90,6 +90,22 @@ export interface EarnerDetail {
    * work as written.
    */
   handCompose: boolean;
+  /** Per-architecture images (docker.image_by_arch), such as Traffmonetizer's ARM builds: arch -> image. */
+  imageByArch: Record<string, string>;
+  /** false when the catalog turns Docker's init off (docker.init: false). */
+  init: boolean;
+  memLimit: string | null;
+  /** Seconds the worker gives the container to stop (docker.stop_timeout). */
+  stopTimeout: number | null;
+  /** The worker starts it only behind a confirmed LAN fence (docker.fence_gated), so it has no compose export. */
+  fenceGated: boolean;
+  /**
+   * What keeps the block from a hand-written compose file: "entrypoint",
+   * "notes", "gpu", "ui_port", "udp_port_range", "device_link", "seed_file",
+   * "fence_gated". Empty exactly when handCompose is true (with an image).
+   * src/lib/earners.ts lets a few earners through a blocker it has checked.
+   */
+  composeBlockers: string[];
 }
 
 const str = (v: unknown): string | null => (typeof v === "string" && v.trim() ? v.trim() : null);
@@ -112,6 +128,17 @@ function evidence(list: unknown): Evidence[] {
 
 export function toEarnerDetail(d: any): EarnerDetail {
   const docker = d.docker ?? {};
+  // What a hand-written compose file could not do the way CashPilot's worker does.
+  const composeBlockers = [
+    docker.entrypoint && "entrypoint",
+    docker.gpu && "gpu",
+    docker.notes && "notes",
+    docker.ui_port && "ui_port",
+    docker.udp_port_range && "udp_port_range",
+    d.device_link && "device_link",
+    Array.isArray(docker.env) && docker.env.some((e: any) => e?.seed_file) && "seed_file",
+    docker.fence_gated === true && "fence_gated",
+  ].filter((b): b is string => typeof b === "string");
   const req = d.requirements ?? {};
   const pay = d.payment ?? {};
   const mining = d.mining ?? {};
@@ -185,14 +212,15 @@ export function toEarnerDetail(d: any): EarnerDetail {
           }
         : null,
     collectorType: str(d.collector?.type),
-    handCompose:
-      Boolean(str(docker.image)) &&
-      !docker.entrypoint &&
-      !docker.gpu &&
-      !docker.notes &&
-      !docker.ui_port &&
-      !docker.udp_port_range &&
-      !d.device_link &&
-      !(Array.isArray(docker.env) && docker.env.some((e: any) => e?.seed_file)),
+    imageByArch:
+      docker.image_by_arch && typeof docker.image_by_arch === "object"
+        ? Object.fromEntries(Object.entries(docker.image_by_arch).flatMap(([k, v]) => (str(v) ? [[k, str(v)!]] : [])))
+        : {},
+    init: docker.init !== false,
+    memLimit: str(docker.resources?.mem_limit),
+    stopTimeout: num(docker.stop_timeout),
+    fenceGated: docker.fence_gated === true,
+    handCompose: Boolean(str(docker.image)) && composeBlockers.length === 0,
+    composeBlockers,
   };
 }
