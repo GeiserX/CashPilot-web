@@ -90,7 +90,15 @@ export const shops = {
   },
   netcup: { name: "netcup", plain: "https://www.netcup.com/en/server/vps", url: null },
   racknerd: { name: "RackNerd", plain: "https://www.racknerd.com/kvm-vps", url: null },
-  vultr: { name: "Vultr", plain: "https://www.vultr.com/pricing/", url: null },
+  // Vultr referral (cashpilot-referrals docs/growth-2026-12/signups-2026-12-09.md):
+  // the new customer gets Vultr's referral credit to try it, and the project earns
+  // a referral reward under Vultr's terms. Brand account info@cashpilot.club,
+  // joined 2026-12-09. The ref parameter works on /pricing/ (checked 2026-12-09).
+  vultr: {
+    name: "Vultr",
+    plain: "https://www.vultr.com/pricing/",
+    url: "https://www.vultr.com/pricing/?ref=9941353-9J",
+  },
   // Exchanges for /cash-out/. The money-surfaces lane owns their programmes.
   // Every venue links plainly to the site in its ESMA register entry, always
   // under the crypto risk warning; a paid link joins it once `url` is set, and
