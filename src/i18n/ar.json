@@ -767,7 +767,8 @@
   "paid": {
     "label": "رابط مدفوع",
     "direct": "رابط مباشر",
-    "amazonNotice": "بصفتي شريكًا في برنامج Amazon Associates، أكسب عمولة من عمليات الشراء المؤهلة."
+    "amazonNotice": "بصفتي شريكًا في برنامج Amazon Associates، أكسب عمولة من عمليات الشراء المؤهلة.",
+    "packetstreamNotice": "أحصل على عمولة إذا سجّلت في PacketStream عبر هذا الرابط. هذا لا يرفع السعر الذي تدفعه."
   },
   "secureSetup": {
     "title": "أمّن إعدادك",

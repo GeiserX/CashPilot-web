@@ -767,7 +767,8 @@
   "paid": {
     "label": "付费链接",
     "direct": "直接链接",
-    "amazonNotice": "作为亚马逊联盟成员，我从符合条件的购买中赚取收入。"
+    "amazonNotice": "作为亚马逊联盟成员，我从符合条件的购买中赚取收入。",
+    "packetstreamNotice": "如果你通过此链接注册 PacketStream，我会获得佣金。这不会提高你的价格。"
   },
   "secureSetup": {
     "title": "保护你的设置",

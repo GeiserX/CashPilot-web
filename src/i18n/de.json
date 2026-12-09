@@ -767,7 +767,8 @@
   "paid": {
     "label": "Bezahlter Link",
     "direct": "direkter Link",
-    "amazonNotice": "Als Amazon-Partner verdiene ich an qualifizierten Verkäufen."
+    "amazonNotice": "Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.",
+    "packetstreamNotice": "Ich erhalte eine Provision, wenn du dich über diesen Link bei PacketStream anmeldest. Dein Preis steigt dadurch nicht."
   },
   "secureSetup": {
     "title": "Sichere deine Einrichtung ab",

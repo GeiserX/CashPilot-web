@@ -124,6 +124,16 @@ export const shops = {
   // Plain links only until affiliate codes are set; alphabetical order is enforced by PaidLinks.
   decodo: { name: "Decodo", plain: "https://decodo.com/", url: null },
   iproyal: { name: "IPRoyal", plain: "https://iproyal.com/", url: null },
+  // PacketStream affiliate programme (approved 2026-11-29): 20% of what a
+  // referred buyer pays for 12 months. The link is the dashboard's customer
+  // link, not the earner referral code in the catalog. The programme asks for a
+  // commission statement next to the link.
+  packetstream: {
+    name: "PacketStream",
+    plain: "https://packetstream.io/",
+    url: "https://packetstream.io/?psr=99j1kcvrrd",
+    notice: "paid.packetstreamNotice",
+  },
   proxycheap: { name: "Proxy-Cheap", plain: "https://www.proxy-cheap.com/", url: null },
   webshare: { name: "Webshare", plain: "https://www.webshare.io/", url: null },
 } satisfies Record<string, Shop>;

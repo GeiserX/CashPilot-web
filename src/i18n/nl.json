@@ -767,7 +767,8 @@
   "paid": {
     "label": "Betaalde link",
     "direct": "directe link",
-    "amazonNotice": "Als Amazon-partner verdien ik aan in aanmerking komende aankopen."
+    "amazonNotice": "Als Amazon-partner verdien ik aan in aanmerking komende aankopen.",
+    "packetstreamNotice": "Ik krijg een commissie als je je via deze link bij PacketStream aanmeldt. Je betaalt er niet meer door."
   },
   "secureSetup": {
     "title": "Beveilig je installatie",
