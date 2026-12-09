@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Community Applications에서 CashPilotClub 템플릿 두 개를 설치하세요.",
+          "text": "Community Applications에서 두 템플릿 cashpilot와 cashpilot-worker를 설치합니다.",
           "skills": "Unraid의 Apps 탭만 쓸 줄 알면 됩니다",
           "tools": "Unraid 서버"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Discover Apps의 community 트레인에서 CashPilotClub을 찾으세요.",
+          "text": "Discover Apps의 community 트레인에서 CashPilot이라는 이름의 앱을 찾습니다.",
           "skills": "TrueNAS 앱 페이지만 쓸 줄 알면 됩니다",
           "tools": "TrueNAS SCALE 서버"
         },

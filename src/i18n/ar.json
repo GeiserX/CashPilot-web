@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "ثبّت قالبَي CashPilotClub من Community Applications.",
+          "text": "ثبّت القالبين cashpilot وcashpilot-worker من Community Applications.",
           "skills": "لا شيء سوى تبويب Apps في Unraid",
           "tools": "خادم Unraid"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "ابحث عن CashPilotClub في Discover Apps، ضمن قناة community.",
+          "text": "ابحث في Discover Apps، ضمن قناة community، عن التطبيق المُدرج باسم CashPilot.",
           "skills": "لا شيء سوى صفحة التطبيقات في TrueNAS",
           "tools": "خادم TrueNAS SCALE"
         },

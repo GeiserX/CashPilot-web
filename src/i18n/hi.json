@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Community Applications से CashPilotClub के दोनों टेम्पलेट इंस्टॉल करें।",
+          "text": "Community Applications से दोनों टेम्पलेट, cashpilot और cashpilot-worker, इंस्टॉल करें।",
           "skills": "Unraid के Apps टैब के अलावा कुछ नहीं",
           "tools": "एक Unraid सर्वर"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Discover Apps में, community ट्रेन में CashPilotClub ढूँढें।",
+          "text": "Discover Apps में community ट्रेन में CashPilot नाम से दिखने वाला ऐप ढूँढें।",
           "skills": "TrueNAS ऐप्स पेज के अलावा कुछ नहीं",
           "tools": "एक TrueNAS SCALE सर्वर"
         },

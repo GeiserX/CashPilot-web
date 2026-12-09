@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "从 Community Applications 安装两个 CashPilotClub 模板。",
+          "text": "从 Community Applications 安装两个模板：cashpilot 和 cashpilot-worker。",
           "skills": "会用 Unraid 的 Apps 标签页即可",
           "tools": "一台 Unraid 服务器"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "在 Discover Apps 的 community 列表中找到 CashPilotClub。",
+          "text": "在 Discover Apps 的 community 频道中找到名为 CashPilot 的应用。",
           "skills": "会用 TrueNAS 的应用页面即可",
           "tools": "一台 TrueNAS SCALE 服务器"
         },

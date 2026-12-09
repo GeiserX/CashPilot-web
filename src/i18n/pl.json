@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Zainstaluj dwa szablony CashPilotClub z Community Applications.",
+          "text": "Zainstaluj dwa szablony, cashpilot i cashpilot-worker, z Community Applications.",
           "skills": "Tylko obsługa zakładki Apps w Unraid",
           "tools": "Serwer Unraid"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Znajdź CashPilotClub w Discover Apps, w kanale community.",
+          "text": "Znajdź w Discover Apps, w kanale community, aplikację o nazwie CashPilot.",
           "skills": "Tylko obsługa strony aplikacji TrueNAS",
           "tools": "Serwer TrueNAS SCALE"
         },

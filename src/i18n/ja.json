@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Community Applications から CashPilotClub の2つのテンプレートをインストールします。",
+          "text": "Community Applications から 2 つのテンプレート、cashpilot と cashpilot-worker をインストールします。",
           "skills": "Unraid の Apps タブが使えれば十分",
           "tools": "Unraid サーバー"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Discover Apps の community トレインで CashPilotClub を探します。",
+          "text": "Discover Apps の community トレインで、CashPilot という名前のアプリを探します。",
           "skills": "TrueNAS のアプリページが使えれば十分",
           "tools": "TrueNAS SCALE サーバー"
         },
