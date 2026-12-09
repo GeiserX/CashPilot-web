@@ -431,6 +431,7 @@
       "caption": "Pag-install sa home server, mula pinakamadali hanggang pinakamahirap",
       "skills": "Kailangang kasanayan",
       "tools": "Kailangang gamit",
+      "licence": "Kailangan mo ba ng lisensya ng Unraid?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Computer na pag-aari mo na",
         "text": "Ang lumang laptop, desktop o NAS na bukas naman talaga ay ang dagdag na kuryenteng ginagamit lang ng mga earner app ang gastos mo. Kadalasan, iyon ang pinakamagandang deal. Lagyan muna ng bakod ang mga earner app para mahiwalay sa home network mo: <a href=\"{homeSecurityUrl}\">paano</a>."
+      },
+      "os": {
+        "title": "Operating system para sa home server",
+        "text": "Ang Unraid ay isang bayad na operating system para sa home server o NAS. Nagpapatakbo ito ng mga Docker app, at maaaring i-install dito ang CashPilotClub mula sa Community Applications. Kaya ring patakbuhin ng isang libreng Linux, gaya ng Debian o Ubuntu, ang CashPilotClub gamit ang Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi at iba pang ARM board",
@@ -601,6 +606,12 @@
       "network": "Tiyaking nakalista sa venue ang token sa network na gagamitin mo sa pagpapadala nito. Puwedeng mawala ang token na naipadala sa maling network.",
       "small": "Magpadala muna ng maliit na halaga, at ipadala ang natitira kapag dumating na ito.",
       "tax": "Sa maraming bansa, may buwis ang pagbebenta ng token. Kaya ng CashPilot na <a href=\"{incomeExportUrl}\">i-export ang kinita mo</a> para sa mga tax record mo."
+    },
+    "tax": {
+      "title": "Mga tool para sa iyong tax report",
+      "text": "Ini-import ng mga crypto tax tool ang history ng iyong mga exchange at wallet, at gumagawa ang mga ito ng mga tax report mula rito.",
+      "lead": "Mga tax tool:",
+      "offers": "Nagbibigay ang CoinLedger ng 10% diskwento gamit ang coupon na CRYPTOTAX10. Nagbibigay ang CoinTracking ng 10% diskwento sa mga bayad na plano nito sa pamamagitan ng bayad na link nito."
     },
     "eu": {
       "title": "Sa EU",

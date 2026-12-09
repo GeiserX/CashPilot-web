@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import ShopLink from "../../components/ShopLink.astro";
+import PaidLinks from "../../components/PaidLinks.astro";
 import { checked, registerDate, registerUrl, tokens } from "../../lib/cash-out";
 import { forPage } from "../../lib/shops";
 import { docs } from "../../lib/links";
@@ -34,6 +35,12 @@ const day = (d: string) => t.date(`${d}T00:00:00Z`);
           <li>{t("cashOut.anywhere.small")}</li>
           <li set:html={t("cashOut.anywhere.tax", { incomeExportUrl: docs.incomeExport })} />
         </ol>
+      </section>
+      <section aria-labelledby="h-tax">
+        <h2 id="h-tax">{t("cashOut.tax.title")}</h2>
+        <p>{t("cashOut.tax.text")}</p>
+        <PaidLinks t={t} shops={["coinledger", "cointracking", "koinly"]} lead="cashOut.tax.lead" />
+        <p>{t("cashOut.tax.offers")}</p>
       </section>
       <section aria-labelledby="h-eu">
         <h2 id="h-eu">{t("cashOut.eu.title")}</h2>

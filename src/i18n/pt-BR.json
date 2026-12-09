@@ -431,6 +431,7 @@
       "caption": "Instalação em servidor caseiro, da mais fácil para a mais difícil",
       "skills": "Conhecimento necessário",
       "tools": "O que você precisa",
+      "licence": "Precisa de uma licença do Unraid?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Um computador que você já tem",
         "text": "Um notebook antigo, um desktop ou um NAS que já fica ligado custa a você só a energia extra que os apps de renda consomem. Normalmente esse é o melhor negócio. Antes, isole os apps de renda da sua rede doméstica com uma barreira: <a href=\"{homeSecurityUrl}\">como fazer</a>."
+      },
+      "os": {
+        "title": "Um sistema operacional para um servidor doméstico",
+        "text": "O Unraid é um sistema operacional pago para um servidor doméstico ou um NAS. Ele roda apps Docker, e o CashPilotClub é instalado nele pelo Community Applications. Um Linux gratuito, como Debian ou Ubuntu, também roda o CashPilotClub com Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi e outras placas ARM",
@@ -601,6 +606,12 @@
       "network": "Verifique se a plataforma lista o token na rede pela qual você o envia. Um token enviado pela rede errada pode ser perdido.",
       "small": "Envie primeiro uma quantia pequena e envie o restante depois que ela chegar.",
       "tax": "Em muitos países, a venda de um token é tributável. O CashPilot pode <a href=\"{incomeExportUrl}\">exportar o que você ganhou</a> para os seus registros fiscais."
+    },
+    "tax": {
+      "title": "Ferramentas para sua declaração de impostos",
+      "text": "As ferramentas de impostos para cripto importam o histórico das suas corretoras e carteiras e geram relatórios fiscais a partir dele.",
+      "lead": "Ferramentas de impostos:",
+      "offers": "O CoinLedger dá 10% de desconto com o cupom CRYPTOTAX10. O CoinTracking dá 10% de desconto nos planos pagos pelo link pago dele."
     },
     "eu": {
       "title": "Na UE",

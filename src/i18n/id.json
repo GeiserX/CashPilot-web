@@ -431,6 +431,7 @@
       "caption": "Instalasi di server rumahan, dari yang paling mudah sampai yang paling sulit",
       "skills": "Keahlian yang dibutuhkan",
       "tools": "Alat yang dibutuhkan",
+      "licence": "Perlu lisensi Unraid?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Komputer yang sudah Anda miliki",
         "text": "Laptop lama, desktop, atau NAS yang memang menyala hanya membebani Anda dengan daya tambahan yang dipakai aplikasi penghasil. Biasanya itu pilihan terbaik. Pasang pagar terlebih dahulu antara aplikasi penghasil dan jaringan rumah Anda: <a href=\"{homeSecurityUrl}\">caranya</a>."
+      },
+      "os": {
+        "title": "Sistem operasi untuk server rumahan",
+        "text": "Unraid adalah sistem operasi berbayar untuk server rumahan atau NAS. Unraid menjalankan aplikasi Docker, dan CashPilotClub dapat dipasang di sana dari Community Applications. Linux gratis, seperti Debian atau Ubuntu, juga menjalankan CashPilotClub dengan Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi dan board ARM lainnya",
@@ -601,6 +606,12 @@
       "network": "Pastikan platform mencantumkan token tersebut di jaringan yang Anda gunakan untuk mengirimnya. Token yang dikirim lewat jaringan yang salah bisa hilang.",
       "small": "Kirim jumlah kecil terlebih dahulu, lalu kirim sisanya setelah jumlah itu sampai.",
       "tax": "Di banyak negara, penjualan token dikenakan pajak. CashPilot dapat <a href=\"{incomeExportUrl}\">mengekspor apa yang Anda hasilkan</a> untuk catatan pajak Anda."
+    },
+    "tax": {
+      "title": "Alat untuk laporan pajak Anda",
+      "text": "Alat pajak kripto mengimpor riwayat bursa dan dompet Anda, lalu membuat laporan pajak darinya.",
+      "lead": "Alat pajak:",
+      "offers": "CoinLedger memberi diskon 10% dengan kupon CRYPTOTAX10. CoinTracking memberi diskon 10% untuk paket berbayarnya melalui tautan berbayarnya."
     },
     "eu": {
       "title": "Di UE",

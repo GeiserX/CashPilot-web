@@ -431,6 +431,7 @@
       "caption": "Ev sunucusu kurulumları, en kolaydan en zora",
       "skills": "Gereken beceriler",
       "tools": "Gereken araçlar",
+      "licence": "Unraid lisansına mı ihtiyacınız var?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Zaten sahip olduğunuz bir bilgisayar",
         "text": "Zaten açık olan eski bir dizüstü bilgisayar, masaüstü bilgisayar veya NAS size yalnızca kazanç uygulamalarının kullandığı ek elektriğe mal olur. Bu genellikle en iyi seçenektir. Önce kazanç uygulamalarını ev ağınızdan bir bariyerle ayırın: <a href=\"{homeSecurityUrl}\">nasıl yapılır</a>."
+      },
+      "os": {
+        "title": "Ev sunucusu için bir işletim sistemi",
+        "text": "Unraid, bir ev sunucusu veya NAS için ücretli bir işletim sistemidir. Docker uygulamalarını çalıştırır ve CashPilotClub ona Community Applications üzerinden kurulur. Debian veya Ubuntu gibi ücretsiz bir Linux da CashPilotClub'ı Docker Compose ile çalıştırır."
       },
       "pi": {
         "title": "Raspberry Pi ve diğer ARM kartları",
@@ -601,6 +606,12 @@
       "network": "Platformun, token'ı göndereceğiniz ağda listelediğini kontrol edin. Yanlış ağda gönderilen bir token kaybolabilir.",
       "small": "Önce küçük bir miktar gönderin, o ulaştıktan sonra kalanını gönderin.",
       "tax": "Birçok ülkede token satışı vergiye tabidir. CashPilot, vergi kayıtlarınız için <a href=\"{incomeExportUrl}\">kazandıklarınızı dışa aktarabilir</a>."
+    },
+    "tax": {
+      "title": "Vergi raporunuz için araçlar",
+      "text": "Kripto vergi araçları, borsalarınızın ve cüzdanlarınızın geçmişini içe aktarır ve bundan vergi raporları hazırlar.",
+      "lead": "Vergi araçları:",
+      "offers": "CoinLedger, CRYPTOTAX10 kuponuyla %10 indirim sağlar. CoinTracking, ücretli bağlantısı üzerinden ücretli planlarında %10 indirim sağlar."
     },
     "eu": {
       "title": "AB'de",

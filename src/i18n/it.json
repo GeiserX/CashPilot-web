@@ -431,6 +431,7 @@
       "caption": "Installazione su un server di casa, dalla più facile alla più difficile",
       "skills": "Competenze richieste",
       "tools": "Cosa ti serve",
+      "licence": "Ti serve una licenza Unraid?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Un computer che hai già",
         "text": "Un vecchio portatile, un desktop o un NAS che resta comunque acceso ti costa solo l'energia in più consumata dalle app di guadagno. Di solito è l'opzione più conveniente. Prima isola le app di guadagno dalla tua rete domestica con una barriera: <a href=\"{homeSecurityUrl}\">ecco come</a>."
+      },
+      "os": {
+        "title": "Un sistema operativo per un server domestico",
+        "text": "Unraid è un sistema operativo a pagamento per un server domestico o un NAS. Esegue app Docker, e CashPilotClub vi si installa da Community Applications. Anche un Linux gratuito, come Debian o Ubuntu, esegue CashPilotClub con Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi e altre schede ARM",
@@ -601,6 +606,12 @@
       "network": "Verifica che la piattaforma elenchi il token sulla rete su cui lo invii. Un token inviato sulla rete sbagliata può andare perso.",
       "small": "Invia prima un piccolo importo, e invia il resto dopo che è arrivato.",
       "tax": "In molti paesi la vendita di un token è tassabile. CashPilot può <a href=\"{incomeExportUrl}\">esportare quello che hai guadagnato</a> per la tua documentazione fiscale."
+    },
+    "tax": {
+      "title": "Strumenti per la tua dichiarazione dei redditi",
+      "text": "Gli strumenti fiscali per le cripto importano la cronologia dei tuoi exchange e wallet, e ne ricavano report fiscali.",
+      "lead": "Strumenti fiscali:",
+      "offers": "CoinLedger offre il 10% di sconto con il coupon CRYPTOTAX10. CoinTracking offre il 10% di sconto sui piani a pagamento tramite il suo link a pagamento."
     },
     "eu": {
       "title": "Nell'UE",

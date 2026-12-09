@@ -431,6 +431,7 @@
       "caption": "홈 서버 설치 방법, 쉬운 것부터 어려운 순서",
       "skills": "필요한 기술",
       "tools": "필요한 것",
+      "licence": "Unraid 라이선스가 필요하신가요?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "이미 가지고 있는 컴퓨터",
         "text": "어차피 켜 두는 오래된 노트북, 데스크톱 또는 NAS는 수익 앱이 추가로 쓰는 전력만큼만 비용이 듭니다. 대개 이것이 가장 이득입니다. 먼저 수익 앱을 홈 네트워크와 차단벽으로 분리하십시오: <a href=\"{homeSecurityUrl}\">방법</a>."
+      },
+      "os": {
+        "title": "홈 서버용 운영체제",
+        "text": "Unraid는 홈 서버나 NAS를 위한 유료 운영체제입니다. Docker 앱을 실행하며, CashPilotClub은 Community Applications에서 설치할 수 있습니다. Debian이나 Ubuntu 같은 무료 Linux에서도 Docker Compose로 CashPilotClub을 실행할 수 있습니다."
       },
       "pi": {
         "title": "Raspberry Pi 및 기타 ARM 보드",
@@ -601,6 +606,12 @@
       "network": "토큰을 보내는 네트워크에서 거래소가 해당 토큰을 지원하는지 확인하십시오. 잘못된 네트워크로 보낸 토큰은 잃을 수 있습니다.",
       "small": "먼저 소액을 보내고, 도착한 뒤에 나머지를 보내십시오.",
       "tax": "많은 국가에서 토큰 판매는 과세 대상입니다. CashPilot은 세금 기록용으로 <a href=\"{incomeExportUrl}\">수익을 내보낼</a> 수 있습니다."
+    },
+    "tax": {
+      "title": "세금 신고를 위한 도구",
+      "text": "암호화폐 세금 도구는 거래소와 지갑의 내역을 가져와 세금 보고서를 만들어 줍니다.",
+      "lead": "세금 도구:",
+      "offers": "CoinLedger는 쿠폰 CRYPTOTAX10으로 10% 할인해 줍니다. CoinTracking은 유료 링크를 통해 유료 요금제를 10% 할인해 줍니다."
     },
     "eu": {
       "title": "EU에서",

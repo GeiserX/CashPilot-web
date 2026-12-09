@@ -120,6 +120,32 @@ export const shops = {
   },
   proton: { name: "Proton", plain: "https://proton.me/", url: null },
   trezor: { name: "Trezor", plain: "https://trezor.io/", url: null },
+  // Crypto tax tools for /cash-out/: after a sale, the visitor reports it.
+  // Koinly gives the user no discount, and its terms ban paid ads and coupon
+  // sites, so the page names no Koinly discount. CoinLedger gives 10% off
+  // with the coupon CRYPTOTAX10; CoinTracking gives 10% off paid plans.
+  coinledger: {
+    name: "CoinLedger",
+    plain: "https://coinledger.io/",
+    url: "https://coinledger.io?fpr=yzipn7",
+  },
+  cointracking: {
+    name: "CoinTracking",
+    plain: "https://cointracking.info/",
+    url: "https://cointracking.info?ref=G962413",
+  },
+  koinly: {
+    name: "Koinly",
+    plain: "https://koinly.io/",
+    url: "https://koinly.io/?via=FFF185D5",
+  },
+  // Unraid: the home server OS that CashPilotClub ships a template for, on
+  // /hardware/ and beside the Unraid install on /download/.
+  unraid: {
+    name: "Unraid",
+    plain: "https://unraid.net/pricing",
+    url: "https://unraid.net/pricing?via=b4de8c",
+  },
   // Residential and ISP proxy providers for /proxies/.
   // Plain links only until affiliate codes are set; alphabetical order is enforced by PaidLinks.
   decodo: { name: "Decodo", plain: "https://decodo.com/", url: null },

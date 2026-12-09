@@ -431,6 +431,7 @@
       "caption": "Installation auf dem Heimserver, vom einfachsten zum schwierigsten Weg",
       "skills": "Nötige Kenntnisse",
       "tools": "Nötige Ausstattung",
+      "licence": "Brauchst du eine Unraid-Lizenz?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Ein Computer, den du schon hast",
         "text": "Ein alter Laptop, ein Desktop-PC oder ein NAS, der ohnehin läuft, kostet dich nur den zusätzlichen Strom, den die Verdienst-Apps verbrauchen. Das ist meist das beste Angebot. Schirme die Verdienst-Apps vorher von deinem Heimnetz ab: <a href=\"{homeSecurityUrl}\">so geht's</a>."
+      },
+      "os": {
+        "title": "Ein Betriebssystem für einen Heimserver",
+        "text": "Unraid ist ein kostenpflichtiges Betriebssystem für einen Heimserver oder ein NAS. Es führt Docker-Apps aus, und CashPilotClub lässt sich darauf über Community Applications installieren. Ein kostenloses Linux wie Debian oder Ubuntu führt CashPilotClub ebenfalls aus, mit Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi und andere ARM-Boards",
@@ -601,6 +606,12 @@
       "network": "Prüfe, ob der Handelsplatz den Token in dem Netzwerk listet, über das du ihn sendest. Ein Token, der über das falsche Netzwerk gesendet wird, kann verloren gehen.",
       "small": "Sende zuerst einen kleinen Betrag und den Rest erst, wenn er angekommen ist.",
       "tax": "In vielen Ländern ist der Verkauf eines Tokens steuerpflichtig. CashPilot kann für deine Steuerunterlagen <a href=\"{incomeExportUrl}\">exportieren, was du verdient hast</a>."
+    },
+    "tax": {
+      "title": "Tools für deine Steuererklärung",
+      "text": "Krypto-Steuertools importieren den Verlauf deiner Börsen und Wallets und erstellen daraus Steuerberichte.",
+      "lead": "Steuertools:",
+      "offers": "CoinLedger gibt 10 % Rabatt mit dem Gutscheincode CRYPTOTAX10. CoinTracking gibt 10 % Rabatt auf seine kostenpflichtigen Tarife über seinen bezahlten Link."
     },
     "eu": {
       "title": "In der EU",
