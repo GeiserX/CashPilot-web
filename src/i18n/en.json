@@ -618,7 +618,7 @@
       "xmr": "We found no venue with a MiCA authorisation that offers XMR to EU customers. Kraken delisted it in the EEA in 2024. From 10 July 2027, the EU anti-money-laundering regulation bars these venues from handling it.",
       "grass": "For GRASS tokens. Grass pays its Stage 2 rewards in USDC instead: claim them on the Grass dashboard by 22 January 2027."
     },
-    "checked": "Checked on {date}. Every venue in the table holds a CASP authorisation in ESMA's interim MiCA register, in the version of {registerDate} on <a href=\"{registerUrl}\">ESMA's MiCA page</a>. Bybit EU and KuCoin EU are listed where their own EU market list has the token. OKX is listed where its EEA site has the token. That site shows the same list as OKX's global site. The other venues are listed from the first page of venues for the token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
+    "checked": "Checked on {date}. Every venue in the table holds a CASP authorisation in ESMA's interim MiCA register, in the version of {registerDate} on <a href=\"{registerUrl}\">ESMA's MiCA page</a>. Bybit EU is listed where its own EU market list has the token. OKX is listed where its EEA site has the token. That site shows the same list as OKX's global site. The other venues are listed from the first page of venues for the token on CoinGecko. The lists are not complete. Check the venue before you send a token, and use the deposit network that the venue names.",
     "elsewhere": {
       "title": "Outside the EU",
       "p1": "We have not checked venues outside the EU yet. Use the checks above and your regulator's register to choose one."
