@@ -788,7 +788,8 @@
   "paid": {
     "label": "Bayad na link",
     "direct": "direktang link",
-    "amazonNotice": "Bilang Amazon Associate, kumikita ako mula sa mga kwalipikadong pagbili."
+    "amazonNotice": "Bilang Amazon Associate, kumikita ako mula sa mga kwalipikadong pagbili.",
+    "packetstreamNotice": "Kumikita ako ng komisyon kapag nag-sign up ka sa PacketStream gamit ang link na ito. Hindi tataas ang presyo mo."
   },
   "secureSetup": {
     "title": "I-secure ang setup mo",

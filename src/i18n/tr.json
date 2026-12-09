@@ -788,7 +788,8 @@
   "paid": {
     "label": "Ücretli bağlantı",
     "direct": "doğrudan bağlantı",
-    "amazonNotice": "Bir Amazon Ortağı olarak, uygun satın alımlardan kazanç elde ediyorum."
+    "amazonNotice": "Bir Amazon Ortağı olarak, uygun satın alımlardan kazanç elde ediyorum.",
+    "packetstreamNotice": "Bu bağlantıyla PacketStream'e kaydolursanız komisyon kazanırım. Bu, ödediğiniz fiyatı artırmaz."
   },
   "secureSetup": {
     "title": "Kurulumunuzu güvenceye alın",

@@ -9,7 +9,7 @@ export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
 
 // Alphabetical order is enforced by PaidLinks; a commission never changes it.
-const providers: ShopId[] = ["decodo", "iproyal", "proxycheap", "webshare"];
+const providers: ShopId[] = ["decodo", "iproyal", "packetstream", "proxycheap", "webshare"];
 const vars = { proxiesDocUrl: docs.proxies };
 ---
 <Base t={t} route="/proxies/" title={t("proxies.metaTitle")} description={t("proxies.description")}>

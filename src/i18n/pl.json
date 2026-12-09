@@ -788,7 +788,8 @@
   "paid": {
     "label": "Link płatny",
     "direct": "link bezpośredni",
-    "amazonNotice": "Jako partner programu Amazon Associates zarabiam na kwalifikujących się zakupach."
+    "amazonNotice": "Jako partner programu Amazon Associates zarabiam na kwalifikujących się zakupach.",
+    "packetstreamNotice": "Dostaję prowizję, jeśli zarejestrujesz się w PacketStream przez ten link. Twoja cena nie rośnie."
   },
   "secureSetup": {
     "title": "Zabezpiecz swoją konfigurację",

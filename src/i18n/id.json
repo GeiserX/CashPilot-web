@@ -788,7 +788,8 @@
   "paid": {
     "label": "Tautan berbayar",
     "direct": "tautan langsung",
-    "amazonNotice": "Sebagai Amazon Associate, saya mendapat penghasilan dari pembelian yang memenuhi syarat."
+    "amazonNotice": "Sebagai Amazon Associate, saya mendapat penghasilan dari pembelian yang memenuhi syarat.",
+    "packetstreamNotice": "Saya mendapat komisi jika Anda mendaftar di PacketStream lewat tautan ini. Harga Anda tidak naik."
   },
   "secureSetup": {
     "title": "Amankan penyiapan Anda",

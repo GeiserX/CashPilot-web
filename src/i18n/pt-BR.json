@@ -788,7 +788,8 @@
   "paid": {
     "label": "Link pago",
     "direct": "link direto",
-    "amazonNotice": "Como Associado da Amazon, recebo por compras qualificadas."
+    "amazonNotice": "Como Associado da Amazon, recebo por compras qualificadas.",
+    "packetstreamNotice": "Eu ganho uma comissão se você se cadastrar no PacketStream por este link. Isso não aumenta o seu preço."
   },
   "secureSetup": {
     "title": "Proteja sua configuração",

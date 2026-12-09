@@ -788,7 +788,8 @@
   "paid": {
     "label": "広告リンク",
     "direct": "直接リンク",
-    "amazonNotice": "Amazon のアソシエイトとして、私は適格販売により収入を得ています。"
+    "amazonNotice": "Amazon のアソシエイトとして、私は適格販売により収入を得ています。",
+    "packetstreamNotice": "このリンクから PacketStream に登録すると、私に手数料が入ります。あなたの価格は上がりません。"
   },
   "secureSetup": {
     "title": "セットアップを安全にする",
