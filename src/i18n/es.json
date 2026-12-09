@@ -745,7 +745,8 @@
     "proxies": "Proxies",
     "discussions": "GitHub Discussions",
     "discord": "Discord",
-    "renamed": "CashPilot ahora se llama CashPilotClub."
+    "renamed": "CashPilot ahora se llama CashPilotClub.",
+    "botnet": "¿Es esto una botnet?"
   },
   "categories": {
     "bandwidth": "Compartir ancho de banda",
@@ -870,6 +871,76 @@
     "how": {
       "title": "Cómo elegimos los enlaces de proveedores",
       "p1": "Los proveedores de proxies aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con un proveedor, su enlace indica \"Enlace pagado\" y, a su lado, hay un enlace directo sin el código. La comisión no cambia tu precio, el orden ni lo que dice esta página."
+    }
+  },
+  "botnet": {
+    "metaTitle": "¿Es CashPilotClub una botnet? Qué hacen estas apps y los incidentes de 2026",
+    "description": "Una respuesta clara y con fuentes: qué hacen las apps que comparten ancho de banda, qué hace y qué no hace el aislamiento de CashPilotClub, y los casos de botnets de 2026 que nombraron a proveedores de proxy.",
+    "title": "¿Es esto una botnet?",
+    "lead": "No. Pero es una pregunta justa, y la respuesta larga importa. Esta página explica qué hacen estas apps, qué protege CashPilotClub y qué no puede proteger, y qué incidentes de 2026 tuvieron que ver con este tipo de software. Cada afirmación enlaza a su fuente.",
+    "short": {
+      "title": "La respuesta corta",
+      "p1": "Una botnet funciona en dispositivos cuyos dueños no han dado su permiso. CashPilotClub solo funciona en máquinas tuyas, solo con las apps que eliges y solo después de que lo instales tú. Puedes parar o quitar cualquier app cuando quieras.",
+      "p2": "Pero las apps del catálogo que comparten ancho de banda sí dejan que desconocidos envíen tráfico de internet a través de tu conexión. En 2026, varios grupos criminales montaron botnets con este mismo tipo de software de proxy, y algunos de esos casos nombraron a proveedores que CashPilotClub admite. Debes saberlo antes de empezar."
+    },
+    "what": {
+      "title": "Qué hacen estas apps",
+      "p1": "Una app que comparte ancho de banda vende parte de tu conexión a una empresa de proxies. Los clientes de esa empresa envían tráfico web que sale desde tu dirección IP. El proveedor te paga por ese tráfico y decide quiénes son esos clientes.",
+      "p2": "Otras apps del catálogo alquilan espacio en disco o tiempo de GPU o CPU, o minan criptomonedas. Usan tu hardware, pero no envían el tráfico web de otras personas desde tu dirección IP."
+    },
+    "does": {
+      "title": "Qué hace CashPilotClub",
+      "items": {
+        "consent": "Lo instalas tú, eliges cada app y puedes parar cada app desde el panel. Nada se instala solo, y nada funciona en un dispositivo que no hayas configurado tú.",
+        "noSdk": "Inicia la app propia de cada proveedor en su propio contenedor. No mete ningún SDK de proxy dentro de otro software, y rechaza a los proveedores que solo pagan mediante un SDK. La página de <a href=\"{discontinuedUrl}\">servicios discontinuados</a> lista los que rechazó.",
+        "lockedDown": "Cada app se ejecuta sin ninguna capacidad de Linux salvo las que concede el catálogo, sin nuevos privilegios y con un límite de procesos. Los contenedores privilegiados se rechazan. Las imágenes del catálogo están fijadas por digest. <a href=\"{defaultsUrl}\">Ajustes de seguridad por defecto</a>.",
+        "fence": "En las instalaciones nuevas con Docker, un cortafuegos mantiene las apps fuera de tu red doméstica: llegan a internet, pero no a tu router, a tus otros dispositivos ni a tu tailnet. Una instalación actualizada lo activa desde la página de la flota. Podman no queda aislado. <a href=\"{isolationUrl}\">Cómo funciona el aislamiento</a>.",
+        "open": "El código es libre, con licencia GPL-3.0, no envía telemetría y no se queda con ninguna comisión de lo que ganas."
+      }
+    },
+    "doesNot": {
+      "title": "Qué no puede hacer CashPilotClub",
+      "items": {
+        "traffic": "No puede ver ni filtrar el tráfico que los clientes de un proveedor envían por tu conexión. Eso lo controla el proveedor. Si un cliente abusa del servicio, el tráfico sigue saliendo desde tu dirección IP.",
+        "reputation": "El aislamiento protege tu red doméstica, no tu dirección IP. Tu IP puede acabar en listas de bloqueo, las webs pueden pedirte más CAPTCHAs y tu proveedor de internet puede poner pegas.",
+        "vouch": "No puede responder por el negocio ni por los clientes de un proveedor. El catálogo muestra valoraciones y avisos de riesgo, pero no son una garantía.",
+        "kernel": "Las apps comparten el kernel de tu máquina. Un fallo en el kernel o en Docker podría dejar que una app salga de su contenedor. gVisor o una máquina virtual aparte añaden una capa más, a costa de velocidad. <a href=\"{threatUrl}\">Modelo de amenazas</a>."
+      }
+    },
+    "incidents": {
+      "title": "Incidentes conocidos en 2026",
+      "lead": "Estos informes tratan de delincuentes que abusaron de software o de redes de proxy. Ninguno dice que un proveedor dirigiera una botnet. Algunos nombran a proveedores que CashPilotClub admite y de los que cobra comisiones por referidos, así que los listamos aquí.",
+      "caption": "Incidentes de botnets y proxies en 2026, con fuentes",
+      "date": "Fecha",
+      "event": "Qué pasó",
+      "source": "Fuente",
+      "items": {
+        "kimwolf": "La botnet Kimwolf usó redes de proxies residenciales para llegar a dispositivos dentro de las redes domésticas de los usuarios de esos proxies.",
+        "ipidea": "Google desarticuló IPIDEA, una de las mayores redes de proxies residenciales. Google pidió desconfiar de las apps que pagan por el ancho de banda que no usas. Entre las muestras de malware estaba PacketShare, una app de proxy que CashPilotClub ya no admite.",
+        "ic3": "El FBI incluyó los esquemas de ingresos pasivos, apps que pagan por tu ancho de banda, entre las formas en que los delincuentes consiguen direcciones IP residenciales.",
+        "netnut": "El FBI y el IRS-CI incautaron los dominios de la plataforma de proxies NetNut, que varios investigadores vincularon con la botnet Popa, de al menos dos millones de dispositivos.",
+        "avast": "Avast contó 20,8 millones de ataques bloqueados ligados a tráfico de proxies residenciales entre enero y septiembre de 2026, y advirtió que los proveedores de internet suelen prohibir revender una conexión doméstica.",
+        "xcpe": "Google y otras empresas desmantelaron la botnet XCPE, de más de 1,3 millones de decodificadores de TV. El malware cargaba los SDK de proxy de Honeygain (AppSalt), Traffmonetizer y EarnFM, y activaba la marca de consentimiento del SDK de Honeygain sin preguntar al dueño. CashPilotClub admite a los tres proveedores y cobra comisiones por referidos de ellos."
+      },
+      "sourceLabel": "Leer el informe"
+    },
+    "terms": {
+      "title": "Riesgos que los propios proveedores reconocen",
+      "p1": "Los propios <a href=\"{honeygainUrl}\">términos de uso</a> de Honeygain avisan de que tu proveedor de internet puede considerar que compartir la conexión incumple sus condiciones y puede limitar, suspender o cortar tu servicio, y de que tu dirección IP puede acabar en listas de bloqueo de terceros. Otros proveedores dicen cosas parecidas. CashPilotClub muestra estos avisos de riesgo con tu proveedor de internet en su catálogo."
+    },
+    "you": {
+      "title": "Qué puedes hacer",
+      "items": {
+        "read": "Lee las condiciones de tu proveedor de internet y las de cada app antes de empezar.",
+        "fence": "Deja el aislamiento activado. En una instalación actualizada, actívalo desde la página de la flota.",
+        "separate": "Ejecuta las apps en una máquina sin nada privado, y nunca en una red de trabajo.",
+        "watch": "Vigila tu conexión. Si tu IP acaba en listas de bloqueo o tu proveedor se queja, para las apps de ancho de banda.",
+        "stop": "Puedes parar cualquier app desde el panel, o pararlo todo con <code>docker compose down</code>."
+      }
+    },
+    "report": {
+      "title": "¿Has encontrado un problema?",
+      "p1": "Si encuentras un fallo de seguridad en CashPilotClub, avísanos en privado con un <a href=\"{advisoryUrl}\">aviso de seguridad de GitHub</a>. Para preguntas, usa <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     }
   }
 }

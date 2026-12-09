@@ -1,0 +1,130 @@
+---
+// "Is this a botnet?": what the earners do, what the isolation does and does
+// not do, and the 2026 incidents, each with its primary source. Every claim on
+// this page must link to a source or to the code; add no claim without one.
+import Base from "../../layouts/Base.astro";
+import { localeFromPath, localeParams, useT } from "../../i18n";
+import { docs, repo } from "../../lib/links";
+
+export const getStaticPaths = () => localeParams();
+const t = useT(localeFromPath(Astro.params.locale));
+
+const vars = {
+  discontinuedUrl: docs.discontinued,
+  defaultsUrl: docs.securityDefaults,
+  isolationUrl: docs.isolation,
+  threatUrl: docs.threatModel,
+  honeygainUrl: "https://www.honeygain.com/terms-of-use/",
+  advisoryUrl: `${repo.web}/security/advisories/new`,
+  discussionsUrl: repo.discussions,
+};
+
+// Dates are the publication dates of each source, read on 2026-12-09.
+const incidents = [
+  { key: "kimwolf", date: "2026-01-02", url: "https://krebsonsecurity.com/2026/01/the-kimwolf-botnet-is-stalking-your-local-network/" },
+  { key: "ipidea", date: "2026-01-28", url: "https://cloud.google.com/blog/topics/threat-intelligence/disrupting-largest-residential-proxy-network" },
+  { key: "ic3", date: "2026-03-12", url: "https://www.ic3.gov/PSA/2026/PSA260312" },
+  { key: "netnut", date: "2026-07-02", url: "https://krebsonsecurity.com/2026/07/fbi-seizes-netnut-proxy-platform-popa-botnet/" },
+  { key: "avast", date: "2026-09-30", url: "https://www.avast.com/c-hidden-risks-of-bandwidth-sharing" },
+  { key: "xcpe", date: "2026-11-02", url: "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet" },
+] as const;
+const list = (key: string) => t.keys(key).map((k) => t(`${key}.${k}`, vars));
+---
+<Base t={t} route="/is-this-a-botnet/" title={t("botnet.metaTitle")} description={t("botnet.description")}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{t("botnet.title")}</h1>
+      <p>{t("botnet.lead")}</p>
+    </div>
+  </section>
+  <div class="container page-body">
+    <div class="prose">
+      <section aria-labelledby="h-short">
+        <h2 id="h-short">{t("botnet.short.title")}</h2>
+        <p>{t("botnet.short.p1")}</p>
+        <p>{t("botnet.short.p2")}</p>
+      </section>
+
+      <section aria-labelledby="h-what">
+        <h2 id="h-what">{t("botnet.what.title")}</h2>
+        <p>{t("botnet.what.p1")}</p>
+        <p>{t("botnet.what.p2")}</p>
+      </section>
+
+      <section aria-labelledby="h-does">
+        <h2 id="h-does">{t("botnet.does.title")}</h2>
+        <ul>{list("botnet.does.items").map((s) => <li set:html={s} />)}</ul>
+      </section>
+
+      <section aria-labelledby="h-not">
+        <h2 id="h-not">{t("botnet.doesNot.title")}</h2>
+        <ul>{list("botnet.doesNot.items").map((s) => <li set:html={s} />)}</ul>
+      </section>
+
+      <section aria-labelledby="h-incidents">
+        <h2 id="h-incidents">{t("botnet.incidents.title")}</h2>
+        <p>{t("botnet.incidents.lead")}</p>
+      </section>
+    </div>
+    <div class="table-wrap bn-table" role="region" aria-labelledby="bn-caption" tabindex="0">
+      <table>
+        <caption id="bn-caption" class="visually-hidden">{t("botnet.incidents.caption")}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{t("botnet.incidents.date")}</th>
+            <th scope="col">{t("botnet.incidents.event")}</th>
+            <th scope="col">{t("botnet.incidents.source")}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            incidents.map((i) => (
+              <tr>
+                <th scope="row"><time datetime={i.date}>{t.date(`${i.date}T00:00:00Z`)}</time></th>
+                <td>{t(`botnet.incidents.items.${i.key}`)}</td>
+                <td><a href={i.url} rel="noopener">{t("botnet.incidents.sourceLabel")}</a></td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <div class="prose">
+      <section aria-labelledby="h-terms">
+        <h2 id="h-terms">{t("botnet.terms.title")}</h2>
+        <p set:html={t("botnet.terms.p1", vars)} />
+      </section>
+
+      <section aria-labelledby="h-you">
+        <h2 id="h-you">{t("botnet.you.title")}</h2>
+        <ul>{list("botnet.you.items").map((s) => <li set:html={s} />)}</ul>
+      </section>
+
+      <section aria-labelledby="h-report">
+        <h2 id="h-report">{t("botnet.report.title")}</h2>
+        <p set:html={t("botnet.report.p1", vars)} />
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page-body {
+    padding-bottom: var(--section);
+  }
+  .bn-table {
+    max-width: 60rem;
+    margin-block: 1rem 2rem;
+  }
+  .bn-table th[scope="row"] {
+    white-space: nowrap;
+    font-weight: 500;
+  }
+  .bn-table td:last-child {
+    white-space: nowrap;
+  }
+  .bn-table td,
+  .bn-table th {
+    vertical-align: top;
+  }
+</style>
