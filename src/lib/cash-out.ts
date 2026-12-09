@@ -8,9 +8,8 @@
 //
 // One rule decides whether a venue lists a token, the same for every token:
 // - A venue that publishes a market list for EU customers counts when that
-//   list trades the token: Bybit EU (api.bybit.eu) and KuCoin EU
-//   (api.kucoin.eu) publish their own, and OKX's EEA site (eea.okx.com)
-//   returns the same list as its global site.
+//   list trades the token: Bybit EU (api.bybit.eu) publishes its own, and
+//   OKX's EEA site (eea.okx.com) returns the same list as its global site.
 // - Any other venue counts when it is on the token's first page of venues on
 //   CoinGecko: Bit2Me, Bitstamp, Bitvavo, Bullish, Coinbase, Crypto.com and
 //   Kraken, whose EU customers use that same market. Bitstamp and Bullish are
@@ -18,6 +17,9 @@
 // - Gate, BingX, Kanga, tothemoon, Webot and WhiteBIT are in the register too,
 //   but their EU branches run separate sites whose market lists we could not
 //   read, so none is listed.
+// - KuCoin EU is in the register but not listed: Austria's FMA barred KuCoin
+//   EU Exchange GmbH from doing business with immediate effect (order of
+//   2026-11-27, published 2026-12-07, under appeal).
 // The lists are not complete. Update `checked` with every edit.
 import type { ShopId } from "./shops";
 
@@ -43,16 +45,16 @@ export interface Token {
 export const tokens: Token[] = [
   {
     symbol: "BTC",
-    authorised: ["bit2me", "bitstamp", "bitvavo", "bullish", "bybiteu", "coinbase", "cryptocom", "kraken", "kucoineu", "okx"],
+    authorised: ["bit2me", "bitstamp", "bitvavo", "bullish", "bybiteu", "coinbase", "cryptocom", "kraken", "okx"],
     other: [],
   },
   {
     symbol: "GRASS",
-    authorised: ["bit2me", "bitvavo", "bybiteu", "cryptocom", "kraken", "kucoineu", "okx"],
+    authorised: ["bit2me", "bitvavo", "bybiteu", "cryptocom", "kraken", "okx"],
     other: [],
     note: "grass",
   },
-  // Bybit EU and KuCoin EU do not trade KAS, SC or STORJ.
+  // Bybit EU does not trade KAS, SC or STORJ.
   { symbol: "KAS", authorised: ["bit2me", "bitvavo", "kraken"], other: [] },
   { symbol: "MYST", authorised: [], other: ["MEXC", "QuickSwap", "Uniswap (Ethereum)", "Uniswap (Polygon)"] },
   { symbol: "SC", authorised: ["bit2me", "cryptocom", "kraken"], other: [] },
