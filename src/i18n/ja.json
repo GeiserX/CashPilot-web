@@ -250,8 +250,8 @@
     },
     "compare": {
       "title": "CashPilotClub とほかのツールの比較",
-      "lead": "これらのサービスを複数動かせる、ほかのオープンソースツールについての事実です。{date}に確認しました。",
-      "caption": "CashPilotClub とほかのオープンソースツールの機能比較",
+      "lead": "これらのサービスを複数動かす他のツールについての事実です。{date} に確認。",
+      "caption": "CashPilotClub と他のツールの機能別比較",
       "feature": "機能",
       "rows": {
         "license": "ライセンス",
@@ -262,7 +262,8 @@
         "fleet": "複数サーバーを一括管理",
         "desktop": "デスクトップアプリ",
         "android": "Android アプリ",
-        "gpu": "GPU コンピューティングとマイニング"
+        "gpu": "GPU コンピューティングとマイニング",
+        "deadApps": "サービスが終了したアプリをまだ含んでいる"
       },
       "values": {
         "gpl": "GPL-3.0",
@@ -274,10 +275,16 @@
         "betaMining": "はい、マイニングはベータ版",
         "lanReachable": "いいえ、ネットワークに到達できるまま",
         "partly": "一部",
-        "updaterHardened": "いいえ、ただし更新ツールは制限付き"
+        "igmGuard": "はい、3.0.0-beta.10 以降の新規インストールで",
+        "deadPawns": "はい：IPRoyal Pawns",
+        "deadIgm": "はい：IPRoyal Pawns を含む 7 個",
+        "deadIi": "はい：IPRoyal Pawns を含む 4 個",
+        "deadCf": "はい：IPRoyal Pawns と Peer2Profit"
       },
-      "security": "CashPilotClub はセキュリティを最優先にしています。起動するサービスはすべて厳しく制限されたコンテナで動き、CashPilotClub はこれらのアプリをホームネットワークから切り離し、インターネットにだけつながり、ほかにはどこにもつながらないようにできます。<a href=\"{securityUrl}\">セキュリティの初期設定を読む</a>。",
-      "more": "すべての項目に出典を付けた詳しい比較"
+      "security": "CashPilotClub は安全を最優先にしています。起動するカタログのアプリはすべて制限付きで動き、digest で固定したイメージを使います。新しい Docker インストールでは、CashPilotClub がこれらのアプリをホームネットワークから切り離し、インターネット以外にはつながらないようにします。<a href=\"{securityUrl}\">セキュリティの初期設定を読む</a>。",
+      "more": "すべての項目に出典を付けた詳しい比較",
+      "igmNote": "income-generator はリリース 3.0.0-beta.10 で Guard を追加しました。<a href=\"{releaseUrl}\">リリースノート</a>によると、Guard は対応する新規インストールで初期状態からオンになり、既存のインストールでもオンにできます。",
+      "maintained": "IPRoyal Pawns は 2026 年に帯域共有を終了しました。CashPilotClub はサービスが終了したアプリを外し、<a href=\"{discontinuedUrl}\">終了したサービス</a>のページに一つずつ記録します。"
     },
     "faq": {
       "title": "よくある質問",

@@ -250,8 +250,8 @@
     },
     "compare": {
       "title": "CashPilotClub im Vergleich",
-      "lead": "Fakten zu den anderen Open-Source-Tools, die mehrere dieser Dienste betreiben. Geprüft am {date}.",
-      "caption": "CashPilotClub und andere Open-Source-Tools, Funktion für Funktion",
+      "lead": "Fakten zu anderen Tools, die mehrere dieser Dienste betreiben. Geprüft am {date}.",
+      "caption": "CashPilotClub und andere Tools, Funktion für Funktion",
       "feature": "Funktion",
       "rows": {
         "license": "Lizenz",
@@ -262,7 +262,8 @@
         "fleet": "Ein Dashboard für viele Server",
         "desktop": "Desktop-App",
         "android": "Android-App",
-        "gpu": "GPU-Computing und Mining"
+        "gpu": "GPU-Computing und Mining",
+        "deadApps": "Liefert noch Apps, deren Dienst eingestellt wurde"
       },
       "values": {
         "gpl": "GPL-3.0",
@@ -274,10 +275,16 @@
         "betaMining": "Ja, Mining in der Beta",
         "lanReachable": "Nein, dein Heimnetz bleibt erreichbar",
         "partly": "Teilweise",
-        "updaterHardened": "Nein, aber sein Updater ist abgesichert"
+        "igmGuard": "Ja, bei neuen Installationen seit 3.0.0-beta.10",
+        "deadPawns": "Ja: IPRoyal Pawns",
+        "deadIgm": "Ja: 7, darunter IPRoyal Pawns",
+        "deadIi": "Ja: 4, darunter IPRoyal Pawns",
+        "deadCf": "Ja: IPRoyal Pawns und Peer2Profit"
       },
-      "security": "Bei CashPilotClub steht Sicherheit an erster Stelle. Jeder Dienst, den es startet, läuft abgesichert, und CashPilotClub kann diese Apps von deinem Heimnetz abschotten, sodass sie das Internet erreichen und sonst nichts. <a href=\"{securityUrl}\">Lies die Sicherheitseinstellungen ab Werk</a>.",
-      "more": "Vollständiger Vergleich mit einer Quelle für jede Zelle"
+      "security": "Bei CashPilotClub steht Sicherheit an erster Stelle. Jede Katalog-App, die es startet, läuft abgeschottet, aus einem per Digest festgelegten Image. Bei neuen Docker-Installationen schottet CashPilotClub diese Apps von deinem Heimnetz ab, sodass sie das Internet erreichen und sonst nichts. <a href=\"{securityUrl}\">Lies die Sicherheits-Standards</a>.",
+      "more": "Vollständiger Vergleich mit einer Quelle für jede Zelle",
+      "igmNote": "income-generator hat seinen Guard mit Release 3.0.0-beta.10 eingeführt. Laut den <a href=\"{releaseUrl}\">Release Notes</a> ist Guard bei neuen unterstützten Installationen standardmäßig an, und bestehende Installationen können ihn einschalten.",
+      "maintained": "IPRoyal Pawns hat das Teilen von Bandbreite 2026 eingestellt. CashPilotClub entfernt eine App, sobald ihr Dienst eingestellt wird, und führt jede auf der Seite der <a href=\"{discontinuedUrl}\">eingestellten Dienste</a>."
     },
     "faq": {
       "title": "Fragen",

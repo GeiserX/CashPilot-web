@@ -61,6 +61,7 @@ export const docs = {
   homeSecurity: `${DOCS}/home-network-security/`,
   securityDefaults: `${DOCS}/security-defaults/`,
   comparison: `${DOCS}/comparison/`,
+  discontinued: `${DOCS}/discontinued-services/`,
   comparisonOutbound: `${DOCS}/comparison/#side-by-side`,
   forAgents: `${DOCS}/for-ai-agents/`,
 };
@@ -79,6 +80,7 @@ export const feeds = {
 export const rivals = {
   money4band: "https://github.com/MRColorR/money4band",
   igm: "https://github.com/XternA/income-generator",
+  igmGuardRelease: "https://github.com/XternA/income-generator/releases/tag/3.0.0-beta.10",
   internetIncome: "https://github.com/engageub/InternetIncome",
   cashFactory: "https://github.com/OlivierGaland/CashFactory",
 };
@@ -86,6 +88,11 @@ export const rivals = {
 export const cloudflarePrivacy = "https://www.cloudflare.com/privacypolicy/";
 export const githubPrivacy = "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement";
 
-/** The compose file of a given web release, so the command and the "read it" link match the pinned images. */
-export const composeUrl = (tag: string) => `https://raw.githubusercontent.com/GeiserX/CashPilot/${tag}/docker-compose.yml`;
-export const composeView = (tag: string) => `${repo.web}/blob/${tag}/docker-compose.yml`;
+/**
+ * The compose file a web release publishes as an asset. The release workflow
+ * pins the images in this file after it tags, so the file in the tag's tree
+ * still names the previous series and must never be linked.
+ */
+export const composeUrl = (tag: string) => `${repo.web}/releases/download/${tag}/docker-compose.yml`;
+/** The same file, for the "read it first" link. */
+export const composeView = composeUrl;

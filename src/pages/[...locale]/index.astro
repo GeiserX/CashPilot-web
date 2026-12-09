@@ -70,9 +70,19 @@ const tour = [
 const desktopFull = await fullUrl(desktopImg);
 const androidFull = await fullUrl(androidImg);
 
-// Comparison facts, checked on 2026-11-04 against each project's repository.
-// Sources for every cell: docs/comparison.md in the CashPilot repo.
-const COMPARE_DATE = "2026-11-04T00:00:00Z";
+// Comparison facts, checked on 2026-12-09 against each project's repository.
+// Sources for every cell: docs/comparison.md and docs/security.md in the
+// CashPilot repo. income-generator (IGM) is read at release 3.0.0-beta.10
+// (tag commit 79f0193): its Guard fences the apps off the LAN and puts a
+// socket proxy in front of Watchtower, on by default for new installs only.
+// Dead apps: IPRoyal Pawns ended bandwidth sharing (https://pawns.app/llm-info/).
+// money4band ships it (config/catalog/supported/IPROYALPAWNS.json); IGM ships 7
+// dead providers counting Pawns (apps.json, compose.hosting.yml,
+// compose.single.yml); InternetIncome ships 4 (internetIncome.sh: Pawns,
+// Peer2Profit, PacketShare, WizardGain); CashFactory ships Pawns and Peer2Profit
+// (docker-compose.yml). CashPilot drops a provider from the catalog when it
+// dies (docs/discontinued-services.md).
+const COMPARE_DATE = "2026-12-09T00:00:00Z";
 type Cell = "yes" | "no" | string;
 const compareCols = [
   { name: "CashPilotClub", url: repo.web },
@@ -84,9 +94,10 @@ const compareCols = [
 const compareRows: { key: string; cells: Cell[] }[] = [
   { key: "license", cells: ["values.gpl", "values.gpl", "values.proprietary", "values.noLicense", "values.gplReadme"] },
   // Security rows: "LAN isolation", "Earner container settings" and "Docker socket mounted into" in docs/comparison.md.
-  { key: "lanIsolation", cells: ["yes", "values.lanReachable", "no", "no", "no"] },
+  { key: "lanIsolation", cells: ["yes", "values.lanReachable", "values.igmGuard", "no", "no"] },
   { key: "lockedDown", cells: ["yes", "values.partly", "no", "no", "no"] },
-  { key: "dockerAccess", cells: ["yes", "no", "values.updaterHardened", "no", "no"] },
+  { key: "dockerAccess", cells: ["yes", "no", "values.igmGuard", "no", "no"] },
+  { key: "deadApps", cells: ["no", "values.deadPawns", "values.deadIgm", "values.deadIi", "values.deadCf"] },
   { key: "balances", cells: ["yes", "values.estimates", "no", "no", "no"] },
   { key: "fleet", cells: ["yes", "no", "values.claimed", "no", "no"] },
   { key: "desktop", cells: ["yes", "no", "no", "no", "no"] },
@@ -439,6 +450,8 @@ const faqVars = {
           </tbody>
         </table>
       </div>
+      <p class="compare-note" set:html={t("home.compare.igmNote", { releaseUrl: rivals.igmGuardRelease })} />
+      <p class="compare-note" set:html={t("home.compare.maintained", { discontinuedUrl: docs.discontinued })} />
       <p class="compare-note" set:html={t("home.compare.security", { securityUrl: docs.securityDefaults })} />
       <p class="links-row">
         <a href={docs.comparison}>{t("home.compare.more")} <Icon name="arrow" class="flip" /></a>
