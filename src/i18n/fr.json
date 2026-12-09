@@ -431,6 +431,7 @@
       "caption": "Installation sur un serveur domestique, de la plus simple à la plus difficile",
       "skills": "Compétences requises",
       "tools": "Matériel requis",
+      "licence": "Besoin d'une licence Unraid ?",
       "items": {
         "unraid": {
           "title": "Unraid",
@@ -515,6 +516,10 @@
       "own": {
         "title": "Un ordinateur que vous possédez déjà",
         "text": "Un vieil ordinateur portable, un ordinateur de bureau ou un NAS qui reste allumé de toute façon ne vous coûte que l'électricité supplémentaire consommée par les apps de gains. C'est généralement la meilleure option. Isolez d'abord les apps de gains de votre réseau domestique par une barrière : <a href=\"{homeSecurityUrl}\">comment faire</a>."
+      },
+      "os": {
+        "title": "Un système d'exploitation pour un serveur domestique",
+        "text": "Unraid est un système d'exploitation payant pour un serveur domestique ou un NAS. Il exécute des applications Docker, et CashPilotClub s'y installe depuis Community Applications. Un Linux gratuit, comme Debian ou Ubuntu, exécute aussi CashPilotClub avec Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi et autres cartes ARM",
@@ -601,6 +606,12 @@
       "network": "Vérifiez que la plateforme liste le jeton sur le réseau sur lequel vous l'envoyez. Un jeton envoyé sur le mauvais réseau peut être perdu.",
       "small": "Envoyez d'abord un petit montant, puis envoyez le reste une fois qu'il est arrivé.",
       "tax": "Dans de nombreux pays, la vente d'un jeton est imposable. CashPilotClub peut <a href=\"{incomeExportUrl}\">exporter ce que vous avez gagné</a> pour vos déclarations fiscales."
+    },
+    "tax": {
+      "title": "Des outils pour votre déclaration fiscale",
+      "text": "Les outils fiscaux pour les cryptoactifs importent l'historique de vos plateformes d'échange et de vos portefeuilles, et en tirent des rapports fiscaux.",
+      "lead": "Outils fiscaux :",
+      "offers": "CoinLedger offre 10 % de réduction avec le code promo CRYPTOTAX10. CoinTracking offre 10 % de réduction sur ses formules payantes via son lien rémunéré."
     },
     "eu": {
       "title": "Dans l'UE",
