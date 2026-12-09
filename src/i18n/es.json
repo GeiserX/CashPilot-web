@@ -909,7 +909,7 @@
     },
     "incidents": {
       "title": "Incidentes conocidos en 2026",
-      "lead": "Estos informes tratan de delincuentes que abusaron de software o de redes de proxy. Ninguno dice que un proveedor dirigiera una botnet. Algunos nombran a proveedores que CashPilotClub admite y de los que cobra comisiones por referidos, así que los listamos aquí.",
+      "lead": "Estos informes tratan de botnets y de las redes de proxies que vendían acceso a ellas. Ninguno dice que un proveedor que CashPilotClub admite dirigiera una botnet. Algunos nombran a proveedores que CashPilotClub admite y de los que cobra comisiones por referidos, así que los listamos aquí.",
       "caption": "Incidentes de botnets y proxies en 2026, con fuentes",
       "date": "Fecha",
       "event": "Qué pasó",
@@ -919,7 +919,7 @@
         "ipidea": "Google desarticuló IPIDEA, una de las mayores redes de proxies residenciales. Google pidió desconfiar de las apps que pagan por el ancho de banda que no usas. Entre las muestras de malware estaba PacketShare, una app de proxy que CashPilotClub ya no admite.",
         "ic3": "El FBI incluyó los esquemas de ingresos pasivos, apps que pagan por tu ancho de banda, entre las formas en que los delincuentes consiguen direcciones IP residenciales.",
         "netnut": "El FBI y el IRS-CI incautaron los dominios de la plataforma de proxies NetNut, que varios investigadores vincularon con la botnet Popa, de al menos dos millones de dispositivos.",
-        "avast": "Avast contó 20,8 millones de ataques bloqueados ligados a tráfico de proxies residenciales entre enero y septiembre de 2026, y advirtió que los proveedores de internet suelen prohibir revender una conexión doméstica.",
+        "avast": "Gen, la empresa detrás de Avast, contó 20,8 millones de ataques bloqueados en ordenadores con Windows ligados a tráfico de proxies residenciales entre enero y mediados de septiembre de 2026, y advirtió que los proveedores de internet suelen prohibir revender una conexión doméstica.",
         "xcpe": "Google y otras empresas desmantelaron la botnet XCPE, de más de 1,3 millones de decodificadores de TV. El malware cargaba los SDK de proxy de Honeygain (AppSalt), Traffmonetizer y EarnFM, y activaba la marca de consentimiento del SDK de Honeygain sin preguntar al dueño. CashPilotClub admite a los tres proveedores y cobra comisiones por referidos de ellos."
       },
       "sourceLabel": "Leer el informe"
