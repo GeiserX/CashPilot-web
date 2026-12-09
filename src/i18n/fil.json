@@ -965,18 +965,18 @@
   },
   "security": {
     "metaTitle": "Seguridad",
-    "description": "Paano ibinubukod, pinatatatag, naka-pin sa digest, at nilalagdaan ng CashPilotClub ang mga third-party earning app — may code, mga test, tapat na limitasyon, at paghahambing.",
+    "description": "Paano binabakuran, pinatatatag at pini-pin sa digest ng CashPilotClub ang mga third-party earning app at nilalagdaan ang sarili nitong mga image — may code, mga test, tapat na limitasyon at paghahambing sa iba.",
     "hero": {
       "pill": "May bakod, naka-pin sa digest, may lagda at open source",
       "title": "Ang mga earner ay closed-source na app mula sa mga estranghero. Pinatatakbo sila ng CashPilotClub na parang mapanganib.",
-      "lead": "Open source, GPL-3.0. Bawat pahayag sa ibaba ay nakalink sa code at test na nagpapatunay nito.",
-      "scope": "Nasa loopback ang dashboard bilang default sa Docker Compose (naglalathala ang Unraid ng 8080 at 8081)."
+      "lead": "Open source, GPL-3.0. Bawat default na kontrol sa ibaba ay nakalink sa code at test na nagpapanatiling totoo nito.",
+      "scope": "Nasa loopback ang dashboard bilang default sa Docker Compose. Naglalathala ang Unraid ng 8080, 8081 at 8443."
     },
     "demo": {
-      "badge": "Live na demo ng pagsusuri",
+      "badge": "Nakaplanong demo",
       "title": "Parehong mapanganib na container, dalawang setup",
-      "lead": "Sinusubukan ng isang ligtas na 10-probe canary kung ano ang maaabot ng isang earner sa mga default ng CashPilotClub kumpara sa walang bakod na stack.",
-      "comingSoon": "Paparating na ang demo clip",
+      "lead": "Gumagawa kami ng isang ligtas na probe container na kumikilos na parang mapanganib na earner. Ipapakita ng clip kung ano ang maaabot nito sa mga default ng CashPilotClub at sa isang karaniwang stack.",
+      "comingSoon": "Hindi pa naire-record",
       "placeholderNote": "Lalabas dito ang naka-record na run at pampublikong script kapag nailathala na.",
       "rerun": "Subukan mo mismo"
     },
@@ -988,15 +988,15 @@
       "notYetVerified": "Hindi pa naberipika",
       "socket_proxy": {
         "title": "Socket proxy at walang privileged mode",
-        "body": "Sa install ng Docker Compose, hindi kailanman hinahawakan ng worker ang raw Docker socket. Sinasala ng digest-pinned na sockguard proxy ang bawat tawag sa API at tinatanggihan ang mga privileged container, host namespace, at hindi nakalistang mount.",
-        "scope": "Saklaw: Docker Compose (at mga bagong Unraid proxy install). Hindi kasama ang TrueNAS, Cosmos, CasaOS PR, o mga Unraid install bago ang proxy template.",
-        "test": "Sinusuri ng CI ang patakaran ng proxy ng bawat compose file laban sa katalogo at tinitiyak na tinatanggihan ng worker API ang mga privileged deploy spec.",
-        "extra": "Pagtanggi sa privileged sa worker API"
+        "body": "Sa install ng Docker Compose, hindi kailanman hinahawakan ng worker ang raw Docker socket. Sinasala ng digest-pinned na sockguard proxy ang bawat tawag sa API. Tinatanggihan nito ang mga privileged container, ang PID, IPC, user at cgroup namespace ng host, at mga host folder na wala sa isang eksaktong listahan.",
+        "scope": "Saklaw: Docker Compose (at mga bagong Unraid install na may proxy template). Hindi kasama ang TrueNAS, Cosmos, ang CasaOS PR, o mga Unraid install mula bago ang proxy template.",
+        "test": "Sinusuri ng CI ang patakaran ng proxy ng bawat compose file laban sa katalogo at ipinapakitang kayang bumagsak ng bawat policy check. Tinitiyak ng mga test ng worker API na 403 ang natatanggap ng isang privileged deploy spec.",
+        "extra": "Tinatanggihan ng worker API ang mga privileged container"
       },
       "lan_fence": {
         "title": "LAN fence sa mga bagong install",
-        "body": "Ibinubukod ng mga bagong install ang mga earner mula sa iyong LAN, tailnet, at cloud metadata. Hinaharang ng nftables firewall table ang RFC1918, CGNAT/tailnet, link-local metadata, at ang host mismo.",
-        "scope": "Saklaw: mga bagong install ng Docker. Pinananatili ng mga na-upgrade na install ang kasalukuyang bridge hanggang i-on mo ito; hindi nababakuran ang Podman at mga non-Docker app.",
+        "body": "Ibinubukod ng mga bagong install ang mga earner mula sa iyong LAN, tailnet, at cloud metadata. Hinaharang ng isang firewall table (nftables, o iptables kung walang nft) ang RFC1918, CGNAT/tailnet, link-local metadata, at ang host mismo.",
+        "scope": "Saklaw: mga bagong install ng Docker. Ang na-upgrade na install na nasa default bridge ng Docker ang mga earner ay mananatiling walang bakod hanggang i-on mo ang isolation mula sa pahinang Fleet. Hindi nababakuran ang Podman at mga non-Docker app.",
         "test": "Subukan mismo ang bakod mula sa dashboard. Sinusuri ng mga awtomatikong test ang firewall ruleset at pagpili ng mode sa bagong install.",
         "extra": "Subukan mismo ang bakod mula sa dashboard"
       },
@@ -1004,13 +1004,13 @@
         "title": "Pinakamababang kapabilidad at pagpapatatag",
         "body": "Nawawala sa bawat earner ang lahat ng Linux capability maliban sa kailangan ng entry nito sa katalogo, walang bagong pribilehiyo, at may limitasyon sa proseso.",
         "scope": "Saklaw: laging naka-on para sa bawat naka-deploy na earner container, walang off switch.",
-        "test": "Tinitiyak ng mga worker test ang cap_drop ALL, no-new-privileges, privileged=False, at pids_limit sa bawat landas ng deploy."
+        "test": "Tinitiyak ng mga worker test na itinatakda ng isang deploy ang cap_drop ALL, no-new-privileges, privileged=False at isang pids limit, at na hindi mahihiling sa deploy function ang privileged mode."
       },
       "digest_pinning": {
         "title": "Mga image na naka-pin sa digest",
-        "body": "Lahat ng 30 deployable na catalogue earner image ay naka-pin sa digest.",
-        "scope": "Saklaw: mga catalogue image. Pinatatatag ang mga custom image na idinaragdag mo, ngunit hindi namin sila naka-pin sa digest.",
-        "test": "Bumabagsak ang CI kung may aktibo o beta na catalogue image na walang @sha256 digest."
+        "body": "Lahat ng 30 deployable na catalog earner image ay naka-pin sa digest.",
+        "scope": "Saklaw: mga catalog image. Pinatatatag ang mga custom image na idinaragdag mo, ngunit hindi namin sila naka-pin sa digest.",
+        "test": "Bumabagsak ang CI kung may aktibo o beta na catalog image na walang @sha256 digest."
       },
       "encrypted_logins": {
         "title": "Naka-encrypt na login sa iyong disk",
@@ -1024,29 +1024,29 @@
       "lead": "Magdagdag ng gVisor o Secure VM sa isang utos, at alisin sa parehong paraan. Walang ipinipilit sa mga kasalukuyang install.",
       "gvisor": {
         "title": "gVisor (user-space kernel bawat earner)",
-        "body": "Pinatatakbo ang bawat earner sa loob ng user-space kernel upang hindi tamaan ng container syscall bug ang host kernel mo. Isang utos para mag-install, magsuri, at mag-undo.",
-        "cost": "Karaniwang gastos: halos 6× CPU overhead para sa mabibigat na syscall workload",
+        "body": "Pinatatakbo ang bawat earner sa sariling user-space kernel ng gVisor, kaya gVisor ang madaratnan ng earner na makatakas sa container nito, hindi ang kernel ng host mo. Isang utos ang nag-i-install nito, sinusuri ito ng dashboard, at isang utos ang nag-aalis nito.",
+        "cost": "Karaniwang gastos: mga 6× ang CPU para sa parehong trapiko, at halos kapareho ng standard ang throughput",
         "scope": "Saklaw: Docker sa Linux. Hindi suportado sa Unraid o Docker Desktop.",
         "link": "Basahin ang gabay sa gVisor"
       },
       "vm": {
         "title": "Secure VM (isang VM bawat computer)",
-        "body": "Inilalagay ang worker at mga earner nito sa loob ng nakalaang virtual machine na may hardware isolation. Isang utos para mag-install, magsuri, at mag-undo.",
-        "cost": "Karaniwang gastos: 580 hanggang 810 MB RAM",
-        "scope": "Saklaw: x86_64 Linux na may KVM, o Windows 11 Pro Hyper-V sa Desktop.",
+        "body": "Nagdaragdag ng pangalawang worker sa loob ng isang virtual machine sa parehong computer. Ang mga earner na ide-deploy mo rito ay tatakbo sa VM, nakabakod mula sa iyong LAN, sa host at sa iyong tailnet. Sa Linux, tig-isang utos ang pag-install, pagsuri at pag-alis nito.",
+        "cost": "Karaniwang gastos: 580 hanggang 810 MB na RAM sa isang earner (2 GB sa pinakamataas), at mga 1.7 GB na disk",
+        "scope": "Saklaw: x86_64 Linux na may KVM, o Windows 11 Pro na may Hyper-V sa CashPilotClub Desktop.",
         "link": "Basahin ang gabay sa Secure VM"
       }
     },
     "never": {
       "title": "Ano ang hindi namin kailanman gagawin",
-      "lead": "Anim na matibay na hangganan na hindi namin lalampasan, kahit para sa kaginhawaan.",
+      "lead": "Anim na hangganang hindi namin lalampasan.",
       "telemetry": {
         "title": "Walang telemetry",
-        "text": "Walang analytics, walang phone-home, at walang ipinapadalang identifier ang opsyonal na pagsuri ng release."
+        "text": "Walang analytics at walang usage data. Walang ipinapadalang identifier ang araw-araw na pagsuri ng release, at pinahihinto ito ng CASHPILOT_UPDATE_CHECK=off. Kinukuha pa rin ng dashboard ang mga font nito mula sa Google Fonts."
       },
       "fee": {
         "title": "Walang bayad",
-        "text": "Libreng GPL-3.0 software. Walang kinukuhang bahagi ang CashPilotClub sa kita mo."
+        "text": "Libreng GPL-3.0 software. Walang idinadagdag na bayad ang CashPilotClub at sa wallet mo lang ito nagmimina. Ang tanging kita namin ay mga referral link, at may marka ang bawat isa."
       },
       "keyServer": {
         "title": "Walang key server",
@@ -1054,7 +1054,7 @@
       },
       "keyRecovery": {
         "title": "Walang pagbawi ng susi",
-        "text": "Kapag nawala mo ang iyong susi, hindi namin maide-decrypt ang data mo. I-backup ang /data/.fernet_key."
+        "text": "Kapag nawala mo ang iyong susi, hindi namin maide-decrypt ang data mo. I-backup ang /data/.fernet_key, o ang file na nakatakda sa CASHPILOT_ENCRYPTION_KEY_FILE."
       },
       "multiAccount": {
         "title": "Walang multi-account tooling",
@@ -1062,88 +1062,89 @@
       },
       "paidRatings": {
         "title": "Walang bayad na rating",
-        "text": "Ang mga marka ng provider ay batay sa pampublikong pamantayan at hindi mabibili."
+        "text": "Nagmumula ang mga marka sa mga pampublikong tanong at sa mga pinagmulan ng mga ito. Walang field ang isang rating para sa marka, sponsor o featured na puwesto, kaya walang makakabayad para dito."
       },
-      "link": "Basahin ang buong pangako namin sa SECURITY.md"
+      "link": "Tingnan kung saan ipinapatupad sa code ang bawat hangganan"
     },
     "verify": {
       "title": "I-verify kami",
-      "lead": "Nilalagdaan ng Sigstore ang aming mga image at may kasamang SBOM at build provenance. Suriin ang digest bago patakbuhin.",
+      "lead": "May Sigstore signature, SBOM at build provenance ang aming mga nilagdaang image. Suriin ang digest bago mo patakbuhin ang isa.",
       "cosignTitle": "I-verify ang mga lagda gamit ang cosign",
       "cosignText": "I-resolve ang tag sa digest nang isang beses, pagkatapos ay i-verify ang digest na iyon laban sa aming GitHub Actions build workflow.",
-      "signedScope": "Mga nilagdaang image: cashpilot, cashpilot-worker, cashpilot-tunnel, xmrig, earnapp, anyone, krig, at srbminer-multi. Hindi pa nilalagdaan ang drumsergio/cashpilot-teneo-beacon.",
+      "signedScope": "Mga nilagdaang image: drumsergio/cashpilot, cashpilot-worker, cashpilot-tunnel, cashpilot-xmrig, cashpilot-earnapp, cashpilot-anyone, cashpilot-krig at cashpilot-srbminer-multi. Hindi nilagdaan ang mga tag na nailathala bago nagsimula ang paglagda. Hindi pa nilalagdaan ang drumsergio/cashpilot-teneo-beacon.",
       "sbomTitle": "Suriin ang SBOM at provenance",
-      "sbomText": "Bawat image ng CashPilotClub ay may kasamang SPDX Software Bill of Materials at build provenance attestation.",
+      "sbomText": "May kasama ring SPDX Software Bill of Materials at build provenance attestation ang bawat nilagdaang image.",
       "guideLink": "Buong tagubilin sa pag-verify sa SECURITY.md",
       "badgesTitle": "Mga pampublikong pagsusuri sa seguridad",
       "scorecardLabel": "OpenSSF Scorecard",
+      "scorecardValue": "Live na score",
       "bestPracticesLabel": "OpenSSF Best Practices",
       "bestPracticesStatus": "Isinasagawa",
-      "challengeTitle": "Hamon sa paglusot sa bakod",
-      "challengeText": "Humanap ng bypass sa LAN fence, patakaran ng socket proxy, o worker API sa isang lab setup. Kinikilala ang mga wastong ulat sa aming Hall of Fame.",
-      "challengeLink": "Basahin ang mga tuntunin at Hall of Fame sa SECURITY.md"
+      "challengeTitle": "Humanap ng bypass",
+      "challengeText": "May nakita ka bang paraan para malusutan ang LAN fence, ang patakaran ng socket proxy o ang worker API? Iulat ito nang pribado. Kinikilala namin ang mga wastong ulat sa advisory at sa SECURITY.md.",
+      "challengeLink": "Paano mag-ulat, sa SECURITY.md"
     },
     "limits": {
       "title": "Tapat na mga limitasyon",
-      "lead": "Limang totoong limitasyon mula sa aming threat model upang makapagpasya ka nang may kumpletong impormasyon.",
+      "lead": "Limang limitasyong dapat mong malaman. Nasa threat model ang buong listahan.",
       "nestedPaths": "Hindi ganap na root boundary ang socket proxy kung ang isang pinapayagang bind path ay nasa loob ng isa pa (kasama ang CASHPILOT_COMPOSE_DIR). Paghiwalayin ang mga nakalistang host path.",
-      "rawSocket": "Naaabot pa rin ng raw Docker socket ang one-shot na cashpilot-migrate container sa compose up, pati ang mga non-proxied store install (TrueNAS, Cosmos, at pre-proxy na Unraid).",
-      "compromisedWorker": "Kontrolado pa rin ng nakompromisong worker ang sarili nitong mga earner at maaaring magsimula ng host-network NET_ADMIN container, dahil kailangan ng LAN fence helper ang mga karapatang iyon.",
+      "rawSocket": "Hawak ng one-shot na cashpilot-migrate container (tumatakbo nang isang beses at humihinto) ang raw Docker socket, bilang root at walang network, sa bawat pagtakbo ng docker compose up. Sa mga install na walang proxy (TrueNAS, Cosmos, at mga Unraid worker na na-set up bago ang proxy template), raw socket ang ibinibigay sa worker.",
+      "compromisedWorker": "Kontrolado ng nakompromisong worker ang sarili nitong mga earner. Maaari rin itong magsimula ng host-network container na may NET_ADMIN at alisin ang isang earner sa bakod. Pinapayagan ito ng proxy dahil kailangan ng LAN fence helper ang parehong mga karapatan.",
       "sharedKernel": "Nakikibahagi ang mga earner sa host kernel bilang default. Piliin ang gVisor o Secure VM upang isara ang hangganang iyon.",
       "hostRoot": "Mababasa ng root sa host ang lahat, at nakikita ng bawat provider ang trapiko at IP na inuupahan nito.",
       "link": "Basahin ang buong threat model"
     },
     "compare": {
       "title": "Paano maihahambing ang iba",
-      "lead": "Wala sa apat na karibal na sinuri namin ang nagpi-pin sa digest o naglalagda ng kanilang app image (money4band af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
-      "igmCredit": "Nararapat na pagkilala: nagdagdag ang income-generator (IGM) ng LAN guard at sockguard socket proxy noong 2026-12-04 sa commit na",
+      "lead": "Wala sa apat na karibal na sinuri namin ang nagpi-pin ng kanilang app image sa digest o naglalagda ng kanilang inilalabas (money4band 5.0.0 sa af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "igmCredit": "Pagkilala kung saan nararapat: nagdagdag ang income-generator (IGM) ng LAN guard at sockguard socket proxy noong 2026-12-04, sa commit na {commit}.",
       "colControl": "Kontrol",
       "fullLink": "Basahin ang buong paghahambing na may mga link sa file",
       "rows": {
         "socket": {
           "label": "Docker socket",
-          "cp": "sockguard 3.0.0 (digest-pinned); walang raw socket ang worker. One-shot cashpilot-migrate sa compose up.",
+          "cp": "Compose install: sinasala ng sockguard 3.0.0 (digest-pinned) ang mga tawag ng worker; hawak ng one-shot na cashpilot-migrate ang raw socket bilang root sa bawat compose up. Raw socket pa rin ang nakukuha ng mga worker sa TrueNAS at sa Unraid na na-set up bago ang proxy template.",
           "m4b": "Hawak ng Watchtower ang raw socket",
-          "igm": "sockguard 2.4.6 (walang digest) sa TCP 2375 kapag naka-on ang Guard; Watchtower raw socket kapag naka-off",
-          "ii": "4 na docker:cli helper + Watchtower :nightly ang may hawak ng raw socket",
+          "igm": "Naka-on ang Guard (default sa mga bagong install): sockguard 2.4.6 (tag, walang digest) sa internal network gamit ang plain TCP 2375. Naka-off ang Guard: hawak ng Watchtower ang raw socket",
+          "ii": "Hanggang 4 na docker:cli restart helper (mga browser app, Proxylite) at Watchtower :nightly (naka-off bilang default) ang may hawak ng raw socket",
           "cf": "Portainer CE :latest sa lahat ng interface + 2 Watchtower"
         },
         "hardening": {
           "label": "Pagpapatatag ng earner",
-          "cp": "cap_drop ALL, no-new-privileges, pids 512, tinatanggihan ang privileged",
+          "cp": "Inaalis ang lahat ng capability maliban sa ibinibigay ng entry sa katalogo; no-new-privileges; limitasyong 512 proseso bilang default; tinatanggihan ang privileged",
           "m4b": "no-new-privileges sa mga non-privileged app",
           "igm": "Wala sa mga app service",
-          "ii": "Wala (Ebesucher seccomp=unconfined)",
+          "ii": "NetYield lamang (cap_drop ALL, no-new-privileges, read-only); tumatakbo ang Ebesucher nang seccomp=unconfined",
           "cf": "Wala"
         },
         "lan": {
           "label": "Pagbukod ng LAN",
           "cp": "Naka-on ang nftables fence para sa mga bagong Docker install",
           "m4b": "Sariling bridge subnet (hindi hinaharang ang LAN)",
-          "igm": "IGM Guard: naka-on sa bagong install, legacy sa na-upgrade",
+          "igm": "IGM Guard: naka-on para sa mga bagong install; ang install na may tumatakbo nang IGM app ay mananatiling naka-off hanggang i-on mo ito",
           "ii": "Wala",
           "cf": "Wala"
         },
         "pinning": {
           "label": "Pag-pin ng app image",
-          "cp": "30/30 deployable na catalogue image naka-pin sa digest",
-          "m4b": "14 :latest",
+          "cp": "30/30 deployable na catalog image naka-pin sa digest",
+          "m4b": "Lahat ng 15 ay nasa :latest",
           "igm": "Karamihan walang tag (:latest)",
           "ii": "Karamihan :latest",
-          "cf": ":latest o walang tag"
+          "cf": ":latest o walang tag (EarnApp :lite)"
         },
         "signing": {
           "label": "Nilagdaan / SBOM / provenance",
-          "cp": "Oo / Oo / Oo (Sigstore)",
+          "cp": "Oo / Oo / Oo (Sigstore) para sa sarili naming mga image; hindi pa ang teneo-beacon",
           "m4b": "Hindi",
-          "igm": "Hindi (SHA256SUMS mula sa parehong release)",
+          "igm": "Hindi (sinusuri ng installer ang isang SHA256SUMS file mula sa parehong release)",
           "ii": "Hindi",
           "cf": "Hindi"
         },
         "reporting": {
           "label": "Pribadong pag-uulat ng kahinaan",
           "cp": "Naka-on (8 repo + security.txt)",
-          "m4b": "Naka-off",
+          "m4b": "Naka-off (hinihiling ng isang SECURITY.md na kontakin mo ang mga developer)",
           "igm": "Naka-off",
           "ii": "Naka-off",
           "cf": "Naka-off"
