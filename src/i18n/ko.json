@@ -788,7 +788,8 @@
   "paid": {
     "label": "유료 링크",
     "direct": "직접 링크",
-    "amazonNotice": "Amazon 어소시에이트로서 저는 적격 구매로부터 수익을 얻습니다."
+    "amazonNotice": "Amazon 어소시에이트로서 저는 적격 구매로부터 수익을 얻습니다.",
+    "packetstreamNotice": "이 링크로 PacketStream에 가입하시면 제가 수수료를 받습니다. 가격은 오르지 않습니다."
   },
   "secureSetup": {
     "title": "설정 보안 강화",

@@ -788,7 +788,8 @@
   "paid": {
     "label": "Paid link",
     "direct": "direct link",
-    "amazonNotice": "As an Amazon Associate I earn from qualifying purchases."
+    "amazonNotice": "As an Amazon Associate I earn from qualifying purchases.",
+    "packetstreamNotice": "I earn a commission if you sign up for PacketStream through this link. It does not raise your price."
   },
   "secureSetup": {
     "title": "Secure your setup",

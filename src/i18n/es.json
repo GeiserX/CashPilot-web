@@ -788,7 +788,8 @@
   "paid": {
     "label": "Enlace remunerado",
     "direct": "enlace directo",
-    "amazonNotice": "Como Afiliado de Amazon, obtengo ingresos por las compras que cumplen los requisitos aplicables."
+    "amazonNotice": "Como Afiliado de Amazon, obtengo ingresos por las compras que cumplen los requisitos aplicables.",
+    "packetstreamNotice": "Gano una comisión si te registras en PacketStream con este enlace. No sube tu precio."
   },
   "secureSetup": {
     "title": "Protege tu configuración",

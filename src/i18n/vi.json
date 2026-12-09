@@ -788,7 +788,8 @@
   "paid": {
     "label": "Liên kết trả phí",
     "direct": "liên kết trực tiếp",
-    "amazonNotice": "Là thành viên Amazon Associate, tôi kiếm tiền từ các giao dịch mua đủ điều kiện."
+    "amazonNotice": "Là thành viên Amazon Associate, tôi kiếm tiền từ các giao dịch mua đủ điều kiện.",
+    "packetstreamNotice": "Tôi nhận hoa hồng nếu bạn đăng ký PacketStream qua liên kết này. Giá của bạn không tăng."
   },
   "secureSetup": {
     "title": "Bảo mật thiết lập của bạn",
