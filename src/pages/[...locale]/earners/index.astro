@@ -1,0 +1,442 @@
+---
+// /earners/: every live earner in the catalog, grouped by category, with
+// filters. Built from the catalog at build time, in English and Spanish.
+import Base from "../../../layouts/Base.astro";
+import Disclosure from "../../../components/Disclosure.astro";
+import JsonLd from "../../../components/JsonLd.astro";
+import { localeFromPath, localizedPath, useT } from "../../../i18n";
+import { getData } from "../../../data";
+import { CATEGORY_ORDER } from "../../../lib/catalog";
+import { SITE, docs, repo } from "../../../lib/links";
+import { EARNER_LOCALES, earnerCounts, earnerLocaleParams, grade, liveEarners, oneClick, referralFor, tracked } from "../../../lib/earners";
+import { earnerT, listOf } from "../../../lib/earners-copy";
+import { tr, trField } from "../../../lib/earners-i18n";
+import { oneLine } from "../../../lib/earner-text";
+import overlap from "../../../data/rival-overlap.json";
+
+export const getStaticPaths = () => earnerLocaleParams();
+const t = useT(localeFromPath(Astro.params.locale));
+const e = earnerT(t.locale.code);
+const data = await getData();
+const live = liveEarners(data);
+const counts = earnerCounts(data);
+const vars = { live: t.num(counts.live), oneClick: t.num(counts.oneClick), tracked: t.num(counts.tracked) };
+const url = (route: string) => new URL(localizedPath(t.locale, route), SITE).href;
+const pageUrl = (slug: string) => t.href(`/earners/${slug}/`);
+const vm = (slug: string) => {
+  const v = data.secureVm[slug];
+  return Boolean(v && !v.refused && (v.linux || v.macos || v.windows));
+};
+const platformsOf = (s: (typeof live)[number]) => [...new Set([...(s.detail.image ? ["docker"] : []), ...s.platforms])];
+const allPlatforms = [...new Set(live.flatMap(platformsOf))].sort((a, b) => e.term(`plat.${a}`).localeCompare(e.term(`plat.${b}`), t.locale.code));
+// A chip label starts with a capital; brand names such as iOS and macOS keep their own case.
+const cap = (v: string) => (v.includes(" ") ? v.charAt(0).toLocaleUpperCase(t.locale.code) + v.slice(1) : v);
+const categories = CATEGORY_ORDER.filter((c) => live.some((s) => s.category === c));
+const retired = data.services
+  .filter((s) => ["dead", "broken", "dropped"].includes(s.status))
+  .sort((a, b) => a.name.localeCompare(b.name, "en"));
+const rivals = overlap.rivals;
+const rows = overlap.rows as Record<string, Record<string, string>>;
+// Only the earners some rival starts; the rest are one line under the table.
+const shared = live.filter((s) => Object.keys(rows[s.slug] ?? {}).length > 0);
+const chips = [
+  ["docker", "list.chip.docker"],
+  ["tracked", "list.chip.tracked"],
+  ["vps", "list.chip.vps"],
+  ["home", "list.chip.home"],
+  ["vm", "list.chip.secureVm"],
+  ["bonus", "list.chip.bonus"],
+] as const;
+
+const breadcrumb = {
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: e("page.breadcrumbHome"), item: url("/") },
+    { "@type": "ListItem", position: 2, name: e("page.breadcrumbEarners"), item: url("/earners/") },
+  ],
+};
+const itemList = {
+  "@type": "ItemList",
+  name: e("list.title", vars),
+  numberOfItems: live.length,
+  itemListElement: live.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.name, url: url(`/earners/${s.slug}/`) })),
+};
+const app = {
+  "@type": "SoftwareApplication",
+  name: "CashPilotClub",
+  url: url("/"),
+  applicationCategory: "UtilitiesApplication",
+  operatingSystem: "Linux, Windows, macOS, Android",
+  license: "https://www.gnu.org/licenses/gpl-3.0.html",
+  isAccessibleForFree: true,
+  offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
+  sameAs: [repo.web],
+};
+---
+<Base t={t} route="/earners/" title={e("list.metaTitle", vars)} description={e("list.description", vars)} locales={EARNER_LOCALES}>
+  <Fragment slot="head">
+    <JsonLd data={breadcrumb} />
+    <JsonLd data={itemList} />
+    <JsonLd data={app} />
+  </Fragment>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="crumbs" aria-label={e("page.breadcrumbEarners")}>
+        <a href={t.href("/")}>{e("page.breadcrumbHome")}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{e("page.breadcrumbEarners")}</span>
+      </nav>
+      <h1>{e("list.title", vars)}</h1>
+      <p>{e("list.lead", vars)}</p>
+    </div>
+  </section>
+
+  <div class="container earners">
+    <div class="earners__filters" data-earner-filters hidden>
+      <h2 class="visually-hidden">{e("list.filters")}</h2>
+      <div class="chip-row" role="group" aria-label={e("list.filterCategory")}>
+        <span class="chip-row__label" aria-hidden="true">{e("list.filterCategory")}</span>
+        <button type="button" class="chip" aria-pressed="true" data-filter-cat="">{e("list.all")}</button>
+        {categories.map((c) => <button type="button" class="chip" aria-pressed="false" data-filter-cat={c}>{e.term(`cat.${c}`)}</button>)}
+      </div>
+      <div class="chip-row" role="group" aria-label={e("list.filterPlatform")}>
+        <span class="chip-row__label" aria-hidden="true">{e("list.filterPlatform")}</span>
+        <button type="button" class="chip" aria-pressed="true" data-filter-plat="">{e("list.all")}</button>
+        {allPlatforms.map((p) => <button type="button" class="chip" aria-pressed="false" data-filter-plat={p}>{cap(e.term(`plat.${p}`))}</button>)}
+      </div>
+      <div class="chip-row" role="group" aria-label={e("list.filterMore")}>
+        <span class="chip-row__label" aria-hidden="true">{e("list.filterMore")}</span>
+        {chips.map(([key, label]) => <button type="button" class="chip" aria-pressed="false" data-filter-flag={key}>{e(label)}</button>)}
+      </div>
+      <p class="earners__count" aria-live="polite">
+        <span data-earner-count data-template={e("list.shown")} data-total={live.length}>{e("list.shown", { shown: t.num(live.length), total: t.num(live.length) })}</span>
+        <button type="button" class="linkish" data-filter-reset>{e("list.reset")}</button>
+      </p>
+      <p class="earners__none" data-earner-none hidden>{e("list.none")}</p>
+    </div>
+
+    {
+      categories.map((c) => (
+        <section class="earners__group" data-earner-group>
+          <h2 id={`cat-${c}`}>{e.term(`cat.${c}`)}</h2>
+          <div class="table-wrap" tabindex="0" role="region" aria-labelledby={`cat-${c}`}>
+            <table class="earners__table">
+              <thead>
+                <tr>
+                  <th scope="col">{e("list.col.name")}</th>
+                  <th scope="col">{e("list.col.platforms")}</th>
+                  <th scope="col">{e("list.col.docker")}</th>
+                  <th scope="col">{e("list.col.tracked")}</th>
+                  <th scope="col">
+                    <a href={docs.ratings}>{e("list.col.grade")}</a>
+                  </th>
+                  <th scope="col">{e("list.col.payout")}</th>
+                  <th scope="col">{e("list.col.bonus")}</th>
+                  <th scope="col">{e("list.col.signup")}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {live
+                  .filter((s) => s.category === c)
+                  .map((s) => {
+                    const ref = referralFor(s);
+                    const line = tr(t.locale.code, s.slug, oneLine(s));
+                    const payout = trField(data, t, s, "payment.minimum_payout");
+                    const bonus = ref.isReferral ? trField(data, t, s, "referral.bonus.referee") : null;
+                    const letter = grade(data.ratingRules, s);
+                    const plats = platformsOf(s);
+                    const flags = [
+                      oneClick(s) && "docker",
+                      tracked(data, s) && "tracked",
+                      s.vpsIp === true && "vps",
+                      s.residentialIp === true && "home",
+                      vm(s.slug) && "vm",
+                      bonus && "bonus",
+                    ].filter(Boolean);
+                    return (
+                      <tr data-earner data-cat={s.category} data-plat={plats.join(" ")} data-flags={flags.join(" ")}>
+                        <th scope="row">
+                          <a class="earners__name" href={pageUrl(s.slug)}>{s.name}</a>
+                          {line && <span class="earners__line" lang={line.lang}>{line.text}</span>}
+                        </th>
+                        <td>{plats.length ? listOf(t.locale.code, plats.map((p) => e.term(`plat.${p}`))) : e("page.notStated")}</td>
+                        <td>{oneClick(s) ? e("page.yes") : e("page.no")}</td>
+                        <td>{tracked(data, s) ? e("page.yes") : e("page.no")}</td>
+                        <td class="earners__grade">{letter ?? "–"}</td>
+                        <td>
+                          {payout ? <span lang={payout.lang}>{payout.text}</span> : e("page.notStated")}
+                          {s.paymentMethods.length > 0 && (
+                            <span class="earners__sub">{listOf(t.locale.code, s.paymentMethods.map((m) => e.term(`pay.${m}`, m)))}</span>
+                          )}
+                        </td>
+                        <td>{bonus ? <span lang={bonus.lang}>{bonus.text}</span> : "–"}</td>
+                        <td>
+                          {ref.url &&
+                            (ref.isReferral ? (
+                              <a class="btn btn--primary btn--sm" href={ref.url} rel="sponsored noopener">
+                                {e("list.signup")}<span class="visually-hidden">: {s.name}</span>
+                              </a>
+                            ) : (
+                              <a class="btn btn--ghost btn--sm" href={ref.url} rel="noopener">
+                                {e("list.visit")}<span class="visually-hidden">: {s.name}</span>
+                              </a>
+                            ))}
+                        </td>
+                      </tr>
+                    );
+                  })}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ))
+    }
+    <Disclosure t={t} />
+
+    <section class="earners__section" aria-labelledby="h-not-listed">
+      <h2 id="h-not-listed">{e("list.notListed.title")}</h2>
+      <p set:html={e("list.notListed.lead", { link: `<a href="${docs.discontinued}">${e("list.notListed.link")}</a>` })} />
+      <ul class="earners__retired">
+        {
+          retired.map((s) => (
+            <li>
+              <span class="earners__name-plain">{s.name}</span>{" "}
+              <span class="earners__sub">{e(`list.notListed.status.${s.status as "dead" | "broken" | "dropped"}`)}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="earners__section">
+      <h2 id="h-overlap">{e("list.overlap.title")}</h2>
+      <p set:html={e("list.overlap.lead", { date: t.date(`${overlap.checkedOn}T00:00:00Z`), issue: `<a href="${repo.site}/issues">${e("list.overlap.issue")}</a>` })} />
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="h-overlap">
+        <table class="earners__overlap">
+          <thead>
+            <tr>
+              <th scope="col">{e("list.col.name")}</th>
+              <th scope="col">{e("list.overlap.us")}</th>
+              {
+                rivals.map((r) => (
+                  <th scope="col">
+                    <a href={r.source} title={e("list.overlap.at", { name: r.name, commit: r.label })}>{r.name}</a>
+                  </th>
+                ))
+              }
+            </tr>
+          </thead>
+          <tbody>
+            {
+              shared.map((s) => (
+                <tr>
+                  <th scope="row">
+                    <a href={pageUrl(s.slug)}>{s.name}</a>
+                  </th>
+                  <td>{oneClick(s) ? e("list.overlap.usOneClick") : e("list.overlap.usTracked")}</td>
+                  {rivals.map((r) => {
+                    const link = rows[s.slug]?.[r.key];
+                    return (
+                      <td class="earners__mark">
+                        {link ? (
+                          <a href={link} aria-label={`${r.name}: ${e("list.overlap.starts")}`}>✓</a>
+                        ) : (
+                          <span aria-label={`${r.name}: ${e("list.overlap.absent")}`} role="img">–</span>
+                        )}
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="earners__after">{e("list.overlap.only", { n: t.num(live.length - shared.length) })}</p>
+    </section>
+  </div>
+</Base>
+
+<script>
+  // Progressive filters: without JavaScript the full list shows and the chips stay hidden.
+  const root = document.querySelector<HTMLElement>("[data-earner-filters]");
+  if (root) {
+    root.hidden = false;
+    const rows = [...document.querySelectorAll<HTMLElement>("[data-earner]")];
+    const groups = [...document.querySelectorAll<HTMLElement>("[data-earner-group]")];
+    const count = root.querySelector<HTMLElement>("[data-earner-count]")!;
+    const none = root.querySelector<HTMLElement>("[data-earner-none]")!;
+    const fmt = new Intl.NumberFormat(document.documentElement.lang);
+    let cat = "";
+    let plat = "";
+    const flags = new Set<string>();
+    const press = (sel: string, value: string, attr: string) =>
+      root.querySelectorAll<HTMLButtonElement>(sel).forEach((b) => b.setAttribute("aria-pressed", String(b.getAttribute(attr) === value)));
+    const apply = () => {
+      let shown = 0;
+      for (const r of rows) {
+        const f = (r.dataset.flags ?? "").split(" ");
+        const ok =
+          (!cat || r.dataset.cat === cat) &&
+          (!plat || (r.dataset.plat ?? "").split(" ").includes(plat)) &&
+          [...flags].every((x) => f.includes(x));
+        r.hidden = !ok;
+        if (ok) shown++;
+      }
+      for (const g of groups) g.hidden = !g.querySelector("[data-earner]:not([hidden])");
+      count.textContent = (count.dataset.template ?? "")
+        .replace("{shown}", fmt.format(shown))
+        .replace("{total}", fmt.format(Number(count.dataset.total)));
+      none.hidden = shown > 0;
+    };
+    root.addEventListener("click", (ev) => {
+      const b = (ev.target as HTMLElement).closest("button");
+      if (!b) return;
+      if (b.hasAttribute("data-filter-cat")) {
+        cat = b.dataset.filterCat ?? "";
+        press("[data-filter-cat]", cat, "data-filter-cat");
+      } else if (b.hasAttribute("data-filter-plat")) {
+        plat = b.dataset.filterPlat ?? "";
+        press("[data-filter-plat]", plat, "data-filter-plat");
+      } else if (b.hasAttribute("data-filter-flag")) {
+        const k = b.dataset.filterFlag!;
+        if (flags.has(k)) flags.delete(k);
+        else flags.add(k);
+        b.setAttribute("aria-pressed", String(flags.has(k)));
+      } else if (b.hasAttribute("data-filter-reset")) {
+        cat = plat = "";
+        flags.clear();
+        press("[data-filter-cat]", "", "data-filter-cat");
+        press("[data-filter-plat]", "", "data-filter-plat");
+        root.querySelectorAll("[data-filter-flag]").forEach((x) => x.setAttribute("aria-pressed", "false"));
+      } else return;
+      apply();
+    });
+  }
+</script>
+
+<style>
+  .crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    color: var(--faint);
+    font-size: 0.9375rem;
+  }
+  .earners {
+    padding-bottom: var(--section);
+  }
+  .earners__filters {
+    display: grid;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  .chip-row__label {
+    min-width: 7rem;
+    color: var(--faint);
+    font-size: 0.875rem;
+  }
+  .chip {
+    min-height: 36px;
+    padding: 0.3rem 0.85rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.875rem;
+    cursor: pointer;
+  }
+  .chip[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--text);
+  }
+  .linkish {
+    margin-inline-start: 0.75rem;
+    border: 0;
+    background: none;
+    color: var(--accent);
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .earners__count,
+  .earners__none {
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+  .earners__group {
+    margin-top: 2.25rem;
+  }
+  .earners__group h2,
+  .earners__section h2 {
+    font-size: 1.375rem;
+    margin-bottom: 0.85rem;
+  }
+  .earners__section {
+    margin-top: 3rem;
+  }
+  .earners__section > p {
+    max-width: 44rem;
+    margin-bottom: 1rem;
+    color: var(--muted);
+  }
+  .earners__table th,
+  .earners__table td,
+  .earners__overlap th,
+  .earners__overlap td {
+    padding: 0.6rem 0.6rem;
+    text-align: start;
+    vertical-align: top;
+    border-top: 1px solid var(--border);
+    font-size: 0.9375rem;
+  }
+  .earners__table td,
+  .earners__overlap td {
+    color: var(--muted);
+  }
+  .earners__table .btn {
+    white-space: nowrap;
+  }
+  .earners__table th[scope="row"] {
+    min-width: 11rem;
+    font-weight: 400;
+  }
+  .earners__name {
+    font-weight: 600;
+  }
+  .earners__line,
+  .earners__sub {
+    display: block;
+    color: var(--faint);
+    font-size: 0.875rem;
+  }
+  .earners__grade {
+    font-weight: 700;
+    color: var(--text);
+  }
+  .earners__after {
+    margin-top: 0.85rem;
+    color: var(--muted);
+  }
+  .earners__mark {
+    text-align: center;
+  }
+  .earners__retired {
+    display: grid;
+    gap: 0.35rem;
+    padding-inline-start: 1.2rem;
+    color: var(--muted);
+  }
+  .earners__name-plain {
+    color: var(--text);
+  }
+</style>

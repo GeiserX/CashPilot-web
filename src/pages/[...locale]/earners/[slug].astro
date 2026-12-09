@@ -1,0 +1,460 @@
+---
+// /earners/<slug>/: one page per live earner, from its catalog entry. A new
+// entry in GeiserX/CashPilot gets its page at the next build.
+import Base from "../../../layouts/Base.astro";
+import Disclosure from "../../../components/Disclosure.astro";
+import TypedCode from "../../../components/TypedCode.astro";
+import CodeBlock from "../../../components/CodeBlock.astro";
+import JsonLd from "../../../components/JsonLd.astro";
+import { localeFromPath, localizedPath, useT } from "../../../i18n";
+import { getData, type Service } from "../../../data";
+import { SITE, docs, repo } from "../../../lib/links";
+import { EARNER_LOCALES, earnerCounts, grade, handCompose, liveEarners, oneClick, referralFor, shortName, tracked } from "../../../lib/earners";
+import { earnerT, listOf } from "../../../lib/earners-copy";
+import { tr, trField } from "../../../lib/earners-i18n";
+import { oneLine, pageDescription } from "../../../lib/earner-text";
+import type { CatalogText } from "../../../lib/catalog-text";
+
+export async function getStaticPaths() {
+  const data = await getData();
+  return EARNER_LOCALES.flatMap((l) => liveEarners(data).map((s) => ({ params: { locale: l.path || undefined, slug: s.slug } })));
+}
+
+const t = useT(localeFromPath(Astro.params.locale));
+const e = earnerT(t.locale.code);
+const data = await getData();
+const s = liveEarners(data).find((x) => x.slug === Astro.params.slug) as Service;
+const d = s.detail;
+const lc = t.locale.code;
+const name = shortName(s);
+const route = `/earners/${s.slug}/`;
+const url = (r: string) => new URL(localizedPath(t.locale, r), SITE).href;
+const ref = referralFor(s);
+const letter = grade(data.ratingRules, s);
+const counts = earnerCounts(data);
+const x = (v: string | null | undefined) => tr(lc, s.slug, v);
+const line = x(oneLine(s))!;
+const payout = trField(data, t, s, "payment.minimum_payout");
+const bonus = ref.isReferral ? trField(data, t, s, "referral.bonus.referee") : null;
+const note = trField(data, t, s, "requirements.note");
+const plats = [...new Set([...(d.image ? ["docker"] : []), ...s.platforms])];
+const platText = plats.length ? listOf(lc, plats.map((p) => e.term(`plat.${p}`))) : null;
+const appPlats = s.platforms.filter((p) => p !== "docker");
+const appPlatText = appPlats.length ? listOf(lc, appPlats.map((p) => e.term(`plat.${p}`))) : null;
+const methods = s.paymentMethods.length ? listOf(lc, s.paymentMethods.map((m) => e.term(`pay.${m}`, m))) : null;
+const vm = data.secureVm[s.slug];
+const vmSystems = vm ? (["linux", "macos", "windows"] as const).filter((k) => vm[k]) : [];
+const vmText = vm?.refused
+  ? e(vm.refused === "terms" ? "page.vm.refused.terms" : "page.vm.refused.unsigned")
+  : vmSystems.length
+    ? e("page.vm.on", { systems: listOf(lc, vmSystems.map((k) => e.term(`vm.${k}`))) })
+    : e("page.vm.none");
+const ipText =
+  s.vpsIp === true ? e("page.ip.vps") : s.residentialIp === true ? e("page.ip.homeOnly") : e("page.ip.any");
+const title = e(d.image ? "page.titleDocker" : "page.titleApp", { name });
+const h1 = e(d.image ? "page.h1Docker" : "page.h1App", { name });
+const metaBits = [
+  line.text.replace(/[.\s]*$/, "."),
+  payout ? e("page.metaPayout", { payout: payout.text.replace(/\.$/, "") }) : null,
+  s.residentialIp === true && s.vpsIp !== true ? e("page.metaHome") : s.vpsIp === true ? e("page.metaVps") : null,
+].filter(Boolean);
+const description = metaBits.join(" ");
+const hand = handCompose(s);
+const guide = docs.guide(s.slug);
+const reviewed = d.rating?.reviewedOn ?? null;
+const freq = x(d.payFrequency);
+const requiredFields = d.env.filter((v) => v.required).map((v) => x(v.label)!.text);
+const lang = (c: CatalogText | null) => c?.lang;
+const criteria = data.ratingRules.criteria;
+const verdictKey = (v: string) => `page.rating.verdict.${v}` as "page.rating.verdict.good";
+const critTitle = (key: string, fallback: string) => e.term(`crit.${key}`, fallback);
+
+const breadcrumb = {
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: e("page.breadcrumbHome"), item: url("/") },
+    { "@type": "ListItem", position: 2, name: e("page.breadcrumbEarners"), item: url("/earners/") },
+    { "@type": "ListItem", position: 3, name: s.name, item: url(route) },
+  ],
+};
+const article = {
+  "@type": "TechArticle",
+  headline: title,
+  description,
+  inLanguage: lc,
+  url: url(route),
+  mainEntityOfPage: url(route),
+  ...(reviewed ? { dateModified: reviewed } : {}),
+  about: { "@type": "Thing", name: s.name },
+  author: { "@type": "Organization", name: "CashPilotClub contributors", url: repo.web },
+  publisher: { "@type": "Organization", name: "CashPilotClub", url: url("/") },
+};
+---
+<Base t={t} route={route} title={title} description={description} locales={EARNER_LOCALES}>
+  <Fragment slot="head">
+    <JsonLd data={breadcrumb} />
+    <JsonLd data={article} />
+  </Fragment>
+  <section class="page-hero">
+    <div class="container">
+      <nav class="crumbs" aria-label={e("page.breadcrumbEarners")}>
+        <a href={t.href("/")}>{e("page.breadcrumbHome")}</a>
+        <span aria-hidden="true">/</span>
+        <a href={t.href("/earners/")}>{e("page.breadcrumbEarners")}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{s.name}</span>
+      </nav>
+      <h1>{h1}</h1>
+      <p lang={line.lang}>{line.text}</p>
+      <div class="earner__cta">
+        {
+          ref.url &&
+            (ref.isReferral ? (
+              <a class="btn btn--primary" href={ref.url} rel="sponsored noopener">{e("page.signup", { name })}</a>
+            ) : (
+              <a class="btn btn--ghost" href={ref.url} rel="noopener">{e("page.visit", { name })}</a>
+            ))
+        }
+        <a class="btn btn--ghost" href={t.href("/download/")}>{e("page.getApp")}</a>
+      </div>
+      {ref.isReferral ? <TypedCode t={t} service={s} idPrefix="earner" /> : ref.url && d.program === false && <p class="earner__muted">{e("page.noProgram", { name })}</p>}
+      {ref.isReferral && <Disclosure t={t} />}
+    </div>
+  </section>
+
+  <div class="container earner">
+    <section aria-labelledby="h-facts">
+      <h2 id="h-facts">{e("page.facts")}</h2>
+      <dl class="earner__facts">
+        <div><dt>{e("page.fact.category")}</dt><dd>{e.term(`cat.${s.category}`)}</dd></div>
+        <div><dt>{e("page.fact.status")}</dt><dd>{e(s.status === "beta" ? "page.status.beta" : "page.status.active")}</dd></div>
+        <div><dt>{e("page.fact.grade")}</dt><dd><a href="#h-rating">{letter ? e("page.gradeOf", { grade: letter }) : e("page.gradeNone")}</a></dd></div>
+        <div><dt>{e("page.fact.platforms")}</dt><dd>{platText ?? e("page.notStated")}</dd></div>
+        <div><dt>{e("page.fact.docker")}</dt><dd>{oneClick(s) ? e("page.yes") : e("page.no")}</dd></div>
+        <div><dt>{e("page.fact.tracked")}</dt><dd>{tracked(data, s) ? e("page.yes") : e("page.no")}</dd></div>
+        <div><dt>{e("page.fact.payout")}</dt><dd lang={lang(payout)}>{payout?.text ?? e("page.notStated")}</dd></div>
+        {methods && <div><dt>{e("page.fact.methods")}</dt><dd>{methods}</dd></div>}
+        {freq && <div><dt>{e("page.fact.frequency")}</dt><dd lang={freq.lang}>{freq.text}</dd></div>}
+        {bonus && <div><dt>{e("page.fact.bonus")}</dt><dd lang={lang(bonus)}>{bonus.text}</dd></div>}
+        <div><dt>{e("page.fact.ip")}</dt><dd>{ipText}</dd></div>
+        <div><dt>{e("page.fact.secureVm")}</dt><dd>{vmText}</dd></div>
+        {reviewed && <div><dt>{e("page.fact.reviewed")}</dt><dd><time datetime={reviewed}>{t.date(`${reviewed}T00:00:00Z`)}</time></dd></div>}
+      </dl>
+    </section>
+
+    <div class="prose">
+      <section aria-labelledby="h-what">
+        <h2 id="h-what">{e("page.what.title", { name })}</h2>
+        {(() => { const c = x(pageDescription(s)); return c && <p lang={c.lang}>{c.text}</p>; })()}
+      </section>
+
+      <section aria-labelledby="h-pays">
+        <h2 id="h-pays">{e("page.pays.title")}</h2>
+        {d.disclosure?.sells && (() => { const c = x(d.disclosure!.sells)!; return <p><strong>{e("page.pays.sells")}:</strong> <span lang={c.lang}>{c.text}</span></p>; })()}
+        {d.disclosure?.thirdPartyTraffic && (() => { const c = x(d.disclosure!.thirdPartyTraffic)!; return <p><strong>{e("page.pays.traffic")}:</strong> <span lang={c.lang}>{c.text}</span></p>; })()}
+        {methods && <p>{s.payCurrency ? e("page.pays.methods", { name, methods, currency: s.payCurrency }) : e("page.pays.methodsNoCurrency", { name, methods })}</p>}
+        {payout && <p>{e("page.pays.minimum")} <span lang={payout.lang}>{payout.text}</span></p>}
+        {freq && <p>{e("page.pays.frequency")} <span lang={freq.lang}>{freq.text}</span></p>}
+        {d.miningDevFee !== null && d.miningDevFeeSource && (
+          <p set:html={e("page.pays.devFee", { fee: t.num(d.miningDevFee), link: `<a href="${d.miningDevFeeSource}">${e("page.pays.devFeeSource")}</a>` })} />
+        )}
+        <p>{e("page.pays.noFigures")}</p>
+      </section>
+
+      <section aria-labelledby="h-where">
+        <h2 id="h-where">{e("page.where.title")}</h2>
+        <ul>
+          {appPlatText && <li>{e("page.where.platforms", { platforms: appPlatText })}</li>}
+          {d.image && (
+            <li>
+              {e("page.where.image")}{" "}
+              <code dir="ltr">{d.image.split("@")[0]}</code>
+              {d.imagePlatforms.length > 0 && <>{" "}({d.imagePlatforms.join(", ")})</>}
+            </li>
+          )}
+          {d.image && !d.imageOfficial && <li>{e("page.where.thirdParty", { name })}</li>}
+          <li>{ipText}</li>
+          {s.devicesPerIp !== null && <li>{s.devicesPerIp === 0 ? e("page.where.devicesPerIpUnlimited") : e("page.where.devicesPerIp", { n: t.num(s.devicesPerIp) })}</li>}
+          {d.devicesPerAccount !== null && <li>{d.devicesPerAccount === 0 ? e("page.where.devicesPerAccountUnlimited") : e("page.where.devicesPerAccount", { n: t.num(d.devicesPerAccount) })}</li>}
+          {s.gpu && <li>{e("page.where.gpu")}</li>}
+          {d.minBandwidth && <li>{e("page.where.minBandwidth", { value: d.minBandwidth })}</li>}
+          {d.minStorage && <li>{e("page.where.minStorage", { value: d.minStorage })}</li>}
+          {note && <li lang={note.lang}>{note.text}</li>}
+          {d.hostingNote && (() => { const c = x(d.hostingNote)!; return <li><strong>{e("page.where.hosting")}:</strong> <span lang={c.lang}>{c.text}</span></li>; })()}
+        </ul>
+      </section>
+
+      <section aria-labelledby="h-cp">
+        <h2 id="h-cp">{e("page.cp.title")}</h2>
+        {
+          oneClick(s) ? (
+            <>
+              <ol>
+                <li set:html={e("page.cp.oneClick.1", { name, link: `<a href="${t.href("/download/docker/")}">${e("page.cp.oneClick.link")}</a>` })} />
+                <li>{e("page.cp.oneClick.2", { name })}</li>
+                <li>{requiredFields.length ? e("page.cp.oneClick.3fields", { fields: listOf(lc, requiredFields) }) : e("page.cp.oneClick.3")}</li>
+              </ol>
+              <p>{e("page.cp.fence")}</p>
+            </>
+          ) : (
+            <ol>
+              {appPlatText && <li>{e("page.cp.app.1", { name, platforms: appPlatText })}</li>}
+              <li>{e("page.cp.app.2", { name })}</li>
+              <li>{tracked(data, s) ? e("page.cp.app.tracked", { name }) : e("page.cp.app.manual", { name })}</li>
+            </ol>
+          )
+        }
+        {d.setup && (() => { const c = x(d.setup)!; return <p><strong>{e("page.cp.setup")}:</strong> <span lang={c.lang}>{c.text}</span></p>; })()}
+        <p set:html={e("page.cp.guide", { link: `<a href="${guide}">${e("page.cp.guideLink", { name })}</a>` })} />
+      </section>
+
+      <section aria-labelledby="h-hand">
+        <h2 id="h-hand">{e("page.hand.title")}</h2>
+        {
+          !d.image ? (
+            <p>{e("page.hand.noImage", { name })}</p>
+          ) : hand ? (
+            <>
+              <p>{e("page.hand.lead")}</p>
+              <p class="earner__file">{e("page.hand.composeFile")}</p>
+              <CodeBlock t={t} id={`compose-${s.slug}`} code={hand.compose} />
+              {hand.env && (
+                <>
+                  <p class="earner__file">{e("page.hand.envFile")}</p>
+                  <CodeBlock t={t} id={`env-${s.slug}`} code={hand.env} />
+                </>
+              )}
+            </>
+          ) : (
+            <p set:html={e("page.hand.noCompose", { name, link: `<a href="${guide}">${e("page.cp.guideLink", { name })}</a>` })} />
+          )
+        }
+        {d.image && d.env.length > 0 && (
+          <div class="table-wrap" tabindex="0" role="region" aria-label={e("page.hand.vars")}>
+            <table class="earner__vars">
+              <caption class="visually-hidden">{e("page.hand.vars")}</caption>
+              <thead>
+                <tr>
+                  <th scope="col">{e("page.hand.var")}</th>
+                  <th scope="col">{e("page.hand.label")}</th>
+                  <th scope="col">{e("page.hand.required")}</th>
+                  <th scope="col">{e("page.hand.secret")}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {d.env.map((v) => {
+                  const label = x(v.label)!;
+                  const desc = x(v.description);
+                  return (
+                    <tr>
+                      <th scope="row"><code dir="ltr">{v.key}</code></th>
+                      <td>
+                        <span lang={label.lang}>{label.text}</span>
+                        {desc && <span class="earner__sub" lang={desc.lang}>{desc.text}</span>}
+                        {v.default && <span class="earner__sub">{e("page.hand.default")} <code dir="ltr">{v.default}</code></span>}
+                      </td>
+                      <td>{v.required ? e("page.yes") : e("page.no")}</td>
+                      <td>{v.secret ? e("page.yes") : e("page.no")}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </section>
+
+      <section aria-labelledby="h-caveats">
+        <h2 id="h-caveats">{e("page.caveats.title")}</h2>
+        <ul>
+          {s.status === "beta" && <li>{e("page.caveats.beta", { name })}</li>}
+          {d.payoutUnverified && <li>{e("page.caveats.payoutUnverified", { name })}</li>}
+          {d.containerProhibited && <li>{e("page.caveats.containerProhibited", { name })}</li>}
+          {d.proxyProhibited && <li>{e("page.caveats.proxyProhibited", { name })}</li>}
+          {!d.proxyProhibited && d.proxyRisk && <li>{e("page.caveats.proxyRisk", { name })}</li>}
+          {d.disclosure?.ispRisk && (() => { const c = x(d.disclosure!.ispRisk)!; return <li><strong>{e("page.caveats.isp")}:</strong> <span lang={c.lang}>{c.text}</span></li>; })()}
+          {d.disclosure?.dataCollected && (() => { const c = x(d.disclosure!.dataCollected)!; return <li><strong>{e("page.caveats.data")}:</strong> <span lang={c.lang}>{c.text}</span></li>; })()}
+          {d.disclosure?.accountRules && (() => { const c = x(d.disclosure!.accountRules)!; return <li><strong>{e("page.caveats.account")}:</strong> <span lang={c.lang}>{c.text}</span></li>; })()}
+        </ul>
+        {d.incidents.length > 0 && (
+          <>
+            <h3>{e("page.incidents.title")}</h3>
+            <ul class="earner__incidents">
+              {d.incidents.map((i) => {
+                const ti = x(i.title)!;
+                const su = x(i.summary)!;
+                return (
+                  <li>
+                    <time datetime={i.date}>{/^\d{4}-\d{2}-\d{2}$/.test(i.date) ? t.date(`${i.date}T00:00:00Z`) : i.date}</time>:{" "}
+                    <strong lang={ti.lang}>{ti.text}</strong>. <span lang={su.lang}>{su.text}</span>{" "}
+                    <a href={i.sourceUrl} rel="noopener">{e("page.incidents.source")}</a>
+                  </li>
+                );
+              })}
+            </ul>
+          </>
+        )}
+      </section>
+
+      {d.rating && (
+        <section>
+          <h2 id="h-rating">{e("page.rating.title", { name })}</h2>
+          <p>
+            {reviewed && e("page.rating.lead", { date: t.date(`${reviewed}T00:00:00Z`) })}{" "}
+            <a href={docs.ratings}>{e("page.rating.method")}</a>
+          </p>
+          <div class="table-wrap" tabindex="0" role="region" aria-labelledby="h-rating">
+            <table class="earner__vars">
+              <thead>
+                <tr>
+                  <th scope="col">{e("page.rating.criterion")}</th>
+                  <th scope="col">{e("page.rating.verdict")}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {criteria.map((c) => {
+                  const v = d.rating!.verdicts[c.key];
+                  const n = x(d.rating!.notes[c.key]);
+                  return (
+                    <tr>
+                      <th scope="row">{critTitle(c.key, c.title)}</th>
+                      <td>
+                        {v ? e(verdictKey(v)) : "–"}
+                        {n && <span class="earner__sub" lang={n.lang}>{n.text}</span>}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          {[["page.rating.cons", d.rating.cons], ["page.rating.pros", d.rating.pros]].map(([key, list]) =>
+            (list as typeof d.rating.cons).length > 0 && (
+              <>
+                <h3>{e(key as "page.rating.cons")}</h3>
+                <ul class="earner__evidence">
+                  {(list as typeof d.rating.cons).map((ev) => {
+                    const tx = x(ev.text)!;
+                    return (
+                      <li>
+                        <span lang={tx.lang}>{tx.text}</span>{" "}
+                        <a href={ev.source} rel="noopener">{e("page.incidents.source")}</a>
+                        {ev.checkedOn && <span class="earner__muted"> · {e("page.rating.checked", { date: t.date(`${ev.checkedOn}T00:00:00Z`) })}</span>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </>
+            ),
+          )}
+        </section>
+      )}
+
+      <section aria-labelledby="h-more">
+        <h2 id="h-more">{e("page.more.title")}</h2>
+        <ul>
+          <li><a href={guide}>{e("page.more.guide", { name })}</a></li>
+          <li><a href={t.href("/earners/")}>{e("page.more.all", { live: t.num(counts.live) })}</a></li>
+          <li><a href={`${repo.web}/issues`}>{e("page.more.report")}</a></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    color: var(--faint);
+    font-size: 0.9375rem;
+  }
+  .earner {
+    padding-bottom: var(--section);
+  }
+  .earner__cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.5rem 0 1rem;
+  }
+  .earner h2 {
+    font-size: 1.375rem;
+    margin-top: 2.5rem;
+  }
+  .earner h3 {
+    font-size: 1.125rem;
+    margin-top: 1.5rem;
+  }
+  .earner__facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+  .earner__facts > div {
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+  }
+  .earner__facts dt {
+    color: var(--faint);
+    font-size: 0.8125rem;
+  }
+  .earner__facts dd {
+    margin: 0.2rem 0 0;
+    color: var(--text);
+  }
+  .earner ul,
+  .earner ol {
+    display: grid;
+    gap: 0.45rem;
+    margin-top: 0.85rem;
+    padding-inline-start: 1.2rem;
+    color: var(--muted);
+  }
+  .earner__file {
+    margin-top: 1.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+  }
+  .earner__vars {
+    margin: 0;
+  }
+  .table-wrap {
+    margin-top: 1rem;
+  }
+  .earner__vars th,
+  .earner__vars td {
+    padding: 0.6rem 0.8rem;
+    text-align: start;
+    vertical-align: top;
+    border-top: 1px solid var(--border);
+    font-size: 0.9375rem;
+  }
+  .earner__vars td {
+    color: var(--muted);
+  }
+  .earner__sub {
+    display: block;
+    color: var(--faint);
+    font-size: 0.875rem;
+  }
+  .earner__muted {
+    color: var(--faint);
+    font-size: 0.9375rem;
+  }
+  .earner code,
+  .earner :is(p, li, dd, td, span),
+  .page-hero p {
+    overflow-wrap: anywhere;
+  }
+  .earner__cta .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+</style>

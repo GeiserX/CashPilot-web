@@ -3,15 +3,17 @@
 // redirects. The strings come from each target locale, so the suggestion is
 // written in the language it offers. site.ts shows it; without JavaScript it
 // stays hidden.
-import { AVAILABLE, localizedPath, useT, type Translator } from "../i18n";
+import { AVAILABLE, localizedPath, useT, type Locale, type Translator } from "../i18n";
 
 interface Props {
   t: Translator;
   route: string;
+  /** The locales this page exists in, when not all of them (the earner pages). */
+  locales?: Locale[];
 }
-const { t, route } = Astro.props;
+const { t, route, locales = AVAILABLE } = Astro.props;
 const offers = Object.fromEntries(
-  AVAILABLE.filter((l) => l.code !== t.locale.code).map((l) => {
+  locales.filter((l) => l.code !== t.locale.code).map((l) => {
     const lt = useT(l);
     return [l.code, { href: localizedPath(l, route), dir: l.dir, text: lt("lang.suggest"), switch: lt("lang.switch"), dismiss: lt("lang.dismiss") }];
   }),

@@ -5,6 +5,7 @@ import { createHash } from "node:crypto";
 import { parse as parseYaml } from "yaml";
 import pins from "./pins.json";
 import { LOCALES, DEFAULT_LOCALE } from "../i18n/locales";
+import { toEarnerDetail, type EarnerDetail } from "../lib/earner-detail";
 
 export const OWNER = "GeiserX";
 export const REPOS = {
@@ -50,6 +51,29 @@ export interface Service {
   minimumPayout: string | null;
   docker: boolean;
   platforms: string[];
+  /** Everything a provider page at /earners/<slug>/ shows (src/lib/earner-detail.ts). */
+  detail: EarnerDetail;
+}
+
+/** The published grading method, services/_ratings.yml in GeiserX/CashPilot. */
+export interface RatingRules {
+  criteria: { key: string; title: string }[];
+  points: Record<string, number>;
+  bands: { grade: string; min_percent: number }[];
+  caps: { key: string; max_grade: string; min_unknown?: number }[];
+}
+
+/**
+ * Where CashPilot Desktop's Secure VM may run a service, read from the Desktop
+ * repo (catalog-overlay/append and internal/linuxvm/allow/allow.go). The site
+ * only shows it; it never decides it.
+ */
+export interface SecureVm {
+  linux: boolean;
+  macos: boolean;
+  windows: boolean;
+  /** "terms" or "unsigned": never in any Secure VM. */
+  refused: string | null;
 }
 
 export interface Asset {
@@ -86,6 +110,12 @@ export interface SiteData {
   images: { ui: string; worker: string };
   /** Whether the docs page "For AI agents" is published yet. */
   agentsDoc: boolean;
+  /** The grading method the provider pages compute each letter from. */
+  ratingRules: RatingRules;
+  /** Slugs with a live balance collector: the keys of COLLECTOR_MAP in CashPilot's app/collectors/__init__.py. */
+  collectors: string[];
+  /** Secure VM placement per slug, from CashPilot Desktop. A slug not listed is never offered there. */
+  secureVm: Record<string, SecureVm>;
 }
 
 const TIMEOUT_MS = 20_000;
@@ -179,6 +209,7 @@ export function toService(d: any): Service {
     minimumPayout: str(pay.minimum_payout),
     docker: Boolean(d.docker?.image),
     platforms: Array.isArray(d.platforms) ? d.platforms.map(String) : [],
+    detail: toEarnerDetail(d),
   };
 }
 
@@ -232,6 +263,52 @@ export async function fetchCatalog(): Promise<{ services: Service[]; catalogI18n
     if (Object.keys(fresh).length) catalogI18n[l.code] = fresh;
   });
   return { services, catalogI18n };
+}
+
+/** The grading method. A file without criteria, bands or points fails, so no page shows a letter from half a method. */
+export async function fetchRatingRules(): Promise<RatingRules> {
+  const d: any = parseYaml(await raw(REPOS.web, "main", "services/_ratings.yml"));
+  const criteria = Array.isArray(d?.criteria) ? d.criteria.map((c: any) => ({ key: String(c.key), title: String(c.title) })) : [];
+  if (!criteria.length || !Array.isArray(d.bands) || !d.points) throw new Error("services/_ratings.yml has no criteria, bands or points");
+  return { criteria, points: d.points, bands: d.bands, caps: Array.isArray(d.caps) ? d.caps : [] };
+}
+
+/**
+ * The slugs CashPilot reads a balance for: the keys of COLLECTOR_MAP. The
+ * catalog's collector.type says how a collector would read, not that one is
+ * wired, so the map in the code is the only true count.
+ */
+export async function fetchCollectors(): Promise<string[]> {
+  const src = await raw(REPOS.web, "main", "app/collectors/__init__.py");
+  const body = src.match(/^COLLECTOR_MAP[^=\n]*=\s*\{([\s\S]*?)^\}/m)?.[1];
+  const slugs = body ? [...body.matchAll(/^\s*"([a-z0-9-]+)"\s*:/gm)].map((m) => m[1]!) : [];
+  if (slugs.length < 5) throw new Error(`COLLECTOR_MAP not found or nearly empty in app/collectors/__init__.py (${slugs.length} keys)`);
+  return slugs;
+}
+
+/** Secure VM placement from CashPilot Desktop: its catalog overlay (macOS, Windows, refused) and its Linux allowlist. */
+export async function fetchSecureVm(): Promise<Record<string, SecureVm>> {
+  const repo = REPOS.desktop;
+  const tree = await gh(`repos/${OWNER}/${repo}/git/trees/main?recursive=1`);
+  const paths: string[] = tree.tree
+    .map((t: any) => t.path as string)
+    .filter((p: string) => /^catalog-overlay\/append\/[^_/][^/]*\/[^/]+\.ya?ml$/.test(p));
+  const out: Record<string, SecureVm> = {};
+  const entry = (slug: string) => (out[slug] ??= { linux: false, macos: false, windows: false, refused: null });
+  await pool(paths, 6, async (p) => {
+    const guest = (parseYaml(await raw(repo, "main", p)) as any)?.guest;
+    if (!guest || typeof guest !== "object") return;
+    const slug = p.split("/").pop()!.replace(/\.ya?ml$/, "");
+    const e = entry(slug);
+    if (guest.macos) e.macos = true;
+    if (guest.windows) e.windows = true;
+    if (typeof guest.refused === "string") e.refused = guest.refused;
+  });
+  const allow = await raw(repo, "main", "internal/linuxvm/allow/allow.go");
+  const body = allow.match(/var Slugs = \[\]string\{([^}]*)\}/)?.[1];
+  if (!body) throw new Error("var Slugs not found in CashPilot-Desktop internal/linuxvm/allow/allow.go");
+  for (const m of body.matchAll(/"([a-z0-9-]+)"/g)) entry(m[1]!).linux = true;
+  return out;
 }
 
 /**
@@ -329,7 +406,7 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     }
   };
 
-  const [catalog, starsList, pullsUi, pullsWorker, web, desktop, android, mcp] = await Promise.all([
+  const [catalog, starsList, pullsUi, pullsWorker, web, desktop, android, mcp, ratingRules, collectors, secureVm] = await Promise.all([
     attempt("catalog", fetchCatalog),
     attempt("stars", async () =>
       Object.fromEntries(
@@ -344,6 +421,9 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     attempt("release desktop", () => fetchRelease(REPOS.desktop, pins.desktop)),
     attempt("release android", () => fetchRelease(REPOS.android, pins.android)),
     attempt("release mcp", () => fetchRelease(REPOS.mcp)),
+    attempt("rating rules", fetchRatingRules),
+    attempt("collectors", fetchCollectors),
+    attempt("secure vm", fetchSecureVm),
   ]);
   // The checksums of the exact release whose sizes we show, not of "latest".
   const sums = desktop
@@ -376,5 +456,8 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     out.images = images;
   }
   if (agentsDoc !== undefined) out.agentsDoc = agentsDoc;
+  if (ratingRules) out.ratingRules = ratingRules;
+  if (collectors) out.collectors = collectors;
+  if (secureVm) out.secureVm = secureVm;
   return out;
 }
