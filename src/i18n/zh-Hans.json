@@ -11,7 +11,8 @@
     "github": "GitHub",
     "download": "下载",
     "main": "主导航",
-    "stars": "星标"
+    "stars": "星标",
+    "security": "安全"
   },
   "lang": {
     "label": "语言",
@@ -764,7 +765,8 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot 现已更名为 CashPilotClub。",
-    "botnet": "Is this a botnet?"
+    "botnet": "Is this a botnet?",
+    "security": "安全"
   },
   "categories": {
     "bandwidth": "带宽共享",
@@ -959,6 +961,202 @@
     "report": {
       "title": "Found a problem?",
       "p1": "If you find a security issue in CashPilotClub, report it privately through a <a href=\"{advisoryUrl}\">GitHub security advisory</a>. For questions, use <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+    }
+  },
+  "security": {
+    "metaTitle": "安全",
+    "description": "CashPilotClub 如何隔离、加固、按摘要固定并签名第三方收益应用——附代码、测试、如实说明的边界以及同行对比。",
+    "hero": {
+      "pill": "围栏隔离、摘要固定、签名可验且开源",
+      "title": "收益应用来自陌生人的闭源软件。CashPilotClub 按恶意程序的方式运行它们。",
+      "lead": "GPL-3.0 开源。下方每一项声明都链接到保证其成立的代码与测试。",
+      "scope": "Docker Compose 中控制面板默认监听回环地址（Unraid 会发布 8080 和 8081 端口）。"
+    },
+    "demo": {
+      "badge": "实测探针演示",
+      "title": "同一个恶意容器，两种环境",
+      "lead": "一个无害的 10 项探针金丝雀容器测试收益应用在 CashPilotClub 默认防护与无围栏环境中分别能触及什么。",
+      "comingSoon": "演示视频即将上线",
+      "placeholderNote": "录制视频与公开复现脚本发布后将显示在此处。",
+      "rerun": "亲自运行"
+    },
+    "defaults": {
+      "title": "首次启动即开启的防护",
+      "lead": "全新 Docker Compose 安装无需任何修改即启用下方全部控制项。每张卡片都链接到执行该控制的代码和测试。",
+      "howWeTest": "测试方式",
+      "lastVerified": "最近验证 {date}",
+      "notYetVerified": "尚未验证",
+      "socket_proxy": {
+        "title": "套接字代理与禁止特权模式",
+        "body": "在 Docker Compose 安装中，worker 从不接触原始 Docker 套接字。按摘要固定的 sockguard 代理会过滤每次 API 调用，拒绝特权容器、宿主机命名空间和未列出的挂载。",
+        "scope": "范围：Docker Compose（以及新版 Unraid 代理安装）。不含 TrueNAS、Cosmos、CasaOS PR 或代理模板之前的 Unraid 安装。",
+        "test": "CI 会对照目录检查每个 compose 文件的代理策略，并确认 worker API 拒绝特权部署配置。",
+        "extra": "worker API 中的特权拒绝逻辑"
+      },
+      "lan_fence": {
+        "title": "全新安装默认开启局域网围栏",
+        "body": "全新安装会将收益应用与您的局域网、tailnet 和云元数据隔离开来。nftables 防火墙表会丢弃 RFC1918、CGNAT/tailnet、链路本地元数据以及宿主机本身的流量。",
+        "scope": "范围：全新 Docker 安装。升级安装会保留现有网桥直到您手动开启；Podman 和非 Docker 应用不受此围栏保护。",
+        "test": "您可直接从控制面板自行测试围栏。自动化测试会检查防火墙规则集和全新安装模式选择。",
+        "extra": "从控制面板自行测试围栏"
+      },
+      "min_capabilities": {
+        "title": "最小权限与容器加固",
+        "body": "每个收益应用都会丢弃除目录条目所需之外的全部 Linux 能力，禁止获取新特权，并施加进程数上限。",
+        "scope": "范围：对所有已部署的收益容器始终开启，无关闭开关。",
+        "test": "worker 测试在每条部署路径上断言 cap_drop ALL、no-new-privileges、privileged=False 和 pids_limit。"
+      },
+      "digest_pinning": {
+        "title": "镜像按摘要固定",
+        "body": "目录中全部 30 个可部署收益应用镜像均按摘要固定。",
+        "scope": "范围：目录镜像。您自行添加的自定义镜像会接受加固，但不会由我们按摘要固定。",
+        "test": "若目录中任何活跃或测试镜像缺少 @sha256 摘要，CI 将直接失败。"
+      },
+      "encrypted_logins": {
+        "title": "登录凭据在本地磁盘加密",
+        "body": "服务商凭据在界面数据库中通过 Fernet 静态加密存储。您可以使用 CASHPILOT_ENCRYPTION_KEY_FILE 将密钥移出数据目录。",
+        "scope": "范围：磁盘上存储的凭据。通过 CASHPILOT_EARNER_SECRETS=file 可选将收益应用密码移出 docker inspect。",
+        "test": "测试验证密钥持久化、私有文件权限、外部密钥优先级以及密钥不匹配时拒绝启动。"
+      }
+    },
+    "layers": {
+      "title": "可按需叠加的防护层",
+      "lead": "一条命令即可添加 gVisor 或 Secure VM，同样一条命令即可撤销。不会强加给现有安装。",
+      "gvisor": {
+        "title": "gVisor（每个收益应用独立用户态内核）",
+        "body": "在用户态内核中运行每个收益应用，使容器系统调用漏洞无法触及宿主机内核。一条命令即可安装、检查和撤销。",
+        "cost": "典型开销：系统调用密集型负载约 6× CPU 开销",
+        "scope": "范围：Linux 上的 Docker。不支持 Unraid 或 Docker Desktop。",
+        "link": "阅读 gVisor 指南"
+      },
+      "vm": {
+        "title": "Secure VM（每台电脑一台虚拟机）",
+        "body": "将 worker 及其收益应用放入具备硬件隔离的专用虚拟机。一条命令即可安装、检查和撤销。",
+        "cost": "典型开销：580 至 810 MB 内存",
+        "scope": "范围：支持 KVM 的 x86_64 Linux，或桌面端 Windows 11 Pro Hyper-V。",
+        "link": "阅读 Secure VM 指南"
+      }
+    },
+    "never": {
+      "title": "我们绝不会做的事",
+      "lead": "六条底线，即使为了便利也绝不逾越。",
+      "telemetry": {
+        "title": "无遥测",
+        "text": "无统计分析、无回传上报，可选的版本检查也不发送任何标识符。"
+      },
+      "fee": {
+        "title": "无抽成",
+        "text": "免费 GPL-3.0 软件。CashPilotClub 不从您的收益中抽成。"
+      },
+      "keyServer": {
+        "title": "无密钥服务器",
+        "text": "我们绝不会在受我们控制的服务器上保存您的加密密钥、口令或钱包助记词。"
+      },
+      "keyRecovery": {
+        "title": "无密钥找回",
+        "text": "如果您丢失了密钥，我们无法解密您的数据。请备份 /data/.fernet_key。"
+      },
+      "multiAccount": {
+        "title": "无多账号规避工具",
+        "text": "我们绝不提供用于规避服务商单户账号限制的工具。"
+      },
+      "paidRatings": {
+        "title": "无付费评级",
+        "text": "服务商评分依据公开标准得出，绝不出售。"
+      },
+      "link": "在 SECURITY.md 中阅读完整承诺"
+    },
+    "verify": {
+      "title": "验证我们",
+      "lead": "我们的镜像由 Sigstore 签名，并附带 SBOM 和构建来源证明。运行前请核验摘要。",
+      "cosignTitle": "使用 cosign 验证签名",
+      "cosignText": "先将标签解析为摘要，再对照我们的 GitHub Actions 构建工作流验证该摘要。",
+      "signedScope": "已签名镜像：cashpilot、cashpilot-worker、cashpilot-tunnel、xmrig、earnapp、anyone、krig 和 srbminer-multi。drumsergio/cashpilot-teneo-beacon 尚未签名。",
+      "sbomTitle": "检查 SBOM 与构建来源",
+      "sbomText": "每个 CashPilotClub 镜像都随附 SPDX 软件物料清单和构建来源证明。",
+      "guideLink": "在 SECURITY.md 中查看完整验证说明",
+      "badgesTitle": "公开安全检查",
+      "scorecardLabel": "OpenSSF Scorecard",
+      "bestPracticesLabel": "OpenSSF Best Practices",
+      "bestPracticesStatus": "进行中",
+      "challengeTitle": "突破围栏挑战",
+      "challengeText": "在实验环境中找出绕过局域网围栏、套接字代理策略或 worker API 的方法。有效报告将署名列入我们的名人堂。",
+      "challengeLink": "在 SECURITY.md 中阅读规则与名人堂"
+    },
+    "limits": {
+      "title": "如实说明的局限",
+      "lead": "来自威胁模型的五项真实局限，助您掌握全部事实后再做决定。",
+      "nestedPaths": "如果一个允许的挂载路径位于另一个路径内部（包括 CASHPILOT_COMPOSE_DIR），套接字代理不构成完整的 root 边界。请将列出的宿主机路径分开。",
+      "rawSocket": "compose up 时的一次性 cashpilot-migrate 容器，以及未启用代理的应用商店安装（TrueNAS、Cosmos 及代理之前的 Unraid），仍会接触原始 Docker 套接字。",
+      "compromisedWorker": "被攻破的 worker 仍可控制自身的收益应用，并可启动宿主机网络的 NET_ADMIN 容器，因为局域网围栏助手需要这些权限。",
+      "sharedKernel": "收益应用默认共享宿主机内核。启用 gVisor 或 Secure VM 可封闭该边界。",
+      "hostRoot": "宿主机上的 root 可以读取一切，且每个服务商都能看到其租用的流量和 IP。",
+      "link": "阅读完整威胁模型"
+    },
+    "compare": {
+      "title": "与其他项目对比",
+      "lead": "我们检查的四个同类项目中，没有任何一个对应用镜像按摘要固定或签名（money4band af9d903、IGM 79f0193、InternetIncome 91c3389、CashFactory 0ff4bd0）。",
+      "igmCredit": "实事求是致敬：income-generator (IGM) 已于 2026-12-04 在此提交中加入了局域网防护和 sockguard 套接字代理：",
+      "colControl": "控制项",
+      "fullLink": "阅读带文件链接的完整并排对比",
+      "rows": {
+        "socket": {
+          "label": "Docker 套接字",
+          "cp": "sockguard 3.0.0（摘要固定）；worker 无原始套接字。compose up 时一次性运行 cashpilot-migrate。",
+          "m4b": "Watchtower 持有原始套接字",
+          "igm": "开启 Guard 时经 TCP 2375 使用 sockguard 2.4.6（无摘要）；关闭时 Watchtower 持有原始套接字",
+          "ii": "4 个 docker:cli 助手 + Watchtower :nightly 持有原始套接字",
+          "cf": "监听所有网卡的 Portainer CE :latest + 2 个 Watchtower"
+        },
+        "hardening": {
+          "label": "收益应用加固",
+          "cp": "cap_drop ALL、no-new-privileges、pids 512、拒绝特权模式",
+          "m4b": "非特权应用启用 no-new-privileges",
+          "igm": "应用服务无加固",
+          "ii": "无（Ebesucher 为 seccomp=unconfined）",
+          "cf": "无"
+        },
+        "lan": {
+          "label": "局域网隔离",
+          "cp": "全新 Docker 安装默认开启 nftables 围栏",
+          "m4b": "独立网桥子网（不阻断局域网）",
+          "igm": "IGM Guard：全新安装开启，升级安装保持旧模式",
+          "ii": "无",
+          "cf": "无"
+        },
+        "pinning": {
+          "label": "应用镜像固定",
+          "cp": "30/30 个可部署目录镜像全部按摘要固定",
+          "m4b": "14 个 :latest",
+          "igm": "大多无标签（:latest）",
+          "ii": "大多为 :latest",
+          "cf": ":latest 或无标签"
+        },
+        "signing": {
+          "label": "签名 / SBOM / 来源证明",
+          "cp": "是 / 是 / 是（Sigstore）",
+          "m4b": "否",
+          "igm": "否（同一次发布的 SHA256SUMS）",
+          "ii": "否",
+          "cf": "否"
+        },
+        "reporting": {
+          "label": "私密漏洞报告",
+          "cp": "已开启（8 个仓库 + security.txt）",
+          "m4b": "关闭",
+          "igm": "关闭",
+          "ii": "关闭",
+          "cf": "关闭"
+        }
+      }
+    },
+    "report": {
+      "title": "报告安全问题",
+      "lead": "请勿就安全漏洞公开提交 issue。请使用 security.txt 中列出的私密渠道。",
+      "advisoryLabel": "CashPilotClub 安全公告（首选）",
+      "siteAdvisoryLabel": "网站安全公告",
+      "emailLabel": "电子邮件",
+      "policyLabel": "政策与 RFC 9116 文件"
     }
   }
 }

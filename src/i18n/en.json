@@ -11,7 +11,8 @@
     "github": "GitHub",
     "download": "Download",
     "main": "Main",
-    "stars": "stars"
+    "stars": "stars",
+    "security": "Security"
   },
   "lang": {
     "label": "Language",
@@ -764,7 +765,8 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot is now called CashPilotClub.",
-    "botnet": "Is this a botnet?"
+    "botnet": "Is this a botnet?",
+    "security": "Security"
   },
   "categories": {
     "bandwidth": "Bandwidth sharing",
@@ -959,6 +961,202 @@
     "report": {
       "title": "Found a problem?",
       "p1": "If you find a security issue in CashPilotClub, report it privately through a <a href=\"{advisoryUrl}\">GitHub security advisory</a>. For questions, use <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+    }
+  },
+  "security": {
+    "metaTitle": "Security",
+    "description": "How CashPilotClub isolates, hardens, pins, and signs third-party earning apps — with code, tests, honest limits, and how others compare.",
+    "hero": {
+      "pill": "Fenced, pinned, signed and open source",
+      "title": "Earners are closed-source apps from strangers. CashPilotClub runs them as if they were hostile.",
+      "lead": "Open source, GPL-3.0. Every claim below links to the code and the test that keeps it true.",
+      "scope": "Dashboard on loopback by default in Docker Compose (Unraid publishes 8080 and 8081)."
+    },
+    "demo": {
+      "badge": "Live probe demo",
+      "title": "Same hostile container, two setups",
+      "lead": "A harmless 10-probe canary tests what an earner can reach under CashPilotClub defaults versus an unfenced stack.",
+      "comingSoon": "Demo clip coming soon",
+      "placeholderNote": "The recorded run and public rerun script will appear here once published.",
+      "rerun": "Run it yourself"
+    },
+    "defaults": {
+      "title": "What is on from the first start",
+      "lead": "Every control below is active on a fresh Docker Compose install with no edits. Each card links to the code and the test that enforces it.",
+      "howWeTest": "How we test it",
+      "lastVerified": "Last verified {date}",
+      "notYetVerified": "Not yet verified",
+      "socket_proxy": {
+        "title": "Socket proxy and no privileged mode",
+        "body": "In the Docker Compose install, the worker never touches the raw Docker socket. A digest-pinned sockguard proxy filters every API call and refuses privileged containers, host namespaces, and unlisted mounts.",
+        "scope": "Scope: Docker Compose (and new Unraid proxy installs). Not TrueNAS, not Cosmos, not the CasaOS PR, and not Unraid installs from before the proxy template.",
+        "test": "CI checks every compose file's proxy policy against the catalogue and confirms the worker API refuses privileged deploy specs.",
+        "extra": "Privileged refusal in worker API"
+      },
+      "lan_fence": {
+        "title": "LAN fence on new installs",
+        "body": "New installs fence earners off your LAN, your tailnet and cloud metadata. An nftables firewall table drops RFC1918, CGNAT/tailnet, link-local metadata, and the host itself.",
+        "scope": "Scope: new Docker installs. Upgraded installs keep their existing bridge until you switch it on; Podman and non-Docker apps are not fenced.",
+        "test": "Test the fence yourself from the dashboard. Automated tests check the firewall ruleset and fresh-install mode selection.",
+        "extra": "Test the fence yourself from the dashboard"
+      },
+      "min_capabilities": {
+        "title": "Minimum capabilities and hardening",
+        "body": "Every earner loses all Linux capabilities except the ones its catalogue entry needs, gets no new privileges and a process limit.",
+        "scope": "Scope: always on for every deployed earner container, with no off switch.",
+        "test": "Worker tests assert cap_drop ALL, no-new-privileges, privileged=False, and pids_limit on every deploy path."
+      },
+      "digest_pinning": {
+        "title": "Images pinned by digest",
+        "body": "All 30 deployable catalogue earner images are pinned by digest.",
+        "scope": "Scope: catalogue images. Custom images you add are hardened, not digest-pinned by us.",
+        "test": "CI fails if any active or beta catalogue image lacks a @sha256 digest."
+      },
+      "encrypted_logins": {
+        "title": "Logins encrypted on your disk",
+        "body": "Provider credentials are encrypted at rest with Fernet in the UI database. You can move the key outside the data folder with CASHPILOT_ENCRYPTION_KEY_FILE.",
+        "scope": "Scope: stored credentials on disk. Keeping earner passwords out of docker inspect is opt-in via CASHPILOT_EARNER_SECRETS=file.",
+        "test": "Tests verify key persistence, private permissions, external key precedence, and startup refusal on a mismatched key."
+      }
+    },
+    "layers": {
+      "title": "Layers you can add",
+      "lead": "Add gVisor or a Secure VM with one command, and undo it the same way. Nothing is forced on existing installs.",
+      "gvisor": {
+        "title": "gVisor (user-space kernel per earner)",
+        "body": "Runs each earner inside a user-space kernel so a container syscall bug does not hit your host kernel. One command to install, check and undo.",
+        "cost": "Typical cost: about 6× CPU overhead for syscall-heavy workloads",
+        "scope": "Scope: Docker on Linux. Not supported on Unraid or Docker Desktop.",
+        "link": "Read the gVisor guide"
+      },
+      "vm": {
+        "title": "Secure VM (one VM per computer)",
+        "body": "Puts the worker and its earners inside a dedicated virtual machine with hardware isolation. One command to install, check and undo.",
+        "cost": "Typical cost: 580 to 810 MB RAM",
+        "scope": "Scope: x86_64 Linux with KVM, or Windows 11 Pro Hyper-V on Desktop.",
+        "link": "Read the Secure VM guide"
+      }
+    },
+    "never": {
+      "title": "What we will never do",
+      "lead": "Six hard lines we will not cross, even for convenience.",
+      "telemetry": {
+        "title": "No telemetry",
+        "text": "No analytics, no phone-home, and the optional release check sends no identifier."
+      },
+      "fee": {
+        "title": "No fee",
+        "text": "Free, GPL-3.0 software. CashPilotClub takes no cut of your earnings."
+      },
+      "keyServer": {
+        "title": "No key server",
+        "text": "We will never hold your encryption keys, passphrases, or wallet seeds on a server we control."
+      },
+      "keyRecovery": {
+        "title": "No key recovery",
+        "text": "If you lose your key, we cannot decrypt your data. Back up /data/.fernet_key."
+      },
+      "multiAccount": {
+        "title": "No multi-account tooling",
+        "text": "We will never ship tooling designed to evade a provider's per-household account limits."
+      },
+      "paidRatings": {
+        "title": "No paid ratings",
+        "text": "Provider grades come from public criteria and cannot be bought."
+      },
+      "link": "Read our full commitment in SECURITY.md"
+    },
+    "verify": {
+      "title": "Verify us",
+      "lead": "Our images are signed with Sigstore and ship an SBOM and build provenance. Check the digest before you run it.",
+      "cosignTitle": "Verify signatures with cosign",
+      "cosignText": "Resolve the tag to a digest once, then verify that digest against our GitHub Actions build workflow.",
+      "signedScope": "Signed images: cashpilot, cashpilot-worker, cashpilot-tunnel, xmrig, earnapp, anyone, krig, and srbminer-multi. drumsergio/cashpilot-teneo-beacon is not signed yet.",
+      "sbomTitle": "Inspect the SBOM and provenance",
+      "sbomText": "Every CashPilotClub image ships an SPDX Software Bill of Materials and build provenance attestation.",
+      "guideLink": "Full verification instructions in SECURITY.md",
+      "badgesTitle": "Public security checks",
+      "scorecardLabel": "OpenSSF Scorecard",
+      "bestPracticesLabel": "OpenSSF Best Practices",
+      "bestPracticesStatus": "In progress",
+      "challengeTitle": "Break the fence",
+      "challengeText": "Find a bypass in the LAN fence, socket proxy policy, or worker API in a lab setup. Valid reports are credited in our Hall of Fame.",
+      "challengeLink": "Read the rules and Hall of Fame in SECURITY.md"
+    },
+    "limits": {
+      "title": "Honest limits",
+      "lead": "Five real limits from our threat model, so you can decide with all the facts.",
+      "nestedPaths": "The socket proxy is not a full root boundary if one allowed bind path sits inside another (including CASHPILOT_COMPOSE_DIR). Keep listed host paths separate.",
+      "rawSocket": "The raw Docker socket still reaches the one-shot cashpilot-migrate container at compose up, as well as non-proxied store installs (TrueNAS, Cosmos, and pre-proxy Unraid setups).",
+      "compromisedWorker": "A compromised worker still controls its own earners and can start a host-network NET_ADMIN container, because the LAN fence helper needs those rights.",
+      "sharedKernel": "Earners share the host kernel by default. Opt into gVisor or the Secure VM to close that boundary.",
+      "hostRoot": "Root on the host can read everything, and each provider sees the traffic and IP it rents.",
+      "link": "Read the full threat model"
+    },
+    "compare": {
+      "title": "How others compare",
+      "lead": "None of the four rivals we checked pins or signs its app images (money4band af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "igmCredit": "Credit where due: income-generator (IGM) added a LAN guard and a sockguard socket proxy on 2026-12-04 at commit",
+      "colControl": "Control",
+      "fullLink": "Read the full side-by-side comparison with file links",
+      "rows": {
+        "socket": {
+          "label": "Docker socket",
+          "cp": "sockguard 3.0.0 (digest-pinned); worker has no raw socket. One-shot cashpilot-migrate at compose up.",
+          "m4b": "Watchtower holds raw socket",
+          "igm": "sockguard 2.4.6 (no digest) over TCP 2375 when Guard is on; Watchtower raw socket when off",
+          "ii": "4 docker:cli helpers + Watchtower :nightly hold raw socket",
+          "cf": "Portainer CE :latest on all interfaces + 2 Watchtowers"
+        },
+        "hardening": {
+          "label": "Earner hardening",
+          "cp": "cap_drop ALL, no-new-privileges, pids 512, privileged refused",
+          "m4b": "no-new-privileges on non-privileged apps",
+          "igm": "None on app services",
+          "ii": "None (Ebesucher seccomp=unconfined)",
+          "cf": "None"
+        },
+        "lan": {
+          "label": "LAN isolation",
+          "cp": "nftables fence on for new Docker installs",
+          "m4b": "Own bridge subnet (does not block LAN)",
+          "igm": "IGM Guard: on for fresh installs, legacy for upgraded",
+          "ii": "None",
+          "cf": "None"
+        },
+        "pinning": {
+          "label": "App image pinning",
+          "cp": "30/30 deployable catalogue images pinned by digest",
+          "m4b": "14 :latest",
+          "igm": "Mostly untagged (:latest)",
+          "ii": "Mostly :latest",
+          "cf": ":latest or untagged"
+        },
+        "signing": {
+          "label": "Signed / SBOM / provenance",
+          "cp": "Yes / Yes / Yes (Sigstore)",
+          "m4b": "No",
+          "igm": "No (SHA256SUMS from same release)",
+          "ii": "No",
+          "cf": "No"
+        },
+        "reporting": {
+          "label": "Private vulnerability reporting",
+          "cp": "On (8 repos + security.txt)",
+          "m4b": "Off",
+          "igm": "Off",
+          "ii": "Off",
+          "cf": "Off"
+        }
+      }
+    },
+    "report": {
+      "title": "Report a problem",
+      "lead": "Please do not open a public issue for a security bug. Use our private channels from security.txt.",
+      "advisoryLabel": "CashPilotClub advisories (preferred)",
+      "siteAdvisoryLabel": "Website advisories",
+      "emailLabel": "Email",
+      "policyLabel": "Policy and RFC 9116 file"
     }
   }
 }

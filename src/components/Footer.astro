@@ -33,6 +33,7 @@ const earners = EARNER_LOCALES.some((l) => l.code === t.locale.code) && earnerT(
         <ul>
           <li><a href={t.href("/download/")}>{t("footer.download")}</a></li>
           {earners && <li><a href={t.href("/earners/")}>{earners}</a></li>}
+          <li><a href={t.href("/security/")}>{t("footer.security")}</a></li>
           <li><a href={docs.home}>{t("footer.docs")}</a></li>
           <li><a href={t.href("/referrals/")}>{t("footer.referrals")}</a></li>
           <li><a href={t.href("/hardware/")}>{t("footer.hardware")}</a></li>
