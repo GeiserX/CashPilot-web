@@ -103,7 +103,9 @@ export const shops = {
   // Every venue links plainly to the site in its ESMA register entry, always
   // under the crypto risk warning; a paid link joins it once `url` is set, and
   // /referrals/ then shows the same warning. Bullish links bullish.com, since
-  // the register's /home-de/ page is gone.
+  // the register's /home-de/ page is gone. KuCoin EU is left out: Austria's
+  // FMA barred KuCoin EU Exchange GmbH from doing business (order of
+  // 2026-11-27, published 2026-12-07, under appeal).
   bit2me: { name: "Bit2Me", plain: "https://bit2me.com/", url: null, ...exchange },
   bitstamp: { name: "Bitstamp", plain: "https://www.bitstamp.net/", url: null, ...exchange },
   bitvavo: { name: "Bitvavo", plain: "https://bitvavo.com/", url: null, ...exchange },
@@ -112,7 +114,6 @@ export const shops = {
   coinbase: { name: "Coinbase", plain: "https://www.coinbase.com/", url: null, ...exchange },
   cryptocom: { name: "Crypto.com", plain: "https://crypto.com/", url: null, ...exchange },
   kraken: { name: "Kraken", plain: "https://www.kraken.com/", url: null, ...exchange },
-  kucoineu: { name: "KuCoin EU", plain: "https://www.kucoin.eu/", url: null, ...exchange },
   okx: { name: "OKX", plain: "https://www.okx.com/", url: null, ...exchange },
   // Hardware wallets and privacy tools for /secure-setup/.
   // Never cross-link these from individual earner pages.
