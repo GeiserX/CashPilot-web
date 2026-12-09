@@ -75,13 +75,20 @@ const androidFull = await fullUrl(androidImg);
 // CashPilot repo. income-generator (IGM) is read at release 3.0.0-beta.10
 // (tag commit 79f0193): its Guard fences the apps off the LAN and puts a
 // socket proxy in front of Watchtower, on by default for new installs only.
+// CashPilot's fence is also on by default only for new Docker installs; upgraded
+// installs stay on the default bridge until opted in, and Podman is not fenced
+// (docs/isolation.md, "LAN isolation by default").
 // Dead apps: IPRoyal Pawns ended bandwidth sharing (https://pawns.app/llm-info/).
-// money4band ships it (config/catalog/supported/IPROYALPAWNS.json); IGM ships 7
-// dead providers counting Pawns (apps.json, compose.hosting.yml,
-// compose.single.yml); InternetIncome ships 4 (internetIncome.sh: Pawns,
-// Peer2Profit, PacketShare, WizardGain); CashFactory ships Pawns and Peer2Profit
-// (docker-compose.yml). CashPilot drops a provider from the catalog when it
-// dies (docs/discontinued-services.md).
+// One standard for every project: count the dead apps a user can still select or
+// configure, against the dead list in CashPilot docs/discontinued-services.md.
+// money4band: Pawns (config/catalog/supported/IPROYALPAWNS.json). IGM: 5 enabled
+// in apps.json at 79f0193 (PEER2PROFIT, PAWNS, SPEEDSHARE, GAGANODE, WIZARDGAIN);
+// packetshare and bearshare sit only in compose files and cannot be selected.
+// InternetIncome: 2 in properties.conf (IPROYALS, PEER2PROFIT); its PacketShare
+// and WizardGain blocks remain only in internetIncome.sh. CashFactory: Pawns and
+// Peer2Profit (docker-compose.yml). CashPilot keeps dead YAMLs with status: dead,
+// hidden from the catalog and refused at deploy (app/constants.py
+// UNDEPLOYABLE_STATUSES).
 const COMPARE_DATE = "2026-12-09T00:00:00Z";
 type Cell = "yes" | "no" | string;
 const compareCols = [
@@ -94,7 +101,7 @@ const compareCols = [
 const compareRows: { key: string; cells: Cell[] }[] = [
   { key: "license", cells: ["values.gpl", "values.gpl", "values.proprietary", "values.noLicense", "values.gplReadme"] },
   // Security rows: "LAN isolation", "Earner container settings" and "Docker socket mounted into" in docs/comparison.md.
-  { key: "lanIsolation", cells: ["yes", "values.lanReachable", "values.igmGuard", "no", "no"] },
+  { key: "lanIsolation", cells: ["values.cpFence", "values.lanReachable", "values.igmGuard", "no", "no"] },
   { key: "lockedDown", cells: ["yes", "values.partly", "no", "no", "no"] },
   { key: "dockerAccess", cells: ["yes", "no", "values.igmGuard", "no", "no"] },
   { key: "deadApps", cells: ["no", "values.deadPawns", "values.deadIgm", "values.deadIi", "values.deadCf"] },
@@ -450,6 +457,7 @@ const faqVars = {
           </tbody>
         </table>
       </div>
+      <p class="compare-note">{t("home.compare.fenceNote")}</p>
       <p class="compare-note" set:html={t("home.compare.igmNote", { releaseUrl: rivals.igmGuardRelease })} />
       <p class="compare-note" set:html={t("home.compare.maintained", { discontinuedUrl: docs.discontinued })} />
       <p class="compare-note" set:html={t("home.compare.security", { securityUrl: docs.securityDefaults })} />

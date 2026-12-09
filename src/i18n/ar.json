@@ -277,14 +277,16 @@
         "partly": "جزئيًا",
         "igmGuard": "نعم، في التثبيتات الجديدة منذ 3.0.0-beta.10",
         "deadPawns": "نعم: IPRoyal Pawns",
-        "deadIgm": "نعم: 7، منها IPRoyal Pawns",
-        "deadIi": "نعم: 4، منها IPRoyal Pawns",
-        "deadCf": "نعم: IPRoyal Pawns و Peer2Profit"
+        "deadIgm": "نعم: 5، منها IPRoyal Pawns",
+        "deadIi": "نعم: IPRoyal Pawns و Peer2Profit",
+        "deadCf": "نعم: IPRoyal Pawns و Peer2Profit",
+        "cpFence": "نعم، في تثبيتات Docker الجديدة؛ ويمكن للتثبيتات المحدّثة تشغيله"
       },
       "security": "الأمان أولًا في CashPilotClub. كل تطبيق من الكتالوج يشغّله يعمل بقيود صارمة، من صورة مثبّتة بالـ digest. في تثبيتات Docker الجديدة، يعزل CashPilotClub هذه التطبيقات عن شبكتك المنزلية، فتصل إلى الإنترنت ولا شيء غيره. <a href=\"{securityUrl}\">اقرأ إعدادات الأمان الافتراضية</a>.",
       "more": "المقارنة الكاملة مع مصدر لكل خانة",
       "igmNote": "أضاف income-generator ميزة Guard في الإصدار 3.0.0-beta.10. تقول <a href=\"{releaseUrl}\">ملاحظات الإصدار</a> إن Guard مفعّل افتراضيًا في التثبيتات الجديدة المدعومة، ويمكن للتثبيتات الحالية تفعيله.",
-      "maintained": "أوقفت IPRoyal Pawns مشاركة النطاق الترددي في 2026. يزيل CashPilotClub التطبيق عندما تتوقف خدمته، ويدرج كل تطبيق في صفحة <a href=\"{discontinuedUrl}\">الخدمات المتوقفة</a>."
+      "maintained": "أوقفت IPRoyal Pawns مشاركة النطاق الترددي في 2026. يعدّ هذا الصف التطبيقات الميتة التي لا يزال بإمكانك اختيارها أو إعدادها في كل مشروع. يضع CashPilotClub علامة «ميت» على التطبيق عندما تتوقف خدمته، ثم يرفض نشره. تسرد صفحة <a href=\"{discontinuedUrl}\">الخدمات المتوقفة</a> خدمات توقفت وسبب توقفها.",
+      "fenceNote": "يعزل CashPilotClub التطبيقات افتراضيًا في تثبيتات Docker الجديدة. يحتفظ التثبيت المحدّث بشبكته القديمة حتى تشغّل العزل من صفحة الأسطول. لا يُعزل Podman."
     },
     "faq": {
       "title": "أسئلة",
@@ -423,7 +425,7 @@
       "step1": "نزّل ملف compose وشغّل CashPilotClub:",
       "step2": "اعرض رمز الإعداد:",
       "step3": "افتح {url} وأدخل الرمز. وسيتولى معالج الإعداد الباقي.",
-      "viewSource": "اقرأ ملف compose قبل تشغيله",
+      "viewSource": "نزّل ملف compose لتقرأه قبل تشغيله",
       "images": "يثبّت ملف compose إصدارَي الصورتين {ui} و{worker}.",
       "guide": "الدليل الكامل: البدء"
     },

@@ -307,7 +307,8 @@ export const composeAssetUrl = (tag: string) => `https://github.com/${OWNER}/${R
 /** Why an image tag does not belong to a release's series, or null when it does. */
 export function seriesMismatch(releaseTag: string, image: string): string | null {
   const series = releaseTag.match(/^v?(\d+)\.(\d+)\./);
-  const imageTag = image.split(":").pop() ?? "";
+  // A digest-pinned image (name:tag@sha256:...) keeps its tag before the "@".
+  const imageTag = image.split("@")[0].split(":").pop() ?? "";
   if (!series) return `release tag ${releaseTag} is not a version`;
   const want = `${series[1]}.${series[2]}`;
   if (imageTag === want || imageTag.startsWith(`${want}.`)) return null;

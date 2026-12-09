@@ -277,14 +277,16 @@
         "partly": "In parte",
         "igmGuard": "Sì, nelle nuove installazioni dalla 3.0.0-beta.10",
         "deadPawns": "Sì: IPRoyal Pawns",
-        "deadIgm": "Sì: 7, tra cui IPRoyal Pawns",
-        "deadIi": "Sì: 4, tra cui IPRoyal Pawns",
-        "deadCf": "Sì: IPRoyal Pawns e Peer2Profit"
+        "deadIgm": "Sì: 5, tra cui IPRoyal Pawns",
+        "deadIi": "Sì: IPRoyal Pawns e Peer2Profit",
+        "deadCf": "Sì: IPRoyal Pawns e Peer2Profit",
+        "cpFence": "Sì, nelle nuove installazioni Docker; quelle aggiornate possono attivarlo"
       },
       "security": "In CashPilotClub la sicurezza viene prima di tutto. Ogni app del catalogo che avvia gira con restrizioni, da un’immagine fissata per digest. Nelle nuove installazioni Docker, CashPilotClub isola queste app dalla rete di casa, così raggiungono internet e nient’altro. <a href=\"{securityUrl}\">Leggi le impostazioni di sicurezza predefinite</a>.",
       "more": "Confronto completo con una fonte per ogni cella",
       "igmNote": "income-generator ha aggiunto il suo Guard nella release 3.0.0-beta.10. Le <a href=\"{releaseUrl}\">note di rilascio</a> dicono che Guard è attivo di default nelle nuove installazioni supportate, e che le installazioni esistenti possono attivarlo.",
-      "maintained": "IPRoyal Pawns ha smesso di condividere banda nel 2026. CashPilotClub rimuove un’app quando il suo servizio chiude, e la elenca nella pagina dei <a href=\"{discontinuedUrl}\">servizi dismessi</a>."
+      "maintained": "IPRoyal Pawns ha smesso di condividere banda nel 2026. Questa riga conta le app morte che puoi ancora scegliere o configurare in ogni progetto. CashPilotClub segna un'app come morta quando il suo servizio chiude, e da quel momento rifiuta di distribuirla. La pagina dei <a href=\"{discontinuedUrl}\">servizi chiusi</a> elenca servizi che hanno chiuso, e perché.",
+      "fenceNote": "CashPilotClub isola le app per impostazione predefinita nelle nuove installazioni Docker. Un'installazione aggiornata mantiene la rete precedente finché non attivi l'isolamento nella pagina Flotta. Podman non viene isolato."
     },
     "faq": {
       "title": "Domande",
@@ -423,7 +425,7 @@
       "step1": "Scarica il file compose e avvia CashPilotClub:",
       "step2": "Mostra il token di configurazione:",
       "step3": "Apri {url} e inserisci il token. La procedura guidata fa il resto.",
-      "viewSource": "Leggi il file compose prima di eseguirlo",
+      "viewSource": "Scarica il file compose per leggerlo prima di eseguirlo",
       "images": "Il file compose fissa le immagini {ui} e {worker}.",
       "guide": "Guida completa: per iniziare"
     },
