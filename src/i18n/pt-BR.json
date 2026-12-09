@@ -929,7 +929,7 @@
     },
     "incidents": {
       "title": "Known incidents in 2026",
-      "lead": "These reports are about criminals who abused proxy software or proxy networks. None of them says that a provider ran a botnet. Some name providers that CashPilotClub supports and earns referral commissions from, so we list them here.",
+      "lead": "These reports are about botnets and the proxy networks that sold access to them. None of them says that a provider CashPilotClub supports ran a botnet. Some name providers that CashPilotClub supports and earns referral commissions from, so we list them here.",
       "caption": "Botnet and proxy incidents in 2026, with sources",
       "date": "Date",
       "event": "What happened",
@@ -939,7 +939,7 @@
         "ipidea": "Google disrupted IPIDEA, one of the largest residential proxy networks. Google warned users to be wary of apps that pay for unused bandwidth. The malware samples included PacketShare, a proxy app CashPilotClub no longer supports.",
         "ic3": "The FBI listed passive income schemes, apps that pay for your internet bandwidth, among the ways criminals get residential IP addresses.",
         "netnut": "The FBI and IRS-CI seized the domains of the NetNut proxy platform, which researchers tied to the Popa botnet of at least two million devices.",
-        "avast": "Avast counted 20.8 million blocked attacks linked to residential proxy traffic from January to September 2026, and warned that internet providers often forbid reselling a home connection.",
+        "avast": "Gen, the company behind Avast, counted 20.8 million blocked attacks on Windows computers linked to residential proxy traffic from January to mid-September 2026, and warned that internet providers often forbid reselling a home connection.",
         "xcpe": "Google and partners took down the XCPE botnet of more than 1.3 million TV boxes. The malware loaded the proxy SDKs of Honeygain (AppSalt), Traffmonetizer and EarnFM, and turned on Honeygain's SDK consent flag without asking the owner. CashPilotClub supports all three providers and earns referral commissions from them."
       },
       "sourceLabel": "Read the report"
