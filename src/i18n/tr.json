@@ -1,12 +1,12 @@
 {
   "meta": {
-    "siteName": "CashPilot",
-    "titleSuffix": "CashPilot",
-    "ogImageAlt": "CashPilot: Boşta duran donanımınızı değerlendirin, tüm ödemeleri tek bir panelde görün."
+    "siteName": "CashPilotClub",
+    "titleSuffix": "CashPilotClub",
+    "ogImageAlt": "CashPilotClub: Boşta duran donanımınızı değerlendirin, tüm ödemeleri tek bir panelde görün."
   },
   "nav": {
     "skip": "İçeriğe geç",
-    "home": "CashPilot ana sayfası",
+    "home": "CashPilotClub ana sayfası",
     "docs": "Belgeler",
     "github": "GitHub",
     "download": "İndir",
@@ -33,13 +33,13 @@
     "more": "Referans bağlantıları nasıl çalışır"
   },
   "home": {
-    "title": "CashPilot: her kazanç hizmeti, her makine, tek bir görünüm",
+    "title": "CashPilotClub: her kazanç hizmeti, her makine, tek bir görünüm",
     "description": "Bant genişliği paylaşımı, DePIN, madencilik, GPU ve depolama hizmetlerini kendi makinelerinizde çalıştıran ve tüm ödemeleri tek bir panelde gösteren ücretsiz, açık kaynaklı yazılım. Bu uygulamaları ev ağınızdan yalıtabilir; böylece internete erişirler ve başka hiçbir yere erişemezler.",
     "hero": {
       "pill": "Ücretsiz ve açık kaynak, GPL-3.0",
       "title": "Boşta duran donanımınızı değerlendirin.",
       "titleAccent": "Tüm ödemeleri tek bir panelde görün.",
-      "lead": "CashPilot; bant genişliği paylaşımı, DePIN, madencilik, GPU ve depolama uygulamalarını zaten sahip olduğunuz bilgisayarlara kurar ve her birinin size ne kadar ödediğini takip eder.",
+      "lead": "CashPilotClub; bant genişliği paylaşımı, DePIN, madencilik, GPU ve depolama uygulamalarını zaten sahip olduğunuz bilgisayarlara kurar ve her birinin size ne kadar ödediğini takip eder.",
       "claims": {
         "machines": "Tüm makineleriniz tek bir görünümde",
         "fence": "Uygulamaları ev ağınızdan uzak tutabilir",
@@ -47,12 +47,12 @@
       },
       "download": "İndir",
       "selfhost": "Docker ile kendiniz barındırın",
-      "expect": "CashPilot size ödeme yapmaz. Ödemeyi sağlayıcılar yapar. Kazanç; ülkenize, bağlantınıza ve donanımınıza bağlıdır.",
-      "imageAlt": "CashPilot paneli: bakiye, bugünkü ve bu ayki kazanç, her makinedeki hizmetler ve günlük kazanç.",
-      "imageAltMobile": "Telefonda CashPilot paneli: bakiye ile bugünkü ve bu ayki kazanç."
+      "expect": "CashPilotClub size ödeme yapmaz. Ödemeyi sağlayıcılar yapar. Kazanç; ülkenize, bağlantınıza ve donanımınıza bağlıdır.",
+      "imageAlt": "CashPilotClub paneli: bakiye, bugünkü ve bu ayki kazanç, her makinedeki hizmetler ve günlük kazanç.",
+      "imageAltMobile": "Telefonda CashPilotClub paneli: bakiye ile bugünkü ve bu ayki kazanç."
     },
     "stats": {
-      "label": "Rakamlarla CashPilot",
+      "label": "Rakamlarla CashPilotClub",
       "stars": "GitHub yıldızı",
       "pulls": "Docker indirmesi",
       "services": "desteklenen hizmet",
@@ -72,16 +72,16 @@
       "lead": "Üç adım. Bizde hesap açmanız gerekmez.",
       "steps": {
         "install": {
-          "title": "CashPilot'u kurun",
+          "title": "CashPilotClub'ı kurun",
           "text": "Bir bilgisayarda masaüstü uygulamasını kullanın. Ya da sunucuyu Docker ile bir ev sunucusunda, NAS'ta veya Raspberry Pi'de çalıştırın."
         },
         "pick": {
           "title": "Hizmetlerinizi seçin",
-          "text": "Katalogdan seçin, sağlayıcıya kaydolun ve giriş bilgilerinizi yapıştırın. Docker imajı olan her hizmeti CashPilot ayrı bir konteynerde başlatır. Diğer hizmetlerde bakiyenizi okur."
+          "text": "Katalogdan seçin, sağlayıcıya kaydolun ve giriş bilgilerinizi yapıştırın. Docker imajı olan her hizmeti CashPilotClub ayrı bir konteynerde başlatır. Diğer hizmetlerde bakiyenizi okur."
         },
         "watch": {
           "title": "Her ödemeyi takip edin",
-          "text": "CashPilot bakiyelerinizi saatte bir okur ve geçmişi saklar. Bir bakiye düştüğünde size ödeme alıp almadığınızı sorar."
+          "text": "CashPilotClub bakiyelerinizi saatte bir okur ve geçmişi saklar. Bir bakiye düştüğünde size ödeme alıp almadığınızı sorar."
         }
       }
     },
@@ -120,10 +120,10 @@
     "tour": {
       "demo": {
         "title": "İlk açılış rehberi",
-        "lead": "Demo verileriyle yeni bir CashPilot kurulumunu gösteren sessiz video.",
+        "lead": "Demo verileriyle yeni bir CashPilotClub kurulumunu gösteren sessiz video.",
         "transcript": "Rehberi oku",
         "steps": {
-          "welcome": "CashPilot’ı kurduktan sonra aç ve karşılama sihirbazını başlat.",
+          "welcome": "CashPilotClub’ı kurduktan sonra aç ve karşılama sihirbazını başlat.",
           "account": "Sunucu günlüklerindeki tek kullanımlık kurulum belirteciyle sahip hesabını oluştur.",
           "providers": "İsteğe bağlı sağlayıcı kayıtlarını gözden geçir ve devam et.",
           "services": "Hizmet ekle bölümünü aç ve kuracağın kategorileri seç."
@@ -148,12 +148,12 @@
       },
       "desktop": {
         "title": "Masaüstü uygulaması",
-        "text": "Windows, macOS veya Linux'ta bir pencerede tam panel. Zaten çalıştırdığınız bir CashPilot sunucusuna da bağlanabilir.",
-        "alt": "macOS'ta CashPilot Desktop: bakiye ile bugünkü ve bu ayki kazanç."
+        "text": "Windows, macOS veya Linux'ta bir pencerede tam panel. Zaten çalıştırdığınız bir CashPilotClub sunucusuna da bağlanabilir.",
+        "alt": "macOS'ta CashPilotClub Desktop: bakiye ile bugünkü ve bu ayki kazanç."
       },
       "android": {
         "title": "Android yardımcı uygulaması",
-        "text": "Telefonunuzdaki kazanç uygulamalarını izler ve durumlarını CashPilot sunucunuza veya masaüstü uygulamanıza bildirir.",
+        "text": "Telefonunuzdaki kazanç uygulamalarını izler ve durumlarını CashPilotClub sunucunuza veya masaüstü uygulamanıza bildirir.",
         "alt": "Android uygulamasının ana ekranı: altı kazanç uygulamasının tamamı çalışıyor ve her birinin 24 saatte kullandığı veri görünüyor."
       }
     },
@@ -176,26 +176,26 @@
         "title": "Bizde hesap gerekmez",
         "text": "Kayıt yok, e-posta yok. Yalnızca seçtiğiniz sağlayıcılara kaydolursunuz."
       },
-      "funding": "Masraflar nasıl karşılanıyor? Bazı sağlayıcı bağlantıları referans bağlantısıdır. Bunlardan biriyle kaydolursanız sağlayıcı, CashPilot projesine bir ödül ödeyebilir. Bu ödül kazancınızdan düşülmez."
+      "funding": "Masraflar nasıl karşılanıyor? Bazı sağlayıcı bağlantıları referans bağlantısıdır. Bunlardan biriyle kaydolursanız sağlayıcı, CashPilotClub projesine bir ödül ödeyebilir. Bu ödül kazancınızdan düşülmez."
     },
     "control": {
       "title": "Kontrol sizde",
-      "lead": "CashPilot sizin makinelerinizde çalışır. Ne yaptığını görebilir ve istediğiniz zaman durdurabilirsiniz.",
+      "lead": "CashPilotClub sizin makinelerinizde çalışır. Ne yaptığını görebilir ve istediğiniz zaman durdurabilirsiniz.",
       "logins": {
         "title": "Giriş bilgileriniz makinenizde kalır",
-        "text": "CashPilot bunları kendi veritabanında şifreli olarak saklar. Her giriş bilgisi yalnızca ona ihtiyaç duyan hizmete gider."
+        "text": "CashPilotClub bunları kendi veritabanında şifreli olarak saklar. Her giriş bilgisi yalnızca ona ihtiyaç duyan hizmete gider."
       },
       "containers": {
         "title": "Her hizmet kendi konteynerinde",
-        "text": "CashPilot'un başlattığı her hizmet diğerlerinden ayrı çalışır. Ek yetkileri kaldırılır ve süreç sayısı sınırlanır."
+        "text": "CashPilotClub'ın başlattığı her hizmet diğerlerinden ayrı çalışır. Ek yetkileri kaldırılır ve süreç sayısı sınırlanır."
       },
       "lan": {
         "title": "Ev ağınızdan uzak tutulur",
-        "text": "CashPilot, çalıştırdığı uygulamaları ev ağınızdan yalıtabilir; böylece internete erişirler ve başka hiçbir yere erişemezler. <a href=\"{securityUrl}\">Ev ağınızı koruma</a>."
+        "text": "CashPilotClub, çalıştırdığı uygulamaları ev ağınızdan yalıtabilir; böylece internete erişirler ve başka hiçbir yere erişemezler. <a href=\"{securityUrl}\">Ev ağınızı koruma</a>."
       },
       "stop": {
         "title": "İstediğiniz zaman durdurun",
-        "text": "Tek tıkla bir hizmeti durdurabilir veya kaldırabilirsiniz. Bir rehber, CashPilot'u tamamen nasıl kaldıracağınızı gösterir."
+        "text": "Tek tıkla bir hizmeti durdurabilir veya kaldırabilirsiniz. Bir rehber, CashPilotClub'ı tamamen nasıl kaldıracağınızı gösterir."
       },
       "ratings": "Her sağlayıcı aynı on soruya göre A'dan F'ye bir not alır ve her yanıt kaynağına bağlantı verir.",
       "ratingsLink": "Sağlayıcı notlarını görün"
@@ -243,15 +243,15 @@
       "signup": "Kaydol",
       "signupLabel": "{name} hizmetine kaydol (referans bağlantısı)",
       "signupLabelPlain": "{name} hizmetine kaydol",
-      "guideLabel": "{name} için CashPilot rehberi",
+      "guideLabel": "{name} için CashPilotClub rehberi",
       "all": "{count} hizmetin tamamı belgelerde",
       "referrals": "Tüm referans bağlantıları",
       "notStatedNote": "– işareti, katalogda bilgi olmadığını gösterir."
     },
     "compare": {
-      "title": "CashPilot ve diğer araçlar",
+      "title": "CashPilotClub ve diğer araçlar",
       "lead": "Bu hizmetlerden birkaçını çalıştıran diğer açık kaynaklı araçlarla ilgili gerçekler. {date} tarihinde kontrol edildi.",
-      "caption": "CashPilot ve diğer açık kaynaklı araçlar, özellik özellik",
+      "caption": "CashPilotClub ve diğer açık kaynaklı araçlar, özellik özellik",
       "feature": "Özellik",
       "rows": {
         "license": "Lisans",
@@ -276,7 +276,7 @@
         "partly": "Kısmen",
         "updaterHardened": "Hayır, ama güncelleyicisi kısıtlanmış"
       },
-      "security": "CashPilot'ta güvenlik her şeyden önce gelir. Başlattığı her hizmet kısıtlanmış olarak çalışır ve CashPilot bu uygulamaları ev ağınızdan yalıtabilir; böylece internete erişirler ve başka hiçbir yere erişemezler. <a href=\"{securityUrl}\">Varsayılan güvenlik ayarlarını okuyun</a>.",
+      "security": "CashPilotClub'da güvenlik her şeyden önce gelir. Başlattığı her hizmet kısıtlanmış olarak çalışır ve CashPilotClub bu uygulamaları ev ağınızdan yalıtabilir; böylece internete erişirler ve başka hiçbir yere erişemezler. <a href=\"{securityUrl}\">Varsayılan güvenlik ayarlarını okuyun</a>.",
       "more": "Her hücre için kaynak içeren tam karşılaştırma"
     },
     "faq": {
@@ -284,7 +284,7 @@
       "items": {
         "slow": {
           "q": "İnternetimi yavaşlatır mı?",
-          "a": "Yavaşlatabilir. Bant genişliği hizmetleri başka şirketlerin trafiğini bağlantınız üzerinden geçirir, bu yüzden yükleme ve indirme kapasitenizin bir kısmını kullanır. CashPilot her makinenin ağ kullanımını gösterir. Böylece en çok neyin kullandığını görüp onu durdurabilirsiniz."
+          "a": "Yavaşlatabilir. Bant genişliği hizmetleri başka şirketlerin trafiğini bağlantınız üzerinden geçirir, bu yüzden yükleme ve indirme kapasitenizin bir kısmını kullanır. CashPilotClub her makinenin ağ kullanımını gösterir. Böylece en çok neyin kullandığını görüp onu durdurabilirsiniz."
         },
         "legal": {
           "q": "Yasal mı?",
@@ -292,7 +292,7 @@
         },
         "safe": {
           "q": "Güvenli mi?",
-          "a": "Bant genişliği hizmetleri, başkalarının trafiğini IP adresiniz üzerinden geçirir. Bu yüzden önce her sağlayıcının koşullarını okuyun. CashPilot başlattığı her hizmeti kendi konteynerinde çalıştırır ve onu ev ağınızdan yalıtabilir; böylece hizmet internete erişir ve başka hiçbir yere erişemez. Başlamadan önce <a href=\"{securityUrl}\">Ev ağınızı koruma</a> rehberini okuyun."
+          "a": "Bant genişliği hizmetleri, başkalarının trafiğini IP adresiniz üzerinden geçirir. Bu yüzden önce her sağlayıcının koşullarını okuyun. CashPilotClub başlattığı her hizmeti kendi konteynerinde çalıştırır ve onu ev ağınızdan yalıtabilir; böylece hizmet internete erişir ve başka hiçbir yere erişemez. Başlamadan önce <a href=\"{securityUrl}\">Ev ağınızı koruma</a> rehberini okuyun."
         },
         "earn": {
           "q": "Ne kadar kazanırım?",
@@ -300,19 +300,19 @@
         },
         "free": {
           "q": "Neden ücretsiz?",
-          "a": "CashPilot, katkıda bulunanların geliştirdiği, GPL-3.0 lisanslı özgür bir yazılımdır. Bazı sağlayıcı bağlantıları referans bağlantısıdır ve bunlardan gelen ödüller projenin finansmanına yardımcı olur. <a href=\"{referralsUrl}\">Referans bağlantıları nasıl çalışır</a>."
+          "a": "CashPilotClub, katkıda bulunanların geliştirdiği, GPL-3.0 lisanslı özgür bir yazılımdır. Bazı sağlayıcı bağlantıları referans bağlantısıdır ve bunlardan gelen ödüller projenin finansmanına yardımcı olur. <a href=\"{referralsUrl}\">Referans bağlantıları nasıl çalışır</a>."
         },
         "docker": {
           "q": "Docker gerekli mi?",
-          "a": "Evet, CashPilot'un başlattığı hizmetler için gerekli, çünkü bunlar konteynerlerde çalışır. Masaüstü uygulaması Docker veya Podman ile çalışır ve kurulum sihirbazı Docker'ı kurmanıza yardımcı olur. Android uygulaması Docker gerektirmez, ancak bir CashPilot sunucusuna veya masaüstü uygulamasına rapor verir."
+          "a": "Evet, CashPilotClub'ın başlattığı hizmetler için gerekli, çünkü bunlar konteynerlerde çalışır. Masaüstü uygulaması Docker veya Podman ile çalışır ve kurulum sihirbazı Docker'ı kurmanıza yardımcı olur. Android uygulaması Docker gerektirmez, ancak bir CashPilotClub sunucusuna veya masaüstü uygulamasına rapor verir."
         },
         "pi": {
           "q": "Raspberry Pi'de çalışır mı?",
-          "a": "Evet, 64 bit sistemli bir Pi 3, 4 veya 5'te çalışır. Çoğu hizmet ARM için bir sürüm yayınlar ve CashPilot bir hizmeti kurmadan önce işlemcinizde çalışıp çalışmadığını kontrol eder. <a href=\"{armUrl}\">ARM üzerinde çalıştırma</a>."
+          "a": "Evet, 64 bit sistemli bir Pi 3, 4 veya 5'te çalışır. Çoğu hizmet ARM için bir sürüm yayınlar ve CashPilotClub bir hizmeti kurmadan önce işlemcinizde çalışıp çalışmadığını kontrol eder. <a href=\"{armUrl}\">ARM üzerinde çalıştırma</a>."
         },
         "data": {
-          "q": "CashPilot projesi giriş bilgilerimi veya kazancımı görür mü?",
-          "a": "Hayır. CashPilot sizin makinelerinizde çalışır ve projeye hiçbir şey göndermez. Giriş bilgileriniz kendi CashPilot kurulumunuzda, veritabanında şifreli olarak kalır. <a href=\"{privacyUrl}\">Gizlilik</a>."
+          "q": "CashPilotClub projesi giriş bilgilerimi veya kazancımı görür mü?",
+          "a": "Hayır. CashPilotClub sizin makinelerinizde çalışır ve projeye hiçbir şey göndermez. Giriş bilgileriniz kendi CashPilotClub kurulumunuzda, veritabanında şifreli olarak kalır. <a href=\"{privacyUrl}\">Gizlilik</a>."
         }
       }
     },
@@ -325,9 +325,9 @@
     }
   },
   "download": {
-    "title": "CashPilot'u indirin",
-    "metaTitle": "Windows, macOS, Linux, Android ve Docker için CashPilot'u indirin",
-    "description": "Windows, macOS, Linux ve Android için ücretsiz CashPilot indirmeleri ile ev sunucuları, NAS ve Raspberry Pi için Docker sunucusu. Hesap gerekmez.",
+    "title": "CashPilotClub'ı indirin",
+    "metaTitle": "Windows, macOS, Linux, Android ve Docker için CashPilotClub'ı indirin",
+    "description": "Windows, macOS, Linux ve Android için ücretsiz CashPilotClub indirmeleri ile ev sunucuları, NAS ve Raspberry Pi için Docker sunucusu. Hesap gerekmez.",
     "lead": "Sisteminizi seçin. Tüm indirmeler ücretsizdir. Hesap yok, e-posta yok, kayıt yok.",
     "pickerLabel": "Sisteminizi seçin",
     "detected": "Sisteminiz",
@@ -363,8 +363,8 @@
     },
     "runtime": "Hizmetler konteynerlerde çalışır. Uygulama Docker veya Podman ile çalışır. Docker yüklü değilse kurulum sihirbazı kurmanıza yardımcı olur.",
     "windows": {
-      "metaTitle": "Windows için CashPilot'u indirin",
-      "title": "Windows için CashPilot Desktop",
+      "metaTitle": "Windows için CashPilotClub'ı indirin",
+      "title": "Windows için CashPilotClub Desktop",
       "installer": "Yükleyiciyi indir",
       "installerType": "Yükleyici (.exe)",
       "portable": "Taşınabilir sürüm",
@@ -376,8 +376,8 @@
       "verify": "PowerShell'de:"
     },
     "macos": {
-      "metaTitle": "macOS için CashPilot'u indirin",
-      "title": "macOS için CashPilot Desktop",
+      "metaTitle": "macOS için CashPilotClub'ı indirin",
+      "title": "macOS için CashPilotClub Desktop",
       "button": "Mac için indir",
       "type": "Zip dosyası",
       "arch": "Apple silicon (M1 ve sonrası).",
@@ -387,33 +387,33 @@
       "verify": "Terminal'de:"
     },
     "linux": {
-      "metaTitle": "Linux için CashPilot'u indirin",
-      "title": "Linux için CashPilot Desktop",
+      "metaTitle": "Linux için CashPilotClub'ı indirin",
+      "title": "Linux için CashPilotClub Desktop",
       "button": "Linux için indir",
       "type": "tar.gz arşivi",
       "arch": "x86_64 (64 bit PC).",
       "minimum": "glibc 2.34 veya daha yenisi gerekir: Ubuntu 22.04, Debian 12 ya da daha yenisi.",
-      "requires": "GTK 3 ve WebKitGTK 4.1 gerekir. Arşivi açın ve CashPilot Desktop'ı çalıştırın.",
+      "requires": "GTK 3 ve WebKitGTK 4.1 gerekir. Arşivi açın ve CashPilotClub Desktop'ı çalıştırın.",
       "server": "Bir sunucu veya Raspberry Pi mi kuruyorsunuz? <a href=\"{dockerUrl}\">Docker kullanın</a>.",
       "verify": "Bir terminalde:"
     },
     "android": {
-      "metaTitle": "Android için CashPilot'u indirin",
-      "title": "Android için CashPilot",
+      "metaTitle": "Android için CashPilotClub'ı indirin",
+      "title": "Android için CashPilotClub",
       "button": "APK'yı indir",
       "type": "APK dosyası",
       "requires": "Android 8.0 veya daha yenisi. Telefonunuz, tarayıcınızdan yükleme yapılmasına izin vermenizi ister.",
-      "what": "Android uygulaması telefonunuzdaki kazanç uygulamalarını izler ve durumlarını CashPilot sunucunuza veya masaüstü uygulamanıza bildirir. Rapor verebilmesi için bunlardan birine ihtiyaç duyar.",
+      "what": "Android uygulaması telefonunuzdaki kazanç uygulamalarını izler ve durumlarını CashPilotClub sunucunuza veya masaüstü uygulamanıza bildirir. Rapor verebilmesi için bunlardan birine ihtiyaç duyar.",
       "qr": "APK'yı indirmek için telefonunuzla tarayın.",
       "qrAlt": "Android APK indirme bağlantısının QR kodu",
       "stores": "Google Play'de yok. F-Droid: yakında."
     },
     "docker": {
-      "metaTitle": "CashPilot'u Docker ile kendiniz barındırın",
-      "title": "Docker ile CashPilot sunucusu",
+      "metaTitle": "CashPilotClub'ı Docker ile kendiniz barındırın",
+      "title": "Docker ile CashPilotClub sunucusu",
       "lead": "Ev sunucusu, NAS, Raspberry Pi veya sürekli açık kalan herhangi bir makine için. Paneli bir tarayıcıda açarsınız.",
       "requires": "Docker ve Compose gerekir. Linux, macOS veya Windows üzerinde, amd64 veya arm64.",
-      "step1": "Compose dosyasını indirin ve CashPilot'u başlatın:",
+      "step1": "Compose dosyasını indirin ve CashPilotClub'ı başlatın:",
       "step2": "Kurulum token'ını görüntüleyin:",
       "step3": "{url} adresini açın ve token'ı girin. Gerisini kurulum sihirbazı halleder.",
       "viewSource": "Çalıştırmadan önce compose dosyasını okuyun",
@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Community Applications'tan iki CashPilot şablonunu kurun.",
+          "text": "Community Applications'tan iki CashPilotClub şablonunu kurun.",
           "skills": "Unraid'in Apps sekmesini kullanmak yeterli",
           "tools": "Bir Unraid sunucusu"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "CashPilot'u Discover Apps içinde, community train'de bulun.",
+          "text": "CashPilotClub'ı Discover Apps içinde, community train'de bulun.",
           "skills": "TrueNAS uygulamalar sayfasını kullanmak yeterli",
           "tools": "Bir TrueNAS SCALE sunucusu"
         },
@@ -471,13 +471,13 @@
       "tools": "Gereken araçlar",
       "desktop": {
         "title": "Masaüstü uygulaması",
-        "text": "Bilgisayarınızda bir pencerede CashPilot. Hizmetleri o bilgisayarda çalıştırır ve paneli gösterir.",
+        "text": "Bilgisayarınızda bir pencerede CashPilotClub. Hizmetleri o bilgisayarda çalıştırır ve paneli gösterir.",
         "skills": "Gerekmez",
         "tools": "Sürekli açık kalan bir Windows, Mac veya Linux bilgisayar"
       },
       "server": {
         "title": "Docker ile sunucu",
-        "text": "Bir ev sunucusunda, NAS'ta veya Raspberry Pi'de CashPilot. Birden çok makineyi tek bir panelden yönetebilir.",
+        "text": "Bir ev sunucusunda, NAS'ta veya Raspberry Pi'de CashPilotClub. Birden çok makineyi tek bir panelden yönetebilir.",
         "skills": "Temel terminal kullanımı",
         "tools": "Docker kurulu, sürekli açık bir makine"
       },
@@ -485,30 +485,30 @@
         "title": "Android yardımcı uygulaması",
         "text": "Telefonunuzdaki kazanç uygulamalarını izler ve telefonu panelinize ekler.",
         "skills": "Gerekmez",
-        "tools": "Bir Android telefon ve bir CashPilot sunucusu veya masaüstü uygulaması"
+        "tools": "Bir Android telefon ve bir CashPilotClub sunucusu veya masaüstü uygulaması"
       }
     },
     "more": {
       "title": "Diğer bağlantı yolları",
       "mcp": {
         "title": "Yapay zekâ asistanları için MCP sunucusu",
-        "text": "Bir yapay zekâ asistanının CashPilot durumunuzu ve kazancınızı okumasını sağlar. Sürüm {version}; Windows, macOS ve Linux için."
+        "text": "Bir yapay zekâ asistanının CashPilotClub durumunuzu ve kazancınızı okumasını sağlar. Sürüm {version}; Windows, macOS ve Linux için."
       },
       "ha": {
         "title": "Home Assistant entegrasyonu",
-        "text": "CashPilot kazancınızı ve hizmetlerinizi Home Assistant'ta gösterir."
+        "text": "CashPilotClub kazancınızı ve hizmetlerinizi Home Assistant'ta gösterir."
       }
     }
   },
   "hardware": {
-    "title": "CashPilot için donanım",
-    "metaTitle": "CashPilot çalıştıran donanım",
-    "description": "CashPilot ve kazanç uygulamalarını hangi donanımın çalıştırdığı ve yeni bir cihazın kendini amorti edip edemeyeceğini nasıl kontrol edeceğiniz.",
+    "title": "CashPilotClub için donanım",
+    "metaTitle": "CashPilotClub çalıştıran donanım",
+    "description": "CashPilotClub ve kazanç uygulamalarını hangi donanımın çalıştırdığı ve yeni bir cihazın kendini amorti edip edemeyeceğini nasıl kontrol edeceğiniz.",
     "lead": "Yeni donanıma ihtiyacınız yok. Zaten gün boyu açık olan bir makine, kazanç uygulamalarını çalıştırmak için en ucuz yerdir. Bir cihazı yalnızca rakamlar sizin için tutarsa satın alın.",
     "buyAt": "Satın alın:",
     "check": {
       "title": "Satın almadan önce rakamları kontrol edin",
-      "p1": "Çoğu cihaz kendini hiçbir zaman amorti etmez. CashPilot hiçbir kazanç vaat etmez ve bu sayfadaki hiçbir şey tipik bir sonuç değildir.",
+      "p1": "Çoğu cihaz kendini hiçbir zaman amorti etmez. CashPilotClub hiçbir kazanç vaat etmez ve bu sayfadaki hiçbir şey tipik bir sonuç değildir.",
       "p2": "Satın almadan önce cihazın elektrik maliyetini tahmin edin. Prizden çektiği gücü watt cinsinden 730 saatle çarpın, 1.000'e bölün ve kWh başına fiyatınızla çarpın. Örneğin 10 W'lık bir cihaz ayda 7,3 kWh kullanır; bu da kWh başına 0,30 fiyatla 2,19 tutar. Bu maliyeti cihazın kazanmasını beklediğiniz tutarla karşılaştırın ve satıcının kazanç rakamlarını en iyi durum olarak görün. Cihaz çalışmaya başlayınca, prizden çektiği gücü Filo sayfasındaki Makineler tablosunda cihazın satırına girin. <a href=\"{runningCostsUrl}\">Çalıştırma maliyetleri</a> bölümü bu maliyeti cihazın gerçekte kazandığı tutarla karşılaştırır ve cihazın başa baş noktasına geldiği elektrik fiyatını gösterir."
     },
     "items": {
@@ -518,40 +518,40 @@
       },
       "pi": {
         "title": "Raspberry Pi ve diğer ARM kartları",
-        "text": "Küçük bir ARM kartı az güç çeker ve CashPilot worker'ını çalıştırır. Her kazanç uygulamasının ARM için bir imajı yoktur. Satın almadan önce <a href=\"{armUrl}\">ARM'de çalışan hizmetlerin listesine</a> bakın."
+        "text": "Küçük bir ARM kartı az güç çeker ve CashPilotClub worker'ını çalıştırır. Her kazanç uygulamasının ARM için bir imajı yoktur. Satın almadan önce <a href=\"{armUrl}\">ARM'de çalışan hizmetlerin listesine</a> bakın."
       },
       "minipc": {
         "title": "x86 işlemcili bir mini PC",
-        "text": "Küçük bir mini PC, örneğin Intel N100 işlemcili bir model, GPU gerektirenler dışında CashPilot'un dağıttığı her hizmeti çalıştırır. Prizden çektiği gücü ölçün: bu; modele, güç kaynağına ve disklere bağlıdır."
+        "text": "Küçük bir mini PC, örneğin Intel N100 işlemcili bir model, GPU gerektirenler dışında CashPilotClub'ın dağıttığı her hizmeti çalıştırır. Prizden çektiği gücü ölçün: bu; modele, güç kaynağına ve disklere bağlıdır."
       },
       "bitaxe": {
         "title": "Bitaxe ve diğer küçük Bitcoin madencileri",
-        "text": "Küçük bir madenciyle solo madencilik bir piyangodur. 1,2 TH/s hızındaki bir madencinin bir yılda blok bulma şansı yaklaşık 16.000'de 1'dir. Bu rakam, madencinin bir yıldaki hash sayısını bir bloğun gerektirdiği hash sayısına (zorluk × 2³²) bölerek elde edilir. <a href=\"https://mempool.space/mining\">mempool.space</a> sitesinin 27 Kasım 2026'da gösterdiği ağ zorluğunu (145,09 T) kullanır. Sahiplerin çoğu hiçbir zaman blok bulamaz. Bunun yerine bir havuz küçük ve düzenli tutarlar öder. CashPilot, ağınızdaki <a href=\"{miningDevicesUrl}\">Bitaxe ve diğer AxeOS madencilerini</a> okur."
+        "text": "Küçük bir madenciyle solo madencilik bir piyangodur. 1,2 TH/s hızındaki bir madencinin bir yılda blok bulma şansı yaklaşık 16.000'de 1'dir. Bu rakam, madencinin bir yıldaki hash sayısını bir bloğun gerektirdiği hash sayısına (zorluk × 2³²) bölerek elde edilir. <a href=\"https://mempool.space/mining\">mempool.space</a> sitesinin 27 Kasım 2026'da gösterdiği ağ zorluğunu (145,09 T) kullanır. Sahiplerin çoğu hiçbir zaman blok bulamaz. Bunun yerine bir havuz küçük ve düzenli tutarlar öder. CashPilotClub, ağınızdaki <a href=\"{miningDevicesUrl}\">Bitaxe ve diğer AxeOS madencilerini</a> okur."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect, Deeper Network üzerinde kazanç sağlayan bir yönlendiricidir. Önce cihazı yaklaşık $200 ile $500 arasında bir fiyata satın alırsınız. CashPilot onu çalıştırmaz ve okumaz. CashPilot katalogu, cihazın ayda {low} ile {high} arası kazanmasını bekliyor; ödeme, fiyatı düşebilen bir token olan {token} ile yapılır. Ödüller ayrıca yavaş artan bir kredi puanına da bağlıdır. Cihaz kendini hiçbir zaman amorti etmeyebilir."
+        "text": "Deeper Connect, Deeper Network üzerinde kazanç sağlayan bir yönlendiricidir. Önce cihazı yaklaşık $200 ile $500 arasında bir fiyata satın alırsınız. CashPilotClub onu çalıştırmaz ve okumaz. CashPilotClub katalogu, cihazın ayda {low} ile {high} arası kazanmasını bekliyor; ödeme, fiyatı düşebilen bir token olan {token} ile yapılır. Ödüller ayrıca yavaş artan bir kredi puanına da bağlıdır. Cihaz kendini hiçbir zaman amorti etmeyebilir."
       },
       "devices": {
         "title": "Diğer ağlar için cihazlar",
-        "text": "Bazı ağlar, dışarıya veya pencereye koyduğunuz bir cihaz için ödeme yapar; örneğin bir WeatherXM hava istasyonu veya bir GEODNET uydu baz istasyonu. CashPilot bu cihazları çalıştırmaz ve okumaz. Bunlar için ölçülmüş bir amorti süremiz yok. Ödülleri, cihazı nereye koyduğunuza ve yakınında kaç başka cihaz olduğuna bağlıdır. Ödüller her ağın kendi token'ı ile gelir ve bu token'ın fiyatı düşebilir."
+        "text": "Bazı ağlar, dışarıya veya pencereye koyduğunuz bir cihaz için ödeme yapar; örneğin bir WeatherXM hava istasyonu veya bir GEODNET uydu baz istasyonu. CashPilotClub bu cihazları çalıştırmaz ve okumaz. Bunlar için ölçülmüş bir amorti süremiz yok. Ödülleri, cihazı nereye koyduğunuza ve yakınında kaç başka cihaz olduğuna bağlıdır. Ödüller her ağın kendi token'ı ile gelir ve bu token'ın fiyatı düşebilir."
       }
     },
     "deeperLink": "Deeper Connect mağazası",
     "deeperDisclosure": "Bu bağlantı üzerinden satın alırsanız Deeper projeye komisyon öder. Bu, ödediğiniz fiyatı artırmaz.",
     "how": {
       "title": "Mağaza bağlantılarını nasıl seçiyoruz",
-      "p1": "Her mağaza bağlantısı mağazanın kendi sayfasına gider ve mağazalar alfabetik sırayla gösterilir. Projenin bir mağazayla ortaklık kodu varsa o mağazanın bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz doğrudan bir bağlantı bulunur. İkisi de aynı sayfayı açar. CashPilot katalogundaki bir hizmete, örneğin Deeper Network'e giden bağlantı her zaman projenin referans kodunu taşır. Komisyon; ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
+      "p1": "Her mağaza bağlantısı mağazanın kendi sayfasına gider ve mağazalar alfabetik sırayla gösterilir. Projenin bir mağazayla ortaklık kodu varsa o mağazanın bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz doğrudan bir bağlantı bulunur. İkisi de aynı sayfayı açar. CashPilotClub katalogundaki bir hizmete, örneğin Deeper Network'e giden bağlantı her zaman projenin referans kodunu taşır. Komisyon; ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
     }
   },
   "vps": {
-    "title": "VPS üzerinde CashPilot",
-    "metaTitle": "CashPilot'u bir VPS üzerinde çalıştırın",
+    "title": "VPS üzerinde CashPilotClub",
+    "metaTitle": "CashPilotClub'ı bir VPS üzerinde çalıştırın",
     "description": "Hangi kazanç uygulamalarının VPS kabul ettiği, kirasını kazancıyla nasıl karşılaştıracağınız ve barındırma firmasının koşullarında neleri kontrol etmeniz gerektiği.",
-    "lead": "VPS, bir barındırma firmasından kiraladığınız sanal bir sunucudur. CashPilot worker'ını çalıştırabilir. Bant genişliği kazanç uygulamalarının çoğu barındırma IP'lerini reddeder, bu yüzden VPS üzerinde yalnızca bazı hizmetler kazanç sağlar.",
+    "lead": "VPS, bir barındırma firmasından kiraladığınız sanal bir sunucudur. CashPilotClub worker'ını çalıştırabilir. Bant genişliği kazanç uygulamalarının çoğu barındırma IP'lerini reddeder, bu yüzden VPS üzerinde yalnızca bazı hizmetler kazanç sağlar.",
     "rent": {
       "title": "Kirayı hesaba katın",
-      "p1": "Bir VPS her ay sabit bir ücrete mal olur ve kolayca bundan daha az kazanabilir. CashPilot hiçbir kazanç vaat etmez ve bu sayfadaki hiçbir şey tipik bir sonuç değildir.",
+      "p1": "Bir VPS her ay sabit bir ücrete mal olur ve kolayca bundan daha az kazanabilir. CashPilotClub hiçbir kazanç vaat etmez ve bu sayfadaki hiçbir şey tipik bir sonuç değildir.",
       "p2": "Ücreti, Filo sayfasında makinenin satırına kira olarak girin. <a href=\"{runningCostsUrl}\">Çalıştırma maliyetleri</a> bölümü kirayı makinenin kazancından düşer ve net tutarı gösterir."
     },
     "hosts": {
@@ -573,7 +573,7 @@
     },
     "services": {
       "title": "VPS kabul eden hizmetler",
-      "lead": "{date} itibarıyla CashPilot kataloğu, veri merkezi IP'sinde kazanç sağlayan ve GPU gerektirmeyen {count} hizmet listeliyor. Bir hizmetin altındaki not katalogdan gelir. Diğer hizmetler bir ev bağlantısı, GPU ya da Docker'da çalışmayan bir uygulama gerektirir.",
+      "lead": "{date} itibarıyla CashPilotClub kataloğu, veri merkezi IP'sinde kazanç sağlayan ve GPU gerektirmeyen {count} hizmet listeliyor. Bir hizmetin altındaki not katalogdan gelir. Diğer hizmetler bir ev bağlantısı, GPU ya da Docker'da çalışmayan bir uygulama gerektirir.",
       "link": "Kaydol",
       "guide": "Rehber"
     },
@@ -589,7 +589,7 @@
   "cashOut": {
     "title": "Token'larınızı satarak para çekin",
     "metaTitle": "Kazandığınız token'ları nerede satabilirsiniz",
-    "description": "Nerede yaşarsanız yaşayın, CashPilot kullanıcılarının kazandığı token'ları satmadan önce neleri kontrol etmeniz gerektiği ve AB'de bunları MiCA yetkisine sahip hangi platformların sattığı.",
+    "description": "Nerede yaşarsanız yaşayın, CashPilotClub kullanıcılarının kazandığı token'ları satmadan önce neleri kontrol etmeniz gerektiği ve AB'de bunları MiCA yetkisine sahip hangi platformların sattığı.",
     "lead": "Bazı kazanç uygulamaları kendi token'larıyla veya Bitcoin ile ödeme yapar. Bu sayfa {tokens} konusunu ele alır: nerede yaşarsanız yaşayın birini satmadan önce neleri kontrol etmeniz gerektiği ve AB'de her birini hangi platformların sattığı.",
     "risk": {
       "title": "Risk uyarısı",
@@ -600,7 +600,7 @@
       "licensed": "Ülkenizin kripto hizmetleri için lisans verdiği bir platform kullanın. Finansal düzenleyici kurumunuz bunların herkese açık bir sicilini tutar.",
       "network": "Platformun, token'ı göndereceğiniz ağda listelediğini kontrol edin. Yanlış ağda gönderilen bir token kaybolabilir.",
       "small": "Önce küçük bir miktar gönderin, o ulaştıktan sonra kalanını gönderin.",
-      "tax": "Birçok ülkede token satışı vergiye tabidir. CashPilot, vergi kayıtlarınız için <a href=\"{incomeExportUrl}\">kazandıklarınızı dışa aktarabilir</a>."
+      "tax": "Birçok ülkede token satışı vergiye tabidir. CashPilotClub, vergi kayıtlarınız için <a href=\"{incomeExportUrl}\">kazandıklarınızı dışa aktarabilir</a>."
     },
     "eu": {
       "title": "AB'de",
@@ -630,9 +630,9 @@
   },
   "referrals": {
     "title": "Referans bağlantıları",
-    "metaTitle": "CashPilot referans bağlantıları ve nasıl çalıştıkları",
-    "description": "CashPilot referans kodu taşıyan tüm sağlayıcı bağlantıları ve bunların sizin için ne anlama geldiği.",
-    "lead": "Bu sayfa, CashPilot referans kodu taşıyan tüm sağlayıcı bağlantılarını ve her birinin sizin için ne anlama geldiğini listeler.",
+    "metaTitle": "CashPilotClub referans bağlantıları ve nasıl çalıştıkları",
+    "description": "CashPilotClub referans kodu taşıyan tüm sağlayıcı bağlantıları ve bunların sizin için ne anlama geldiği.",
+    "lead": "Bu sayfa, CashPilotClub referans kodu taşıyan tüm sağlayıcı bağlantılarını ve her birinin sizin için ne anlama geldiğini listeler.",
     "howTitle": "Referans bağlantıları nasıl çalışır",
     "how2": "Bazı sağlayıcılar bağlantıyla kaydolduğunuzda size de bir bonus verir. Katalogda yer alıyorsa bunu gösteriyoruz.",
     "count": "{count} sağlayıcı, {date} tarihli katalogdan.",
@@ -644,8 +644,8 @@
     "codeEntry": "Bağlantı kodu iletmez. Uygulama referans kodu istediğinde {code} yazın.",
     "codeReferral": "Kayıt formu referans kodu isterse {code} yazın.",
     "codeCoupon": "Ödeme sırasında {code} kupon kodunu yazın.",
-    "guide": "CashPilot rehberi",
-    "guideLabel": "{name} için CashPilot rehberi",
+    "guide": "CashPilotClub rehberi",
+    "guideLabel": "{name} için CashPilotClub rehberi",
     "toc": "Bir gruba git",
     "tocCount": "{count} referans bağlantılı",
     "caption": "{group}: referans bağlantıları ve her birinin sağladıkları",
@@ -655,8 +655,8 @@
   "privacy": {
     "title": "Gizlilik",
     "metaTitle": "Gizlilik",
-    "description": "Bu site, kendi sunucumuzda barındırılan Umami ile çerez kullanmadan ziyaretleri sayar. CashPilot uygulamaları projeye kullanım verisi göndermez.",
-    "lead": "Bu site, kendi sunucumuzda barındırılan Umami ile çerez kullanmadan ziyaretleri sayar. CashPilot uygulamaları projeye kullanım verisi göndermez.",
+    "description": "Bu site, kendi sunucumuzda barındırılan Umami ile çerez kullanmadan ziyaretleri sayar. CashPilotClub uygulamaları projeye kullanım verisi göndermez.",
+    "lead": "Bu site, kendi sunucumuzda barındırılan Umami ile çerez kullanmadan ziyaretleri sayar. CashPilotClub uygulamaları projeye kullanım verisi göndermez.",
     "site": {
       "title": "Bu web sitesi",
       "p1": "Bu site, kendi sunucumuzda barındırılan Umami ile çerez kullanmadan ziyaretleri sayar.",
@@ -664,14 +664,14 @@
       "p3": "Bu siteyi GitHub Pages barındırır ve trafiği Cloudflare üzerinden geçer. Her ikisi de güvenlik için her ziyaretin IP adresini kaydedebilir. Cloudflare ayrıca tarayıcınızdan ağ hatalarını kendisine bildirmesini isteyebilir. <a href=\"{githubPrivacyUrl}\">GitHub gizlilik bildirimini</a> ve <a href=\"{cloudflarePrivacyUrl}\">Cloudflare gizlilik politikasını</a> okuyun."
     },
     "apps": {
-      "title": "CashPilot uygulamaları",
-      "p1": "Web sunucusu, masaüstü uygulaması ve Android uygulamasında telemetri yoktur. CashPilot projesine hiçbir şey göndermezler.",
-      "p2": "Giriş bilgileriniz ve kazancınız kendi CashPilot kurulumunuzda kalır. Uygulamalar yalnızca ihtiyaç duydukları hizmetlere bağlanır: kurduğunuz sağlayıcılar, yeni sürüm kontrolü için GitHub, herkese açık IP ve döviz kuru hizmetleri ve zincir üstü bakiyeler için blokzincir gezginleri.",
+      "title": "CashPilotClub uygulamaları",
+      "p1": "Web sunucusu, masaüstü uygulaması ve Android uygulamasında telemetri yoktur. CashPilotClub projesine hiçbir şey göndermezler.",
+      "p2": "Giriş bilgileriniz ve kazancınız kendi CashPilotClub kurulumunuzda kalır. Uygulamalar yalnızca ihtiyaç duydukları hizmetlere bağlanır: kurduğunuz sağlayıcılar, yeni sürüm kontrolü için GitHub, herkese açık IP ve döviz kuru hizmetleri ve zincir üstü bakiyeler için blokzincir gezginleri.",
       "p3": "Şu anda web paneli yazı tiplerini Google Fonts'tan, grafik kütüphanesini de jsDelivr'den yükler. Belgeler <a href=\"{comparisonUrl}\">tüm giden bağlantıları</a> ve isteğe bağlı olanların nasıl kapatılacağını listeler."
     },
     "providers": {
       "title": "Sağlayıcılar",
-      "p1": "Bir sağlayıcıya kaydolduğunuzda o sağlayıcının kendi gizlilik politikası geçerlidir. Referans bağlantısı, sağlayıcıya CashPilot üzerinden geldiğinizi bildirir."
+      "p1": "Bir sağlayıcıya kaydolduğunuzda o sağlayıcının kendi gizlilik politikası geçerlidir. Referans bağlantısı, sağlayıcıya CashPilotClub üzerinden geldiğinizi bildirir."
     },
     "contact": {
       "title": "İletişim",
@@ -681,7 +681,7 @@
   "disclaimer": {
     "title": "Sorumluluk reddi",
     "metaTitle": "Sorumluluk reddi",
-    "description": "CashPilot finansal veya hukuki tavsiye vermez, kazanç vaat etmez ve hizmetlerini çalıştırdığı sağlayıcıların bir parçası değildir.",
+    "description": "CashPilotClub finansal veya hukuki tavsiye vermez, kazanç vaat etmez ve hizmetlerini çalıştırdığı sağlayıcıların bir parçası değildir.",
     "lead": "Başlamadan önce lütfen bunu okuyun.",
     "items": {
       "advice": {
@@ -698,15 +698,15 @@
       },
       "providers": {
         "title": "Bağımsız sağlayıcılar",
-        "text": "Sağlayıcılar ayrı şirketlerdir. CashPilot onların bir parçası değildir ve koşullarını, ödemelerini veya hesaplarla ilgili kararlarını kontrol edemez. Bazı sağlayıcılar projeye referans ödülü öder."
+        "text": "Sağlayıcılar ayrı şirketlerdir. CashPilotClub onların bir parçası değildir ve koşullarını, ödemelerini veya hesaplarla ilgili kararlarını kontrol edemez. Bazı sağlayıcılar projeye referans ödülü öder."
       },
       "warranty": {
         "title": "Garanti yoktur",
-        "text": "CashPilot, GPL-3.0-or-later lisansı altında özgür bir yazılımdır. Lisansın 15. ve 16. bölümlerinde belirtildiği gibi hiçbir garanti olmadan sunulur."
+        "text": "CashPilotClub, GPL-3.0-or-later lisansı altında özgür bir yazılımdır. Lisansın 15. ve 16. bölümlerinde belirtildiği gibi hiçbir garanti olmadan sunulur."
       },
       "trademarks": {
         "title": "Ticari markalar",
-        "text": "Sağlayıcı ve platform adları ile logoları sahiplerine aittir. Burada yalnızca CashPilot'un neyle çalıştığını belirtmek için kullanılırlar."
+        "text": "Sağlayıcı ve platform adları ile logoları sahiplerine aittir. Burada yalnızca CashPilotClub'ın neyle çalıştığını belirtmek için kullanılırlar."
       }
     }
   },
@@ -726,23 +726,26 @@
     "referrals": "Referans bağlantıları",
     "privacy": "Gizlilik",
     "disclaimer": "Sorumluluk reddi",
-    "web": "CashPilot sunucusu",
-    "desktop": "CashPilot Desktop",
-    "android": "Android için CashPilot",
+    "web": "CashPilotClub sunucusu",
+    "desktop": "CashPilotClub Desktop",
+    "android": "Android için CashPilotClub",
     "mcp": "MCP sunucusu",
     "feed": "Sürüm akışı",
     "x": "X: {handle}",
     "agents": "Yapay zekâ ajanları için",
     "contact": "İletişim",
     "legal": "Yerel yasaları ve internet sağlayıcınızın koşullarını kontrol edin. Finansal tavsiye değildir.",
-    "credit": "CashPilot'a katkıda bulunanlar tarafından geliştirilmiştir. GPL-3.0-or-later lisanslı özgür yazılım.",
+    "credit": "CashPilotClub'a katkıda bulunanlar tarafından geliştirilmiştir. GPL-3.0-or-later lisanslı özgür yazılım.",
     "hardware": "Donanım",
     "vps": "VPS barındırma",
     "cashOut": "Para çekme",
     "pulse": "Sağlayıcı Nabzı",
     "secureSetup": "Güvenli kurulum",
     "trademark": "Ticari marka",
-    "proxies": "Proxy'ler"
+    "proxies": "Proxy'ler",
+    "discussions": "GitHub Discussions",
+    "discord": "Discord",
+    "renamed": "CashPilot'un yeni adı CashPilotClub."
   },
   "categories": {
     "bandwidth": "Bant genişliği paylaşımı",
@@ -768,7 +771,7 @@
   },
   "secureSetup": {
     "title": "Kurulumunuzu güvenceye alın",
-    "metaTitle": "CashPilot için donanım cüzdanları ve gizlilik",
+    "metaTitle": "CashPilotClub için donanım cüzdanları ve gizlilik",
     "description": "Kripto ödemelerini bir donanım cüzdanında saklama, sağlayıcı hesaplarını ayrı tutma ve kazanç uygulaması çalıştıran makinelerde VPN yasaklarından kaçınma.",
     "lead": "Kazandığınız kriptoyu borsalarda tutmayın, her sağlayıcı için ayrı kimlik bilgileri kullanın ve kazanç uygulaması çalıştıran makineleri bir bariyerle ev ağınızdan ayırın.",
     "vpnWarning": {
@@ -799,10 +802,10 @@
   "pulse": {
     "title": "Sağlayıcı Nabzı",
     "metaTitle": "Sağlayıcı Nabzı: hâlâ ödüyor mu?",
-    "description": "CashPilot kataloğundaki her etkin sağlayıcı için ödeme doğrulama durumu, ödeme varlıkları ve inceleme tarihleri.",
-    "lead": "Bir sağlayıcı hâlâ ödüyor mu? Bu sayfa, CashPilot kataloğundaki ödeme doğrulama durumunu, ödeme varlık türlerini ve inceleme tarihlerini gösterir. Burada hiçbir özel kazanç rakamı veya dolar tutarı yayımlanmaz.",
+    "description": "CashPilotClub kataloğundaki her etkin sağlayıcı için ödeme doğrulama durumu, ödeme varlıkları ve inceleme tarihleri.",
+    "lead": "Bir sağlayıcı hâlâ ödüyor mu? Bu sayfa, CashPilotClub kataloğundaki ödeme doğrulama durumunu, ödeme varlık türlerini ve inceleme tarihlerini gösterir. Burada hiçbir özel kazanç rakamı veya dolar tutarı yayımlanmaz.",
     "scope": {
-      "projectPayout": "CashPilot’a yapılan bir ödemenin doğrulanması, projenin sağlayıcıdan en az bir ödeme aldığını teyit ettiği anlamına gelir.",
+      "projectPayout": "CashPilotClub’a yapılan bir ödemenin doğrulanması, projenin sağlayıcıdan en az bir ödeme aldığını teyit ettiği anlamına gelir.",
       "title": "Bu tablo neyi gösteriyor",
       "p1": "Her satır katalogdaki ödeme değerlendirmesini, ödeme varlığını veya yöntemini ve son inceleme tarihini gösterir. Kazanç ülkeye ve bağlantıya göre büyük farklılık gösterir ve tipik bir değer olarak sunulmaz.",
       "p2": "Durum kararları yayımlanmış <a href=\"{ratingsUrl}\">derecelendirme yöntemine</a> göre verilir. Bildirmek istediğiniz yakın tarihli bir ödeme onayı veya gecikmiş bir ödeme mi var? <a href=\"{discussionsUrl}\">GitHub Discussions</a> üzerinden paylaşın."
@@ -821,8 +824,8 @@
       "unconfirmed": "Kayıt yok"
     },
     "table": {
-      "projectPayout": "CashPilot’a ödeme",
-      "caption": "Etkin CashPilot sağlayıcıları için ödeme doğrulama durumu",
+      "projectPayout": "CashPilotClub’a ödeme",
+      "caption": "Etkin CashPilotClub sağlayıcıları için ödeme doğrulama durumu",
       "provider": "Sağlayıcı",
       "status": "Ödeme durumu",
       "asset": "Ödeme varlığı / yöntemi",
@@ -838,29 +841,29 @@
     }
   },
   "proxies": {
-    "title": "CashPilot için proxy'ler",
-    "metaTitle": "CashPilot için ev ve ISP proxy'leri",
-    "description": "CashPilot ile ne zaman ev veya ISP proxy'si kullanılmalı, hangi bant genişliği uygulamaları proxy'leri yasaklıyor ve maliyet ile yasaklanma riski arasındaki ödünleşimler.",
-    "lead": "CashPilot, desteklenen kazanç uygulamalarının ek kopyalarını bir SOCKS5 veya HTTP CONNECT proxy'si ya da bir Tailscale çıkış düğümü üzerinden yönlendirebilir. Bir proxy için ödeme yapmadan önce her sağlayıcının koşullarını ve aylık maliyeti kontrol edin.",
+    "title": "CashPilotClub için proxy'ler",
+    "metaTitle": "CashPilotClub için ev ve ISP proxy'leri",
+    "description": "CashPilotClub ile ne zaman ev veya ISP proxy'si kullanılmalı, hangi bant genişliği uygulamaları proxy'leri yasaklıyor ve maliyet ile yasaklanma riski arasındaki ödünleşimler.",
+    "lead": "CashPilotClub, desteklenen kazanç uygulamalarının ek kopyalarını bir SOCKS5 veya HTTP CONNECT proxy'si ya da bir Tailscale çıkış düğümü üzerinden yönlendirebilir. Bir proxy için ödeme yapmadan önce her sağlayıcının koşullarını ve aylık maliyeti kontrol edin.",
     "warning": {
       "title": "Birçok bant genişliği uygulaması proxy'leri yasaklar",
-      "text": "Proxy'leri veya VPN'leri yasaklayan bir kazanç uygulamasıyla ticari bir proxy kullanmak, hesabınızın askıya alınmasına ve ödenmemiş bakiyelerinizi kaybetmenize yol açabilir. CashPilot, proxy kopyalarını katalog bayraklarıyla (proxy_prohibited ve proxy_risk) sınırlar ve koşulları proxy'leri veya konteynerleri yasaklayan hizmetleri reddeder."
+      "text": "Proxy'leri veya VPN'leri yasaklayan bir kazanç uygulamasıyla ticari bir proxy kullanmak, hesabınızın askıya alınmasına ve ödenmemiş bakiyelerinizi kaybetmenize yol açabilir. CashPilotClub, proxy kopyalarını katalog bayraklarıyla (proxy_prohibited ve proxy_risk) sınırlar ve koşulları proxy'leri veya konteynerleri yasaklayan hizmetleri reddeder."
     },
     "tos": {
       "title": "Hangi uygulamalar proxy'leri yasaklıyor veya yasaklanma riski taşıyor",
-      "p1": "Koşulları Docker'ı, sanal makineleri veya proxy'leri yasaklayan hizmetler — EarnApp gibi — ve gelen bağlantı noktalarına ya da GPU'ya ihtiyaç duyan hizmetler — Storj, Sia, Anyone Protocol ve GPU madencileri gibi — CashPilot içinde proxy kopyalarına kapalıdır.",
-      "p2": "Diğer bant genişliği uygulamaları VPN'leri ve veri merkezi IP'lerini yasaklar ve aynı proxy adresini paylaşan hesapları askıya alabilir. Örneğin Honeygain'i bir proxy üzerinden yönlendirebilmeniz veya kopyalayabilmeniz için CashPilot içinde riski açıkça kabul etmeniz gerekir, çünkü paylaşılan tek bir çıkış IP'si birden fazla hesabın aynı anda askıya alınmasına yol açabilir.",
+      "p1": "Koşulları Docker'ı, sanal makineleri veya proxy'leri yasaklayan hizmetler — EarnApp gibi — ve gelen bağlantı noktalarına ya da GPU'ya ihtiyaç duyan hizmetler — Storj, Sia, Anyone Protocol ve GPU madencileri gibi — CashPilotClub içinde proxy kopyalarına kapalıdır.",
+      "p2": "Diğer bant genişliği uygulamaları VPN'leri ve veri merkezi IP'lerini yasaklar ve aynı proxy adresini paylaşan hesapları askıya alabilir. Örneğin Honeygain'i bir proxy üzerinden yönlendirebilmeniz veya kopyalayabilmeniz için CashPilotClub içinde riski açıkça kabul etmeniz gerekir, çünkü paylaşılan tek bir çıkış IP'si birden fazla hesabın aynı anda askıya alınmasına yol açabilir.",
       "p3": "Ticari ev ve ISP proxy sağlayıcıları da hangi trafiği taşıyacaklarına kendileri karar verir. Birçoğu rakip bant genişliği paylaşım ağlarına yapılan bağlantıları engeller veya yalnızca 80 ve 443 numaralı bağlantı noktalarına izin verir. Bir proxy'ye güvenmeden önce her zaman bağlantıyı test edin ve konteyner günlüklerini kontrol edin."
     },
     "cost": {
       "title": "Maliyet ve yasaklanma ödünleşimleri",
       "p1": "Gigabayt başına faturalandırılan ev proxy'leri, GB başına neredeyse her zaman bant genişliği kazanç uygulamalarının ödediğinden çok daha pahalıdır. Bir bant genişliği kazanç uygulamasını çalıştırmak için GB başına ödeme yaparsanız zarar edersiniz.",
-      "p2": "Statik ISP proxy'leri IP başına sabit bir aylık ücret alır. Bir VPS gibi, ücretli bir proxy de kolayca kirasından daha az kazandırabilir. CashPilot hiçbir kazanç vaat etmez ve bu sayfadaki hiçbir şey tipik bir sonuç değildir.",
-      "p3": "İkinci bir ev hattınız veya izin aldığınız bir akrabanızın bağlantısı varsa, bir Tailscale çıkış düğümü hem proxy kirasından hem de ticari proxy'lerin bağlantı noktası sınırlarından kurtulmanızı sağlar. Her tünelin CashPilot tarafından nasıl yalıtıldığını ve bir hata olduğunda trafiği nasıl kestiğini görmek için <a href=\"{proxiesDocUrl}\">proxy kopyaları rehberine</a> bakın."
+      "p2": "Statik ISP proxy'leri IP başına sabit bir aylık ücret alır. Bir VPS gibi, ücretli bir proxy de kolayca kirasından daha az kazandırabilir. CashPilotClub hiçbir kazanç vaat etmez ve bu sayfadaki hiçbir şey tipik bir sonuç değildir.",
+      "p3": "İkinci bir ev hattınız veya izin aldığınız bir akrabanızın bağlantısı varsa, bir Tailscale çıkış düğümü hem proxy kirasından hem de ticari proxy'lerin bağlantı noktası sınırlarından kurtulmanızı sağlar. Her tünelin CashPilotClub tarafından nasıl yalıtıldığını ve bir hata olduğunda trafiği nasıl kestiğini görmek için <a href=\"{proxiesDocUrl}\">proxy kopyaları rehberine</a> bakın."
     },
     "providers": {
       "title": "Ev ve ISP proxy sağlayıcıları",
-      "p1": "CashPilot her standart SOCKS5 veya HTTP CONNECT proxy'siyle çalışır; CashPilot içinde hiçbir şey belirli bir satıcıya bağlı değildir.",
+      "p1": "CashPilotClub her standart SOCKS5 veya HTTP CONNECT proxy'siyle çalışır; CashPilotClub içinde hiçbir şey belirli bir satıcıya bağlı değildir.",
       "p2": "Abone olmadan önce her sağlayıcının kabul edilebilir kullanım politikasını, bağlantı noktası kısıtlamalarını ve faturalandırma modelini kontrol edin.",
       "links": "Proxy sağlayıcıları:"
     },

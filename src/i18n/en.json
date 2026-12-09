@@ -1,12 +1,12 @@
 {
   "meta": {
-    "siteName": "CashPilot",
-    "titleSuffix": "CashPilot",
-    "ogImageAlt": "CashPilot: put your idle hardware to work and see every payout in one dashboard."
+    "siteName": "CashPilotClub",
+    "titleSuffix": "CashPilotClub",
+    "ogImageAlt": "CashPilotClub: put your idle hardware to work and see every payout in one dashboard."
   },
   "nav": {
     "skip": "Skip to content",
-    "home": "CashPilot home",
+    "home": "CashPilotClub home",
     "docs": "Docs",
     "github": "GitHub",
     "download": "Download",
@@ -33,13 +33,13 @@
     "more": "How referrals work"
   },
   "home": {
-    "title": "CashPilot: every earner, every box, one view",
+    "title": "CashPilotClub: every earner, every box, one view",
     "description": "Free, open-source software that runs bandwidth sharing, DePIN, mining, GPU and storage services on your own machines and shows every payout in one dashboard. It can fence these apps off from your home network, so they reach the internet and nothing else.",
     "hero": {
       "pill": "Free and open source, GPL-3.0",
       "title": "Put your idle hardware to work.",
       "titleAccent": "See every payout in one dashboard.",
-      "lead": "CashPilot sets up bandwidth sharing, DePIN, mining, GPU and storage apps on the computers you already own, and tracks what each one pays you.",
+      "lead": "CashPilotClub sets up bandwidth sharing, DePIN, mining, GPU and storage apps on the computers you already own, and tracks what each one pays you.",
       "claims": {
         "machines": "All your machines in one view",
         "fence": "Can keep apps off your home network",
@@ -47,12 +47,12 @@
       },
       "download": "Download",
       "selfhost": "Self-host with Docker",
-      "expect": "CashPilot does not pay you. The providers do. Earnings depend on your country, connection and hardware.",
-      "imageAlt": "The CashPilot dashboard: the balance, the earnings today and this month, the services on each machine, and the earnings per day.",
-      "imageAltMobile": "The CashPilot dashboard on a phone: the balance, and the earnings today and this month."
+      "expect": "CashPilotClub does not pay you. The providers do. Earnings depend on your country, connection and hardware.",
+      "imageAlt": "The CashPilotClub dashboard: the balance, the earnings today and this month, the services on each machine, and the earnings per day.",
+      "imageAltMobile": "The CashPilotClub dashboard on a phone: the balance, and the earnings today and this month."
     },
     "stats": {
-      "label": "CashPilot in numbers",
+      "label": "CashPilotClub in numbers",
       "stars": "GitHub stars",
       "pulls": "Docker pulls",
       "services": "supported services",
@@ -72,16 +72,16 @@
       "lead": "Three steps, and no account with us.",
       "steps": {
         "install": {
-          "title": "Install CashPilot",
+          "title": "Install CashPilotClub",
           "text": "Use the desktop app on one computer. Or run the server with Docker on a home server, NAS or Raspberry Pi."
         },
         "pick": {
           "title": "Pick your services",
-          "text": "Choose from the catalog, sign up with the provider and paste your login. For services with a Docker image, CashPilot starts it in its own container. For the others it reads your balance."
+          "text": "Choose from the catalog, sign up with the provider and paste your login. For services with a Docker image, CashPilotClub starts it in its own container. For the others it reads your balance."
         },
         "watch": {
           "title": "Watch every payout",
-          "text": "CashPilot reads your balances every hour and keeps the history. When a balance drops, it asks you whether you were paid."
+          "text": "CashPilotClub reads your balances every hour and keeps the history. When a balance drops, it asks you whether you were paid."
         }
       }
     },
@@ -120,10 +120,10 @@
     "tour": {
       "demo": {
         "title": "First-run walkthrough",
-        "lead": "A silent walkthrough of a fresh CashPilot install using demo data.",
+        "lead": "A silent walkthrough of a fresh CashPilotClub install using demo data.",
         "transcript": "Read the walkthrough",
         "steps": {
-          "welcome": "Open CashPilot after installing it and start the welcome wizard.",
+          "welcome": "Open CashPilotClub after installing it and start the welcome wizard.",
           "account": "Create the owner account using the one-time setup token from the server logs.",
           "providers": "Review the optional provider sign-ups and continue.",
           "services": "Open Add services and choose which categories to set up."
@@ -148,12 +148,12 @@
       },
       "desktop": {
         "title": "Desktop app",
-        "text": "The full dashboard in a window on Windows, macOS or Linux. It can also join a CashPilot server you already run.",
-        "alt": "CashPilot Desktop on macOS, showing the balance and the earnings today and this month."
+        "text": "The full dashboard in a window on Windows, macOS or Linux. It can also join a CashPilotClub server you already run.",
+        "alt": "CashPilotClub Desktop on macOS, showing the balance and the earnings today and this month."
       },
       "android": {
         "title": "Android companion",
-        "text": "Watches the earning apps on your phone and reports their status to your CashPilot server or desktop app.",
+        "text": "Watches the earning apps on your phone and reports their status to your CashPilotClub server or desktop app.",
         "alt": "The Android app home screen: all six earning apps are running, with the data each one used in 24 hours."
       }
     },
@@ -176,26 +176,26 @@
         "title": "No account with us",
         "text": "No sign-up and no email. You sign up only with the providers you choose."
       },
-      "funding": "How is it paid for? Some provider links are referral links. If you sign up through one, the provider may pay the CashPilot project a reward. It does not come out of your earnings."
+      "funding": "How is it paid for? Some provider links are referral links. If you sign up through one, the provider may pay the CashPilotClub project a reward. It does not come out of your earnings."
     },
     "control": {
       "title": "You stay in control",
-      "lead": "CashPilot runs on your machines. You can see what it does and stop it at any time.",
+      "lead": "CashPilotClub runs on your machines. You can see what it does and stop it at any time.",
       "logins": {
         "title": "Your logins stay on your machine",
-        "text": "CashPilot stores them encrypted in its own database. Each login goes only to the service that needs it."
+        "text": "CashPilotClub stores them encrypted in its own database. Each login goes only to the service that needs it."
       },
       "containers": {
         "title": "Each service in its own container",
-        "text": "Every service CashPilot starts runs apart from the others, with its extra rights dropped and a limit on its processes."
+        "text": "Every service CashPilotClub starts runs apart from the others, with its extra rights dropped and a limit on its processes."
       },
       "lan": {
         "title": "Kept off your home network",
-        "text": "CashPilot can fence the apps it runs off your home network, so they reach the internet and nothing else. <a href=\"{securityUrl}\">Protecting your home network</a>."
+        "text": "CashPilotClub can fence the apps it runs off your home network, so they reach the internet and nothing else. <a href=\"{securityUrl}\">Protecting your home network</a>."
       },
       "stop": {
         "title": "Stop anything at any time",
-        "text": "One click stops or removes a service. A guide shows how to remove CashPilot completely."
+        "text": "One click stops or removes a service. A guide shows how to remove CashPilotClub completely."
       },
       "ratings": "Every provider gets a grade from A to F on the same ten questions, and each answer links to its source.",
       "ratingsLink": "See the provider grades"
@@ -243,15 +243,15 @@
       "signup": "Sign up",
       "signupLabel": "Sign up for {name} (referral link)",
       "signupLabelPlain": "Sign up for {name}",
-      "guideLabel": "CashPilot guide for {name}",
+      "guideLabel": "CashPilotClub guide for {name}",
       "all": "All {count} services in the docs",
       "referrals": "All referral links",
       "notStatedNote": "– means the catalog does not say."
     },
     "compare": {
-      "title": "How CashPilot compares",
+      "title": "How CashPilotClub compares",
       "lead": "Facts about the other open-source tools that run several of these services. Checked on {date}.",
-      "caption": "CashPilot and other open-source tools, feature by feature",
+      "caption": "CashPilotClub and other open-source tools, feature by feature",
       "feature": "Feature",
       "rows": {
         "license": "Licence",
@@ -276,7 +276,7 @@
         "partly": "Partly",
         "updaterHardened": "No, but its updater is hardened"
       },
-      "security": "Security comes first in CashPilot. Every app it starts runs locked down, and CashPilot can fence these apps off from your home network, so they reach the internet and nothing else. <a href=\"{securityUrl}\">Read the security defaults</a>.",
+      "security": "Security comes first in CashPilotClub. Every app it starts runs locked down, and CashPilotClub can fence these apps off from your home network, so they reach the internet and nothing else. <a href=\"{securityUrl}\">Read the security defaults</a>.",
       "more": "Full comparison with a source for every cell"
     },
     "faq": {
@@ -284,7 +284,7 @@
       "items": {
         "slow": {
           "q": "Will it slow down my internet?",
-          "a": "It can. Bandwidth services send other companies' traffic through your connection, so they use some of your upload and download. CashPilot shows the network use of each machine, so you can see what uses the most and stop it."
+          "a": "It can. Bandwidth services send other companies' traffic through your connection, so they use some of your upload and download. CashPilotClub shows the network use of each machine, so you can see what uses the most and stop it."
         },
         "legal": {
           "q": "Is it legal?",
@@ -292,7 +292,7 @@
         },
         "safe": {
           "q": "Is it safe?",
-          "a": "Bandwidth services let other people's traffic use your IP address, so read each provider's terms first. CashPilot runs each service it starts in its own container and can fence it off from your home network, so it reaches the internet and nothing else. Read <a href=\"{securityUrl}\">Protecting your home network</a> before you start."
+          "a": "Bandwidth services let other people's traffic use your IP address, so read each provider's terms first. CashPilotClub runs each service it starts in its own container and can fence it off from your home network, so it reaches the internet and nothing else. Read <a href=\"{securityUrl}\">Protecting your home network</a> before you start."
         },
         "earn": {
           "q": "How much will I earn?",
@@ -300,19 +300,19 @@
         },
         "free": {
           "q": "Why is it free?",
-          "a": "CashPilot is free software under the GPL-3.0 licence, built by its contributors. Some provider links are referral links, and the rewards from them help fund the project. <a href=\"{referralsUrl}\">How referrals work</a>."
+          "a": "CashPilotClub is free software under the GPL-3.0 licence, built by its contributors. Some provider links are referral links, and the rewards from them help fund the project. <a href=\"{referralsUrl}\">How referrals work</a>."
         },
         "docker": {
           "q": "Do I need Docker?",
-          "a": "Yes, for the services CashPilot starts, because they run in containers. The desktop app works with Docker or Podman, and its setup wizard helps you install Docker. The Android app does not need Docker, but it reports to a CashPilot server or desktop app."
+          "a": "Yes, for the services CashPilotClub starts, because they run in containers. The desktop app works with Docker or Podman, and its setup wizard helps you install Docker. The Android app does not need Docker, but it reports to a CashPilotClub server or desktop app."
         },
         "pi": {
           "q": "Does it run on a Raspberry Pi?",
-          "a": "Yes, on a Pi 3, 4 or 5 with the 64-bit system. Most services publish a build for ARM, and CashPilot checks before a deploy whether a service runs on your CPU. <a href=\"{armUrl}\">Running on ARM</a>."
+          "a": "Yes, on a Pi 3, 4 or 5 with the 64-bit system. Most services publish a build for ARM, and CashPilotClub checks before a deploy whether a service runs on your CPU. <a href=\"{armUrl}\">Running on ARM</a>."
         },
         "data": {
-          "q": "Does the CashPilot project see my logins or earnings?",
-          "a": "No. CashPilot runs on your machines and sends nothing to the project. Your logins stay in your own CashPilot, encrypted in its database. <a href=\"{privacyUrl}\">Privacy</a>."
+          "q": "Does the CashPilotClub project see my logins or earnings?",
+          "a": "No. CashPilotClub runs on your machines and sends nothing to the project. Your logins stay in your own CashPilotClub, encrypted in its database. <a href=\"{privacyUrl}\">Privacy</a>."
         }
       }
     },
@@ -325,9 +325,9 @@
     }
   },
   "download": {
-    "title": "Download CashPilot",
-    "metaTitle": "Download CashPilot for Windows, macOS, Linux, Android and Docker",
-    "description": "Free downloads of CashPilot for Windows, macOS, Linux and Android, and the Docker server for home servers, NAS and Raspberry Pi. No account needed.",
+    "title": "Download CashPilotClub",
+    "metaTitle": "Download CashPilotClub for Windows, macOS, Linux, Android and Docker",
+    "description": "Free downloads of CashPilotClub for Windows, macOS, Linux and Android, and the Docker server for home servers, NAS and Raspberry Pi. No account needed.",
     "lead": "Pick your system. Every download is free. No account, no email, no sign-up.",
     "pickerLabel": "Choose your system",
     "detected": "Your system",
@@ -363,8 +363,8 @@
     },
     "runtime": "The services run in containers. The app works with Docker or Podman, and its setup wizard helps you install Docker if it is missing.",
     "windows": {
-      "metaTitle": "Download CashPilot for Windows",
-      "title": "CashPilot Desktop for Windows",
+      "metaTitle": "Download CashPilotClub for Windows",
+      "title": "CashPilotClub Desktop for Windows",
       "installer": "Download the installer",
       "installerType": "Installer (.exe)",
       "portable": "Portable version",
@@ -376,8 +376,8 @@
       "verify": "In PowerShell:"
     },
     "macos": {
-      "metaTitle": "Download CashPilot for macOS",
-      "title": "CashPilot Desktop for macOS",
+      "metaTitle": "Download CashPilotClub for macOS",
+      "title": "CashPilotClub Desktop for macOS",
       "button": "Download for Mac",
       "type": "Zip file",
       "arch": "Apple silicon (M1 and newer).",
@@ -387,33 +387,33 @@
       "verify": "In Terminal:"
     },
     "linux": {
-      "metaTitle": "Download CashPilot for Linux",
-      "title": "CashPilot Desktop for Linux",
+      "metaTitle": "Download CashPilotClub for Linux",
+      "title": "CashPilotClub Desktop for Linux",
       "button": "Download for Linux",
       "type": "tar.gz archive",
       "arch": "x86_64 (64-bit PC).",
       "minimum": "Needs glibc 2.34 or newer: Ubuntu 22.04, Debian 12, or newer.",
-      "requires": "Needs GTK 3 and WebKitGTK 4.1. Extract the archive and run CashPilot Desktop.",
+      "requires": "Needs GTK 3 and WebKitGTK 4.1. Extract the archive and run CashPilotClub Desktop.",
       "server": "Setting up a server or a Raspberry Pi? <a href=\"{dockerUrl}\">Use Docker</a>.",
       "verify": "In a terminal:"
     },
     "android": {
-      "metaTitle": "Download CashPilot for Android",
-      "title": "CashPilot for Android",
+      "metaTitle": "Download CashPilotClub for Android",
+      "title": "CashPilotClub for Android",
       "button": "Download the APK",
       "type": "APK file",
       "requires": "Android 8.0 or later. Your phone asks you to allow installs from your browser.",
-      "what": "The Android app watches the earning apps on your phone and reports their status to your CashPilot server or desktop app. It needs one of them to report to.",
+      "what": "The Android app watches the earning apps on your phone and reports their status to your CashPilotClub server or desktop app. It needs one of them to report to.",
       "qr": "Scan with your phone to download the APK.",
       "qrAlt": "QR code for the Android APK download link",
       "stores": "Not on Google Play. F-Droid: coming."
     },
     "docker": {
-      "metaTitle": "Self-host CashPilot with Docker",
-      "title": "CashPilot server with Docker",
+      "metaTitle": "Self-host CashPilotClub with Docker",
+      "title": "CashPilotClub server with Docker",
       "lead": "For a home server, a NAS, a Raspberry Pi or any machine that stays on. You open the dashboard in a browser.",
       "requires": "Needs Docker with Compose, on Linux, macOS or Windows, amd64 or arm64.",
-      "step1": "Download the compose file and start CashPilot:",
+      "step1": "Download the compose file and start CashPilotClub:",
       "step2": "Show the setup token:",
       "step3": "Open {url} and enter the token. The setup wizard does the rest.",
       "viewSource": "Read the compose file before you run it",
@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Install the two CashPilot templates from Community Applications.",
+          "text": "Install the two CashPilotClub templates from Community Applications.",
           "skills": "None beyond Unraid's Apps tab",
           "tools": "An Unraid server"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Find CashPilot in Discover Apps, in the community train.",
+          "text": "Find CashPilotClub in Discover Apps, in the community train.",
           "skills": "None beyond the TrueNAS apps page",
           "tools": "A TrueNAS SCALE server"
         },
@@ -471,13 +471,13 @@
       "tools": "Tools needed",
       "desktop": {
         "title": "Desktop app",
-        "text": "CashPilot in a window on your computer. It runs the services on that computer and shows the dashboard.",
+        "text": "CashPilotClub in a window on your computer. It runs the services on that computer and shows the dashboard.",
         "skills": "None",
         "tools": "A Windows, Mac or Linux computer that stays on"
       },
       "server": {
         "title": "Server with Docker",
-        "text": "CashPilot on a home server, NAS or Raspberry Pi. It can manage several machines from one dashboard.",
+        "text": "CashPilotClub on a home server, NAS or Raspberry Pi. It can manage several machines from one dashboard.",
         "skills": "Basic terminal use",
         "tools": "A machine that stays on, with Docker"
       },
@@ -485,30 +485,30 @@
         "title": "Android companion",
         "text": "Watches the earning apps on your phone and adds the phone to your dashboard.",
         "skills": "None",
-        "tools": "An Android phone and a CashPilot server or desktop app"
+        "tools": "An Android phone and a CashPilotClub server or desktop app"
       }
     },
     "more": {
       "title": "More ways to connect",
       "mcp": {
         "title": "MCP server for AI assistants",
-        "text": "Lets an AI assistant read your CashPilot status and earnings. Version {version}, for Windows, macOS and Linux."
+        "text": "Lets an AI assistant read your CashPilotClub status and earnings. Version {version}, for Windows, macOS and Linux."
       },
       "ha": {
         "title": "Home Assistant integration",
-        "text": "Shows your CashPilot earnings and services in Home Assistant."
+        "text": "Shows your CashPilotClub earnings and services in Home Assistant."
       }
     }
   },
   "hardware": {
-    "title": "Hardware for CashPilot",
-    "metaTitle": "Hardware that runs CashPilot",
-    "description": "Which hardware runs CashPilot and its earners, and how to check whether a new device can pay for itself.",
+    "title": "Hardware for CashPilotClub",
+    "metaTitle": "Hardware that runs CashPilotClub",
+    "description": "Which hardware runs CashPilotClub and its earners, and how to check whether a new device can pay for itself.",
     "lead": "You do not need new hardware. A machine that is on all day anyway is the cheapest place to run earners. Buy a device only when the numbers work for you.",
     "buyAt": "Buy at:",
     "check": {
       "title": "Check the numbers before you buy",
-      "p1": "Most devices never pay for themselves. CashPilot promises no earnings, and nothing on this page is a typical result.",
+      "p1": "Most devices never pay for themselves. CashPilotClub promises no earnings, and nothing on this page is a typical result.",
       "p2": "Before you buy, estimate the device's electricity cost. Multiply its wall draw in watts by 730 hours, divide by 1,000 and multiply by your price per kWh. For example, a 10 W device uses 7.3 kWh a month, which costs 2.19 at 0.30 a kWh. Compare that cost with what you expect the device to earn, and treat a seller's earnings figures as the best case. Once the device runs, enter its wall draw in its row of the Boxes table on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then sets that cost against what the device really earned, and shows the electricity price at which it breaks even."
     },
     "items": {
@@ -518,40 +518,40 @@
       },
       "pi": {
         "title": "Raspberry Pi and other ARM boards",
-        "text": "A small ARM board draws little power and runs the CashPilot worker. Not every earner has an image for ARM. Check the <a href=\"{armUrl}\">list of services on ARM</a> before you buy."
+        "text": "A small ARM board draws little power and runs the CashPilotClub worker. Not every earner has an image for ARM. Check the <a href=\"{armUrl}\">list of services on ARM</a> before you buy."
       },
       "minipc": {
         "title": "A mini PC with an x86 processor",
-        "text": "A small mini PC, for example one with an Intel N100 processor, runs every service that CashPilot deploys, except the ones that need a GPU. Measure its draw at the wall: it depends on the model, the power supply and the disks."
+        "text": "A small mini PC, for example one with an Intel N100 processor, runs every service that CashPilotClub deploys, except the ones that need a GPU. Measure its draw at the wall: it depends on the model, the power supply and the disks."
       },
       "bitaxe": {
         "title": "Bitaxe and other small Bitcoin miners",
-        "text": "Solo mining with a small miner is a lottery. A miner at 1.2 TH/s has about a 1 in 16,000 chance a year to find a block. That figure divides the miner's hashes in a year by the hashes that one block needs (the difficulty × 2³²). It uses the network difficulty that <a href=\"https://mempool.space/mining\">mempool.space</a> showed on 27 November 2026 (145.09 T). Most owners never find one. A pool pays small, steady amounts instead. CashPilot reads <a href=\"{miningDevicesUrl}\">Bitaxe and other AxeOS miners</a> on your network."
+        "text": "Solo mining with a small miner is a lottery. A miner at 1.2 TH/s has about a 1 in 16,000 chance a year to find a block. That figure divides the miner's hashes in a year by the hashes that one block needs (the difficulty × 2³²). It uses the network difficulty that <a href=\"https://mempool.space/mining\">mempool.space</a> showed on 27 November 2026 (145.09 T). Most owners never find one. A pool pays small, steady amounts instead. CashPilotClub reads <a href=\"{miningDevicesUrl}\">Bitaxe and other AxeOS miners</a> on your network."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first, for about $200 to $500. CashPilot does not run or read it. The CashPilot catalog expects it to earn {low} to {high} a month, paid in {token}, a token whose price can fall. The rewards also depend on a credit score that grows slowly. It may never pay for itself."
+        "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first, for about $200 to $500. CashPilotClub does not run or read it. The CashPilotClub catalog expects it to earn {low} to {high} a month, paid in {token}, a token whose price can fall. The rewards also depend on a credit score that grows slowly. It may never pay for itself."
       },
       "devices": {
         "title": "Devices for other networks",
-        "text": "Some networks pay for a device that you put outdoors or in a window, such as a WeatherXM weather station or a GEODNET satellite base station. CashPilot does not run or read these devices. We have no measured payback for them. Their rewards depend on where you put the device and on how many others are near it. They come in each network's own token, and its price can fall."
+        "text": "Some networks pay for a device that you put outdoors or in a window, such as a WeatherXM weather station or a GEODNET satellite base station. CashPilotClub does not run or read these devices. We have no measured payback for them. Their rewards depend on where you put the device and on how many others are near it. They come in each network's own token, and its price can fall."
       }
     },
     "deeperLink": "Deeper Connect shop",
     "deeperDisclosure": "If you buy through this link, Deeper pays the project a commission. It does not raise your price.",
     "how": {
       "title": "How we choose shop links",
-      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. Both open the same page. A link to a service in the CashPilot catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
+      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. Both open the same page. A link to a service in the CashPilotClub catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
     }
   },
   "vps": {
-    "title": "CashPilot on a VPS",
-    "metaTitle": "Run CashPilot on a VPS",
+    "title": "CashPilotClub on a VPS",
+    "metaTitle": "Run CashPilotClub on a VPS",
     "description": "Which earners accept a VPS, how to count its rent against what it earns, and what to check in the host's terms.",
-    "lead": "A VPS is a virtual server that you rent from a host. It can run the CashPilot worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
+    "lead": "A VPS is a virtual server that you rent from a host. It can run the CashPilotClub worker. Most bandwidth earners refuse datacenter IPs, so only some services earn on a VPS.",
     "rent": {
       "title": "Count the rent",
-      "p1": "A VPS costs a fixed fee each month, and it can easily earn less than that. CashPilot promises no earnings, and nothing on this page is a typical result.",
+      "p1": "A VPS costs a fixed fee each month, and it can easily earn less than that. CashPilotClub promises no earnings, and nothing on this page is a typical result.",
       "p2": "Enter the fee as the machine's rent in its row on the Fleet page. The <a href=\"{runningCostsUrl}\">Running costs</a> block then takes the rent off what the machine earned and shows the net."
     },
     "hosts": {
@@ -573,7 +573,7 @@
     },
     "services": {
       "title": "Services that accept a VPS",
-      "lead": "On {date}, the CashPilot catalog lists {count} services that earn on a datacenter IP and need no GPU. A note under a service comes from the catalog. The other services need a home connection, a GPU or an app that does not run in Docker.",
+      "lead": "On {date}, the CashPilotClub catalog lists {count} services that earn on a datacenter IP and need no GPU. A note under a service comes from the catalog. The other services need a home connection, a GPU or an app that does not run in Docker.",
       "link": "Sign up",
       "guide": "Guide"
     },
@@ -589,7 +589,7 @@
   "cashOut": {
     "title": "Cash out your tokens",
     "metaTitle": "Where to sell the tokens you earn",
-    "description": "What to check before you sell the tokens that CashPilot users earn, wherever you live, and which venues with a MiCA authorisation sell them in the EU.",
+    "description": "What to check before you sell the tokens that CashPilotClub users earn, wherever you live, and which venues with a MiCA authorisation sell them in the EU.",
     "lead": "Some earners pay in their own token or in Bitcoin. This page covers {tokens}: what to check before you sell one, wherever you live, and which venues sell each one in the EU.",
     "risk": {
       "title": "Risk warning",
@@ -600,7 +600,7 @@
       "licensed": "Use a venue that your country licenses for crypto services. Your financial regulator keeps a public register of them.",
       "network": "Check that the venue lists the token on the network that you send it on. A token sent on the wrong network can be lost.",
       "small": "Send a small amount first, and send the rest after it arrives.",
-      "tax": "In many countries a sale of a token is taxable. CashPilot can <a href=\"{incomeExportUrl}\">export what you earned</a> for your tax records."
+      "tax": "In many countries a sale of a token is taxable. CashPilotClub can <a href=\"{incomeExportUrl}\">export what you earned</a> for your tax records."
     },
     "eu": {
       "title": "In the EU",
@@ -630,9 +630,9 @@
   },
   "referrals": {
     "title": "Referral links",
-    "metaTitle": "CashPilot referral links and how they work",
-    "description": "Every provider link with a CashPilot referral code, and what it means for you.",
-    "lead": "This page lists every provider link that carries a CashPilot referral code, and what each one means for you.",
+    "metaTitle": "CashPilotClub referral links and how they work",
+    "description": "Every provider link with a CashPilotClub referral code, and what it means for you.",
+    "lead": "This page lists every provider link that carries a CashPilotClub referral code, and what each one means for you.",
     "howTitle": "How referrals work",
     "how2": "Some providers also give you a bonus when you sign up through the link. We show it where the catalog lists it.",
     "count": "{count} providers, from the catalog on {date}.",
@@ -644,8 +644,8 @@
     "codeEntry": "The link does not pass the code on. Type {code} when the app asks for a referral code.",
     "codeReferral": "If the sign-up form asks for a referral code, type {code}.",
     "codeCoupon": "At checkout, type the coupon code {code}.",
-    "guide": "CashPilot guide",
-    "guideLabel": "CashPilot guide for {name}",
+    "guide": "CashPilotClub guide",
+    "guideLabel": "CashPilotClub guide for {name}",
     "toc": "Jump to a group",
     "tocCount": "{count} with referral links",
     "caption": "{group}: referral links and what each one gives",
@@ -655,8 +655,8 @@
   "privacy": {
     "title": "Privacy",
     "metaTitle": "Privacy",
-    "description": "This site counts visits with self-hosted Umami without cookies. The CashPilot apps send no usage data to the project.",
-    "lead": "This site counts visits with self-hosted Umami without cookies. The CashPilot apps send no usage data to the project.",
+    "description": "This site counts visits with self-hosted Umami without cookies. The CashPilotClub apps send no usage data to the project.",
+    "lead": "This site counts visits with self-hosted Umami without cookies. The CashPilotClub apps send no usage data to the project.",
     "site": {
       "title": "This website",
       "p1": "This site counts visits with self-hosted Umami without cookies.",
@@ -664,14 +664,14 @@
       "p3": "GitHub Pages hosts this site, and Cloudflare carries the traffic to it. Both may log the IP address of each visit for security, and Cloudflare may ask your browser to report network errors to it. Read the <a href=\"{githubPrivacyUrl}\">GitHub privacy statement</a> and the <a href=\"{cloudflarePrivacyUrl}\">Cloudflare privacy policy</a>."
     },
     "apps": {
-      "title": "The CashPilot apps",
-      "p1": "The web server, the desktop app and the Android app have no telemetry. They send nothing to the CashPilot project.",
-      "p2": "Your logins and earnings stay in your own CashPilot. The apps connect only to the services they need: the providers you set up, GitHub to check for a new version, public IP and exchange-rate services, and blockchain explorers for on-chain balances.",
+      "title": "The CashPilotClub apps",
+      "p1": "The web server, the desktop app and the Android app have no telemetry. They send nothing to the CashPilotClub project.",
+      "p2": "Your logins and earnings stay in your own CashPilotClub. The apps connect only to the services they need: the providers you set up, GitHub to check for a new version, public IP and exchange-rate services, and blockchain explorers for on-chain balances.",
       "p3": "Today the web dashboard also loads its fonts from Google Fonts and its chart library from jsDelivr. The docs list <a href=\"{comparisonUrl}\">every outbound call</a> and how to turn off the optional ones."
     },
     "providers": {
       "title": "Providers",
-      "p1": "When you sign up with a provider, that provider's own privacy policy applies. A referral link tells the provider that you came from CashPilot."
+      "p1": "When you sign up with a provider, that provider's own privacy policy applies. A referral link tells the provider that you came from CashPilotClub."
     },
     "contact": {
       "title": "Contact",
@@ -681,7 +681,7 @@
   "disclaimer": {
     "title": "Disclaimer",
     "metaTitle": "Disclaimer",
-    "description": "CashPilot gives no financial or legal advice, promises no earnings, and is not part of the providers it runs.",
+    "description": "CashPilotClub gives no financial or legal advice, promises no earnings, and is not part of the providers it runs.",
     "lead": "Please read this before you start.",
     "items": {
       "advice": {
@@ -698,15 +698,15 @@
       },
       "providers": {
         "title": "Independent providers",
-        "text": "The providers are separate companies. CashPilot is not part of them and cannot control their terms, payouts or account decisions. Some providers pay the project referral rewards."
+        "text": "The providers are separate companies. CashPilotClub is not part of them and cannot control their terms, payouts or account decisions. Some providers pay the project referral rewards."
       },
       "warranty": {
         "title": "No warranty",
-        "text": "CashPilot is free software under the GPL-3.0-or-later licence. It comes without any warranty, as sections 15 and 16 of the licence say."
+        "text": "CashPilotClub is free software under the GPL-3.0-or-later licence. It comes without any warranty, as sections 15 and 16 of the licence say."
       },
       "trademarks": {
         "title": "Trademarks",
-        "text": "Provider and platform names and logos belong to their owners. Their use here only says what CashPilot works with."
+        "text": "Provider and platform names and logos belong to their owners. Their use here only says what CashPilotClub works with."
       }
     }
   },
@@ -726,23 +726,26 @@
     "referrals": "Referral links",
     "privacy": "Privacy",
     "disclaimer": "Disclaimer",
-    "web": "CashPilot server",
-    "desktop": "CashPilot Desktop",
-    "android": "CashPilot for Android",
+    "web": "CashPilotClub server",
+    "desktop": "CashPilotClub Desktop",
+    "android": "CashPilotClub for Android",
     "mcp": "MCP server",
     "feed": "Releases feed",
     "x": "X: {handle}",
     "agents": "For AI agents",
     "contact": "Contact",
     "legal": "Check your local law and your internet provider's terms. Not financial advice.",
-    "credit": "Made by CashPilot contributors. Free software under GPL-3.0-or-later.",
+    "credit": "Made by CashPilotClub contributors. Free software under GPL-3.0-or-later.",
     "hardware": "Hardware",
     "vps": "VPS hosting",
     "cashOut": "Cash out",
     "pulse": "Provider Pulse",
     "secureSetup": "Secure setup",
     "trademark": "Trademark",
-    "proxies": "Proxies"
+    "proxies": "Proxies",
+    "discussions": "GitHub Discussions",
+    "discord": "Discord",
+    "renamed": "CashPilot is now called CashPilotClub."
   },
   "categories": {
     "bandwidth": "Bandwidth sharing",
@@ -768,7 +771,7 @@
   },
   "secureSetup": {
     "title": "Secure your setup",
-    "metaTitle": "Hardware wallets and privacy for CashPilot",
+    "metaTitle": "Hardware wallets and privacy for CashPilotClub",
     "description": "How to store crypto payouts on a hardware wallet, keep provider accounts separate, and avoid VPN bans on earner machines.",
     "lead": "Keep your earned crypto off exchanges, use separate credentials for every provider, and fence earner machines off from your home network.",
     "vpnWarning": {
@@ -799,10 +802,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: does it still pay?",
-    "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilot catalog.",
-    "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilot catalog. No private earnings figures or dollar amounts are published here.",
+    "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilotClub catalog.",
+    "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilotClub catalog. No private earnings figures or dollar amounts are published here.",
     "scope": {
-      "projectPayout": "A verified CashPilot payout means the project has confirmed receiving at least one payment from the provider.",
+      "projectPayout": "A verified CashPilotClub payout means the project has confirmed receiving at least one payment from the provider.",
       "title": "What this table shows",
       "p1": "Each row shows the catalog payout rating, the payout asset or method, and the last review date. Earnings vary widely by country and connection and are never stated as typical.",
       "p2": "Status verdicts follow the published <a href=\"{ratingsUrl}\">rating method</a>. Have a recent payout confirmation or a missed payout to report? Share it in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -821,8 +824,8 @@
       "unconfirmed": "No record"
     },
     "table": {
-      "projectPayout": "Paid CashPilot",
-      "caption": "Payout verification status for live CashPilot providers",
+      "projectPayout": "Paid CashPilotClub",
+      "caption": "Payout verification status for live CashPilotClub providers",
       "provider": "Provider",
       "status": "Payout status",
       "asset": "Payout asset / method",
@@ -838,29 +841,29 @@
     }
   },
   "proxies": {
-    "title": "Proxies for CashPilot",
-    "metaTitle": "Residential and ISP proxies for CashPilot",
-    "description": "When to use a residential or ISP proxy with CashPilot, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
-    "lead": "CashPilot can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
+    "title": "Proxies for CashPilotClub",
+    "metaTitle": "Residential and ISP proxies for CashPilotClub",
+    "description": "When to use a residential or ISP proxy with CashPilotClub, which bandwidth apps prohibit proxies, and the cost and ban tradeoffs.",
+    "lead": "CashPilotClub can route extra copies of supported earners through a SOCKS5 or HTTP CONNECT proxy, or through a Tailscale exit node. Check each provider's terms and the monthly cost before you pay for a proxy.",
     "warning": {
       "title": "Many bandwidth apps prohibit proxies",
-      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilot gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
+      "text": "Using a commercial proxy with an earner that forbids proxies or VPNs can get your account suspended and forfeit unpaid balances. CashPilotClub gates proxied copies using catalog flags (proxy_prohibited and proxy_risk) and refuses services whose terms ban proxies or containers."
     },
     "tos": {
       "title": "Which apps prohibit proxies or carry ban risk",
-      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilot.",
-      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilot before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
+      "p1": "Services whose terms forbid Docker, virtual machines or proxies — such as EarnApp — and services that need inbound ports or a GPU — such as Storj, Sia, Anyone Protocol and GPU miners — are blocked from proxied copies in CashPilotClub.",
+      "p2": "Other bandwidth apps forbid VPNs and datacenter IPs and can suspend accounts that share a proxy address. Honeygain, for example, requires an explicit risk acknowledgement in CashPilotClub before you can route or copy it through a proxy, because one shared exit IP can get multiple accounts suspended at once.",
       "p3": "Commercial residential and ISP proxy providers also decide what traffic they carry. Many block connections to competing bandwidth-sharing networks or allow only ports 80 and 443. Always probe connectivity and check container logs before relying on a proxy."
     },
     "cost": {
       "title": "Cost and ban tradeoffs",
       "p1": "Residential proxies billed per gigabyte almost always cost far more per GB than bandwidth earners pay. Paying per GB to run a bandwidth earner will lose money.",
-      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilot promises no earnings, and nothing on this page is a typical result.",
-      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilot isolates every tunnel and fails closed."
+      "p2": "Static ISP proxies charge a fixed monthly fee per IP. Like a VPS, a paid proxy can easily earn less than its rent. CashPilotClub promises no earnings, and nothing on this page is a typical result.",
+      "p3": "If you have a second home line or a relative's connection with permission, a Tailscale exit node avoids both proxy rent and commercial proxy port limits. See the <a href=\"{proxiesDocUrl}\">proxied copies guide</a> for how CashPilotClub isolates every tunnel and fails closed."
     },
     "providers": {
       "title": "Residential and ISP proxy providers",
-      "p1": "CashPilot works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilot is tied to a specific vendor.",
+      "p1": "CashPilotClub works with any standard SOCKS5 or HTTP CONNECT proxy; nothing in CashPilotClub is tied to a specific vendor.",
       "p2": "Check each provider's acceptable-use policy, port restrictions and billing model before you subscribe.",
       "links": "Proxy providers:"
     },

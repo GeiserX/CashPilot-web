@@ -1,12 +1,12 @@
 {
   "meta": {
-    "siteName": "CashPilot",
-    "titleSuffix": "CashPilot",
-    "ogImageAlt": "CashPilot: manfaatkan perangkat Anda yang menganggur dan lihat semua pembayaran di satu dasbor."
+    "siteName": "CashPilotClub",
+    "titleSuffix": "CashPilotClub",
+    "ogImageAlt": "CashPilotClub: manfaatkan perangkat Anda yang menganggur dan lihat semua pembayaran di satu dasbor."
   },
   "nav": {
     "skip": "Langsung ke konten",
-    "home": "Beranda CashPilot",
+    "home": "Beranda CashPilotClub",
     "docs": "Dokumentasi",
     "github": "GitHub",
     "download": "Unduh",
@@ -33,13 +33,13 @@
     "more": "Cara kerja referral"
   },
   "home": {
-    "title": "CashPilot: setiap layanan penghasil, setiap mesin, satu tampilan",
-    "description": "Perangkat lunak gratis dan open source yang menjalankan layanan berbagi bandwidth, DePIN, mining, GPU, dan penyimpanan di mesin Anda sendiri serta menampilkan semua pembayaran di satu dasbor. CashPilot dapat memisahkan aplikasi-aplikasi ini dari jaringan rumah Anda, sehingga aplikasi itu menjangkau internet dan tidak menjangkau apa pun selain itu.",
+    "title": "CashPilotClub: setiap layanan penghasil, setiap mesin, satu tampilan",
+    "description": "Perangkat lunak gratis dan open source yang menjalankan layanan berbagi bandwidth, DePIN, mining, GPU, dan penyimpanan di mesin Anda sendiri serta menampilkan semua pembayaran di satu dasbor. CashPilotClub dapat memisahkan aplikasi-aplikasi ini dari jaringan rumah Anda, sehingga aplikasi itu menjangkau internet dan tidak menjangkau apa pun selain itu.",
     "hero": {
       "pill": "Gratis dan open source, GPL-3.0",
       "title": "Manfaatkan perangkat Anda yang menganggur.",
       "titleAccent": "Lihat semua pembayaran di satu dasbor.",
-      "lead": "CashPilot memasang aplikasi berbagi bandwidth, DePIN, mining, GPU, dan penyimpanan di komputer yang sudah Anda miliki, lalu mencatat berapa yang dibayarkan setiap aplikasi kepada Anda.",
+      "lead": "CashPilotClub memasang aplikasi berbagi bandwidth, DePIN, mining, GPU, dan penyimpanan di komputer yang sudah Anda miliki, lalu mencatat berapa yang dibayarkan setiap aplikasi kepada Anda.",
       "claims": {
         "machines": "Semua mesin Anda dalam satu tampilan",
         "fence": "Dapat menjauhkan aplikasi dari jaringan rumah Anda",
@@ -47,12 +47,12 @@
       },
       "download": "Unduh",
       "selfhost": "Self-host dengan Docker",
-      "expect": "CashPilot tidak membayar Anda. Yang membayar adalah penyedianya. Penghasilan bergantung pada negara, koneksi, dan perangkat Anda.",
-      "imageAlt": "Dasbor CashPilot: saldo, penghasilan hari ini dan bulan ini, layanan di setiap mesin, dan penghasilan per hari.",
-      "imageAltMobile": "Dasbor CashPilot di ponsel: saldo, serta penghasilan hari ini dan bulan ini."
+      "expect": "CashPilotClub tidak membayar Anda. Yang membayar adalah penyedianya. Penghasilan bergantung pada negara, koneksi, dan perangkat Anda.",
+      "imageAlt": "Dasbor CashPilotClub: saldo, penghasilan hari ini dan bulan ini, layanan di setiap mesin, dan penghasilan per hari.",
+      "imageAltMobile": "Dasbor CashPilotClub di ponsel: saldo, serta penghasilan hari ini dan bulan ini."
     },
     "stats": {
-      "label": "CashPilot dalam angka",
+      "label": "CashPilotClub dalam angka",
       "stars": "bintang GitHub",
       "pulls": "pull Docker",
       "services": "layanan yang didukung",
@@ -69,19 +69,19 @@
     },
     "how": {
       "title": "Cara kerjanya",
-      "lead": "Tiga langkah, tanpa perlu akun CashPilot.",
+      "lead": "Tiga langkah, tanpa perlu akun CashPilotClub.",
       "steps": {
         "install": {
-          "title": "Pasang CashPilot",
+          "title": "Pasang CashPilotClub",
           "text": "Gunakan aplikasi desktop di satu komputer. Atau jalankan server dengan Docker di server rumahan, NAS, atau Raspberry Pi."
         },
         "pick": {
           "title": "Pilih layanan Anda",
-          "text": "Pilih dari katalog, daftar di penyedia, lalu tempel data login Anda. Untuk layanan yang punya image Docker, CashPilot menjalankannya di container tersendiri. Untuk layanan lainnya, CashPilot membaca saldo Anda."
+          "text": "Pilih dari katalog, daftar di penyedia, lalu tempel data login Anda. Untuk layanan yang punya image Docker, CashPilotClub menjalankannya di container tersendiri. Untuk layanan lainnya, CashPilotClub membaca saldo Anda."
         },
         "watch": {
           "title": "Pantau setiap pembayaran",
-          "text": "CashPilot membaca saldo Anda setiap jam dan menyimpan riwayatnya. Saat saldo turun, CashPilot bertanya apakah Anda sudah dibayar."
+          "text": "CashPilotClub membaca saldo Anda setiap jam dan menyimpan riwayatnya. Saat saldo turun, CashPilotClub bertanya apakah Anda sudah dibayar."
         }
       }
     },
@@ -120,10 +120,10 @@
     "tour": {
       "demo": {
         "title": "Panduan mulai pertama",
-        "lead": "Video tanpa suara yang menunjukkan instalasi baru CashPilot dengan data demo.",
+        "lead": "Video tanpa suara yang menunjukkan instalasi baru CashPilotClub dengan data demo.",
         "transcript": "Baca panduan",
         "steps": {
-          "welcome": "Buka CashPilot setelah memasangnya dan jalankan panduan sambutan.",
+          "welcome": "Buka CashPilotClub setelah memasangnya dan jalankan panduan sambutan.",
           "account": "Buat akun pemilik dengan token penyiapan sekali pakai dari log server.",
           "providers": "Tinjau pilihan pendaftaran penyedia yang bersifat opsional, lalu lanjutkan.",
           "services": "Buka Tambah layanan dan pilih kategori yang ingin disiapkan."
@@ -148,12 +148,12 @@
       },
       "desktop": {
         "title": "Aplikasi desktop",
-        "text": "Dasbor lengkap dalam satu jendela di Windows, macOS, atau Linux. Aplikasi ini juga bisa terhubung ke server CashPilot yang sudah Anda jalankan.",
-        "alt": "CashPilot Desktop di macOS, menampilkan saldo serta penghasilan hari ini dan bulan ini."
+        "text": "Dasbor lengkap dalam satu jendela di Windows, macOS, atau Linux. Aplikasi ini juga bisa terhubung ke server CashPilotClub yang sudah Anda jalankan.",
+        "alt": "CashPilotClub Desktop di macOS, menampilkan saldo serta penghasilan hari ini dan bulan ini."
       },
       "android": {
         "title": "Aplikasi pendamping Android",
-        "text": "Memantau aplikasi penghasil uang di ponsel Anda dan melaporkan statusnya ke server CashPilot atau aplikasi desktop Anda.",
+        "text": "Memantau aplikasi penghasil uang di ponsel Anda dan melaporkan statusnya ke server CashPilotClub atau aplikasi desktop Anda.",
         "alt": "Layar utama aplikasi Android: keenam aplikasi penghasil uang sedang berjalan, dengan data yang dipakai masing-masing dalam 24 jam."
       }
     },
@@ -173,29 +173,29 @@
         "text": "Mesin Anda dan koneksi Anda. Kami tidak menjalankan server apa pun untuk Anda."
       },
       "account": {
-        "title": "Tidak perlu akun CashPilot",
+        "title": "Tidak perlu akun CashPilotClub",
         "text": "Tanpa pendaftaran dan tanpa email. Anda hanya mendaftar di penyedia yang Anda pilih."
       },
-      "funding": "Dari mana biayanya? Sebagian tautan penyedia adalah tautan referral. Jika Anda mendaftar lewat salah satunya, penyedia mungkin memberi imbalan kepada proyek CashPilot. Imbalan itu tidak diambil dari penghasilan Anda."
+      "funding": "Dari mana biayanya? Sebagian tautan penyedia adalah tautan referral. Jika Anda mendaftar lewat salah satunya, penyedia mungkin memberi imbalan kepada proyek CashPilotClub. Imbalan itu tidak diambil dari penghasilan Anda."
     },
     "control": {
       "title": "Anda tetap memegang kendali",
-      "lead": "CashPilot berjalan di mesin Anda. Anda bisa melihat apa yang dilakukannya dan menghentikannya kapan saja.",
+      "lead": "CashPilotClub berjalan di mesin Anda. Anda bisa melihat apa yang dilakukannya dan menghentikannya kapan saja.",
       "logins": {
         "title": "Data login Anda tetap di mesin Anda",
-        "text": "CashPilot menyimpannya dalam keadaan terenkripsi di database miliknya sendiri. Setiap data login hanya dikirim ke layanan yang membutuhkannya."
+        "text": "CashPilotClub menyimpannya dalam keadaan terenkripsi di database miliknya sendiri. Setiap data login hanya dikirim ke layanan yang membutuhkannya."
       },
       "containers": {
         "title": "Setiap layanan di container tersendiri",
-        "text": "Setiap layanan yang dijalankan CashPilot terpisah dari yang lain, dengan hak tambahannya dicabut dan jumlah prosesnya dibatasi."
+        "text": "Setiap layanan yang dijalankan CashPilotClub terpisah dari yang lain, dengan hak tambahannya dicabut dan jumlah prosesnya dibatasi."
       },
       "lan": {
         "title": "Terpisah dari jaringan rumah Anda",
-        "text": "CashPilot dapat memisahkan aplikasi yang dijalankannya dari jaringan rumah Anda, sehingga aplikasi itu menjangkau internet dan tidak menjangkau apa pun selain itu. <a href=\"{securityUrl}\">Melindungi jaringan rumah Anda</a>."
+        "text": "CashPilotClub dapat memisahkan aplikasi yang dijalankannya dari jaringan rumah Anda, sehingga aplikasi itu menjangkau internet dan tidak menjangkau apa pun selain itu. <a href=\"{securityUrl}\">Melindungi jaringan rumah Anda</a>."
       },
       "stop": {
         "title": "Hentikan apa saja kapan saja",
-        "text": "Cukup satu klik untuk menghentikan atau menghapus layanan. Ada panduan cara menghapus CashPilot sepenuhnya."
+        "text": "Cukup satu klik untuk menghentikan atau menghapus layanan. Ada panduan cara menghapus CashPilotClub sepenuhnya."
       },
       "ratings": "Setiap penyedia mendapat nilai A sampai F berdasarkan sepuluh pertanyaan yang sama, dan setiap jawaban menautkan ke sumbernya.",
       "ratingsLink": "Lihat nilai penyedia"
@@ -243,15 +243,15 @@
       "signup": "Daftar",
       "signupLabel": "Daftar di {name} (tautan referral)",
       "signupLabelPlain": "Daftar di {name}",
-      "guideLabel": "Panduan CashPilot untuk {name}",
+      "guideLabel": "Panduan CashPilotClub untuk {name}",
       "all": "Semua {count} layanan di dokumentasi",
       "referrals": "Semua tautan referral",
       "notStatedNote": "– berarti katalog tidak menyebutkannya."
     },
     "compare": {
-      "title": "Perbandingan CashPilot",
+      "title": "Perbandingan CashPilotClub",
       "lead": "Fakta tentang alat open source lain yang menjalankan beberapa layanan ini. Diperiksa pada {date}.",
-      "caption": "CashPilot dan alat open source lain, fitur demi fitur",
+      "caption": "CashPilotClub dan alat open source lain, fitur demi fitur",
       "feature": "Fitur",
       "rows": {
         "license": "Lisensi",
@@ -276,7 +276,7 @@
         "partly": "Sebagian",
         "updaterHardened": "Tidak, tetapi updater-nya dibatasi"
       },
-      "security": "CashPilot mengutamakan keamanan. Setiap layanan yang dijalankannya berjalan dengan hak akses terbatas, dan CashPilot dapat memisahkan aplikasi-aplikasi ini dari jaringan rumah Anda, sehingga aplikasi itu menjangkau internet dan tidak menjangkau apa pun selain itu. <a href=\"{securityUrl}\">Baca pengaturan keamanan bawaan</a>.",
+      "security": "CashPilotClub mengutamakan keamanan. Setiap layanan yang dijalankannya berjalan dengan hak akses terbatas, dan CashPilotClub dapat memisahkan aplikasi-aplikasi ini dari jaringan rumah Anda, sehingga aplikasi itu menjangkau internet dan tidak menjangkau apa pun selain itu. <a href=\"{securityUrl}\">Baca pengaturan keamanan bawaan</a>.",
       "more": "Perbandingan lengkap dengan sumber untuk setiap sel"
     },
     "faq": {
@@ -284,7 +284,7 @@
       "items": {
         "slow": {
           "q": "Apakah internet saya akan jadi lambat?",
-          "a": "Bisa. Layanan bandwidth mengalirkan trafik perusahaan lain lewat koneksi Anda, jadi layanan itu memakai sebagian upload dan download Anda. CashPilot menampilkan pemakaian jaringan setiap mesin, sehingga Anda bisa melihat mana yang paling banyak memakai dan menghentikannya."
+          "a": "Bisa. Layanan bandwidth mengalirkan trafik perusahaan lain lewat koneksi Anda, jadi layanan itu memakai sebagian upload dan download Anda. CashPilotClub menampilkan pemakaian jaringan setiap mesin, sehingga Anda bisa melihat mana yang paling banyak memakai dan menghentikannya."
         },
         "legal": {
           "q": "Apakah ini legal?",
@@ -292,7 +292,7 @@
         },
         "safe": {
           "q": "Apakah ini aman?",
-          "a": "Layanan bandwidth membiarkan trafik orang lain memakai alamat IP Anda, jadi baca dulu ketentuan setiap penyedia. CashPilot menjalankan setiap layanan yang dijalankannya di container tersendiri dan dapat memisahkannya dari jaringan rumah Anda, sehingga layanan itu menjangkau internet dan tidak menjangkau apa pun selain itu. Baca <a href=\"{securityUrl}\">Melindungi jaringan rumah Anda</a> sebelum memulai."
+          "a": "Layanan bandwidth membiarkan trafik orang lain memakai alamat IP Anda, jadi baca dulu ketentuan setiap penyedia. CashPilotClub menjalankan setiap layanan yang dijalankannya di container tersendiri dan dapat memisahkannya dari jaringan rumah Anda, sehingga layanan itu menjangkau internet dan tidak menjangkau apa pun selain itu. Baca <a href=\"{securityUrl}\">Melindungi jaringan rumah Anda</a> sebelum memulai."
         },
         "earn": {
           "q": "Berapa penghasilan saya?",
@@ -300,19 +300,19 @@
         },
         "free": {
           "q": "Mengapa gratis?",
-          "a": "CashPilot adalah perangkat lunak bebas dengan lisensi GPL-3.0, dibuat oleh para kontributornya. Sebagian tautan penyedia adalah tautan referral, dan imbalan dari tautan itu membantu mendanai proyek. <a href=\"{referralsUrl}\">Cara kerja referral</a>."
+          "a": "CashPilotClub adalah perangkat lunak bebas dengan lisensi GPL-3.0, dibuat oleh para kontributornya. Sebagian tautan penyedia adalah tautan referral, dan imbalan dari tautan itu membantu mendanai proyek. <a href=\"{referralsUrl}\">Cara kerja referral</a>."
         },
         "docker": {
           "q": "Apakah saya butuh Docker?",
-          "a": "Ya, untuk layanan yang dijalankan CashPilot, karena layanan itu berjalan di container. Aplikasi desktop bekerja dengan Docker atau Podman, dan wizard penyiapannya membantu Anda memasang Docker. Aplikasi Android tidak butuh Docker, tetapi melapor ke server CashPilot atau aplikasi desktop."
+          "a": "Ya, untuk layanan yang dijalankan CashPilotClub, karena layanan itu berjalan di container. Aplikasi desktop bekerja dengan Docker atau Podman, dan wizard penyiapannya membantu Anda memasang Docker. Aplikasi Android tidak butuh Docker, tetapi melapor ke server CashPilotClub atau aplikasi desktop."
         },
         "pi": {
           "q": "Apakah bisa berjalan di Raspberry Pi?",
-          "a": "Ya, di Pi 3, 4, atau 5 dengan sistem 64-bit. Sebagian besar layanan menerbitkan build untuk ARM, dan sebelum deploy CashPilot memeriksa apakah sebuah layanan bisa berjalan di CPU Anda. <a href=\"{armUrl}\">Menjalankan di ARM</a>."
+          "a": "Ya, di Pi 3, 4, atau 5 dengan sistem 64-bit. Sebagian besar layanan menerbitkan build untuk ARM, dan sebelum deploy CashPilotClub memeriksa apakah sebuah layanan bisa berjalan di CPU Anda. <a href=\"{armUrl}\">Menjalankan di ARM</a>."
         },
         "data": {
-          "q": "Apakah proyek CashPilot bisa melihat data login atau penghasilan saya?",
-          "a": "Tidak. CashPilot berjalan di mesin Anda dan tidak mengirim apa pun ke proyek. Data login Anda tetap di CashPilot milik Anda sendiri, terenkripsi di database-nya. <a href=\"{privacyUrl}\">Privasi</a>."
+          "q": "Apakah proyek CashPilotClub bisa melihat data login atau penghasilan saya?",
+          "a": "Tidak. CashPilotClub berjalan di mesin Anda dan tidak mengirim apa pun ke proyek. Data login Anda tetap di CashPilotClub milik Anda sendiri, terenkripsi di database-nya. <a href=\"{privacyUrl}\">Privasi</a>."
         }
       }
     },
@@ -325,9 +325,9 @@
     }
   },
   "download": {
-    "title": "Unduh CashPilot",
-    "metaTitle": "Unduh CashPilot untuk Windows, macOS, Linux, Android, dan Docker",
-    "description": "Unduhan gratis CashPilot untuk Windows, macOS, Linux, dan Android, serta server Docker untuk server rumahan, NAS, dan Raspberry Pi. Tanpa perlu akun.",
+    "title": "Unduh CashPilotClub",
+    "metaTitle": "Unduh CashPilotClub untuk Windows, macOS, Linux, Android, dan Docker",
+    "description": "Unduhan gratis CashPilotClub untuk Windows, macOS, Linux, dan Android, serta server Docker untuk server rumahan, NAS, dan Raspberry Pi. Tanpa perlu akun.",
     "lead": "Pilih sistem Anda. Semua unduhan gratis. Tanpa akun, tanpa email, tanpa pendaftaran.",
     "pickerLabel": "Pilih sistem Anda",
     "detected": "Sistem Anda",
@@ -363,8 +363,8 @@
     },
     "runtime": "Layanan berjalan di container. Aplikasi ini bekerja dengan Docker atau Podman, dan wizard penyiapannya membantu Anda memasang Docker jika belum ada.",
     "windows": {
-      "metaTitle": "Unduh CashPilot untuk Windows",
-      "title": "CashPilot Desktop untuk Windows",
+      "metaTitle": "Unduh CashPilotClub untuk Windows",
+      "title": "CashPilotClub Desktop untuk Windows",
       "installer": "Unduh installer",
       "installerType": "Installer (.exe)",
       "portable": "Versi portabel",
@@ -376,8 +376,8 @@
       "verify": "Di PowerShell:"
     },
     "macos": {
-      "metaTitle": "Unduh CashPilot untuk macOS",
-      "title": "CashPilot Desktop untuk macOS",
+      "metaTitle": "Unduh CashPilotClub untuk macOS",
+      "title": "CashPilotClub Desktop untuk macOS",
       "button": "Unduh untuk Mac",
       "type": "File zip",
       "arch": "Apple silicon (M1 dan yang lebih baru).",
@@ -387,33 +387,33 @@
       "verify": "Di Terminal:"
     },
     "linux": {
-      "metaTitle": "Unduh CashPilot untuk Linux",
-      "title": "CashPilot Desktop untuk Linux",
+      "metaTitle": "Unduh CashPilotClub untuk Linux",
+      "title": "CashPilotClub Desktop untuk Linux",
       "button": "Unduh untuk Linux",
       "type": "Arsip tar.gz",
       "arch": "x86_64 (PC 64-bit).",
       "minimum": "Butuh glibc 2.34 atau yang lebih baru: Ubuntu 22.04, Debian 12, atau yang lebih baru.",
-      "requires": "Butuh GTK 3 dan WebKitGTK 4.1. Ekstrak arsipnya lalu jalankan CashPilot Desktop.",
+      "requires": "Butuh GTK 3 dan WebKitGTK 4.1. Ekstrak arsipnya lalu jalankan CashPilotClub Desktop.",
       "server": "Menyiapkan server atau Raspberry Pi? <a href=\"{dockerUrl}\">Gunakan Docker</a>.",
       "verify": "Di terminal:"
     },
     "android": {
-      "metaTitle": "Unduh CashPilot untuk Android",
-      "title": "CashPilot untuk Android",
+      "metaTitle": "Unduh CashPilotClub untuk Android",
+      "title": "CashPilotClub untuk Android",
       "button": "Unduh APK",
       "type": "File APK",
       "requires": "Android 8.0 atau yang lebih baru. Ponsel Anda akan meminta izin untuk memasang aplikasi dari browser.",
-      "what": "Aplikasi Android memantau aplikasi penghasil uang di ponsel Anda dan melaporkan statusnya ke server CashPilot atau aplikasi desktop Anda. Aplikasi ini butuh salah satunya sebagai tujuan laporan.",
+      "what": "Aplikasi Android memantau aplikasi penghasil uang di ponsel Anda dan melaporkan statusnya ke server CashPilotClub atau aplikasi desktop Anda. Aplikasi ini butuh salah satunya sebagai tujuan laporan.",
       "qr": "Pindai dengan ponsel Anda untuk mengunduh APK.",
       "qrAlt": "Kode QR untuk tautan unduhan APK Android",
       "stores": "Tidak ada di Google Play. F-Droid: segera hadir."
     },
     "docker": {
-      "metaTitle": "Self-host CashPilot dengan Docker",
-      "title": "Server CashPilot dengan Docker",
+      "metaTitle": "Self-host CashPilotClub dengan Docker",
+      "title": "Server CashPilotClub dengan Docker",
       "lead": "Untuk server rumahan, NAS, Raspberry Pi, atau mesin apa pun yang selalu menyala. Anda membuka dasbor di browser.",
       "requires": "Butuh Docker dengan Compose, di Linux, macOS, atau Windows, amd64 atau arm64.",
-      "step1": "Unduh file compose lalu jalankan CashPilot:",
+      "step1": "Unduh file compose lalu jalankan CashPilotClub:",
       "step2": "Tampilkan token penyiapan:",
       "step3": "Buka {url} lalu masukkan token. Wizard penyiapan akan mengurus sisanya.",
       "viewSource": "Baca file compose sebelum menjalankannya",
@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Pasang dua template CashPilot dari Community Applications.",
+          "text": "Pasang dua template CashPilotClub dari Community Applications.",
           "skills": "Cukup bisa memakai tab Apps di Unraid",
           "tools": "Server Unraid"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Cari CashPilot di Discover Apps, di train community.",
+          "text": "Cari CashPilotClub di Discover Apps, di train community.",
           "skills": "Cukup bisa memakai halaman aplikasi TrueNAS",
           "tools": "Server TrueNAS SCALE"
         },
@@ -471,13 +471,13 @@
       "tools": "Alat yang dibutuhkan",
       "desktop": {
         "title": "Aplikasi desktop",
-        "text": "CashPilot dalam satu jendela di komputer Anda. Aplikasi ini menjalankan layanan di komputer tersebut dan menampilkan dasbor.",
+        "text": "CashPilotClub dalam satu jendela di komputer Anda. Aplikasi ini menjalankan layanan di komputer tersebut dan menampilkan dasbor.",
         "skills": "Tidak ada",
         "tools": "Komputer Windows, Mac, atau Linux yang selalu menyala"
       },
       "server": {
         "title": "Server dengan Docker",
-        "text": "CashPilot di server rumahan, NAS, atau Raspberry Pi. Bisa mengelola beberapa mesin dari satu dasbor.",
+        "text": "CashPilotClub di server rumahan, NAS, atau Raspberry Pi. Bisa mengelola beberapa mesin dari satu dasbor.",
         "skills": "Dasar-dasar memakai terminal",
         "tools": "Mesin yang selalu menyala, dengan Docker"
       },
@@ -485,30 +485,30 @@
         "title": "Aplikasi pendamping Android",
         "text": "Memantau aplikasi penghasil uang di ponsel Anda dan menambahkan ponsel itu ke dasbor Anda.",
         "skills": "Tidak ada",
-        "tools": "Ponsel Android dan server CashPilot atau aplikasi desktop"
+        "tools": "Ponsel Android dan server CashPilotClub atau aplikasi desktop"
       }
     },
     "more": {
       "title": "Cara lain untuk terhubung",
       "mcp": {
         "title": "Server MCP untuk asisten AI",
-        "text": "Memungkinkan asisten AI membaca status dan penghasilan CashPilot Anda. Versi {version}, untuk Windows, macOS, dan Linux."
+        "text": "Memungkinkan asisten AI membaca status dan penghasilan CashPilotClub Anda. Versi {version}, untuk Windows, macOS, dan Linux."
       },
       "ha": {
         "title": "Integrasi Home Assistant",
-        "text": "Menampilkan penghasilan dan layanan CashPilot Anda di Home Assistant."
+        "text": "Menampilkan penghasilan dan layanan CashPilotClub Anda di Home Assistant."
       }
     }
   },
   "hardware": {
-    "title": "Hardware untuk CashPilot",
-    "metaTitle": "Hardware yang menjalankan CashPilot",
-    "description": "Hardware apa yang menjalankan CashPilot dan aplikasi penghasilnya, serta cara memeriksa apakah perangkat baru bisa balik modal.",
+    "title": "Hardware untuk CashPilotClub",
+    "metaTitle": "Hardware yang menjalankan CashPilotClub",
+    "description": "Hardware apa yang menjalankan CashPilotClub dan aplikasi penghasilnya, serta cara memeriksa apakah perangkat baru bisa balik modal.",
     "lead": "Anda tidak memerlukan hardware baru. Mesin yang memang menyala sepanjang hari adalah tempat termurah untuk menjalankan aplikasi penghasil. Beli perangkat hanya jika hitungannya masuk akal bagi Anda.",
     "buyAt": "Beli di:",
     "check": {
       "title": "Periksa hitungannya sebelum membeli",
-      "p1": "Sebagian besar perangkat tidak pernah balik modal. CashPilot tidak menjanjikan penghasilan apa pun, dan tidak ada apa pun di halaman ini yang merupakan hasil umum.",
+      "p1": "Sebagian besar perangkat tidak pernah balik modal. CashPilotClub tidak menjanjikan penghasilan apa pun, dan tidak ada apa pun di halaman ini yang merupakan hasil umum.",
       "p2": "Sebelum membeli, perkirakan biaya listrik perangkat tersebut. Kalikan daya yang ditarik dari stopkontak dalam watt dengan 730 jam, bagi dengan 1.000, lalu kalikan dengan harga per kWh Anda. Misalnya, perangkat 10 W memakai 7,3 kWh sebulan, yang biayanya 2,19 dengan harga 0,30 per kWh. Bandingkan biaya itu dengan penghasilan yang Anda harapkan dari perangkat tersebut, dan anggap angka penghasilan dari penjual sebagai skenario terbaik. Setelah perangkat berjalan, masukkan daya yang ditariknya dari stopkontak di barisnya pada tabel Mesin di halaman Armada. Blok <a href=\"{runningCostsUrl}\">Biaya operasional</a> lalu membandingkan biaya itu dengan penghasilan nyata perangkat tersebut, dan menampilkan harga listrik saat perangkat itu impas."
     },
     "items": {
@@ -518,40 +518,40 @@
       },
       "pi": {
         "title": "Raspberry Pi dan board ARM lainnya",
-        "text": "Board ARM kecil menarik sedikit daya dan dapat menjalankan worker CashPilot. Tidak semua aplikasi penghasil memiliki image untuk ARM. Periksa <a href=\"{armUrl}\">daftar layanan di ARM</a> sebelum membeli."
+        "text": "Board ARM kecil menarik sedikit daya dan dapat menjalankan worker CashPilotClub. Tidak semua aplikasi penghasil memiliki image untuk ARM. Periksa <a href=\"{armUrl}\">daftar layanan di ARM</a> sebelum membeli."
       },
       "minipc": {
         "title": "Mini PC dengan prosesor x86",
-        "text": "Mini PC kecil, misalnya yang memakai prosesor Intel N100, dapat menjalankan setiap layanan yang diterapkan CashPilot, kecuali yang memerlukan GPU. Ukur daya yang ditariknya dari stopkontak: nilainya bergantung pada model, catu daya, dan disknya."
+        "text": "Mini PC kecil, misalnya yang memakai prosesor Intel N100, dapat menjalankan setiap layanan yang diterapkan CashPilotClub, kecuali yang memerlukan GPU. Ukur daya yang ditariknya dari stopkontak: nilainya bergantung pada model, catu daya, dan disknya."
       },
       "bitaxe": {
         "title": "Bitaxe dan penambang Bitcoin kecil lainnya",
-        "text": "Penambangan solo dengan penambang kecil adalah undian. Penambang dengan 1,2 TH/s memiliki peluang sekitar 1 banding 16.000 per tahun untuk menemukan sebuah blok. Angka itu membagi jumlah hash penambang dalam setahun dengan jumlah hash yang dibutuhkan satu blok (difficulty × 2³²). Angka ini memakai difficulty jaringan yang ditampilkan <a href=\"https://mempool.space/mining\">mempool.space</a> pada 27 November 2026 (145,09 T). Sebagian besar pemilik tidak pernah menemukannya. Sebagai gantinya, pool membayar jumlah kecil secara rutin. CashPilot membaca <a href=\"{miningDevicesUrl}\">Bitaxe dan penambang AxeOS lainnya</a> di jaringan Anda."
+        "text": "Penambangan solo dengan penambang kecil adalah undian. Penambang dengan 1,2 TH/s memiliki peluang sekitar 1 banding 16.000 per tahun untuk menemukan sebuah blok. Angka itu membagi jumlah hash penambang dalam setahun dengan jumlah hash yang dibutuhkan satu blok (difficulty × 2³²). Angka ini memakai difficulty jaringan yang ditampilkan <a href=\"https://mempool.space/mining\">mempool.space</a> pada 27 November 2026 (145,09 T). Sebagian besar pemilik tidak pernah menemukannya. Sebagai gantinya, pool membayar jumlah kecil secara rutin. CashPilotClub membaca <a href=\"{miningDevicesUrl}\">Bitaxe dan penambang AxeOS lainnya</a> di jaringan Anda."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect adalah router yang menghasilkan di Deeper Network. Anda harus membeli perangkatnya terlebih dahulu, seharga sekitar $200 hingga $500. CashPilot tidak menjalankan maupun membacanya. Katalog CashPilot memperkirakan perangkat ini menghasilkan {low} hingga {high} sebulan, dibayar dalam {token}, token yang harganya bisa turun. Hadiahnya juga bergantung pada skor kredit yang naik secara perlahan. Perangkat ini mungkin tidak pernah balik modal."
+        "text": "Deeper Connect adalah router yang menghasilkan di Deeper Network. Anda harus membeli perangkatnya terlebih dahulu, seharga sekitar $200 hingga $500. CashPilotClub tidak menjalankan maupun membacanya. Katalog CashPilotClub memperkirakan perangkat ini menghasilkan {low} hingga {high} sebulan, dibayar dalam {token}, token yang harganya bisa turun. Hadiahnya juga bergantung pada skor kredit yang naik secara perlahan. Perangkat ini mungkin tidak pernah balik modal."
       },
       "devices": {
         "title": "Perangkat untuk jaringan lain",
-        "text": "Beberapa jaringan membayar untuk perangkat yang Anda pasang di luar ruangan atau di jendela, seperti stasiun cuaca WeatherXM atau stasiun pangkalan satelit GEODNET. CashPilot tidak menjalankan maupun membaca perangkat ini. Kami tidak memiliki data balik modal terukur untuk perangkat tersebut. Hadiahnya bergantung pada lokasi pemasangan perangkat dan berapa banyak perangkat lain di dekatnya. Hadiahnya dibayar dalam token milik masing-masing jaringan, dan harganya bisa turun."
+        "text": "Beberapa jaringan membayar untuk perangkat yang Anda pasang di luar ruangan atau di jendela, seperti stasiun cuaca WeatherXM atau stasiun pangkalan satelit GEODNET. CashPilotClub tidak menjalankan maupun membaca perangkat ini. Kami tidak memiliki data balik modal terukur untuk perangkat tersebut. Hadiahnya bergantung pada lokasi pemasangan perangkat dan berapa banyak perangkat lain di dekatnya. Hadiahnya dibayar dalam token milik masing-masing jaringan, dan harganya bisa turun."
       }
     },
     "deeperLink": "Toko Deeper Connect",
     "deeperDisclosure": "Jika Anda membeli melalui tautan ini, Deeper membayar komisi kepada proyek ini. Hal itu tidak menaikkan harga Anda.",
     "how": {
       "title": "Cara kami memilih tautan toko",
-      "p1": "Setiap tautan toko mengarah ke halaman milik toko itu sendiri, dan toko ditampilkan menurut urutan abjad. Jika proyek ini memiliki kode afiliasi dengan sebuah toko, tautannya bertuliskan \"Tautan berbayar\", dan tautan langsung tanpa kode tersebut ada di sebelahnya. Keduanya membuka halaman yang sama. Tautan ke layanan dalam katalog CashPilot, seperti Deeper Network, selalu menyertakan kode referal proyek ini. Komisi tidak mengubah harga Anda, urutan, maupun isi halaman ini."
+      "p1": "Setiap tautan toko mengarah ke halaman milik toko itu sendiri, dan toko ditampilkan menurut urutan abjad. Jika proyek ini memiliki kode afiliasi dengan sebuah toko, tautannya bertuliskan \"Tautan berbayar\", dan tautan langsung tanpa kode tersebut ada di sebelahnya. Keduanya membuka halaman yang sama. Tautan ke layanan dalam katalog CashPilotClub, seperti Deeper Network, selalu menyertakan kode referal proyek ini. Komisi tidak mengubah harga Anda, urutan, maupun isi halaman ini."
     }
   },
   "vps": {
-    "title": "CashPilot di VPS",
-    "metaTitle": "Jalankan CashPilot di VPS",
+    "title": "CashPilotClub di VPS",
+    "metaTitle": "Jalankan CashPilotClub di VPS",
     "description": "Aplikasi penghasil mana yang menerima VPS, cara memperhitungkan sewanya terhadap penghasilannya, dan apa yang perlu diperiksa dalam ketentuan host.",
-    "lead": "VPS adalah server virtual yang Anda sewa dari host. VPS dapat menjalankan worker CashPilot. Sebagian besar aplikasi penghasil bandwidth menolak IP pusat data, jadi hanya beberapa layanan yang menghasilkan di VPS.",
+    "lead": "VPS adalah server virtual yang Anda sewa dari host. VPS dapat menjalankan worker CashPilotClub. Sebagian besar aplikasi penghasil bandwidth menolak IP pusat data, jadi hanya beberapa layanan yang menghasilkan di VPS.",
     "rent": {
       "title": "Hitung sewanya",
-      "p1": "VPS memerlukan biaya tetap setiap bulan, dan penghasilannya bisa dengan mudah lebih kecil dari itu. CashPilot tidak menjanjikan penghasilan apa pun, dan tidak ada apa pun di halaman ini yang merupakan hasil umum.",
+      "p1": "VPS memerlukan biaya tetap setiap bulan, dan penghasilannya bisa dengan mudah lebih kecil dari itu. CashPilotClub tidak menjanjikan penghasilan apa pun, dan tidak ada apa pun di halaman ini yang merupakan hasil umum.",
       "p2": "Masukkan biaya tersebut sebagai sewa mesin di barisnya pada halaman Armada. Blok <a href=\"{runningCostsUrl}\">Biaya operasional</a> lalu mengurangkan sewa dari penghasilan mesin dan menampilkan hasil bersihnya."
     },
     "hosts": {
@@ -573,7 +573,7 @@
     },
     "services": {
       "title": "Layanan yang menerima VPS",
-      "lead": "Per {date}, katalog CashPilot mencantumkan {count} layanan yang menghasilkan dengan IP pusat data dan tidak memerlukan GPU. Catatan di bawah sebuah layanan berasal dari katalog. Layanan lainnya memerlukan koneksi rumah, GPU, atau aplikasi yang tidak berjalan di Docker.",
+      "lead": "Per {date}, katalog CashPilotClub mencantumkan {count} layanan yang menghasilkan dengan IP pusat data dan tidak memerlukan GPU. Catatan di bawah sebuah layanan berasal dari katalog. Layanan lainnya memerlukan koneksi rumah, GPU, atau aplikasi yang tidak berjalan di Docker.",
       "link": "Daftar",
       "guide": "Panduan"
     },
@@ -589,7 +589,7 @@
   "cashOut": {
     "title": "Tarik dana dari token Anda",
     "metaTitle": "Tempat menjual token yang Anda hasilkan",
-    "description": "Apa yang perlu diperiksa sebelum Anda menjual token yang dihasilkan pengguna CashPilot, di mana pun Anda tinggal, dan platform dengan otorisasi MiCA mana yang menjualnya di UE.",
+    "description": "Apa yang perlu diperiksa sebelum Anda menjual token yang dihasilkan pengguna CashPilotClub, di mana pun Anda tinggal, dan platform dengan otorisasi MiCA mana yang menjualnya di UE.",
     "lead": "Beberapa aplikasi penghasil membayar dengan token mereka sendiri atau dengan Bitcoin. Halaman ini membahas {tokens}: apa yang perlu diperiksa sebelum Anda menjualnya, di mana pun Anda tinggal, dan platform mana yang menjual masing-masing token di UE.",
     "risk": {
       "title": "Peringatan risiko",
@@ -600,7 +600,7 @@
       "licensed": "Gunakan platform yang memiliki lisensi layanan kripto dari negara Anda. Regulator keuangan Anda menyimpan daftar publiknya.",
       "network": "Pastikan platform mencantumkan token tersebut di jaringan yang Anda gunakan untuk mengirimnya. Token yang dikirim lewat jaringan yang salah bisa hilang.",
       "small": "Kirim jumlah kecil terlebih dahulu, lalu kirim sisanya setelah jumlah itu sampai.",
-      "tax": "Di banyak negara, penjualan token dikenakan pajak. CashPilot dapat <a href=\"{incomeExportUrl}\">mengekspor apa yang Anda hasilkan</a> untuk catatan pajak Anda."
+      "tax": "Di banyak negara, penjualan token dikenakan pajak. CashPilotClub dapat <a href=\"{incomeExportUrl}\">mengekspor apa yang Anda hasilkan</a> untuk catatan pajak Anda."
     },
     "eu": {
       "title": "Di UE",
@@ -630,9 +630,9 @@
   },
   "referrals": {
     "title": "Tautan referral",
-    "metaTitle": "Tautan referral CashPilot dan cara kerjanya",
-    "description": "Setiap tautan penyedia yang memakai kode referral CashPilot, dan artinya bagi Anda.",
-    "lead": "Halaman ini mencantumkan setiap tautan penyedia yang memuat kode referral CashPilot, dan arti masing-masing bagi Anda.",
+    "metaTitle": "Tautan referral CashPilotClub dan cara kerjanya",
+    "description": "Setiap tautan penyedia yang memakai kode referral CashPilotClub, dan artinya bagi Anda.",
+    "lead": "Halaman ini mencantumkan setiap tautan penyedia yang memuat kode referral CashPilotClub, dan arti masing-masing bagi Anda.",
     "howTitle": "Cara kerja referral",
     "how2": "Sebagian penyedia juga memberi Anda bonus saat Anda mendaftar lewat tautan itu. Kami menampilkannya jika katalog mencantumkannya.",
     "count": "{count} penyedia, dari katalog pada {date}.",
@@ -644,8 +644,8 @@
     "codeEntry": "Tautan ini tidak meneruskan kodenya. Ketik {code} saat aplikasi meminta kode referral.",
     "codeReferral": "Jika formulir pendaftaran meminta kode referral, ketik {code}.",
     "codeCoupon": "Saat checkout, ketik kode kupon {code}.",
-    "guide": "Panduan CashPilot",
-    "guideLabel": "Panduan CashPilot untuk {name}",
+    "guide": "Panduan CashPilotClub",
+    "guideLabel": "Panduan CashPilotClub untuk {name}",
     "toc": "Lompat ke kelompok",
     "tocCount": "{count} dengan tautan referral",
     "caption": "{group}: tautan referral dan apa yang diberikan masing-masing",
@@ -655,8 +655,8 @@
   "privacy": {
     "title": "Privasi",
     "metaTitle": "Privasi",
-    "description": "Situs ini menghitung kunjungan dengan Umami yang dihosting sendiri tanpa kuki. Aplikasi CashPilot tidak mengirim data penggunaan ke proyek.",
-    "lead": "Situs ini menghitung kunjungan dengan Umami yang dihosting sendiri tanpa kuki. Aplikasi CashPilot tidak mengirim data penggunaan ke proyek.",
+    "description": "Situs ini menghitung kunjungan dengan Umami yang dihosting sendiri tanpa kuki. Aplikasi CashPilotClub tidak mengirim data penggunaan ke proyek.",
+    "lead": "Situs ini menghitung kunjungan dengan Umami yang dihosting sendiri tanpa kuki. Aplikasi CashPilotClub tidak mengirim data penggunaan ke proyek.",
     "site": {
       "title": "Situs web ini",
       "p1": "Situs ini menghitung kunjungan dengan Umami yang dihosting sendiri tanpa kuki.",
@@ -664,14 +664,14 @@
       "p3": "Situs ini di-hosting oleh GitHub Pages, dan Cloudflare meneruskan trafik ke situs ini. Keduanya mungkin mencatat alamat IP setiap kunjungan demi keamanan, dan Cloudflare mungkin meminta browser Anda melaporkan galat jaringan kepadanya. Baca <a href=\"{githubPrivacyUrl}\">pernyataan privasi GitHub</a> dan <a href=\"{cloudflarePrivacyUrl}\">kebijakan privasi Cloudflare</a>."
     },
     "apps": {
-      "title": "Aplikasi CashPilot",
-      "p1": "Server web, aplikasi desktop, dan aplikasi Android tidak memiliki telemetri. Ketiganya tidak mengirim apa pun ke proyek CashPilot.",
-      "p2": "Data login dan penghasilan Anda tetap di CashPilot milik Anda sendiri. Aplikasi hanya terhubung ke layanan yang dibutuhkan: penyedia yang Anda siapkan, GitHub untuk memeriksa versi baru, layanan IP publik dan kurs mata uang, serta blockchain explorer untuk saldo on-chain.",
+      "title": "Aplikasi CashPilotClub",
+      "p1": "Server web, aplikasi desktop, dan aplikasi Android tidak memiliki telemetri. Ketiganya tidak mengirim apa pun ke proyek CashPilotClub.",
+      "p2": "Data login dan penghasilan Anda tetap di CashPilotClub milik Anda sendiri. Aplikasi hanya terhubung ke layanan yang dibutuhkan: penyedia yang Anda siapkan, GitHub untuk memeriksa versi baru, layanan IP publik dan kurs mata uang, serta blockchain explorer untuk saldo on-chain.",
       "p3": "Saat ini dasbor web juga memuat font-nya dari Google Fonts dan pustaka grafiknya dari jsDelivr. Dokumentasi mencantumkan <a href=\"{comparisonUrl}\">setiap koneksi keluar</a> dan cara mematikan yang opsional."
     },
     "providers": {
       "title": "Penyedia",
-      "p1": "Saat Anda mendaftar di sebuah penyedia, kebijakan privasi penyedia itu sendiri yang berlaku. Tautan referral memberi tahu penyedia bahwa Anda datang dari CashPilot."
+      "p1": "Saat Anda mendaftar di sebuah penyedia, kebijakan privasi penyedia itu sendiri yang berlaku. Tautan referral memberi tahu penyedia bahwa Anda datang dari CashPilotClub."
     },
     "contact": {
       "title": "Kontak",
@@ -681,7 +681,7 @@
   "disclaimer": {
     "title": "Penafian",
     "metaTitle": "Penafian",
-    "description": "CashPilot tidak memberi nasihat keuangan atau hukum, tidak menjanjikan penghasilan, dan bukan bagian dari penyedia yang dijalankannya.",
+    "description": "CashPilotClub tidak memberi nasihat keuangan atau hukum, tidak menjanjikan penghasilan, dan bukan bagian dari penyedia yang dijalankannya.",
     "lead": "Harap baca ini sebelum memulai.",
     "items": {
       "advice": {
@@ -698,15 +698,15 @@
       },
       "providers": {
         "title": "Penyedia independen",
-        "text": "Para penyedia adalah perusahaan terpisah. CashPilot bukan bagian dari mereka dan tidak bisa mengendalikan ketentuan, pembayaran, atau keputusan akun mereka. Sebagian penyedia memberi proyek ini imbalan referral."
+        "text": "Para penyedia adalah perusahaan terpisah. CashPilotClub bukan bagian dari mereka dan tidak bisa mengendalikan ketentuan, pembayaran, atau keputusan akun mereka. Sebagian penyedia memberi proyek ini imbalan referral."
       },
       "warranty": {
         "title": "Tanpa jaminan",
-        "text": "CashPilot adalah perangkat lunak bebas dengan lisensi GPL-3.0-or-later. Perangkat lunak ini diberikan tanpa jaminan apa pun, sesuai bagian 15 dan 16 lisensi tersebut."
+        "text": "CashPilotClub adalah perangkat lunak bebas dengan lisensi GPL-3.0-or-later. Perangkat lunak ini diberikan tanpa jaminan apa pun, sesuai bagian 15 dan 16 lisensi tersebut."
       },
       "trademarks": {
         "title": "Merek dagang",
-        "text": "Nama dan logo penyedia serta platform adalah milik pemiliknya masing-masing. Penggunaannya di sini hanya menyatakan apa saja yang bisa digunakan bersama CashPilot."
+        "text": "Nama dan logo penyedia serta platform adalah milik pemiliknya masing-masing. Penggunaannya di sini hanya menyatakan apa saja yang bisa digunakan bersama CashPilotClub."
       }
     }
   },
@@ -726,23 +726,26 @@
     "referrals": "Tautan referral",
     "privacy": "Privasi",
     "disclaimer": "Penafian",
-    "web": "Server CashPilot",
-    "desktop": "CashPilot Desktop",
-    "android": "CashPilot untuk Android",
+    "web": "Server CashPilotClub",
+    "desktop": "CashPilotClub Desktop",
+    "android": "CashPilotClub untuk Android",
     "mcp": "Server MCP",
     "feed": "Feed rilis",
     "x": "X: {handle}",
     "agents": "Untuk agen AI",
     "contact": "Kontak",
     "legal": "Periksa hukum setempat dan ketentuan penyedia internet Anda. Bukan nasihat keuangan.",
-    "credit": "Dibuat oleh para kontributor CashPilot. Perangkat lunak bebas dengan lisensi GPL-3.0-or-later.",
+    "credit": "Dibuat oleh para kontributor CashPilotClub. Perangkat lunak bebas dengan lisensi GPL-3.0-or-later.",
     "hardware": "Perangkat keras",
     "vps": "Hosting VPS",
     "cashOut": "Tarik dana",
     "pulse": "Provider Pulse",
     "secureSetup": "Penyiapan aman",
     "trademark": "Merek dagang",
-    "proxies": "Proxy"
+    "proxies": "Proxy",
+    "discussions": "GitHub Discussions",
+    "discord": "Discord",
+    "renamed": "CashPilot kini bernama CashPilotClub."
   },
   "categories": {
     "bandwidth": "Berbagi bandwidth",
@@ -768,7 +771,7 @@
   },
   "secureSetup": {
     "title": "Amankan penyiapan Anda",
-    "metaTitle": "Dompet perangkat keras dan privasi untuk CashPilot",
+    "metaTitle": "Dompet perangkat keras dan privasi untuk CashPilotClub",
     "description": "Cara menyimpan pembayaran kripto di dompet perangkat keras, memisahkan akun penyedia, dan menghindari pemblokiran karena VPN di mesin aplikasi penghasil.",
     "lead": "Simpan kripto hasil Anda di luar bursa, gunakan kredensial terpisah untuk setiap penyedia, dan pagari mesin aplikasi penghasil dari jaringan rumah Anda.",
     "vpnWarning": {
@@ -799,10 +802,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: apakah masih membayar?",
-    "description": "Status verifikasi pembayaran, aset pembayaran, dan tanggal tinjauan untuk setiap penyedia aktif di katalog CashPilot.",
-    "lead": "Apakah suatu penyedia masih membayar? Halaman ini menampilkan status verifikasi pembayaran, jenis aset pembayaran, dan tanggal tinjauan dari katalog CashPilot. Tidak ada angka penghasilan pribadi atau jumlah dolar yang dipublikasikan di sini.",
+    "description": "Status verifikasi pembayaran, aset pembayaran, dan tanggal tinjauan untuk setiap penyedia aktif di katalog CashPilotClub.",
+    "lead": "Apakah suatu penyedia masih membayar? Halaman ini menampilkan status verifikasi pembayaran, jenis aset pembayaran, dan tanggal tinjauan dari katalog CashPilotClub. Tidak ada angka penghasilan pribadi atau jumlah dolar yang dipublikasikan di sini.",
     "scope": {
-      "projectPayout": "Pembayaran terverifikasi ke CashPilot berarti proyek telah mengonfirmasi penerimaan setidaknya satu pembayaran dari penyedia.",
+      "projectPayout": "Pembayaran terverifikasi ke CashPilotClub berarti proyek telah mengonfirmasi penerimaan setidaknya satu pembayaran dari penyedia.",
       "title": "Apa yang ditampilkan tabel ini",
       "p1": "Setiap baris menampilkan penilaian pembayaran dalam katalog, aset atau metode pembayaran, dan tanggal peninjauan terakhir. Penghasilan sangat bervariasi menurut negara dan koneksi, sehingga tidak pernah disebut sebagai hasil yang umum.",
       "p2": "Penilaian status mengikuti <a href=\"{ratingsUrl}\">metode peringkat</a> yang dipublikasikan. Punya konfirmasi pembayaran terbaru atau pembayaran yang tidak diterima untuk dilaporkan? Bagikan di <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -821,8 +824,8 @@
       "unconfirmed": "Tidak ada catatan"
     },
     "table": {
-      "projectPayout": "Pembayaran ke CashPilot",
-      "caption": "Status verifikasi pembayaran untuk penyedia CashPilot yang aktif",
+      "projectPayout": "Pembayaran ke CashPilotClub",
+      "caption": "Status verifikasi pembayaran untuk penyedia CashPilotClub yang aktif",
       "provider": "Penyedia",
       "status": "Status pembayaran",
       "asset": "Aset / metode pembayaran",
@@ -838,29 +841,29 @@
     }
   },
   "proxies": {
-    "title": "Proxy untuk CashPilot",
-    "metaTitle": "Proxy residensial dan ISP untuk CashPilot",
-    "description": "Kapan memakai proxy residensial atau ISP dengan CashPilot, aplikasi bandwidth mana yang melarang proxy, serta pertimbangan biaya dan risiko pemblokiran akun.",
-    "lead": "CashPilot dapat merutekan salinan tambahan dari aplikasi penghasil yang didukung melalui proxy SOCKS5 atau HTTP CONNECT, atau melalui exit node Tailscale. Periksa ketentuan setiap penyedia dan biaya bulanannya sebelum Anda membayar proxy.",
+    "title": "Proxy untuk CashPilotClub",
+    "metaTitle": "Proxy residensial dan ISP untuk CashPilotClub",
+    "description": "Kapan memakai proxy residensial atau ISP dengan CashPilotClub, aplikasi bandwidth mana yang melarang proxy, serta pertimbangan biaya dan risiko pemblokiran akun.",
+    "lead": "CashPilotClub dapat merutekan salinan tambahan dari aplikasi penghasil yang didukung melalui proxy SOCKS5 atau HTTP CONNECT, atau melalui exit node Tailscale. Periksa ketentuan setiap penyedia dan biaya bulanannya sebelum Anda membayar proxy.",
     "warning": {
       "title": "Banyak aplikasi bandwidth melarang proxy",
-      "text": "Memakai proxy komersial dengan aplikasi penghasil yang melarang proxy atau VPN dapat membuat akun Anda ditangguhkan dan saldo yang belum dibayarkan hangus. CashPilot membatasi salinan via proxy menggunakan penanda katalog (proxy_prohibited dan proxy_risk) dan menolak layanan yang ketentuannya melarang proxy atau kontainer."
+      "text": "Memakai proxy komersial dengan aplikasi penghasil yang melarang proxy atau VPN dapat membuat akun Anda ditangguhkan dan saldo yang belum dibayarkan hangus. CashPilotClub membatasi salinan via proxy menggunakan penanda katalog (proxy_prohibited dan proxy_risk) dan menolak layanan yang ketentuannya melarang proxy atau kontainer."
     },
     "tos": {
       "title": "Aplikasi mana yang melarang proxy atau berisiko pemblokiran akun",
-      "p1": "Layanan yang ketentuannya melarang Docker, mesin virtual, atau proxy — seperti EarnApp — dan layanan yang memerlukan port masuk atau GPU — seperti Storj, Sia, Anyone Protocol, dan penambang GPU — diblokir dari salinan via proxy di CashPilot.",
-      "p2": "Aplikasi bandwidth lain melarang VPN dan IP pusat data serta dapat menangguhkan akun yang berbagi alamat proxy. Honeygain, misalnya, mewajibkan konfirmasi risiko secara eksplisit di CashPilot sebelum Anda dapat merutekan atau menyalinnya melalui proxy, karena satu IP keluar bersama dapat membuat beberapa akun ditangguhkan sekaligus.",
+      "p1": "Layanan yang ketentuannya melarang Docker, mesin virtual, atau proxy — seperti EarnApp — dan layanan yang memerlukan port masuk atau GPU — seperti Storj, Sia, Anyone Protocol, dan penambang GPU — diblokir dari salinan via proxy di CashPilotClub.",
+      "p2": "Aplikasi bandwidth lain melarang VPN dan IP pusat data serta dapat menangguhkan akun yang berbagi alamat proxy. Honeygain, misalnya, mewajibkan konfirmasi risiko secara eksplisit di CashPilotClub sebelum Anda dapat merutekan atau menyalinnya melalui proxy, karena satu IP keluar bersama dapat membuat beberapa akun ditangguhkan sekaligus.",
       "p3": "Penyedia proxy residensial dan ISP komersial juga menentukan lalu lintas apa yang mereka teruskan. Banyak yang memblokir koneksi ke jaringan berbagi bandwidth pesaing atau hanya mengizinkan port 80 dan 443. Selalu uji konektivitas dan periksa log kontainer sebelum mengandalkan sebuah proxy."
     },
     "cost": {
       "title": "Pertimbangan biaya dan risiko pemblokiran akun",
       "p1": "Proxy residensial yang ditagih per gigabyte hampir selalu jauh lebih mahal per GB daripada bayaran aplikasi penghasil bandwidth. Membayar per GB untuk menjalankan aplikasi penghasil bandwidth pasti merugi.",
-      "p2": "Proxy ISP statis mengenakan biaya bulanan tetap per IP. Seperti VPS, proxy berbayar bisa dengan mudah menghasilkan lebih sedikit daripada biaya sewanya. CashPilot tidak menjanjikan penghasilan apa pun, dan tidak ada isi halaman ini yang merupakan hasil umum.",
-      "p3": "Jika Anda memiliki jalur internet rumah kedua atau koneksi milik kerabat dengan izinnya, exit node Tailscale menghindari biaya sewa proxy sekaligus batasan port proxy komersial. Lihat <a href=\"{proxiesDocUrl}\">panduan salinan via proxy</a> untuk mengetahui cara CashPilot mengisolasi setiap terowongan dan memblokir lalu lintas saat terjadi kegagalan (fail closed)."
+      "p2": "Proxy ISP statis mengenakan biaya bulanan tetap per IP. Seperti VPS, proxy berbayar bisa dengan mudah menghasilkan lebih sedikit daripada biaya sewanya. CashPilotClub tidak menjanjikan penghasilan apa pun, dan tidak ada isi halaman ini yang merupakan hasil umum.",
+      "p3": "Jika Anda memiliki jalur internet rumah kedua atau koneksi milik kerabat dengan izinnya, exit node Tailscale menghindari biaya sewa proxy sekaligus batasan port proxy komersial. Lihat <a href=\"{proxiesDocUrl}\">panduan salinan via proxy</a> untuk mengetahui cara CashPilotClub mengisolasi setiap terowongan dan memblokir lalu lintas saat terjadi kegagalan (fail closed)."
     },
     "providers": {
       "title": "Penyedia proxy residensial dan ISP",
-      "p1": "CashPilot bekerja dengan proxy SOCKS5 atau HTTP CONNECT standar apa pun; tidak ada bagian CashPilot yang terikat pada vendor tertentu.",
+      "p1": "CashPilotClub bekerja dengan proxy SOCKS5 atau HTTP CONNECT standar apa pun; tidak ada bagian CashPilotClub yang terikat pada vendor tertentu.",
       "p2": "Periksa kebijakan penggunaan yang dapat diterima, pembatasan port, dan model penagihan setiap penyedia sebelum Anda berlangganan.",
       "links": "Penyedia proxy:"
     },

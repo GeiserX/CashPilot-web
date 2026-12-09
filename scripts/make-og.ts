@@ -33,7 +33,7 @@ const bg = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" hei
   <rect width="100%" height="100%" fill="url(#g1)"/>
   <rect width="100%" height="100%" fill="url(#g2)"/>
   <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#ededf4">
-    <text x="150" y="118" font-size="40" font-weight="700" letter-spacing="-1">CashPilot</text>
+    <text x="150" y="118" font-size="40" font-weight="700" letter-spacing="-1">CashPilotClub</text>
     <text x="72" y="236" font-size="50" font-weight="700" letter-spacing="-1.5">Put your idle</text>
     <text x="72" y="296" font-size="50" font-weight="700" letter-spacing="-1.5">hardware to work.</text>
     <text x="72" y="356" font-size="50" font-weight="700" letter-spacing="-1.5">See every payout</text>

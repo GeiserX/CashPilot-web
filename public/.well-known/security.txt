@@ -1,4 +1,4 @@
-# Security contact for CashPilot and cashpilot.club (RFC 9116).
+# Security contact for CashPilotClub and cashpilot.club (RFC 9116).
 # Report a problem with the website itself at
 # https://github.com/GeiserX/CashPilot-web/security/advisories/new
 Contact: https://github.com/GeiserX/CashPilot/security/advisories/new

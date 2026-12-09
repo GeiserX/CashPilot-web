@@ -1,5 +1,5 @@
 ---
-// The CashPilot mark (app/static/favicon.svg in the CashPilot repo), inlined.
+// The CashPilotClub mark (app/static/favicon.svg in the CashPilot repo), inlined.
 import raw from "../assets/mark.svg?raw";
 interface Props {
   size?: number;
@@ -11,7 +11,7 @@ const { size = 32, idSuffix = "h" } = Astro.props;
 const svg = raw
   .replace(/<!--[\s\S]*?-->/g, "")
   .replace(/<svg([^>]*?)\swidth="256" height="256"/, "<svg$1")
-  .replace(/role="img" aria-label="CashPilot"/, 'aria-hidden="true" focusable="false"')
+  .replace(/role="img" aria-label="CashPilotClub"/, 'aria-hidden="true" focusable="false"')
   .replace(/id="(\w+)"/g, `id="$1-${idSuffix}"`)
   .replace(/url\(#(\w+)\)/g, `url(#$1-${idSuffix})`)
   .replace(/href="#(\w+)"/g, `href="#$1-${idSuffix}"`)

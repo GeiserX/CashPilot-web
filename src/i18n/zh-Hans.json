@@ -1,12 +1,12 @@
 {
   "meta": {
-    "siteName": "CashPilot",
-    "titleSuffix": "CashPilot",
-    "ogImageAlt": "CashPilot：让闲置的硬件运转起来，在一个仪表盘里看到每一笔收益。"
+    "siteName": "CashPilotClub",
+    "titleSuffix": "CashPilotClub",
+    "ogImageAlt": "CashPilotClub：让闲置的硬件运转起来，在一个仪表盘里看到每一笔收益。"
   },
   "nav": {
     "skip": "跳到正文",
-    "home": "CashPilot 首页",
+    "home": "CashPilotClub 首页",
     "docs": "文档",
     "github": "GitHub",
     "download": "下载",
@@ -33,13 +33,13 @@
     "more": "推荐链接的运作方式"
   },
   "home": {
-    "title": "CashPilot：每一个收益来源，每一台设备，一个视图",
+    "title": "CashPilotClub：每一个收益来源，每一台设备，一个视图",
     "description": "免费的开源软件，在你自己的设备上运行带宽共享、DePIN、挖矿、GPU 和存储服务，并在一个仪表盘里显示每一笔收益。它可以把这些应用与你的家庭网络隔开，让它们只能访问互联网，别的都访问不了。",
     "hero": {
       "pill": "免费开源，GPL-3.0",
       "title": "让闲置的硬件运转起来。",
       "titleAccent": "在一个仪表盘里看到每一笔收益。",
-      "lead": "CashPilot 帮你在已有的电脑上部署带宽共享、DePIN、挖矿、GPU 和存储应用，并记录每个应用付给你多少钱。",
+      "lead": "CashPilotClub 帮你在已有的电脑上部署带宽共享、DePIN、挖矿、GPU 和存储应用，并记录每个应用付给你多少钱。",
       "claims": {
         "machines": "所有设备，一屏尽览",
         "fence": "可以把应用与你的家庭网络隔开",
@@ -47,12 +47,12 @@
       },
       "download": "下载",
       "selfhost": "用 Docker 自行部署",
-      "expect": "付钱给你的不是 CashPilot，而是各个服务商。收益取决于你所在的国家、网络连接和硬件。",
-      "imageAlt": "CashPilot 仪表盘：余额、今日和本月收益、每台设备上的服务，以及每日收益。",
-      "imageAltMobile": "手机上的 CashPilot 仪表盘：余额，以及今日和本月收益。"
+      "expect": "付钱给你的不是 CashPilotClub，而是各个服务商。收益取决于你所在的国家、网络连接和硬件。",
+      "imageAlt": "CashPilotClub 仪表盘：余额、今日和本月收益、每台设备上的服务，以及每日收益。",
+      "imageAltMobile": "手机上的 CashPilotClub 仪表盘：余额，以及今日和本月收益。"
     },
     "stats": {
-      "label": "CashPilot 数据一览",
+      "label": "CashPilotClub 数据一览",
       "stars": "GitHub 星标",
       "pulls": "次 Docker 拉取",
       "services": "个支持的服务",
@@ -72,16 +72,16 @@
       "lead": "只需三步，无需在我们这里注册账号。",
       "steps": {
         "install": {
-          "title": "安装 CashPilot",
+          "title": "安装 CashPilotClub",
           "text": "在一台电脑上使用桌面应用。或者在家用服务器、NAS 或 Raspberry Pi 上用 Docker 运行服务器版。"
         },
         "pick": {
           "title": "选择服务",
-          "text": "从服务目录中挑选，在服务商那里注册，然后粘贴你的登录信息。有 Docker 镜像的服务，CashPilot 会在独立的容器中启动它。其他服务则由 CashPilot 读取你的余额。"
+          "text": "从服务目录中挑选，在服务商那里注册，然后粘贴你的登录信息。有 Docker 镜像的服务，CashPilotClub 会在独立的容器中启动它。其他服务则由 CashPilotClub 读取你的余额。"
         },
         "watch": {
           "title": "查看每一笔收益",
-          "text": "CashPilot 每小时读取一次你的余额，并保存历史记录。余额下降时，它会问你是否已收到付款。"
+          "text": "CashPilotClub 每小时读取一次你的余额，并保存历史记录。余额下降时，它会问你是否已收到付款。"
         }
       }
     },
@@ -120,10 +120,10 @@
     "tour": {
       "demo": {
         "title": "首次运行演示",
-        "lead": "使用演示数据展示全新 CashPilot 安装的无声视频。",
+        "lead": "使用演示数据展示全新 CashPilotClub 安装的无声视频。",
         "transcript": "阅读操作步骤",
         "steps": {
-          "welcome": "安装后打开 CashPilot，启动欢迎向导。",
+          "welcome": "安装后打开 CashPilotClub，启动欢迎向导。",
           "account": "使用服务器日志中的一次性设置令牌创建所有者账户。",
           "providers": "查看可选的服务商注册选项，然后继续。",
           "services": "打开“添加服务”，选择要设置的类别。"
@@ -148,12 +148,12 @@
       },
       "desktop": {
         "title": "桌面应用",
-        "text": "在 Windows、macOS 或 Linux 的窗口中使用完整的仪表盘。它也可以加入你已经在运行的 CashPilot 服务器。",
-        "alt": "macOS 上的 CashPilot Desktop，显示余额以及今日和本月收益。"
+        "text": "在 Windows、macOS 或 Linux 的窗口中使用完整的仪表盘。它也可以加入你已经在运行的 CashPilotClub 服务器。",
+        "alt": "macOS 上的 CashPilotClub Desktop，显示余额以及今日和本月收益。"
       },
       "android": {
         "title": "Android 配套应用",
-        "text": "监控你手机上的赚钱应用，并把它们的状态上报给你的 CashPilot 服务器或桌面应用。",
+        "text": "监控你手机上的赚钱应用，并把它们的状态上报给你的 CashPilotClub 服务器或桌面应用。",
         "alt": "Android 应用主屏幕：六个赚钱应用全部在运行，并显示每个应用 24 小时内使用的流量。"
       }
     },
@@ -176,26 +176,26 @@
         "title": "无需在我们这里注册",
         "text": "不用注册，也不用提供邮箱。你只需在自己选择的服务商那里注册。"
       },
-      "funding": "项目靠什么维持？部分服务商链接是推荐链接。如果你通过这样的链接注册，服务商可能会向 CashPilot 项目支付一笔奖励。这笔奖励不会从你的收益中扣除。"
+      "funding": "项目靠什么维持？部分服务商链接是推荐链接。如果你通过这样的链接注册，服务商可能会向 CashPilotClub 项目支付一笔奖励。这笔奖励不会从你的收益中扣除。"
     },
     "control": {
       "title": "一切由你掌控",
-      "lead": "CashPilot 运行在你的设备上。你可以看到它在做什么，并随时停止它。",
+      "lead": "CashPilotClub 运行在你的设备上。你可以看到它在做什么，并随时停止它。",
       "logins": {
         "title": "登录信息只留在你的设备上",
-        "text": "CashPilot 把它们加密保存在自己的数据库中。每条登录信息只发送给需要它的那个服务。"
+        "text": "CashPilotClub 把它们加密保存在自己的数据库中。每条登录信息只发送给需要它的那个服务。"
       },
       "containers": {
         "title": "每个服务都在独立的容器中",
-        "text": "CashPilot 启动的每个服务都与其他服务隔离运行，去掉了多余的权限，并限制了进程数量。"
+        "text": "CashPilotClub 启动的每个服务都与其他服务隔离运行，去掉了多余的权限，并限制了进程数量。"
       },
       "lan": {
         "title": "与你的家庭网络隔离",
-        "text": "CashPilot 可以把它运行的应用与你的家庭网络隔开，让它们只能访问互联网，别的都访问不了。<a href=\"{securityUrl}\">保护你的家庭网络</a>。"
+        "text": "CashPilotClub 可以把它运行的应用与你的家庭网络隔开，让它们只能访问互联网，别的都访问不了。<a href=\"{securityUrl}\">保护你的家庭网络</a>。"
       },
       "stop": {
         "title": "随时停止任何服务",
-        "text": "点一下就能停止或删除一个服务。还有一份指南教你如何彻底删除 CashPilot。"
+        "text": "点一下就能停止或删除一个服务。还有一份指南教你如何彻底删除 CashPilotClub。"
       },
       "ratings": "每个服务商都按同样的十个问题获得 A 到 F 的评级，每个回答都附有来源链接。",
       "ratingsLink": "查看服务商评级"
@@ -243,15 +243,15 @@
       "signup": "注册",
       "signupLabel": "注册 {name}（推荐链接）",
       "signupLabelPlain": "注册 {name}",
-      "guideLabel": "{name} 的 CashPilot 指南",
+      "guideLabel": "{name} 的 CashPilotClub 指南",
       "all": "文档中的全部 {count} 个服务",
       "referrals": "所有推荐链接",
       "notStatedNote": "– 表示服务目录中没有注明。"
     },
     "compare": {
-      "title": "CashPilot 与同类工具对比",
+      "title": "CashPilotClub 与同类工具对比",
       "lead": "关于其他能同时运行多个此类服务的开源工具的事实，核实于 {date}。",
-      "caption": "CashPilot 与其他开源工具的逐项功能对比",
+      "caption": "CashPilotClub 与其他开源工具的逐项功能对比",
       "feature": "功能",
       "rows": {
         "license": "许可证",
@@ -276,7 +276,7 @@
         "partly": "部分",
         "updaterHardened": "否，但其更新组件受到严格限制"
       },
-      "security": "CashPilot 把安全放在首位。它启动的每个服务都在严格受限的容器中运行，并且 CashPilot 可以把这些应用与你的家庭网络隔开，让它们只能访问互联网，别的都访问不了。<a href=\"{securityUrl}\">阅读安全默认设置</a>。",
+      "security": "CashPilotClub 把安全放在首位。它启动的每个服务都在严格受限的容器中运行，并且 CashPilotClub 可以把这些应用与你的家庭网络隔开，让它们只能访问互联网，别的都访问不了。<a href=\"{securityUrl}\">阅读安全默认设置</a>。",
       "more": "完整对比，每一项都附有来源"
     },
     "faq": {
@@ -284,7 +284,7 @@
       "items": {
         "slow": {
           "q": "它会拖慢我的网速吗？",
-          "a": "可能会。带宽服务会让其他公司的流量经过你的网络，因此会占用你的一部分上传和下载带宽。CashPilot 会显示每台设备的网络用量，让你看到哪个服务用得最多，并停止它。"
+          "a": "可能会。带宽服务会让其他公司的流量经过你的网络，因此会占用你的一部分上传和下载带宽。CashPilotClub 会显示每台设备的网络用量，让你看到哪个服务用得最多，并停止它。"
         },
         "legal": {
           "q": "这合法吗？",
@@ -292,7 +292,7 @@
         },
         "safe": {
           "q": "安全吗？",
-          "a": "带宽服务会让其他人的流量使用你的 IP 地址，所以请先阅读每个服务商的条款。CashPilot 会把它启动的每个服务放在独立的容器中运行，并且可以把这些服务与你的家庭网络隔开，让它们只能访问互联网，别的都访问不了。开始之前，请阅读<a href=\"{securityUrl}\">保护你的家庭网络</a>。"
+          "a": "带宽服务会让其他人的流量使用你的 IP 地址，所以请先阅读每个服务商的条款。CashPilotClub 会把它启动的每个服务放在独立的容器中运行，并且可以把这些服务与你的家庭网络隔开，让它们只能访问互联网，别的都访问不了。开始之前，请阅读<a href=\"{securityUrl}\">保护你的家庭网络</a>。"
         },
         "earn": {
           "q": "我能赚多少？",
@@ -300,19 +300,19 @@
         },
         "free": {
           "q": "为什么免费？",
-          "a": "CashPilot 是采用 GPL-3.0 许可的自由软件，由贡献者共同开发。部分服务商链接是推荐链接，由此获得的奖励为项目提供部分资金。<a href=\"{referralsUrl}\">推荐链接的运作方式</a>。"
+          "a": "CashPilotClub 是采用 GPL-3.0 许可的自由软件，由贡献者共同开发。部分服务商链接是推荐链接，由此获得的奖励为项目提供部分资金。<a href=\"{referralsUrl}\">推荐链接的运作方式</a>。"
         },
         "docker": {
           "q": "我需要 Docker 吗？",
-          "a": "需要，CashPilot 启动的服务运行在容器中，所以需要 Docker。桌面应用支持 Docker 或 Podman，它的设置向导会帮你安装 Docker。Android 应用不需要 Docker，但它需要向 CashPilot 服务器或桌面应用上报数据。"
+          "a": "需要，CashPilotClub 启动的服务运行在容器中，所以需要 Docker。桌面应用支持 Docker 或 Podman，它的设置向导会帮你安装 Docker。Android 应用不需要 Docker，但它需要向 CashPilotClub 服务器或桌面应用上报数据。"
         },
         "pi": {
           "q": "能在 Raspberry Pi 上运行吗？",
-          "a": "能，需要 Pi 3、4 或 5，并使用 64 位系统。大多数服务都提供 ARM 版本，CashPilot 会在部署前检查某个服务能否在你的 CPU 上运行。<a href=\"{armUrl}\">在 ARM 上运行</a>。"
+          "a": "能，需要 Pi 3、4 或 5，并使用 64 位系统。大多数服务都提供 ARM 版本，CashPilotClub 会在部署前检查某个服务能否在你的 CPU 上运行。<a href=\"{armUrl}\">在 ARM 上运行</a>。"
         },
         "data": {
-          "q": "CashPilot 项目能看到我的登录信息或收益吗？",
-          "a": "不能。CashPilot 运行在你的设备上，不会向项目发送任何数据。你的登录信息只保存在你自己的 CashPilot 中，并在其数据库中加密。<a href=\"{privacyUrl}\">隐私</a>。"
+          "q": "CashPilotClub 项目能看到我的登录信息或收益吗？",
+          "a": "不能。CashPilotClub 运行在你的设备上，不会向项目发送任何数据。你的登录信息只保存在你自己的 CashPilotClub 中，并在其数据库中加密。<a href=\"{privacyUrl}\">隐私</a>。"
         }
       }
     },
@@ -325,9 +325,9 @@
     }
   },
   "download": {
-    "title": "下载 CashPilot",
-    "metaTitle": "下载适用于 Windows、macOS、Linux、Android 和 Docker 的 CashPilot",
-    "description": "免费下载适用于 Windows、macOS、Linux 和 Android 的 CashPilot，以及适用于家用服务器、NAS 和 Raspberry Pi 的 Docker 服务器版。无需账号。",
+    "title": "下载 CashPilotClub",
+    "metaTitle": "下载适用于 Windows、macOS、Linux、Android 和 Docker 的 CashPilotClub",
+    "description": "免费下载适用于 Windows、macOS、Linux 和 Android 的 CashPilotClub，以及适用于家用服务器、NAS 和 Raspberry Pi 的 Docker 服务器版。无需账号。",
     "lead": "选择你的系统。所有下载都是免费的。无需账号，无需邮箱，无需注册。",
     "pickerLabel": "选择你的系统",
     "detected": "你的系统",
@@ -363,8 +363,8 @@
     },
     "runtime": "各个服务运行在容器中。应用支持 Docker 或 Podman，如果没有安装 Docker，它的设置向导会帮你安装。",
     "windows": {
-      "metaTitle": "下载 Windows 版 CashPilot",
-      "title": "Windows 版 CashPilot Desktop",
+      "metaTitle": "下载 Windows 版 CashPilotClub",
+      "title": "Windows 版 CashPilotClub Desktop",
       "installer": "下载安装程序",
       "installerType": "安装程序（.exe）",
       "portable": "便携版",
@@ -376,8 +376,8 @@
       "verify": "在 PowerShell 中："
     },
     "macos": {
-      "metaTitle": "下载 macOS 版 CashPilot",
-      "title": "macOS 版 CashPilot Desktop",
+      "metaTitle": "下载 macOS 版 CashPilotClub",
+      "title": "macOS 版 CashPilotClub Desktop",
       "button": "下载 Mac 版",
       "type": "Zip 文件",
       "arch": "Apple 芯片（M1 及更新机型）。",
@@ -387,33 +387,33 @@
       "verify": "在“终端”中："
     },
     "linux": {
-      "metaTitle": "下载 Linux 版 CashPilot",
-      "title": "Linux 版 CashPilot Desktop",
+      "metaTitle": "下载 Linux 版 CashPilotClub",
+      "title": "Linux 版 CashPilotClub Desktop",
       "button": "下载 Linux 版",
       "type": "tar.gz 压缩包",
       "arch": "x86_64（64 位电脑）。",
       "minimum": "需要 glibc 2.34 或更高版本：Ubuntu 22.04、Debian 12 或更新版本。",
-      "requires": "需要 GTK 3 和 WebKitGTK 4.1。解压后运行 CashPilot Desktop。",
+      "requires": "需要 GTK 3 和 WebKitGTK 4.1。解压后运行 CashPilotClub Desktop。",
       "server": "要部署服务器或 Raspberry Pi？<a href=\"{dockerUrl}\">请使用 Docker</a>。",
       "verify": "在终端中："
     },
     "android": {
-      "metaTitle": "下载 Android 版 CashPilot",
-      "title": "Android 版 CashPilot",
+      "metaTitle": "下载 Android 版 CashPilotClub",
+      "title": "Android 版 CashPilotClub",
       "button": "下载 APK",
       "type": "APK 文件",
       "requires": "需要 Android 8.0 或更高版本。手机会请你允许从浏览器安装应用。",
-      "what": "Android 应用会监控你手机上的赚钱应用，并把它们的状态上报给你的 CashPilot 服务器或桌面应用。它需要其中之一来接收上报。",
+      "what": "Android 应用会监控你手机上的赚钱应用，并把它们的状态上报给你的 CashPilotClub 服务器或桌面应用。它需要其中之一来接收上报。",
       "qr": "用手机扫码下载 APK。",
       "qrAlt": "Android APK 下载链接的二维码",
       "stores": "未上架 Google Play。F-Droid：即将上架。"
     },
     "docker": {
-      "metaTitle": "用 Docker 自行部署 CashPilot",
-      "title": "用 Docker 运行 CashPilot 服务器",
+      "metaTitle": "用 Docker 自行部署 CashPilotClub",
+      "title": "用 Docker 运行 CashPilotClub 服务器",
       "lead": "适用于家用服务器、NAS、Raspberry Pi 或任何一直开着的设备。你可以在浏览器中打开仪表盘。",
       "requires": "需要带 Compose 的 Docker，可在 Linux、macOS 或 Windows 上运行，支持 amd64 或 arm64。",
-      "step1": "下载 compose 文件并启动 CashPilot：",
+      "step1": "下载 compose 文件并启动 CashPilotClub：",
       "step2": "显示设置令牌：",
       "step3": "打开 {url} 并输入令牌。设置向导会完成剩下的步骤。",
       "viewSource": "运行之前先阅读 compose 文件",
@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "从 Community Applications 安装两个 CashPilot 模板。",
+          "text": "从 Community Applications 安装两个 CashPilotClub 模板。",
           "skills": "会用 Unraid 的 Apps 标签页即可",
           "tools": "一台 Unraid 服务器"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "在 Discover Apps 的 community 列表中找到 CashPilot。",
+          "text": "在 Discover Apps 的 community 列表中找到 CashPilotClub。",
           "skills": "会用 TrueNAS 的应用页面即可",
           "tools": "一台 TrueNAS SCALE 服务器"
         },
@@ -471,13 +471,13 @@
       "tools": "所需工具",
       "desktop": {
         "title": "桌面应用",
-        "text": "在你电脑的窗口中运行 CashPilot。它会在这台电脑上运行服务并显示仪表盘。",
+        "text": "在你电脑的窗口中运行 CashPilotClub。它会在这台电脑上运行服务并显示仪表盘。",
         "skills": "无",
         "tools": "一台一直开着的 Windows、Mac 或 Linux 电脑"
       },
       "server": {
         "title": "用 Docker 运行服务器版",
-        "text": "在家用服务器、NAS 或 Raspberry Pi 上运行 CashPilot。它可以在一个仪表盘里管理多台设备。",
+        "text": "在家用服务器、NAS 或 Raspberry Pi 上运行 CashPilotClub。它可以在一个仪表盘里管理多台设备。",
         "skills": "会基本的终端操作",
         "tools": "一台一直开着并装有 Docker 的设备"
       },
@@ -485,30 +485,30 @@
         "title": "Android 配套应用",
         "text": "监控你手机上的赚钱应用，并把手机加入你的仪表盘。",
         "skills": "无",
-        "tools": "一部 Android 手机，以及一个 CashPilot 服务器或桌面应用"
+        "tools": "一部 Android 手机，以及一个 CashPilotClub 服务器或桌面应用"
       }
     },
     "more": {
       "title": "更多连接方式",
       "mcp": {
         "title": "面向 AI 助手的 MCP 服务器",
-        "text": "让 AI 助手读取你的 CashPilot 状态和收益。版本 {version}，适用于 Windows、macOS 和 Linux。"
+        "text": "让 AI 助手读取你的 CashPilotClub 状态和收益。版本 {version}，适用于 Windows、macOS 和 Linux。"
       },
       "ha": {
         "title": "Home Assistant 集成",
-        "text": "在 Home Assistant 中显示你的 CashPilot 收益和服务。"
+        "text": "在 Home Assistant 中显示你的 CashPilotClub 收益和服务。"
       }
     }
   },
   "hardware": {
-    "title": "适合 CashPilot 的硬件",
-    "metaTitle": "运行 CashPilot 的硬件",
-    "description": "哪些硬件可以运行 CashPilot 及其收益应用，以及如何判断一台新设备能否回本。",
+    "title": "适合 CashPilotClub 的硬件",
+    "metaTitle": "运行 CashPilotClub 的硬件",
+    "description": "哪些硬件可以运行 CashPilotClub 及其收益应用，以及如何判断一台新设备能否回本。",
     "lead": "你不需要新硬件。一台本来就全天开着的机器，是运行收益应用最便宜的地方。只有在算下来划算时才购买设备。",
     "buyAt": "购买渠道：",
     "check": {
       "title": "购买前先算一算",
-      "p1": "大多数设备永远无法回本。CashPilot 不承诺任何收益，本页内容也都不代表典型结果。",
+      "p1": "大多数设备永远无法回本。CashPilotClub 不承诺任何收益，本页内容也都不代表典型结果。",
       "p2": "购买前，先估算设备的电费。用它在插座端测得的功耗（瓦）乘以 730 小时，除以 1,000，再乘以你每 kWh 的电价。例如，一台 10 W 的设备每月耗电 7.3 kWh，按每 kWh 0.30 计算，电费为 2.19。把这笔费用与你预计该设备能赚到的收益相比较，并把卖家给出的收益数字视为最好情况。设备运行后，在机群页面“机器”表中该设备所在的行填入它的插座端功耗。<a href=\"{runningCostsUrl}\">运行成本</a>区块随后会把这笔费用与设备实际赚到的收益相对比，并显示它能够回本的电价。"
     },
     "items": {
@@ -518,40 +518,40 @@
       },
       "pi": {
         "title": "Raspberry Pi 及其他 ARM 开发板",
-        "text": "小型 ARM 开发板功耗很低，可以运行 CashPilot 工作节点。并非每个收益应用都有 ARM 镜像。购买前请查看<a href=\"{armUrl}\">支持 ARM 的服务列表</a>。"
+        "text": "小型 ARM 开发板功耗很低，可以运行 CashPilotClub 工作节点。并非每个收益应用都有 ARM 镜像。购买前请查看<a href=\"{armUrl}\">支持 ARM 的服务列表</a>。"
       },
       "minipc": {
         "title": "x86 处理器的迷你主机",
-        "text": "一台小型迷你主机，例如搭载 Intel N100 处理器的机型，可以运行 CashPilot 部署的所有服务，需要 GPU 的服务除外。请在插座端测量它的功耗：功耗取决于型号、电源和硬盘。"
+        "text": "一台小型迷你主机，例如搭载 Intel N100 处理器的机型，可以运行 CashPilotClub 部署的所有服务，需要 GPU 的服务除外。请在插座端测量它的功耗：功耗取决于型号、电源和硬盘。"
       },
       "bitaxe": {
         "title": "Bitaxe 及其他小型比特币矿机",
-        "text": "用小型矿机单独挖矿就像买彩票。一台 1.2 TH/s 的矿机每年大约有 1/16,000 的机会挖到一个区块。这个数字是用矿机一年的哈希次数除以挖出一个区块所需的哈希次数（难度 × 2³²）得出的。它采用的是 <a href=\"https://mempool.space/mining\">mempool.space</a> 在 2026 年 11 月 27 日显示的全网难度（145.09 T）。大多数矿机主人永远挖不到区块。矿池则会支付少量但稳定的金额。CashPilot 可以读取你网络中的 <a href=\"{miningDevicesUrl}\">Bitaxe 及其他 AxeOS 矿机</a>。"
+        "text": "用小型矿机单独挖矿就像买彩票。一台 1.2 TH/s 的矿机每年大约有 1/16,000 的机会挖到一个区块。这个数字是用矿机一年的哈希次数除以挖出一个区块所需的哈希次数（难度 × 2³²）得出的。它采用的是 <a href=\"https://mempool.space/mining\">mempool.space</a> 在 2026 年 11 月 27 日显示的全网难度（145.09 T）。大多数矿机主人永远挖不到区块。矿池则会支付少量但稳定的金额。CashPilotClub 可以读取你网络中的 <a href=\"{miningDevicesUrl}\">Bitaxe 及其他 AxeOS 矿机</a>。"
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect 是一款在 Deeper Network 上赚取收益的路由器。你需要先花大约 $200 到 $500 购买设备。CashPilot 不运行也不读取它。CashPilot 目录预计它每月收益为 {low} 到 {high}，以 {token} 支付，这种代币的价格可能下跌。奖励还取决于一个增长缓慢的信用分。它可能永远无法回本。"
+        "text": "Deeper Connect 是一款在 Deeper Network 上赚取收益的路由器。你需要先花大约 $200 到 $500 购买设备。CashPilotClub 不运行也不读取它。CashPilotClub 目录预计它每月收益为 {low} 到 {high}，以 {token} 支付，这种代币的价格可能下跌。奖励还取决于一个增长缓慢的信用分。它可能永远无法回本。"
       },
       "devices": {
         "title": "用于其他网络的设备",
-        "text": "有些网络会为你放在户外或窗边的设备付费，例如 WeatherXM 气象站或 GEODNET 卫星基站。CashPilot 不运行也不读取这些设备。我们没有它们实测的回本数据。它们的奖励取决于你把设备放在哪里，以及附近有多少其他设备。奖励以各网络自己的代币支付，其价格可能下跌。"
+        "text": "有些网络会为你放在户外或窗边的设备付费，例如 WeatherXM 气象站或 GEODNET 卫星基站。CashPilotClub 不运行也不读取这些设备。我们没有它们实测的回本数据。它们的奖励取决于你把设备放在哪里，以及附近有多少其他设备。奖励以各网络自己的代币支付，其价格可能下跌。"
       }
     },
     "deeperLink": "Deeper Connect 商店",
     "deeperDisclosure": "如果你通过此链接购买，Deeper 会向本项目支付佣金。这不会提高你的价格。",
     "how": {
       "title": "我们如何选择商店链接",
-      "p1": "每个商店链接都指向商店自己的页面，各商店按字母顺序排列。当本项目与某个商店有联盟代码时，其链接会标注“付费链接”，旁边还会附上一个不带该代码的直接链接。两者打开的是同一个页面。指向 CashPilot 目录中服务的链接（例如 Deeper Network）始终带有本项目的推荐码。佣金不会改变你的价格、排列顺序或本页的内容。"
+      "p1": "每个商店链接都指向商店自己的页面，各商店按字母顺序排列。当本项目与某个商店有联盟代码时，其链接会标注“付费链接”，旁边还会附上一个不带该代码的直接链接。两者打开的是同一个页面。指向 CashPilotClub 目录中服务的链接（例如 Deeper Network）始终带有本项目的推荐码。佣金不会改变你的价格、排列顺序或本页的内容。"
     }
   },
   "vps": {
-    "title": "在 VPS 上运行 CashPilot",
-    "metaTitle": "在 VPS 上运行 CashPilot",
+    "title": "在 VPS 上运行 CashPilotClub",
+    "metaTitle": "在 VPS 上运行 CashPilotClub",
     "description": "哪些收益应用接受 VPS，如何将租金与收益相抵计算，以及在主机商条款中需要检查什么。",
-    "lead": "VPS 是你向主机商租用的虚拟服务器。它可以运行 CashPilot 工作节点。大多数带宽类收益应用拒绝机房 IP，因此只有部分服务能在 VPS 上赚取收益。",
+    "lead": "VPS 是你向主机商租用的虚拟服务器。它可以运行 CashPilotClub 工作节点。大多数带宽类收益应用拒绝机房 IP，因此只有部分服务能在 VPS 上赚取收益。",
     "rent": {
       "title": "计算租金",
-      "p1": "VPS 每月需支付固定费用，而它的收益很容易低于这笔费用。CashPilot 不承诺任何收益，本页内容也都不代表典型结果。",
+      "p1": "VPS 每月需支付固定费用，而它的收益很容易低于这笔费用。CashPilotClub 不承诺任何收益，本页内容也都不代表典型结果。",
       "p2": "在机群页面该机器所在的行，把这笔费用填为机器的租金。<a href=\"{runningCostsUrl}\">运行成本</a>区块随后会从该机器的收益中扣除租金并显示净收益。"
     },
     "hosts": {
@@ -573,7 +573,7 @@
     },
     "services": {
       "title": "支持 VPS 的服务",
-      "lead": "截至 {date}，CashPilot 目录列出了 {count} 个可在数据中心 IP 上赚取收益且不需要 GPU 的服务。服务下方的备注来自目录。其他服务需要家庭网络连接、GPU，或需要无法在 Docker 中运行的应用。",
+      "lead": "截至 {date}，CashPilotClub 目录列出了 {count} 个可在数据中心 IP 上赚取收益且不需要 GPU 的服务。服务下方的备注来自目录。其他服务需要家庭网络连接、GPU，或需要无法在 Docker 中运行的应用。",
       "link": "注册",
       "guide": "指南"
     },
@@ -589,7 +589,7 @@
   "cashOut": {
     "title": "将代币提现",
     "metaTitle": "在哪里出售你赚到的代币",
-    "description": "无论你身在何处，出售 CashPilot 用户赚到的代币之前应检查什么，以及在欧盟有哪些持有 MiCA 授权的交易平台出售这些代币。",
+    "description": "无论你身在何处，出售 CashPilotClub 用户赚到的代币之前应检查什么，以及在欧盟有哪些持有 MiCA 授权的交易平台出售这些代币。",
     "lead": "部分收益应用以其自有代币或比特币支付。本页涵盖 {tokens}：无论你身在何处，出售之前应检查什么，以及在欧盟有哪些交易平台出售每种代币。",
     "risk": {
       "title": "风险警告",
@@ -600,7 +600,7 @@
       "licensed": "请使用你所在国家/地区已许可提供加密服务的交易平台。你所在地的金融监管机构会公开维护这类平台的登记名册。",
       "network": "请确认交易平台支持你发送代币所用的网络。通过错误网络发送的代币可能会丢失。",
       "small": "先发送少量代币，到账后再发送其余部分。",
-      "tax": "在许多国家/地区，出售代币需要缴税。CashPilot 可以<a href=\"{incomeExportUrl}\">导出你的收益</a>，供你留作税务记录。"
+      "tax": "在许多国家/地区，出售代币需要缴税。CashPilotClub 可以<a href=\"{incomeExportUrl}\">导出你的收益</a>，供你留作税务记录。"
     },
     "eu": {
       "title": "在欧盟",
@@ -630,9 +630,9 @@
   },
   "referrals": {
     "title": "推荐链接",
-    "metaTitle": "CashPilot 推荐链接及其运作方式",
-    "description": "所有带有 CashPilot 推荐码的服务商链接，以及它们对你意味着什么。",
-    "lead": "本页列出所有带有 CashPilot 推荐码的服务商链接，以及每个链接对你意味着什么。",
+    "metaTitle": "CashPilotClub 推荐链接及其运作方式",
+    "description": "所有带有 CashPilotClub 推荐码的服务商链接，以及它们对你意味着什么。",
+    "lead": "本页列出所有带有 CashPilotClub 推荐码的服务商链接，以及每个链接对你意味着什么。",
     "howTitle": "推荐链接的运作方式",
     "how2": "有些服务商还会在你通过链接注册时给你一笔奖励。如果服务目录中列出了这笔奖励，我们会在这里显示。",
     "count": "{count} 个服务商，数据来自 {date} 的服务目录。",
@@ -644,8 +644,8 @@
     "codeEntry": "该链接不会自动带上推荐码。当应用要求输入推荐码时，请输入 {code}。",
     "codeReferral": "如果注册表单要求输入推荐码，请输入 {code}。",
     "codeCoupon": "结账时请输入优惠码 {code}。",
-    "guide": "CashPilot 指南",
-    "guideLabel": "{name} 的 CashPilot 指南",
+    "guide": "CashPilotClub 指南",
+    "guideLabel": "{name} 的 CashPilotClub 指南",
     "toc": "跳到某个类别",
     "tocCount": "{count} 个有推荐链接",
     "caption": "{group}：推荐链接及每个链接带来的奖励",
@@ -655,8 +655,8 @@
   "privacy": {
     "title": "隐私",
     "metaTitle": "隐私",
-    "description": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。CashPilot 应用不会向项目发送使用数据。",
-    "lead": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。CashPilot 应用不会向项目发送使用数据。",
+    "description": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。CashPilotClub 应用不会向项目发送使用数据。",
+    "lead": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。CashPilotClub 应用不会向项目发送使用数据。",
     "site": {
       "title": "本网站",
       "p1": "本站使用自行托管的 Umami 统计访问次数，无需 Cookie。",
@@ -664,14 +664,14 @@
       "p3": "本网站由 GitHub Pages 托管，访问流量经过 Cloudflare。两者都可能出于安全目的记录每次访问的 IP 地址，Cloudflare 还可能要求你的浏览器向它报告网络错误。请阅读 <a href=\"{githubPrivacyUrl}\">GitHub 隐私声明</a>和 <a href=\"{cloudflarePrivacyUrl}\">Cloudflare 隐私政策</a>。"
     },
     "apps": {
-      "title": "CashPilot 应用",
-      "p1": "Web 服务器、桌面应用和 Android 应用都没有遥测功能。它们不向 CashPilot 项目发送任何数据。",
-      "p2": "你的登录信息和收益只保存在你自己的 CashPilot 中。应用只连接它们需要的服务：你设置的服务商、用来检查新版本的 GitHub、公网 IP 和汇率服务，以及用于查询链上余额的区块链浏览器。",
+      "title": "CashPilotClub 应用",
+      "p1": "Web 服务器、桌面应用和 Android 应用都没有遥测功能。它们不向 CashPilotClub 项目发送任何数据。",
+      "p2": "你的登录信息和收益只保存在你自己的 CashPilotClub 中。应用只连接它们需要的服务：你设置的服务商、用来检查新版本的 GitHub、公网 IP 和汇率服务，以及用于查询链上余额的区块链浏览器。",
       "p3": "目前，Web 仪表盘还会从 Google Fonts 加载字体，从 jsDelivr 加载图表库。文档列出了<a href=\"{comparisonUrl}\">所有对外连接</a>，以及如何关闭其中的可选项。"
     },
     "providers": {
       "title": "服务商",
-      "p1": "当你在某个服务商那里注册时，适用的是该服务商自己的隐私政策。推荐链接会告诉服务商你是从 CashPilot 来的。"
+      "p1": "当你在某个服务商那里注册时，适用的是该服务商自己的隐私政策。推荐链接会告诉服务商你是从 CashPilotClub 来的。"
     },
     "contact": {
       "title": "联系方式",
@@ -681,7 +681,7 @@
   "disclaimer": {
     "title": "免责声明",
     "metaTitle": "免责声明",
-    "description": "CashPilot 不提供财务或法律建议，不承诺任何收益，也不隶属于它所运行的服务商。",
+    "description": "CashPilotClub 不提供财务或法律建议，不承诺任何收益，也不隶属于它所运行的服务商。",
     "lead": "开始之前，请先阅读以下内容。",
     "items": {
       "advice": {
@@ -698,15 +698,15 @@
       },
       "providers": {
         "title": "独立的服务商",
-        "text": "这些服务商是独立的公司。CashPilot 不隶属于它们，也无法控制它们的条款、付款或账户决定。部分服务商会向项目支付推荐奖励。"
+        "text": "这些服务商是独立的公司。CashPilotClub 不隶属于它们，也无法控制它们的条款、付款或账户决定。部分服务商会向项目支付推荐奖励。"
       },
       "warranty": {
         "title": "无担保",
-        "text": "CashPilot 是采用 GPL-3.0-or-later 许可的自由软件。按照该许可证第 15 和第 16 条的规定，它不提供任何担保。"
+        "text": "CashPilotClub 是采用 GPL-3.0-or-later 许可的自由软件。按照该许可证第 15 和第 16 条的规定，它不提供任何担保。"
       },
       "trademarks": {
         "title": "商标",
-        "text": "服务商和平台的名称及标志归各自所有者所有。在此使用它们只是为了说明 CashPilot 能与哪些服务配合使用。"
+        "text": "服务商和平台的名称及标志归各自所有者所有。在此使用它们只是为了说明 CashPilotClub 能与哪些服务配合使用。"
       }
     }
   },
@@ -726,23 +726,26 @@
     "referrals": "推荐链接",
     "privacy": "隐私",
     "disclaimer": "免责声明",
-    "web": "CashPilot 服务器",
-    "desktop": "CashPilot Desktop",
-    "android": "Android 版 CashPilot",
+    "web": "CashPilotClub 服务器",
+    "desktop": "CashPilotClub Desktop",
+    "android": "Android 版 CashPilotClub",
     "mcp": "MCP 服务器",
     "feed": "版本发布订阅源",
     "x": "X：{handle}",
     "agents": "面向 AI 智能体",
     "contact": "联系方式",
     "legal": "请查阅当地法律和你的宽带运营商条款。不构成财务建议。",
-    "credit": "由 CashPilot 贡献者开发。采用 GPL-3.0-or-later 许可的自由软件。",
+    "credit": "由 CashPilotClub 贡献者开发。采用 GPL-3.0-or-later 许可的自由软件。",
     "hardware": "硬件",
     "vps": "VPS 主机",
     "cashOut": "提现",
     "pulse": "提供商动态",
     "secureSetup": "安全设置",
     "trademark": "商标",
-    "proxies": "代理"
+    "proxies": "代理",
+    "discussions": "GitHub Discussions",
+    "discord": "Discord",
+    "renamed": "CashPilot 现已更名为 CashPilotClub。"
   },
   "categories": {
     "bandwidth": "带宽共享",
@@ -768,7 +771,7 @@
   },
   "secureSetup": {
     "title": "保护你的设置",
-    "metaTitle": "CashPilot 的硬件钱包与隐私",
+    "metaTitle": "CashPilotClub 的硬件钱包与隐私",
     "description": "如何将加密货币付款存放在硬件钱包中、让各提供商账户相互独立，以及避免运行收益应用的机器因 VPN 被封禁。",
     "lead": "不要把赚到的加密货币留在交易所，为每个提供商使用独立的凭据，并用隔离墙将运行收益应用的机器与家庭网络隔开。",
     "vpnWarning": {
@@ -799,10 +802,10 @@
   "pulse": {
     "title": "提供商动态",
     "metaTitle": "提供商动态：还在付款吗？",
-    "description": "CashPilot 目录中每个在线提供商的付款验证状态、付款资产和审核日期。",
-    "lead": "某个提供商还在付款吗？本页显示 CashPilot 目录中的付款验证状态、付款资产类型和审核日期。这里不公布任何私人收益数据或金额。",
+    "description": "CashPilotClub 目录中每个在线提供商的付款验证状态、付款资产和审核日期。",
+    "lead": "某个提供商还在付款吗？本页显示 CashPilotClub 目录中的付款验证状态、付款资产类型和审核日期。这里不公布任何私人收益数据或金额。",
     "scope": {
-      "projectPayout": "向 CashPilot 付款已验证，表示项目已确认至少收到过该服务商的一笔付款。",
+      "projectPayout": "向 CashPilotClub 付款已验证，表示项目已确认至少收到过该服务商的一笔付款。",
       "title": "此表显示的内容",
       "p1": "每行显示目录中的付款评级、付款资产或方式，以及最近审核日期。收入因国家和网络连接而异，此处不会列出所谓的典型收入。",
       "p2": "状态结论遵循已公布的<a href=\"{ratingsUrl}\">评级方法</a>。有最近的付款确认或未收到的付款要报告？请在 <a href=\"{discussionsUrl}\">GitHub Discussions</a> 中分享。"
@@ -821,8 +824,8 @@
       "unconfirmed": "暂无记录"
     },
     "table": {
-      "projectPayout": "向 CashPilot 付款",
-      "caption": "CashPilot 在线提供商的付款验证状态",
+      "projectPayout": "向 CashPilotClub 付款",
+      "caption": "CashPilotClub 在线提供商的付款验证状态",
       "provider": "提供商",
       "status": "付款状态",
       "asset": "付款资产 / 方式",
@@ -838,29 +841,29 @@
     }
   },
   "proxies": {
-    "title": "CashPilot 代理",
-    "metaTitle": "适用于 CashPilot 的住宅代理和 ISP 代理",
-    "description": "何时在 CashPilot 中使用住宅代理或 ISP 代理、哪些带宽应用禁止使用代理，以及费用和封号风险之间的取舍。",
-    "lead": "CashPilot 可以让受支持收益应用的额外副本通过 SOCKS5 或 HTTP CONNECT 代理，或通过 Tailscale 出口节点运行。在为代理付费之前，请先查看每个提供商的条款和每月费用。",
+    "title": "CashPilotClub 代理",
+    "metaTitle": "适用于 CashPilotClub 的住宅代理和 ISP 代理",
+    "description": "何时在 CashPilotClub 中使用住宅代理或 ISP 代理、哪些带宽应用禁止使用代理，以及费用和封号风险之间的取舍。",
+    "lead": "CashPilotClub 可以让受支持收益应用的额外副本通过 SOCKS5 或 HTTP CONNECT 代理，或通过 Tailscale 出口节点运行。在为代理付费之前，请先查看每个提供商的条款和每月费用。",
     "warning": {
       "title": "许多带宽应用禁止使用代理",
-      "text": "如果收益应用禁止使用代理或 VPN，而你仍为它使用商业代理，你的账户可能会被暂停，未付款的余额也可能被没收。CashPilot 根据目录标志（proxy_prohibited 和 proxy_risk）限制代理副本，并拒绝条款禁止代理或容器的服务。"
+      "text": "如果收益应用禁止使用代理或 VPN，而你仍为它使用商业代理，你的账户可能会被暂停，未付款的余额也可能被没收。CashPilotClub 根据目录标志（proxy_prohibited 和 proxy_risk）限制代理副本，并拒绝条款禁止代理或容器的服务。"
     },
     "tos": {
       "title": "哪些应用禁止使用代理或存在封号风险",
-      "p1": "条款禁止 Docker、虚拟机或代理的服务（例如 EarnApp），以及需要入站端口或 GPU 的服务（例如 Storj、Sia、Anyone Protocol 和 GPU 矿工），在 CashPilot 中都不能创建代理副本。",
-      "p2": "其他带宽应用禁止 VPN 和机房 IP，并可能暂停共用同一代理地址的账户。例如，Honeygain 在 CashPilot 中需要你明确确认风险，之后才能让它通过代理运行或创建代理副本，因为一个共用的出口 IP 可能导致多个账户同时被暂停。",
+      "p1": "条款禁止 Docker、虚拟机或代理的服务（例如 EarnApp），以及需要入站端口或 GPU 的服务（例如 Storj、Sia、Anyone Protocol 和 GPU 矿工），在 CashPilotClub 中都不能创建代理副本。",
+      "p2": "其他带宽应用禁止 VPN 和机房 IP，并可能暂停共用同一代理地址的账户。例如，Honeygain 在 CashPilotClub 中需要你明确确认风险，之后才能让它通过代理运行或创建代理副本，因为一个共用的出口 IP 可能导致多个账户同时被暂停。",
       "p3": "商业住宅代理和 ISP 代理提供商也会决定自己承载哪些流量。许多提供商会阻止连接到竞争的带宽共享网络，或只允许 80 和 443 端口。在依赖某个代理之前，务必先探测连通性并检查容器日志。"
     },
     "cost": {
       "title": "费用和封号风险的取舍",
       "p1": "按 GB 计费的住宅代理，每 GB 的费用几乎总是远高于带宽收益应用每 GB 支付的金额。按 GB 付费来运行带宽收益应用一定会亏钱。",
-      "p2": "静态 ISP 代理按每个 IP 收取固定月费。和 VPS 一样，付费代理的收益很容易低于它的租金。CashPilot 不承诺任何收益，本页内容也不代表典型结果。",
-      "p3": "如果你有第二条家庭线路，或经亲友许可可以使用其网络连接，Tailscale 出口节点既能省去代理租金，也能避开商业代理的端口限制。请参阅<a href=\"{proxiesDocUrl}\">代理副本指南</a>，了解 CashPilot 如何隔离每个隧道并在出错时默认断开（fail closed）。"
+      "p2": "静态 ISP 代理按每个 IP 收取固定月费。和 VPS 一样，付费代理的收益很容易低于它的租金。CashPilotClub 不承诺任何收益，本页内容也不代表典型结果。",
+      "p3": "如果你有第二条家庭线路，或经亲友许可可以使用其网络连接，Tailscale 出口节点既能省去代理租金，也能避开商业代理的端口限制。请参阅<a href=\"{proxiesDocUrl}\">代理副本指南</a>，了解 CashPilotClub 如何隔离每个隧道并在出错时默认断开（fail closed）。"
     },
     "providers": {
       "title": "住宅代理和 ISP 代理提供商",
-      "p1": "CashPilot 支持任何标准的 SOCKS5 或 HTTP CONNECT 代理；CashPilot 不绑定任何特定供应商。",
+      "p1": "CashPilotClub 支持任何标准的 SOCKS5 或 HTTP CONNECT 代理；CashPilotClub 不绑定任何特定供应商。",
       "p2": "订阅之前，请查看每个提供商的可接受使用政策、端口限制和计费方式。",
       "links": "代理提供商："
     },

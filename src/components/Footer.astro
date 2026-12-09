@@ -17,7 +17,7 @@ const { agentsDoc } = await getData();
       <div class="site-footer__brand">
         <a class="site-footer__logo" href={t.href("/")} aria-label={t("nav.home")}>
           <Logo size={28} idSuffix="ftr" />
-          <span>CashPilot</span>
+          <span>CashPilotClub</span>
         </a>
         <p>{t("footer.tagline")}</p>
       </div>
@@ -45,6 +45,8 @@ const { agentsDoc } = await getData();
           <li><a href={repo.mcp}>{t("footer.mcp")}</a></li>
           <li><a href={feeds.releases}>{t("footer.feed")}</a></li>
           <li><a href={social.x} rel="me">{t("footer.x", { handle: social.xHandle })}</a></li>
+          <li><a href={repo.discussions}>{t("footer.discussions")}</a></li>
+          <li><a href={social.discord}>{t("footer.discord")}</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="ft-about">
@@ -58,6 +60,7 @@ const { agentsDoc } = await getData();
       </nav>
     </div>
     <div class="site-footer__legal">
+      <p>{t("footer.renamed")}</p>
       <p>{t("footer.legal")} <a href={t.href("/disclaimer/")}>{t("footer.disclaimer")}</a></p>
       <p>{t("footer.credit")}</p>
     </div>
