@@ -59,6 +59,8 @@ export const docs = {
   guide: (slug: string) => `${DOCS}/guides/${slug}/`,
   ratings: `${DOCS}/ratings/`,
   homeSecurity: `${DOCS}/home-network-security/`,
+  isolation: `${DOCS}/isolation/`,
+  threatModel: `${DOCS}/threat-model/`,
   securityDefaults: `${DOCS}/security-defaults/`,
   comparison: `${DOCS}/comparison/`,
   discontinued: `${DOCS}/discontinued-services/`,
