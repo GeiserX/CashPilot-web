@@ -277,14 +277,16 @@
         "partly": "Kısmen",
         "igmGuard": "Evet, 3.0.0-beta.10'dan beri yeni kurulumlarda",
         "deadPawns": "Evet: IPRoyal Pawns",
-        "deadIgm": "Evet: IPRoyal Pawns dahil 7 tane",
-        "deadIi": "Evet: IPRoyal Pawns dahil 4 tane",
-        "deadCf": "Evet: IPRoyal Pawns ve Peer2Profit"
+        "deadIgm": "Evet: IPRoyal Pawns dahil 5 tane",
+        "deadIi": "Evet: IPRoyal Pawns ve Peer2Profit",
+        "deadCf": "Evet: IPRoyal Pawns ve Peer2Profit",
+        "cpFence": "Evet, yeni Docker kurulumlarında; yükseltilen kurulumlar açabilir"
       },
       "security": "CashPilotClub'da güvenlik önce gelir. Başlattığı her katalog uygulaması, digest ile sabitlenmiş bir imajdan kısıtlanmış olarak çalışır. Yeni Docker kurulumlarında CashPilotClub bu uygulamaları ev ağınızdan yalıtır; böylece yalnızca internete erişirler. <a href=\"{securityUrl}\">Varsayılan güvenlik ayarlarını okuyun</a>.",
       "more": "Her hücre için kaynak içeren tam karşılaştırma",
       "igmNote": "income-generator, Guard özelliğini 3.0.0-beta.10 sürümünde ekledi. <a href=\"{releaseUrl}\">Sürüm notları</a>, Guard'ın desteklenen yeni kurulumlarda varsayılan olarak açık olduğunu ve mevcut kurulumların onu açabileceğini söylüyor.",
-      "maintained": "IPRoyal Pawns 2026'da bant genişliği paylaşımını bıraktı. CashPilotClub, hizmeti kapanan bir uygulamayı kaldırır ve her birini <a href=\"{discontinuedUrl}\">sonlandırılan hizmetler</a> sayfasında listeler."
+      "maintained": "IPRoyal Pawns 2026'da bant genişliği paylaşımını bıraktı. Bu satır, her projede hâlâ seçebildiğiniz veya yapılandırabildiğiniz ölü uygulamaları sayar. CashPilotClub, hizmeti kapanan bir uygulamayı ölü olarak işaretler ve ondan sonra kurmayı reddeder. <a href=\"{discontinuedUrl}\">Sonlandırılan hizmetler</a> sayfası kapanan hizmetleri ve nedenlerini listeler.",
+      "fenceNote": "CashPilotClub, yeni Docker kurulumlarında uygulamaları varsayılan olarak yalıtır. Yükseltilen bir kurulum, Filo sayfasında yalıtımı açana kadar eski ağını korur. Podman yalıtılmaz."
     },
     "faq": {
       "title": "Sorular",
@@ -423,7 +425,7 @@
       "step1": "Compose dosyasını indirin ve CashPilotClub'ı başlatın:",
       "step2": "Kurulum token'ını görüntüleyin:",
       "step3": "{url} adresini açın ve token'ı girin. Gerisini kurulum sihirbazı halleder.",
-      "viewSource": "Çalıştırmadan önce compose dosyasını okuyun",
+      "viewSource": "Çalıştırmadan önce okumak için compose dosyasını indirin",
       "images": "Compose dosyası imaj sürümlerini sabitler: {ui} ve {worker}.",
       "guide": "Tam rehber: Başlarken"
     },

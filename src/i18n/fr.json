@@ -277,14 +277,16 @@
         "partly": "En partie",
         "igmGuard": "Oui, sur les nouvelles installations depuis 3.0.0-beta.10",
         "deadPawns": "Oui: IPRoyal Pawns",
-        "deadIgm": "Oui: 7, dont IPRoyal Pawns",
-        "deadIi": "Oui: 4, dont IPRoyal Pawns",
-        "deadCf": "Oui: IPRoyal Pawns et Peer2Profit"
+        "deadIgm": "Oui: 5, dont IPRoyal Pawns",
+        "deadIi": "Oui: IPRoyal Pawns et Peer2Profit",
+        "deadCf": "Oui: IPRoyal Pawns et Peer2Profit",
+        "cpFence": "Oui, sur les nouvelles installations Docker ; les installations mises à jour peuvent l'activer"
       },
       "security": "Dans CashPilotClub, la sécurité passe en premier. Chaque app du catalogue qu’il démarre tourne verrouillée, depuis une image épinglée par digest. Sur les nouvelles installations Docker, CashPilotClub isole ces apps de votre réseau domestique, pour qu’elles atteignent internet et rien d’autre. <a href=\"{securityUrl}\">Lire les réglages de sécurité par défaut</a>.",
       "more": "Comparaison complète avec une source pour chaque case",
       "igmNote": "income-generator a ajouté son Guard dans la version 3.0.0-beta.10. Les <a href=\"{releaseUrl}\">notes de version</a> indiquent que Guard est activé par défaut sur les nouvelles installations prises en charge, et que les installations existantes peuvent l’activer.",
-      "maintained": "IPRoyal Pawns a arrêté le partage de bande passante en 2026. CashPilotClub retire une app quand son service ferme, et la liste sur la page des <a href=\"{discontinuedUrl}\">services arrêtés</a>."
+      "maintained": "IPRoyal Pawns a arrêté le partage de bande passante en 2026. Cette ligne compte les apps mortes que vous pouvez encore choisir ou configurer dans chaque projet. CashPilotClub marque une app comme morte quand son service ferme, puis refuse de la déployer. La page des <a href=\"{discontinuedUrl}\">services arrêtés</a> liste des services qui ont fermé, et pourquoi.",
+      "fenceNote": "CashPilotClub isole les apps par défaut sur les nouvelles installations Docker. Une installation mise à jour garde son ancien réseau jusqu'à ce que vous activiez l'isolation sur la page Flotte. Podman n'est pas isolé."
     },
     "faq": {
       "title": "Questions",
@@ -423,7 +425,7 @@
       "step1": "Téléchargez le fichier compose et démarrez CashPilotClub :",
       "step2": "Affichez le jeton de configuration :",
       "step3": "Ouvrez {url} et saisissez le jeton. L'assistant de configuration fait le reste.",
-      "viewSource": "Lisez le fichier compose avant de le lancer",
+      "viewSource": "Téléchargez le fichier compose pour le lire avant de l'exécuter",
       "images": "Le fichier compose fixe les images {ui} et {worker}.",
       "guide": "Guide complet : bien démarrer"
     },
