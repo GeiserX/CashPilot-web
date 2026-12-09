@@ -250,8 +250,8 @@
     },
     "compare": {
       "title": "How CashPilotClub compares",
-      "lead": "Facts about the other open-source tools that run several of these services. Checked on {date}.",
-      "caption": "CashPilotClub and other open-source tools, feature by feature",
+      "lead": "Facts about other tools that run several of these services. Checked on {date}.",
+      "caption": "CashPilotClub and other tools, feature by feature",
       "feature": "Feature",
       "rows": {
         "license": "Licence",
@@ -262,7 +262,8 @@
         "fleet": "One dashboard for many servers",
         "desktop": "Desktop app",
         "android": "Android app",
-        "gpu": "GPU compute and mining"
+        "gpu": "GPU compute and mining",
+        "deadApps": "Still ships apps whose service has shut down"
       },
       "values": {
         "gpl": "GPL-3.0",
@@ -274,10 +275,16 @@
         "betaMining": "Yes, mining in beta",
         "lanReachable": "No, your network stays reachable",
         "partly": "Partly",
-        "updaterHardened": "No, but its updater is hardened"
+        "igmGuard": "Yes, on new installs since 3.0.0-beta.10",
+        "deadPawns": "Yes: IPRoyal Pawns",
+        "deadIgm": "Yes: 7, including IPRoyal Pawns",
+        "deadIi": "Yes: 4, including IPRoyal Pawns",
+        "deadCf": "Yes: IPRoyal Pawns and Peer2Profit"
       },
-      "security": "Security comes first in CashPilotClub. Every app it starts runs locked down, and CashPilotClub can fence these apps off from your home network, so they reach the internet and nothing else. <a href=\"{securityUrl}\">Read the security defaults</a>.",
-      "more": "Full comparison with a source for every cell"
+      "security": "Security comes first in CashPilotClub. Every catalog app it starts runs locked down, from an image pinned by digest. On new Docker installs, CashPilotClub fences these apps off from your home network, so they reach the internet and nothing else. <a href=\"{securityUrl}\">Read the security defaults</a>.",
+      "more": "Full comparison with a source for every cell",
+      "igmNote": "income-generator added its Guard in release 3.0.0-beta.10. The <a href=\"{releaseUrl}\">release notes</a> say Guard is on by default for fresh supported installs, and existing installs can turn it on.",
+      "maintained": "IPRoyal Pawns stopped bandwidth sharing in 2026. CashPilotClub removes an app when its service shuts down, and lists each one on the <a href=\"{discontinuedUrl}\">discontinued services</a> page."
     },
     "faq": {
       "title": "Questions",

@@ -1,7 +1,8 @@
 # Builds cashpilot.club and deploys it to GitHub Pages.
-# Runs on every push to main, once a day (so star counts, Docker pulls and the
-# catalog stay current) and on demand. New releases reach the site through the
-# PRs of bump-pins.yml.
+# Runs on every push to main, once a day (so star counts, Docker pulls, the
+# catalog and the latest CashPilot release for the Docker install stay current)
+# and on demand. Desktop and Android releases reach the site through the PRs of
+# bump-pins.yml.
 name: Pages
 
 on:
@@ -10,6 +11,10 @@ on:
   schedule:
     - cron: "17 5 * * *"
   workflow_dispatch:
+  # A sibling release workflow can start a build at once; otherwise the daily
+  # run picks up a new CashPilot release for the Docker install.
+  repository_dispatch:
+    types: [release]
 
 permissions:
   contents: read

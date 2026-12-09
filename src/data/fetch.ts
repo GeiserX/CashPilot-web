@@ -235,9 +235,10 @@ export async function fetchCatalog(): Promise<{ services: Service[]; catalogI18n
 }
 
 /**
- * A release by tag, or the latest one. Desktop, Android and the web app are
- * read at the tag pinned in pins.json, so their download links change only
- * through a PR (scripts/bump-pins.ts checks every linked file first).
+ * A release by tag, or the latest one. Desktop and Android are read at the
+ * tag pinned in pins.json, so their download links change only through a PR
+ * (scripts/bump-pins.ts checks every linked file first). The web release
+ * follows the latest release, see fetchWebRelease.
  */
 async function fetchRelease(repo: string, tag?: string): Promise<Release> {
   const r = await gh(`repos/${OWNER}/${repo}/releases/${tag ? `tags/${tag}` : "latest"}`);
@@ -263,13 +264,54 @@ export function parseSha256Sums(text: string): Record<string, string> {
   return out;
 }
 
-/** The image references in the compose file of the given web release, e.g. drumsergio/cashpilot:3.0 */
+/** The file name of the compose file each CashPilot release publishes as an asset. */
+export const COMPOSE_ASSET = "docker-compose.yml";
+
+/**
+ * The web release the Docker install uses: the latest CashPilot release when
+ * it publishes the compose file as an asset, else the tag pinned in pins.json.
+ * Each Pages build reads it again, so the page follows new releases by itself.
+ * The release workflow pins the images in the asset, not in the tag's tree
+ * (the tree at a tag still names the previous series), so the page reads the
+ * asset and never the tree.
+ */
+async function fetchWebRelease(): Promise<Release> {
+  const latest = await fetchRelease(REPOS.web);
+  if (latest.assets.some((a) => a.name === COMPOSE_ASSET)) return latest;
+  const pinned = await fetchRelease(REPOS.web, pins.web);
+  if (!pinned.assets.some((a) => a.name === COMPOSE_ASSET)) throw new Error(`${pins.web} has no ${COMPOSE_ASSET} asset`);
+  return pinned;
+}
+
+/**
+ * The image references in the compose asset of the given web release, e.g.
+ * drumsergio/cashpilot:3.6. Fails when an image is not from the release's own
+ * series (v3.6.0 must pull :3.6 or :3.6.x), so the page can never label one
+ * version and install another.
+ */
 async function fetchImages(tag: string): Promise<{ ui: string; worker: string }> {
-  const compose = await raw(REPOS.web, tag, "docker-compose.yml");
+  const compose = await (await get(composeAssetUrl(tag))).text();
   const ui = compose.match(/image:\s*(drumsergio\/cashpilot:[^\s"']+)/)?.[1];
   const worker = compose.match(/image:\s*(drumsergio\/cashpilot-worker:[^\s"']+)/)?.[1];
-  if (!ui || !worker) throw new Error("image tags not found in docker-compose.yml");
+  if (!ui || !worker) throw new Error(`image tags not found in the ${COMPOSE_ASSET} of ${tag}`);
+  for (const image of [ui, worker]) {
+    const problem = seriesMismatch(tag, image);
+    if (problem) throw new Error(problem);
+  }
   return { ui, worker };
+}
+
+/** The asset URL of a release's compose file. */
+export const composeAssetUrl = (tag: string) => `https://github.com/${OWNER}/${REPOS.web}/releases/download/${tag}/${COMPOSE_ASSET}`;
+
+/** Why an image tag does not belong to a release's series, or null when it does. */
+export function seriesMismatch(releaseTag: string, image: string): string | null {
+  const series = releaseTag.match(/^v?(\d+)\.(\d+)\./);
+  const imageTag = image.split(":").pop() ?? "";
+  if (!series) return `release tag ${releaseTag} is not a version`;
+  const want = `${series[1]}.${series[2]}`;
+  if (imageTag === want || imageTag.startsWith(`${want}.`)) return null;
+  return `${image} in the compose file of ${releaseTag} is not from the ${want} series`;
 }
 
 /**
@@ -297,7 +339,7 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     ),
     attempt("pulls ui", () => fetchPulls("drumsergio/cashpilot")),
     attempt("pulls worker", () => fetchPulls("drumsergio/cashpilot-worker")),
-    attempt("release web", () => fetchRelease(REPOS.web, pins.web)),
+    attempt("release web", fetchWebRelease),
     attempt("release desktop", () => fetchRelease(REPOS.desktop, pins.desktop)),
     attempt("release android", () => fetchRelease(REPOS.android, pins.android)),
     attempt("release mcp", () => fetchRelease(REPOS.mcp)),

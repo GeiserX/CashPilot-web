@@ -250,8 +250,8 @@
     },
     "compare": {
       "title": "So sánh CashPilotClub",
-      "lead": "Thông tin về các công cụ mã nguồn mở khác cũng chạy nhiều dịch vụ như thế này. Kiểm tra ngày {date}.",
-      "caption": "CashPilotClub và các công cụ mã nguồn mở khác, so sánh từng tính năng",
+      "lead": "Thông tin về các công cụ khác chạy nhiều dịch vụ loại này. Kiểm tra ngày {date}.",
+      "caption": "CashPilotClub và các công cụ khác, so sánh từng tính năng",
       "feature": "Tính năng",
       "rows": {
         "license": "Giấy phép",
@@ -262,7 +262,8 @@
         "fleet": "Một bảng điều khiển cho nhiều máy chủ",
         "desktop": "Ứng dụng máy tính",
         "android": "Ứng dụng Android",
-        "gpu": "Điện toán GPU và đào coin"
+        "gpu": "Điện toán GPU và đào coin",
+        "deadApps": "Vẫn kèm ứng dụng của dịch vụ đã ngừng hoạt động"
       },
       "values": {
         "gpl": "GPL-3.0",
@@ -274,10 +275,16 @@
         "betaMining": "Có, đào coin đang beta",
         "lanReachable": "Không, vẫn truy cập được mạng của bạn",
         "partly": "Một phần",
-        "updaterHardened": "Không, nhưng trình cập nhật bị giới hạn quyền"
+        "igmGuard": "Có, trên bản cài mới từ 3.0.0-beta.10",
+        "deadPawns": "Có: IPRoyal Pawns",
+        "deadIgm": "Có: 7, trong đó có IPRoyal Pawns",
+        "deadIi": "Có: 4, trong đó có IPRoyal Pawns",
+        "deadCf": "Có: IPRoyal Pawns và Peer2Profit"
       },
-      "security": "CashPilotClub đặt bảo mật lên hàng đầu. Mọi dịch vụ nó khởi chạy đều bị giới hạn quyền, và CashPilotClub có thể tách các ứng dụng này khỏi mạng gia đình của bạn, để chúng chỉ ra được internet và không vào được nơi nào khác. <a href=\"{securityUrl}\">Đọc về các thiết lập bảo mật mặc định</a>.",
-      "more": "Bảng so sánh đầy đủ, mỗi ô đều có nguồn"
+      "security": "Với CashPilotClub, bảo mật là ưu tiên hàng đầu. Mỗi ứng dụng trong danh mục mà nó khởi chạy đều bị khóa chặt, từ một image được ghim bằng digest. Trên các bản cài Docker mới, CashPilotClub tách các ứng dụng này khỏi mạng gia đình của bạn, để chúng chỉ ra được internet. <a href=\"{securityUrl}\">Đọc các mặc định bảo mật</a>.",
+      "more": "Bảng so sánh đầy đủ, mỗi ô đều có nguồn",
+      "igmNote": "income-generator đã thêm Guard trong bản phát hành 3.0.0-beta.10. <a href=\"{releaseUrl}\">Ghi chú phát hành</a> cho biết Guard được bật mặc định trên các bản cài mới được hỗ trợ, và các bản cài hiện có có thể tự bật.",
+      "maintained": "IPRoyal Pawns đã ngừng chia sẻ băng thông vào năm 2026. CashPilotClub gỡ một ứng dụng khi dịch vụ của nó ngừng hoạt động, và ghi từng ứng dụng vào trang <a href=\"{discontinuedUrl}\">dịch vụ đã ngừng</a>."
     },
     "faq": {
       "title": "Câu hỏi thường gặp",
