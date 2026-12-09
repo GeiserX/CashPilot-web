@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "ติดตั้งเทมเพลต CashPilotClub ทั้งสองตัวจาก Community Applications",
+          "text": "ติดตั้งเทมเพลตสองตัว คือ cashpilot และ cashpilot-worker จาก Community Applications",
           "skills": "แค่ใช้แท็บ Apps ของ Unraid เป็น",
           "tools": "เซิร์ฟเวอร์ Unraid"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "ค้นหา CashPilotClub ใน Discover Apps ใน train community",
+          "text": "ค้นหาแอปที่ชื่อ CashPilot ใน Discover Apps ใน community train",
           "skills": "แค่ใช้หน้าแอปของ TrueNAS เป็น",
           "tools": "เซิร์ฟเวอร์ TrueNAS SCALE"
         },

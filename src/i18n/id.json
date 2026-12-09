@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Pasang dua template CashPilotClub dari Community Applications.",
+          "text": "Pasang dua template, cashpilot dan cashpilot-worker, dari Community Applications.",
           "skills": "Cukup bisa memakai tab Apps di Unraid",
           "tools": "Server Unraid"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Cari CashPilotClub di Discover Apps, di train community.",
+          "text": "Cari aplikasi yang tercantum sebagai CashPilot di Discover Apps, di train community.",
           "skills": "Cukup bisa memakai halaman aplikasi TrueNAS",
           "tools": "Server TrueNAS SCALE"
         },

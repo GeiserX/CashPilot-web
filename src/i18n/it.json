@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Installa i due template di CashPilotClub da Community Applications.",
+          "text": "Installa i due template, cashpilot e cashpilot-worker, da Community Applications.",
           "skills": "Solo saper usare la scheda Apps di Unraid",
           "tools": "Un server Unraid"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Trova CashPilotClub in Discover Apps, nel train community.",
+          "text": "Cerca l’app elencata come CashPilot in Discover Apps, nel train community.",
           "skills": "Solo saper usare la pagina delle app di TrueNAS",
           "tools": "Un server TrueNAS SCALE"
         },

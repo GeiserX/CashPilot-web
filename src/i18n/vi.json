@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Cài hai template CashPilotClub từ Community Applications.",
+          "text": "Cài hai template cashpilot và cashpilot-worker từ Community Applications.",
           "skills": "Chỉ cần biết dùng thẻ Apps của Unraid",
           "tools": "Một máy chủ Unraid"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "Tìm CashPilotClub trong Discover Apps, ở train community.",
+          "text": "Tìm ứng dụng có tên CashPilot trong Discover Apps, ở kênh community.",
           "skills": "Chỉ cần biết dùng trang ứng dụng của TrueNAS",
           "tools": "Một máy chủ TrueNAS SCALE"
         },

@@ -434,13 +434,13 @@
       "items": {
         "unraid": {
           "title": "Unraid",
-          "text": "Community Applications'tan iki CashPilotClub şablonunu kurun.",
+          "text": "İki şablonu, cashpilot ve cashpilot-worker'ı, Community Applications'tan kurun.",
           "skills": "Unraid'in Apps sekmesini kullanmak yeterli",
           "tools": "Bir Unraid sunucusu"
         },
         "truenas": {
           "title": "TrueNAS SCALE",
-          "text": "CashPilotClub'ı Discover Apps içinde, community train'de bulun.",
+          "text": "Discover Apps'te, community kanalında CashPilot adıyla listelenen uygulamayı bulun.",
           "skills": "TrueNAS uygulamalar sayfasını kullanmak yeterli",
           "tools": "Bir TrueNAS SCALE sunucusu"
         },
