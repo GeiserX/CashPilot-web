@@ -876,18 +876,18 @@
   },
   "security": {
     "metaTitle": "Keamanan",
-    "description": "Bagaimana CashPilotClub mengisolasi, memperkeras, mematok digest, dan menandatangani aplikasi penghasil pihak ketiga — lengkap dengan kode, uji, batasan jujur, dan perbandingan.",
+    "description": "Bagaimana CashPilotClub memagari, memperkeras, dan mematok digest aplikasi penghasil pihak ketiga, serta menandatangani citranya sendiri — lengkap dengan kode, pengujian, batasan jujur, dan perbandingan dengan yang lain.",
     "hero": {
       "pill": "Berpagar, dipatok digest, ditandatangani, dan sumber terbuka",
       "title": "Aplikasi penghasil adalah perangkat lunak sumber tertutup dari orang asing. CashPilotClub menjalankannya seolah-olah bermusuhan.",
-      "lead": "Sumber terbuka, GPL-3.0. Setiap klaim di bawah ini tertaut ke kode dan pengujian yang menjaganya tetap benar.",
-      "scope": "Dasbor di loopback secara bawaan di Docker Compose (Unraid memublikasikan 8080 dan 8081)."
+      "lead": "Sumber terbuka, GPL-3.0. Setiap kontrol bawaan di bawah ini tertaut ke kode dan pengujian yang menjaganya tetap benar.",
+      "scope": "Dasbor di loopback secara bawaan di Docker Compose. Unraid memublikasikan 8080, 8081, dan 8443."
     },
     "demo": {
-      "badge": "Demo uji langsung",
+      "badge": "Demo yang direncanakan",
       "title": "Kontainer bermusuhan yang sama, dua pengaturan",
-      "lead": "Kontainer uji 10 pemeriksaan yang aman menguji apa yang dapat dijangkau aplikasi penghasil pada bawaan CashPilotClub dibandingkan tumpukan tanpa pagar.",
-      "comingSoon": "Klip demo segera hadir",
+      "lead": "Kami sedang membangun kontainer uji yang tidak berbahaya, yang bertingkah seperti aplikasi penghasil jahat. Klipnya akan menunjukkan apa saja yang bisa dijangkaunya dengan bawaan CashPilotClub dan pada tumpukan biasa.",
+      "comingSoon": "Belum direkam",
       "placeholderNote": "Rekaman pengujian dan skrip publik untuk menjalankannya ulang akan muncul di sini setelah diterbitkan.",
       "rerun": "Jalankan sendiri"
     },
@@ -899,15 +899,15 @@
       "notYetVerified": "Belum diverifikasi",
       "socket_proxy": {
         "title": "Proksi soket dan tanpa mode istimewa",
-        "body": "Pada pemasangan Docker Compose, worker tidak pernah menyentuh soket Docker mentah. Proksi sockguard yang dipatok digest menyaring setiap panggilan API dan menolak kontainer privileged, namespace host, dan mount yang tidak terdaftar.",
-        "scope": "Cakupan: Docker Compose (dan pemasangan proksi Unraid baru). Tidak mencakup TrueNAS, Cosmos, PR CasaOS, atau pemasangan Unraid sebelum templat proksi.",
-        "test": "CI memeriksa kebijakan proksi setiap berkas compose terhadap katalog dan memastikan API worker menolak spesifikasi deploy privileged.",
-        "extra": "Penolakan privileged pada API worker"
+        "body": "Pada pemasangan Docker Compose, worker tidak pernah menyentuh soket Docker mentah. Proksi sockguard yang dipatok digest menyaring setiap panggilan API. Proksi ini menolak kontainer privileged, namespace PID, IPC, user, dan cgroup milik host, serta folder host di luar daftar yang ditetapkan persis.",
+        "scope": "Cakupan: Docker Compose (dan pemasangan Unraid baru dengan templat proksi). Tidak mencakup TrueNAS, Cosmos, PR CasaOS, atau pemasangan Unraid yang dibuat sebelum ada templat proksi.",
+        "test": "CI memeriksa kebijakan proksi setiap berkas compose terhadap katalog dan menunjukkan bahwa setiap pemeriksaan kebijakan bisa gagal. Pengujian API worker memastikan spesifikasi deploy privileged mendapat 403.",
+        "extra": "API worker menolak kontainer privileged"
       },
       "lan_fence": {
         "title": "Pagar LAN pada pemasangan baru",
-        "body": "Pemasangan baru memagari aplikasi penghasil dari LAN, tailnet, dan metadata cloud Anda. Tabel firewall nftables membuang RFC1918, CGNAT/tailnet, metadata link-local, dan host itu sendiri.",
-        "scope": "Cakupan: pemasangan Docker baru. Pemasangan yang ditingkatkan mempertahankan bridge lama hingga Anda mengaktifkannya; Podman dan aplikasi non-Docker tidak dipagari.",
+        "body": "Pemasangan baru memagari aplikasi penghasil dari LAN, tailnet, dan metadata cloud Anda. Tabel firewall (nftables, atau iptables jika nft tidak ada) membuang RFC1918, CGNAT/tailnet, metadata link-local, dan host itu sendiri.",
+        "scope": "Cakupan: pemasangan Docker baru. Pemasangan hasil peningkatan yang aplikasi penghasilnya berada di bridge bawaan Docker tetap tanpa pagar sampai Anda menyalakan isolasi dari halaman Fleet. Podman dan aplikasi non-Docker tidak dipagari.",
         "test": "Uji pagarnya sendiri dari dasbor. Pengujian otomatis memeriksa aturan firewall dan pemilihan mode pemasangan baru.",
         "extra": "Uji pagarnya sendiri dari dasbor"
       },
@@ -915,7 +915,7 @@
         "title": "Kapabilitas minimum dan pengerasan",
         "body": "Setiap aplikasi penghasil kehilangan semua kapabilitas Linux kecuali yang dibutuhkan entri katalognya, tanpa hak istimewa baru dan dengan batas proses.",
         "scope": "Cakupan: selalu aktif untuk setiap kontainer penghasil yang diterapkan, tanpa tombol mati.",
-        "test": "Pengujian worker memastikan cap_drop ALL, no-new-privileges, privileged=False, dan pids_limit pada setiap jalur deploy."
+        "test": "Pengujian worker memastikan bahwa deploy menetapkan cap_drop ALL, no-new-privileges, privileged=False, dan batas pids, serta bahwa fungsi deploy tidak bisa diminta menjalankan mode privileged."
       },
       "digest_pinning": {
         "title": "Citra dipatok dengan digest",
@@ -935,29 +935,29 @@
       "lead": "Tambahkan gVisor atau Secure VM dengan satu perintah, dan batalkan dengan cara yang sama. Tidak ada yang dipaksakan pada pemasangan yang sudah ada.",
       "gvisor": {
         "title": "gVisor (kernel ruang pengguna per aplikasi penghasil)",
-        "body": "Menjalankan setiap aplikasi penghasil di dalam kernel ruang pengguna sehingga bug syscall kontainer tidak mengenai kernel host Anda. Satu perintah untuk memasang, memeriksa, dan membatalkan.",
-        "cost": "Biaya umum: sekitar 6× beban CPU untuk beban kerja padat syscall",
+        "body": "Menjalankan setiap aplikasi penghasil di kernel ruang pengguna milik gVisor sendiri, sehingga aplikasi yang lolos dari kontainernya berhadapan dengan gVisor, bukan kernel host Anda. Satu perintah untuk memasangnya, dasbor memeriksanya, dan satu perintah untuk menghapusnya.",
+        "cost": "Biaya umum: sekitar 6× CPU untuk lalu lintas yang sama, dengan throughput mendekati standar",
         "scope": "Cakupan: Docker di Linux. Tidak didukung di Unraid atau Docker Desktop.",
         "link": "Baca panduan gVisor"
       },
       "vm": {
         "title": "Secure VM (satu VM per komputer)",
-        "body": "Menempatkan worker dan aplikasi penghasilnya di dalam mesin virtual khusus dengan isolasi perangkat keras. Satu perintah untuk memasang, memeriksa, dan membatalkan.",
-        "cost": "Biaya umum: 580 hingga 810 MB RAM",
-        "scope": "Cakupan: Linux x86_64 dengan KVM, atau Windows 11 Pro Hyper-V di Desktop.",
+        "body": "Menambahkan worker kedua di dalam mesin virtual pada komputer yang sama. Aplikasi penghasil yang Anda deploy ke worker ini berjalan di dalam VM, terpagar dari LAN, host, dan tailnet Anda. Di Linux, memasang, memeriksa, dan menghapusnya masing-masing cukup dengan satu perintah.",
+        "cost": "Biaya umum: 580 hingga 810 MB RAM dengan satu aplikasi penghasil (paling banyak 2 GB), dan sekitar 1,7 GB disk",
+        "scope": "Cakupan: Linux x86_64 dengan KVM, atau Windows 11 Pro dengan Hyper-V di CashPilotClub Desktop.",
         "link": "Baca panduan Secure VM"
       }
     },
     "never": {
       "title": "Yang tidak akan pernah kami lakukan",
-      "lead": "Enam garis tegas yang tidak akan kami langgar, bahkan demi kemudahan.",
+      "lead": "Enam garis yang tidak akan kami langgar.",
       "telemetry": {
         "title": "Tanpa telemetri",
-        "text": "Tanpa analitik, tanpa laporan pulang, dan pemeriksaan rilis opsional tidak mengirim pengenal apa pun."
+        "text": "Tanpa analitik dan tanpa data penggunaan. Pemeriksaan rilis harian tidak mengirim pengenal apa pun, dan CASHPILOT_UPDATE_CHECK=off menghentikannya. Dasbor masih memuat fontnya dari Google Fonts."
       },
       "fee": {
         "title": "Tanpa biaya",
-        "text": "Perangkat lunak gratis GPL-3.0. CashPilotClub tidak mengambil potongan dari penghasilan Anda."
+        "text": "Perangkat lunak gratis GPL-3.0. CashPilotClub tidak menambahkan biaya apa pun dan hanya menambang ke dompet Anda. Satu-satunya pemasukan kami adalah tautan referal, dan setiap tautan diberi tanda."
       },
       "keyServer": {
         "title": "Tanpa server kunci",
@@ -965,7 +965,7 @@
       },
       "keyRecovery": {
         "title": "Tanpa pemulihan kunci",
-        "text": "Jika kunci hilang, kami tidak dapat mendekripsi data Anda. Cadangkan /data/.fernet_key."
+        "text": "Jika kunci hilang, kami tidak dapat mendekripsi data Anda. Cadangkan /data/.fernet_key, atau berkas yang disebut di CASHPILOT_ENCRYPTION_KEY_FILE."
       },
       "multiAccount": {
         "title": "Tanpa alat multi-akun",
@@ -973,88 +973,89 @@
       },
       "paidRatings": {
         "title": "Tanpa peringkat berbayar",
-        "text": "Nilai penyedia berasal dari kriteria publik dan tidak dapat dibeli."
+        "text": "Nilai berasal dari pertanyaan publik beserta sumbernya. Penilaian tidak punya kolom untuk nilai, sponsor, atau posisi unggulan, jadi tidak ada yang bisa membayar untuk itu."
       },
-      "link": "Baca komitmen lengkap kami di SECURITY.md"
+      "link": "Lihat di mana setiap garis ditegakkan dalam kode"
     },
     "verify": {
       "title": "Verifikasi kami",
-      "lead": "Citra kami ditandatangani dengan Sigstore dan menyertakan SBOM serta asal-usul build. Periksa digest sebelum menjalankannya.",
+      "lead": "Citra kami yang bertanda tangan membawa tanda tangan Sigstore, SBOM, dan asal-usul build. Periksa digest sebelum Anda menjalankannya.",
       "cosignTitle": "Verifikasi tanda tangan dengan cosign",
       "cosignText": "Ubah tag menjadi digest sekali, lalu verifikasi digest tersebut terhadap alur kerja build GitHub Actions kami.",
-      "signedScope": "Citra bertanda tangan: cashpilot, cashpilot-worker, cashpilot-tunnel, xmrig, earnapp, anyone, krig, dan srbminer-multi. drumsergio/cashpilot-teneo-beacon belum ditandatangani.",
+      "signedScope": "Citra bertanda tangan: drumsergio/cashpilot, cashpilot-worker, cashpilot-tunnel, cashpilot-xmrig, cashpilot-earnapp, cashpilot-anyone, cashpilot-krig, dan cashpilot-srbminer-multi. Tag yang dipublikasikan sebelum penandatanganan dimulai tidak bertanda tangan. drumsergio/cashpilot-teneo-beacon belum ditandatangani.",
       "sbomTitle": "Periksa SBOM dan asal-usul build",
-      "sbomText": "Setiap citra CashPilotClub menyertakan SPDX Software Bill of Materials dan pengesahan asal-usul build.",
+      "sbomText": "Setiap citra bertanda tangan juga menyertakan SPDX Software Bill of Materials dan pengesahan asal-usul build.",
       "guideLink": "Petunjuk verifikasi lengkap di SECURITY.md",
       "badgesTitle": "Pemeriksaan keamanan publik",
       "scorecardLabel": "OpenSSF Scorecard",
+      "scorecardValue": "Skor langsung",
       "bestPracticesLabel": "OpenSSF Best Practices",
       "bestPracticesStatus": "Sedang berlangsung",
-      "challengeTitle": "Tantangan tembus pagar",
-      "challengeText": "Temukan celah pada pagar LAN, kebijakan proksi soket, atau API worker di lingkungan lab. Laporan yang sah dicantumkan di Hall of Fame kami.",
-      "challengeLink": "Baca aturan dan Hall of Fame di SECURITY.md"
+      "challengeTitle": "Temukan celah",
+      "challengeText": "Menemukan cara menembus pagar LAN, kebijakan proksi soket, atau API worker? Laporkan secara pribadi. Laporan yang sah kami beri kredit di imbauan keamanan dan di SECURITY.md.",
+      "challengeLink": "Cara melapor, di SECURITY.md"
     },
     "limits": {
       "title": "Batasan jujur",
-      "lead": "Lima batasan nyata dari model ancaman kami agar Anda dapat memutuskan dengan semua fakta.",
+      "lead": "Lima batasan yang perlu Anda ketahui. Daftar lengkapnya ada di model ancaman.",
       "nestedPaths": "Proksi soket bukan batas root penuh jika satu jalur bind yang diizinkan berada di dalam jalur lain (termasuk CASHPILOT_COMPOSE_DIR). Pisahkan jalur host yang terdaftar.",
-      "rawSocket": "Soket Docker mentah masih menjangkau kontainer cashpilot-migrate sekali jalan saat compose up, serta pemasangan toko tanpa proksi (TrueNAS, Cosmos, dan Unraid pra-proksi).",
-      "compromisedWorker": "Worker yang disusupi masih mengendalikan aplikasi penghasilnya sendiri dan dapat memulai kontainer NET_ADMIN berjaringan host, karena pembantu pagar LAN memerlukan hak tersebut.",
+      "rawSocket": "Kontainer cashpilot-migrate yang sekali jalan lalu berhenti memegang soket Docker mentah, sebagai root tanpa jaringan, setiap kali docker compose up dijalankan. Pemasangan tanpa proksi (TrueNAS, Cosmos, dan worker Unraid yang disiapkan sebelum ada templat proksi) memberikan soket mentah kepada worker.",
+      "compromisedWorker": "Worker yang disusupi mengendalikan aplikasi penghasilnya sendiri. Worker itu juga bisa memulai kontainer berjaringan host dengan NET_ADMIN dan mengeluarkan aplikasi penghasil dari pagar. Proksi mengizinkan ini karena pembantu pagar LAN memerlukan hak yang sama.",
       "sharedKernel": "Aplikasi penghasil berbagi kernel host secara bawaan. Aktifkan gVisor atau Secure VM untuk menutup batas tersebut.",
       "hostRoot": "Root di host dapat membaca semuanya, dan setiap penyedia melihat lalu lintas serta IP yang disewanya.",
       "link": "Baca model ancaman lengkap"
     },
     "compare": {
       "title": "Perbandingan dengan yang lain",
-      "lead": "Tidak satu pun dari empat pesaing yang kami periksa mematok digest atau menandatangani citra aplikasinya (money4band af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
-      "igmCredit": "Apresiasi yang layak: income-generator (IGM) menambahkan penjaga LAN dan proksi soket sockguard pada 2026-12-04 di komit",
+      "lead": "Tidak satu pun dari empat pesaing yang kami periksa mematok citra aplikasinya dengan digest atau menandatangani apa yang dirilisnya (money4band 5.0.0 di af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "igmCredit": "Apresiasi yang layak: income-generator (IGM) menambahkan penjaga LAN dan proksi soket sockguard pada 2026-12-04, di komit {commit}.",
       "colControl": "Kontrol",
       "fullLink": "Baca perbandingan lengkap berdampingan dengan tautan berkas",
       "rows": {
         "socket": {
           "label": "Soket Docker",
-          "cp": "sockguard 3.0.0 (dipatok digest); worker tanpa soket mentah. cashpilot-migrate sekali jalan saat compose up.",
+          "cp": "Pemasangan Compose: sockguard 3.0.0 (dipatok digest) menyaring panggilan worker; cashpilot-migrate sekali jalan memegang soket mentah sebagai root di setiap compose up. Worker TrueNAS dan worker Unraid yang dibuat sebelum templat proksi masih mendapat soket mentah.",
           "m4b": "Watchtower memegang soket mentah",
-          "igm": "sockguard 2.4.6 (tanpa digest) lewat TCP 2375 saat Guard aktif; soket mentah Watchtower saat mati",
-          "ii": "4 pembantu docker:cli + Watchtower :nightly memegang soket mentah",
+          "igm": "Guard aktif (bawaan untuk pemasangan baru): sockguard 2.4.6 (tag, tanpa digest) di jaringan internal lewat TCP 2375 biasa tanpa enkripsi. Guard mati: Watchtower memegang soket mentah",
+          "ii": "Hingga 4 pembantu restart docker:cli (aplikasi peramban, Proxylite) dan Watchtower :nightly (mati secara bawaan) memegang soket mentah",
           "cf": "Portainer CE :latest di semua antarmuka + 2 Watchtower"
         },
         "hardening": {
           "label": "Pengerasan aplikasi penghasil",
-          "cp": "cap_drop ALL, no-new-privileges, pids 512, privileged ditolak",
+          "cp": "Semua kapabilitas dibuang kecuali yang diberikan entri katalog; no-new-privileges; batas 512 proses secara bawaan; privileged ditolak",
           "m4b": "no-new-privileges pada aplikasi non-privileged",
           "igm": "Tidak ada pada layanan aplikasi",
-          "ii": "Tidak ada (Ebesucher seccomp=unconfined)",
+          "ii": "Hanya NetYield (cap_drop ALL, no-new-privileges, hanya-baca); Ebesucher berjalan dengan seccomp=unconfined",
           "cf": "Tidak ada"
         },
         "lan": {
           "label": "Isolasi LAN",
           "cp": "Pagar nftables aktif untuk pemasangan Docker baru",
           "m4b": "Subnet bridge sendiri (tidak memblokir LAN)",
-          "igm": "IGM Guard: aktif untuk pemasangan baru, lawas untuk yang ditingkatkan",
+          "igm": "IGM Guard: aktif untuk pemasangan baru; pemasangan yang sudah menjalankan aplikasi IGM tetap mati sampai Anda menyalakannya",
           "ii": "Tidak ada",
           "cf": "Tidak ada"
         },
         "pinning": {
           "label": "Pematoakan citra aplikasi",
           "cp": "30/30 citra katalog yang dapat diterapkan dipatok digest",
-          "m4b": "14 :latest",
+          "m4b": "Semua 15 memakai :latest",
           "igm": "Sebagian besar tanpa tag (:latest)",
           "ii": "Sebagian besar :latest",
-          "cf": ":latest atau tanpa tag"
+          "cf": ":latest atau tanpa tag (EarnApp :lite)"
         },
         "signing": {
           "label": "Bertanda tangan / SBOM / asal-usul",
-          "cp": "Ya / Ya / Ya (Sigstore)",
+          "cp": "Ya / Ya / Ya (Sigstore) untuk citra kami sendiri; teneo-beacon belum",
           "m4b": "Tidak",
-          "igm": "Tidak (SHA256SUMS dari rilis yang sama)",
+          "igm": "Tidak (pemasang memeriksa berkas SHA256SUMS dari rilis yang sama)",
           "ii": "Tidak",
           "cf": "Tidak"
         },
         "reporting": {
           "label": "Pelaporan kerentanan privat",
           "cp": "Aktif (8 repo + security.txt)",
-          "m4b": "Mati",
+          "m4b": "Mati (sebuah SECURITY.md meminta Anda menghubungi pengembang)",
           "igm": "Mati",
           "ii": "Mati",
           "cf": "Mati"

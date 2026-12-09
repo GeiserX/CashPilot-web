@@ -876,18 +876,18 @@
   },
   "security": {
     "metaTitle": "セキュリティ",
-    "description": "CashPilotClub がサードパーティ製収益アプリをどのように隔離・強化・ダイジェスト固定・署名しているか。コード、テスト、正直な限界、他ツールとの比較を掲載。",
+    "description": "CashPilotClub がサードパーティ製収益アプリをどのように隔離・強化・ダイジェスト固定し、自前のイメージに署名しているか。コード、テスト、正直な限界、他ツールとの比較を掲載。",
     "hero": {
       "pill": "フェンス隔離・ダイジェスト固定・署名済み・オープンソース",
       "title": "収益アプリは見知らぬ誰かのクローズドソース製品です。CashPilotClub はそれらを敵対的なものとして実行します。",
-      "lead": "オープンソース、GPL-3.0。以下のすべての主張は、それを保証するコードとテストにリンクしています。",
-      "scope": "Docker Compose のダッシュボードは既定で loopback のみ待ち受けます（Unraid は 8080 と 8081 を公開します）。"
+      "lead": "オープンソース、GPL-3.0。以下の既定の制御はそれぞれ、それを保証するコードとテストにリンクしています。",
+      "scope": "Docker Compose のダッシュボードは既定で loopback のみ待ち受けます。Unraid は 8080、8081、8443 を公開します。"
     },
     "demo": {
-      "badge": "ライブプローブデモ",
+      "badge": "準備中のデモ",
       "title": "同じ敵対的コンテナ、2 つの環境",
-      "lead": "無害な 10 項目のカナリアプローブで、収益アプリが CashPilotClub の既定環境とフェンスなし環境でどこまで到達できるかを検証します。",
-      "comingSoon": "デモ動画は近日公開",
+      "lead": "敵対的な収益アプリのように振る舞う、無害なプローブコンテナを開発中です。動画では、CashPilotClub の既定環境と一般的な構成のそれぞれで、それがどこまで到達できるかを示します。",
+      "comingSoon": "未収録",
       "placeholderNote": "録画デモと公開の再実行スクリプトは公開され次第ここに表示されます。",
       "rerun": "自分で実行する"
     },
@@ -899,15 +899,15 @@
       "notYetVerified": "未検証",
       "socket_proxy": {
         "title": "ソケットプロキシと特権モード禁止",
-        "body": "Docker Compose 導入では、ワーカーが生の Docker ソケットに触れることはありません。ダイジェスト固定の sockguard プロキシがすべての API 呼び出しをフィルタし、特権コンテナ・ホスト名前空間・未許可マウントを拒否します。",
-        "scope": "対象: Docker Compose（および新しい Unraid プロキシ導入）。TrueNAS、Cosmos、CasaOS PR、プロキシテンプレート以前の Unraid 導入は対象外です。",
-        "test": "CI はすべての compose ファイルのプロキシ方針をカタログと照合し、ワーカー API が特権デプロイ仕様を拒否することを確認します。",
-        "extra": "ワーカー API での特権拒否"
+        "body": "Docker Compose 導入では、ワーカーが生の Docker ソケットに触れることはありません。ダイジェスト固定の sockguard プロキシがすべての API 呼び出しをフィルタします。特権コンテナ、ホストの PID・IPC・ユーザー・cgroup 名前空間、厳密なリストにないホストフォルダーは拒否されます。",
+        "scope": "対象: Docker Compose（およびプロキシテンプレートを使った新規 Unraid 導入）。TrueNAS、Cosmos、CasaOS PR、プロキシテンプレート以前の Unraid 導入は対象外です。",
+        "test": "CI はすべての compose ファイルのプロキシ方針をカタログと照合し、各方針チェックが実際に失敗し得ることも示します。ワーカー API のテストは、特権デプロイ仕様に 403 が返ることを確認します。",
+        "extra": "ワーカー API は特権コンテナを拒否"
       },
       "lan_fence": {
         "title": "新規導入での LAN フェンス",
-        "body": "新規導入では、収益アプリを LAN・tailnet・クラウドメタデータから隔離します。nftables ファイアウォールテーブルが RFC1918、CGNAT/tailnet、リンクローカルメタデータ、およびホスト自身への通信を遮断します。",
-        "scope": "対象: 新規 Docker 導入。アップグレード導入では有効化するまで既存のブリッジを維持します。Podman や非 Docker アプリは対象外です。",
+        "body": "新規導入では、収益アプリを LAN・tailnet・クラウドメタデータから隔離します。ファイアウォールテーブル（nftables、nft がない環境では iptables）が RFC1918、CGNAT/tailnet、リンクローカルメタデータ、およびホスト自身への通信を遮断します。",
+        "scope": "対象: 新規 Docker 導入。収益アプリが Docker の既定ブリッジ上にあるアップグレード導入は、Fleet ページで隔離を有効にするまでフェンスが適用されません。Podman や非 Docker アプリは対象外です。",
         "test": "ダッシュボードからご自身でフェンスをテストできます。自動テストがファイアウォールルールと新規導入モード選択を検証します。",
         "extra": "ダッシュボードからフェンスをテストする"
       },
@@ -915,7 +915,7 @@
         "title": "最小権限とコンテナ強化",
         "body": "すべての収益アプリはカタログで必要なもの以外の Linux ケイパビリティをすべて剥奪され、新規特権獲得の禁止とプロセス数上限が適用されます。",
         "scope": "対象: デプロイされるすべての収益コンテナで常時有効（無効化スイッチなし）。",
-        "test": "ワーカーテストがすべてのデプロイ経路で cap_drop ALL、no-new-privileges、privileged=False、pids_limit を検証します。"
+        "test": "ワーカーテストは、デプロイで cap_drop ALL、no-new-privileges、privileged=False、pids 上限が設定されること、そしてデプロイ関数に特権モードを要求できないことを検証します。"
       },
       "digest_pinning": {
         "title": "イメージのダイジェスト固定",
@@ -935,29 +935,29 @@
       "lead": "1 つのコマンドで gVisor または Secure VM を追加でき、同じ手順で元に戻せます。既存導入へ強制されることはありません。",
       "gvisor": {
         "title": "gVisor（収益アプリごとのユーザー空間カーネル）",
-        "body": "各収益アプリをユーザー空間カーネル内で実行し、コンテナのシステムコール脆弱性がホストカーネルへ届くのを防ぎます。導入・確認・解除を 1 コマンドで実行できます。",
-        "cost": "一般的なコスト: システムコール負荷が高い処理で約 6 倍の CPU オーバーヘッド",
+        "body": "各収益アプリを gVisor 独自のユーザー空間カーネル上で実行します。コンテナから抜け出した収益アプリが行き着くのは gVisor で、ホストのカーネルではありません。導入は 1 コマンド、確認はダッシュボード、削除も 1 コマンドです。",
+        "cost": "一般的なコスト: 同じ通信量で約 6 倍の CPU。スループットは標準とほぼ同等",
         "scope": "対象: Linux 上の Docker。Unraid や Docker Desktop では非対応です。",
         "link": "gVisor ガイドを読む"
       },
       "vm": {
         "title": "Secure VM（1 台の PC に 1 つの VM）",
-        "body": "ワーカーと収益アプリをハードウェア隔離された専用仮想マシン内へ収容します。導入・確認・解除を 1 コマンドで実行できます。",
-        "cost": "一般的なコスト: 580〜810 MB の RAM",
-        "scope": "対象: KVM 対応の x86_64 Linux、またはデスクトップ版 Windows 11 Pro Hyper-V。",
+        "body": "同じコンピューター上の仮想マシン内に 2 台目のワーカーを追加します。そこにデプロイした収益アプリは VM 内で動作し、LAN・ホスト・tailnet から隔離されます。Linux では導入・確認・削除をそれぞれ 1 コマンドで行えます。",
+        "cost": "一般的なコスト: 収益アプリ 1 つで 580〜810 MB の RAM（最大 2 GB）、ディスク約 1.7 GB",
+        "scope": "対象: KVM 対応の x86_64 Linux、または CashPilotClub Desktop 上の Hyper-V 搭載 Windows 11 Pro。",
         "link": "Secure VM ガイドを読む"
       }
     },
     "never": {
       "title": "私たちが決して行わないこと",
-      "lead": "利便性のためであっても越えない 6 つの原則。",
+      "lead": "私たちが越えない 6 つの一線。",
       "telemetry": {
         "title": "テレメトリなし",
-        "text": "解析も外部送信もありません。任意のリリース確認も識別子を一切送信しません。"
+        "text": "解析も利用データの収集もありません。毎日のリリース確認は識別子を送信せず、CASHPILOT_UPDATE_CHECK=off で停止できます。なお、ダッシュボードはフォントを Google Fonts から読み込みます。"
       },
       "fee": {
         "title": "手数料なし",
-        "text": "無料の GPL-3.0 ソフトウェアです。CashPilotClub は収益から一切天引きしません。"
+        "text": "無料の GPL-3.0 ソフトウェアです。CashPilotClub は手数料を上乗せせず、マイニングはあなたのウォレットに対してのみ行います。私たちの収入は紹介リンクだけで、各リンクにはその旨を表示しています。"
       },
       "keyServer": {
         "title": "鍵サーバーなし",
@@ -965,7 +965,7 @@
       },
       "keyRecovery": {
         "title": "鍵の復旧なし",
-        "text": "鍵を紛失した場合、データを復号することはできません。/data/.fernet_key をバックアップしてください。"
+        "text": "鍵を紛失した場合、データを復号することはできません。/data/.fernet_key、または CASHPILOT_ENCRYPTION_KEY_FILE で指定したファイルをバックアップしてください。"
       },
       "multiAccount": {
         "title": "複数アカウント回避ツールなし",
@@ -973,88 +973,89 @@
       },
       "paidRatings": {
         "title": "有料評価なし",
-        "text": "プロバイダの評価は公開基準に基づいており、金銭で購入することはできません。"
+        "text": "評価は公開された質問とその出典から決まります。評価データには評価そのもの・スポンサー・おすすめ枠を入れる項目がないため、誰もお金で買うことはできません。"
       },
-      "link": "SECURITY.md で全約款を読む"
+      "link": "各一線がコードのどこで守られているかを見る"
     },
     "verify": {
       "title": "検証する",
-      "lead": "イメージは Sigstore で署名され、SBOM とビルド来歴証明を同梱しています。実行前にダイジェストを確認してください。",
+      "lead": "署名済みのイメージには Sigstore 署名、SBOM、ビルド来歴証明が付いています。実行前にダイジェストを確認してください。",
       "cosignTitle": "cosign で署名を検証",
       "cosignText": "タグを一度ダイジェストへ解決し、そのダイジェストを GitHub Actions のビルドワークフローに対して検証します。",
-      "signedScope": "署名済みイメージ: cashpilot, cashpilot-worker, cashpilot-tunnel, xmrig, earnapp, anyone, krig, srbminer-multi。drumsergio/cashpilot-teneo-beacon は未署名です。",
+      "signedScope": "署名済みイメージ: drumsergio/cashpilot、cashpilot-worker、cashpilot-tunnel、cashpilot-xmrig、cashpilot-earnapp、cashpilot-anyone、cashpilot-krig、cashpilot-srbminer-multi。署名開始前に公開されたタグは署名されていません。drumsergio/cashpilot-teneo-beacon はまだ署名されていません。",
       "sbomTitle": "SBOM とビルド来歴を確認",
-      "sbomText": "すべての CashPilotClub イメージに SPDX ソフトウェア部品表とビルド来歴証明が付属します。",
+      "sbomText": "署名済みの各イメージには、SPDX ソフトウェア部品表とビルド来歴証明も付属します。",
       "guideLink": "SECURITY.md の詳細な検証手順",
       "badgesTitle": "公開セキュリティチェック",
       "scorecardLabel": "OpenSSF Scorecard",
+      "scorecardValue": "最新スコア",
       "bestPracticesLabel": "OpenSSF Best Practices",
       "bestPracticesStatus": "進行中",
-      "challengeTitle": "フェンス突破チャレンジ",
-      "challengeText": "検証環境で LAN フェンス、ソケットプロキシ方針、またはワーカー API の回避手法を見つけてください。有効な報告は Hall of Fame にクレジット掲載されます。",
-      "challengeLink": "SECURITY.md のルールと Hall of Fame を読む"
+      "challengeTitle": "回避手段を見つける",
+      "challengeText": "LAN フェンス、ソケットプロキシ方針、ワーカー API を回避する方法を見つけましたか？非公開で報告してください。有効な報告は、アドバイザリと SECURITY.md でクレジットを掲載します。",
+      "challengeLink": "報告方法（SECURITY.md）"
     },
     "limits": {
       "title": "正直な限界",
-      "lead": "すべての事実を踏まえて判断できるよう、脅威モデルにある 5 つの現実的な限界を示します。",
+      "lead": "知っておくべき 5 つの限界です。全体の一覧は脅威モデルにあります。",
       "nestedPaths": "許可されたバインドパスが別の許可パスの配下にある場合（CASHPILOT_COMPOSE_DIR を含む）、ソケットプロキシは完全な root 境界になりません。指定するホストパスは分離してください。",
-      "rawSocket": "生の Docker ソケットは compose up 時に一度だけ実行される cashpilot-migrate コンテナ、およびプロキシ非経由のストア導入（TrueNAS、Cosmos、プロキシ前の Unraid）には依然として到達します。",
-      "compromisedWorker": "侵害されたワーカーは自身の収益アプリを制御でき、LAN フェンス補助機能が権限を要するためホストネットワークの NET_ADMIN コンテナを起動できます。",
+      "rawSocket": "1 回だけ実行されて終了する cashpilot-migrate コンテナは、docker compose up を実行するたびに、ネットワークなしの root として生の Docker ソケットを保持します。プロキシのない導入（TrueNAS、Cosmos、プロキシテンプレート以前に設定された Unraid ワーカー）では、ワーカーに生のソケットが渡されます。",
+      "compromisedWorker": "侵害されたワーカーは自身の収益アプリを制御できます。さらに、NET_ADMIN 付きのホストネットワークコンテナを起動し、収益アプリをフェンスの外へ出すこともできます。LAN フェンス補助機能に同じ権限が必要なため、プロキシはこれを許可しています。",
       "sharedKernel": "収益アプリは既定でホストカーネルを共有します。この境界を閉じるには gVisor または Secure VM を有効にしてください。",
       "hostRoot": "ホスト上の root はすべてを読み取れ、各プロバイダは借り受けた通信と IP を把握できます。",
       "link": "脅威モデルの全文を読む"
     },
     "compare": {
       "title": "他プロジェクトとの比較",
-      "lead": "調査した 4 つの競合プロジェクトはいずれもアプリイメージのダイジェスト固定や署名を行っていません（money4band af9d903、IGM 79f0193、InternetIncome 91c3389、CashFactory 0ff4bd0）。",
-      "igmCredit": "正当な評価: income-generator (IGM) は 2026-12-04 のコミットで LAN ガードと sockguard ソケットプロキシを追加しました:",
+      "lead": "調査した 4 つの競合プロジェクトは、いずれもアプリイメージをダイジェストで固定しておらず、配布物に署名もしていません（money4band 5.0.0 の af9d903、IGM 79f0193、InternetIncome 91c3389、CashFactory 0ff4bd0）。",
+      "igmCredit": "公平を期して: income-generator (IGM) は 2026-12-04 のコミット {commit} で LAN ガードと sockguard ソケットプロキシを追加しました。",
       "colControl": "制御項目",
       "fullLink": "ファイルリンク付きの完全な並列比較を読む",
       "rows": {
         "socket": {
           "label": "Docker ソケット",
-          "cp": "sockguard 3.0.0（ダイジェスト固定）。ワーカーに生ソケットなし。compose up 時に単発の cashpilot-migrate。",
+          "cp": "Compose 導入: sockguard 3.0.0（ダイジェスト固定）がワーカーの呼び出しをフィルタ。1 回だけ実行される cashpilot-migrate が compose up のたびに root で生ソケットを保持。TrueNAS と、プロキシテンプレート以前の Unraid のワーカーは今も生ソケットを受け取る。",
           "m4b": "Watchtower が生ソケットを保持",
-          "igm": "Guard 有効時は TCP 2375 経由の sockguard 2.4.6（ダイジェストなし）。無効時は Watchtower が生ソケット",
-          "ii": "4 つの docker:cli 補助 + Watchtower :nightly が生ソケットを保持",
+          "igm": "Guard 有効時（新規導入の既定）: 内部ネットワーク上で平文 TCP 2375 経由の sockguard 2.4.6（タグのみ、ダイジェストなし）。Guard 無効時: Watchtower が生ソケットを保持",
+          "ii": "最大 4 つの docker:cli 再起動補助（ブラウザアプリ、Proxylite）と Watchtower :nightly（既定で無効）が生ソケットを保持",
           "cf": "全インターフェースで Portainer CE :latest + Watchtower 2 基"
         },
         "hardening": {
           "label": "収益アプリ強化",
-          "cp": "cap_drop ALL、no-new-privileges、pids 512、特権拒否",
+          "cp": "カタログ項目が許可するもの以外のケイパビリティをすべて削除、no-new-privileges、既定でプロセス数上限 512、特権拒否",
           "m4b": "非特権アプリで no-new-privileges",
           "igm": "アプリサービスにはなし",
-          "ii": "なし（Ebesucher は seccomp=unconfined）",
+          "ii": "NetYield のみ（cap_drop ALL、no-new-privileges、読み取り専用）。Ebesucher は seccomp=unconfined で実行",
           "cf": "なし"
         },
         "lan": {
           "label": "LAN 隔離",
           "cp": "新規 Docker 導入で nftables フェンス有効",
           "m4b": "独自ブリッジサブネット（LAN は遮断しない）",
-          "igm": "IGM Guard: 新規導入は有効、アップグレードは従来方式",
+          "igm": "IGM Guard: 新規導入では有効。すでに IGM アプリが動いている導入では、手動で有効にするまで無効のまま",
           "ii": "なし",
           "cf": "なし"
         },
         "pinning": {
           "label": "アプリイメージ固定",
           "cp": "デプロイ可能なカタログ 30/30 すべてダイジェスト固定",
-          "m4b": "14 件が :latest",
+          "m4b": "15 件すべてが :latest",
           "igm": "多くがタグなし（:latest）",
           "ii": "多くが :latest",
-          "cf": ":latest またはタグなし"
+          "cf": ":latest またはタグなし（EarnApp は :lite）"
         },
         "signing": {
           "label": "署名 / SBOM / 来歴証明",
-          "cp": "あり / あり / あり（Sigstore）",
+          "cp": "自前のイメージ: あり / あり / あり（Sigstore）。teneo-beacon は未対応",
           "m4b": "なし",
-          "igm": "なし（同一リリースの SHA256SUMS）",
+          "igm": "なし（インストーラーは同一リリースの SHA256SUMS ファイルで照合）",
           "ii": "なし",
           "cf": "なし"
         },
         "reporting": {
           "label": "非公開の脆弱性報告",
           "cp": "有効（8 リポジトリ + security.txt）",
-          "m4b": "無効",
+          "m4b": "無効（SECURITY.md で開発者への連絡を求めている）",
           "igm": "無効",
           "ii": "無効",
           "cf": "無効"

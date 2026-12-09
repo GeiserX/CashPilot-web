@@ -4,7 +4,7 @@ import CodeBlock from "../../components/CodeBlock.astro";
 import HostileEarnerDemo from "../../components/HostileEarnerDemo.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getVerifiedStamps } from "../../data/verified";
-import { CONTACT_EMAIL, cashPilotBlob, docs, securityLinks } from "../../lib/links";
+import { CONTACT_EMAIL, SECURITY_PROOF_SHA, cashPilotBlob, docs, repo, securityLinks } from "../../lib/links";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
@@ -17,55 +17,60 @@ cosign verify "drumsergio/cashpilot@$digest" \\
 
 const sbomCmd = `docker buildx imagetools inspect drumsergio/cashpilot:3 --format '{{ json (index .SBOM "linux/amd64").SPDX }}'`;
 
+interface ProofLink {
+  url: string;
+  /** Shown as code: a file and its lines. */
+  label?: string;
+  /** Or a translated label. */
+  labelKey?: string;
+}
+
 interface ControlCard {
   id: string;
-  codeUrl: string;
-  codeLabel: string;
-  testUrl: string;
-  testLabel: string;
-  extraUrl?: string;
-  extraLabelKey?: string;
+  links: ProofLink[];
 }
 
 const defaultControls: ControlCard[] = [
   {
     id: "socket_proxy",
-    codeUrl: cashPilotBlob("docker-compose.yml#L146-L209"),
-    codeLabel: "docker-compose.yml:146-209",
-    testUrl: cashPilotBlob("tests/test_socket_proxy.py"),
-    testLabel: "tests/test_socket_proxy.py",
-    extraUrl: cashPilotBlob("app/worker_api.py#L2281-L2282"),
-    extraLabelKey: "security.defaults.socket_proxy.extra",
+    links: [
+      { url: cashPilotBlob("docker-compose.yml#L146-L209"), label: "docker-compose.yml:146-209" },
+      { url: cashPilotBlob("docker-compose.yml#L336-L356"), label: "docker-compose.yml:336-356" },
+      { url: cashPilotBlob("tests/test_socket_proxy.py#L339-L348"), label: "tests/test_socket_proxy.py:339-348" },
+      { url: cashPilotBlob("app/worker_api.py#L2281-L2282"), labelKey: "security.defaults.socket_proxy.extra" },
+      { url: cashPilotBlob("tests/test_worker_api_coverage.py#L150-L154"), label: "tests/test_worker_api_coverage.py:150-154" },
+    ],
   },
   {
     id: "lan_fence",
-    codeUrl: cashPilotBlob("app/lan_fence.py#L933-L951"),
-    codeLabel: "app/lan_fence.py:933-951",
-    testUrl: cashPilotBlob("tests/test_lan_fence.py#L61"),
-    testLabel: "tests/test_lan_fence.py",
-    extraUrl: docs.isolationCheck,
-    extraLabelKey: "security.defaults.lan_fence.extra",
+    links: [
+      { url: cashPilotBlob("app/lan_fence.py#L109-L119"), label: "app/lan_fence.py:109-119" },
+      { url: cashPilotBlob("app/lan_fence.py#L933-L951"), label: "app/lan_fence.py:933-951" },
+      { url: cashPilotBlob("tests/test_lan_fence.py#L61"), label: "tests/test_lan_fence.py" },
+      { url: docs.isolationCheck, labelKey: "security.defaults.lan_fence.extra" },
+    ],
   },
   {
     id: "min_capabilities",
-    codeUrl: cashPilotBlob("app/orchestrator.py#L1922-L1929"),
-    codeLabel: "app/orchestrator.py:1922-1929",
-    testUrl: cashPilotBlob("tests/test_worker_resources.py#L235"),
-    testLabel: "tests/test_worker_resources.py",
+    links: [
+      { url: cashPilotBlob("app/orchestrator.py#L1922-L1929"), label: "app/orchestrator.py:1922-1929" },
+      { url: cashPilotBlob("tests/test_worker_resources.py#L235"), label: "tests/test_worker_resources.py" },
+    ],
   },
   {
     id: "digest_pinning",
-    codeUrl: cashPilotBlob("app/catalog.py#L244-L245"),
-    codeLabel: "app/catalog.py:244-245",
-    testUrl: cashPilotBlob("tests/test_catalog_image_pins.py#L34"),
-    testLabel: "tests/test_catalog_image_pins.py",
+    links: [
+      { url: `${repo.web}/tree/${SECURITY_PROOF_SHA}/services`, label: "services/" },
+      { url: cashPilotBlob("tests/test_catalog_image_pins.py#L16-L46"), label: "tests/test_catalog_image_pins.py:16-46" },
+    ],
   },
   {
     id: "encrypted_logins",
-    codeUrl: cashPilotBlob("app/database.py#L49-L134"),
-    codeLabel: "app/database.py:49-134",
-    testUrl: cashPilotBlob("tests/test_encryption_key.py#L58"),
-    testLabel: "tests/test_encryption_key.py",
+    links: [
+      { url: cashPilotBlob("app/database.py#L143-L301"), label: "app/database.py:143-301" },
+      { url: cashPilotBlob("app/database.py#L376-L438"), label: "app/database.py:376-438" },
+      { url: cashPilotBlob("tests/test_encryption_key.py#L58"), label: "tests/test_encryption_key.py" },
+    ],
   },
 ];
 
@@ -79,6 +84,9 @@ const rivals = [
   { key: "ii", name: "InternetIncome", sha: "91c3389", url: securityLinks.rivals.internetIncome },
   { key: "cf", name: "CashFactory", sha: "0ff4bd0", url: securityLinks.rivals.cashFactory },
 ] as const;
+
+// The commit link sits where each language puts {commit} in the sentence.
+const [creditBefore, creditAfter = ""] = t("security.compare.igmCredit").split("{commit}");
 
 function stampLabel(controlId: string): string {
   const entry = stamps[controlId];
@@ -123,17 +131,11 @@ function stampLabel(controlId: string): string {
                 <p class="sec-card__test-label">{t("security.defaults.howWeTest")}</p>
                 <p class="sec-card__test-text">{t(`security.defaults.${c.id}.test`)}</p>
                 <ul class="sec-card__links">
-                  <li>
-                    <a href={c.codeUrl}><code>{c.codeLabel}</code></a>
-                  </li>
-                  <li>
-                    <a href={c.testUrl}><code>{c.testLabel}</code></a>
-                  </li>
-                  {c.extraUrl && c.extraLabelKey && (
+                  {c.links.map((l) => (
                     <li>
-                      <a href={c.extraUrl}>{t(c.extraLabelKey)}</a>
+                      <a href={l.url}>{l.labelKey ? t(l.labelKey) : <code>{l.label}</code>}</a>
                     </li>
-                  )}
+                  ))}
                 </ul>
               </div>
             </article>
@@ -221,7 +223,7 @@ function stampLabel(controlId: string): string {
               <li>
                 <a class="sec-badge-link" href={securityLinks.scorecard}>
                   <span class="sec-badge-link__name">{t("security.verify.scorecardLabel")}</span>
-                  <span class="sec-badge-link__val">7.0 / 10</span>
+                  <span class="sec-badge-link__val">{t("security.verify.scorecardValue")}</span>
                 </a>
               </li>
               <li>
@@ -266,8 +268,7 @@ function stampLabel(controlId: string): string {
         <h2 id="h-compare">{t("security.compare.title")}</h2>
         <p>{t("security.compare.lead")}</p>
         <p class="sec-compare__credit">
-          {t("security.compare.igmCredit")}{" "}
-          <a href={securityLinks.rivals.igmGuard}><code>79f0193</code></a>.
+          {creditBefore}<a href={securityLinks.rivals.igmGuard}><code>79f0193</code></a>{creditAfter}
         </p>
       </div>
       <div class="table-wrap">

@@ -876,18 +876,18 @@
   },
   "security": {
     "metaTitle": "Sicurezza",
-    "description": "Come CashPilotClub isola, indurisce, fissa per digest e firma app di terze parti: codice, test, limiti reali e confronto.",
+    "description": "Come CashPilotClub isola, rafforza e fissa per digest le app di guadagno di terze parti, e firma le proprie immagini: codice, test, limiti onesti e confronto.",
     "hero": {
       "pill": "Isolato, fissato per digest, firmato e open source",
       "title": "Gli earner sono app chiuse di sconosciuti. CashPilotClub li esegue come se fossero ostili.",
-      "lead": "Open source, GPL-3.0. Ogni affermazione sotto rimanda al codice e al test che la mantengono vera.",
-      "scope": "Dashboard su loopback per impostazione predefinita in Docker Compose (Unraid pubblica 8080 e 8081)."
+      "lead": "Open source, GPL-3.0. Ogni protezione predefinita qui sotto rimanda al codice e al test che la garantiscono.",
+      "scope": "Dashboard su loopback per impostazione predefinita in Docker Compose. Unraid pubblica 8080, 8081 e 8443."
     },
     "demo": {
-      "badge": "Demo live",
+      "badge": "Demo in programma",
       "title": "Stesso container ostile, due configurazioni",
-      "lead": "Un container canarino innocuo con 10 sonde verifica cosa può raggiungere un earner con i default di CashPilotClub rispetto a uno stack senza barriera.",
-      "comingSoon": "Clip dimostrativa in arrivo",
+      "lead": "Stiamo costruendo un container sonda innocuo che si comporta come un earner ostile. La clip mostrerà cosa raggiunge con i default di CashPilotClub e con uno stack tipico.",
+      "comingSoon": "Non ancora registrata",
       "placeholderNote": "La registrazione e lo script pubblico per rieseguirla appariranno qui appena pubblicati.",
       "rerun": "Eseguilo tu stesso"
     },
@@ -899,29 +899,29 @@
       "notYetVerified": "Non ancora verificato",
       "socket_proxy": {
         "title": "Proxy del socket e niente modalità privilegiata",
-        "body": "Nell'installazione Docker Compose, il worker non tocca mai il socket Docker grezzo. Un proxy sockguard fissato per digest filtra ogni chiamata API e rifiuta container privilegiati, namespace dell'host e mount non elencati.",
-        "scope": "Ambito: Docker Compose (e nuove installazioni Unraid con proxy). Non TrueNAS, non Cosmos, non la PR CasaOS e non le vecchie installazioni Unraid.",
-        "test": "La CI controlla la policy proxy di ogni file compose rispetto al catalogo e conferma che l'API worker rifiuta deploy privilegiati.",
-        "extra": "Rifiuto privilegiato nell'API worker"
+        "body": "Nell'installazione Docker Compose, il worker non tocca mai il socket Docker grezzo. Un proxy sockguard fissato per digest filtra ogni chiamata API. Rifiuta i container privilegiati, i namespace PID, IPC, user e cgroup dell'host e le cartelle dell'host fuori da un elenco preciso.",
+        "scope": "Ambito: Docker Compose (e nuove installazioni Unraid con il template con proxy). Non TrueNAS, non Cosmos, non la PR CasaOS e non le installazioni Unraid precedenti al template con proxy.",
+        "test": "La CI controlla la policy proxy di ogni file compose rispetto al catalogo e dimostra che ogni controllo della policy può fallire. I test dell'API worker verificano che una specifica di deploy privilegiata riceva un 403.",
+        "extra": "L'API worker rifiuta i container privilegiati"
       },
       "lan_fence": {
         "title": "Barriera LAN sulle nuove installazioni",
-        "body": "Le nuove installazioni isolano gli earner da LAN, tailnet e metadati cloud. Una tabella nftables blocca RFC1918, CGNAT/tailnet, metadati link-local e l'host stesso.",
-        "scope": "Ambito: nuove installazioni Docker. Quelle aggiornate mantengono il bridge esistente finché non lo attivi; Podman e app non Docker non sono recintate.",
+        "body": "Le nuove installazioni isolano gli earner dalla tua LAN, dalla tua tailnet e dai metadati cloud. Una tabella firewall (nftables, o iptables dove manca nft) blocca RFC1918, CGNAT/tailnet, metadati link-local e l'host stesso.",
+        "scope": "Ambito: nuove installazioni Docker. Un'installazione aggiornata con gli earner sul bridge predefinito di Docker resta senza barriera finché non attivi l'isolamento dalla pagina Fleet. Podman e le app non Docker non sono recintate.",
         "test": "Testa tu stesso la barriera dalla dashboard. I test automatici controllano le regole firewall e la scelta di modalità per nuove installazioni.",
         "extra": "Testa tu stesso la barriera dalla dashboard"
       },
       "min_capabilities": {
         "title": "Capability minime e hardening",
-        "body": "Ogni earner perde tutte le capability Linux tranne quelle richieste dal catalogo, ottiene no-new-privileges e un limite di processi.",
+        "body": "Ogni earner perde tutte le capability Linux tranne quelle richieste dalla sua voce di catalogo, e ottiene no-new-privileges e un limite di processi.",
         "scope": "Ambito: sempre attivo su ogni container earner avviato, senza interruttore di spegnimento.",
-        "test": "I test del worker verificano cap_drop ALL, no-new-privileges, privileged=False e pids_limit su ogni percorso di deploy."
+        "test": "I test del worker verificano che un deploy imposti cap_drop ALL, no-new-privileges, privileged=False e un limite di pids, e che alla funzione di deploy non si possa chiedere la modalità privilegiata."
       },
       "digest_pinning": {
         "title": "Immagini fissate per digest",
-        "body": "Tutte le 30 immagini distribuibili del catalogo sono fissate per digest.",
-        "scope": "Ambito: immagini del catalogo. Le immagini personalizzate che aggiungi sono indurite ma non fissate per digest da noi.",
-        "test": "La CI fallisce se una qualsiasi immagine attiva o beta del catalogo non ha un digest @sha256."
+        "body": "Tutte le 30 immagini earner distribuibili del catalogo sono fissate per digest.",
+        "scope": "Ambito: immagini del catalogo. Le immagini personalizzate che aggiungi vengono rafforzate, ma non le fissiamo per digest.",
+        "test": "La CI fallisce se un'immagine attiva o beta del catalogo non ha un digest @sha256."
       },
       "encrypted_logins": {
         "title": "Credenziali cifrate sul disco",
@@ -935,29 +935,29 @@
       "lead": "Aggiungi gVisor o una Secure VM con un comando e annulla allo stesso modo. Nulla è imposto alle installazioni esistenti.",
       "gvisor": {
         "title": "gVisor (kernel user-space per earner)",
-        "body": "Esegue ogni earner in un kernel user-space così un bug di syscall non colpisce il kernel dell'host. Un comando per installare, controllare e rimuovere.",
-        "cost": "Costo tipico: circa 6× di overhead CPU su carichi ricchi di syscall",
+        "body": "Esegue ogni earner sul kernel user-space di gVisor, così un earner che evade dal container incontra gVisor, non il kernel del tuo host. Un comando lo installa, la dashboard lo controlla e un comando lo rimuove.",
+        "cost": "Costo tipico: circa 6× la CPU a parità di traffico, con un throughput vicino allo standard",
         "scope": "Ambito: Docker su Linux. Non supportato su Unraid o Docker Desktop.",
         "link": "Leggi la guida gVisor"
       },
       "vm": {
         "title": "Secure VM (una VM per computer)",
-        "body": "Inserisce worker ed earner in una macchina virtuale dedicata con isolamento hardware. Un comando per installare, controllare e rimuovere.",
-        "cost": "Costo tipico: da 580 a 810 MB di RAM",
-        "scope": "Ambito: Linux x86_64 con KVM o Windows 11 Pro Hyper-V su Desktop.",
+        "body": "Aggiunge un secondo worker dentro una macchina virtuale sullo stesso computer. Gli earner che distribuisci lì girano nella VM, isolati dalla tua LAN, dall'host e dalla tua tailnet. Su Linux c'è un comando ciascuno per installarlo, controllarlo e rimuoverlo.",
+        "cost": "Costo tipico: da 580 a 810 MB di RAM con un earner (2 GB al massimo) e circa 1,7 GB di disco",
+        "scope": "Ambito: Linux x86_64 con KVM, o Windows 11 Pro con Hyper-V in CashPilotClub Desktop.",
         "link": "Leggi la guida Secure VM"
       }
     },
     "never": {
       "title": "Cosa non faremo mai",
-      "lead": "Sei linee invalicabili, nemmeno per comodità.",
+      "lead": "Sei linee che non supereremo.",
       "telemetry": {
         "title": "Nessuna telemetria",
-        "text": "Nessuna analitica, nessun tracciamento e il controllo opzionale degli aggiornamenti non invia identificativi."
+        "text": "Nessuna analitica e nessun dato d'uso. Il controllo giornaliero delle versioni non invia identificativi, e CASHPILOT_UPDATE_CHECK=off lo disattiva. La dashboard carica ancora i font da Google Fonts."
       },
       "fee": {
         "title": "Nessuna commissione",
-        "text": "Software libero GPL-3.0. CashPilotClub non trattiene alcuna quota dei tuoi guadagni."
+        "text": "Software libero GPL-3.0. CashPilotClub non aggiunge commissioni e mina solo verso il tuo wallet. Le nostre uniche entrate sono i link referral, e ognuno è segnalato."
       },
       "keyServer": {
         "title": "Nessun server di chiavi",
@@ -965,7 +965,7 @@
       },
       "keyRecovery": {
         "title": "Nessun recupero chiave",
-        "text": "Se perdi la chiave non possiamo decifrare i dati. Fai il backup di /data/.fernet_key."
+        "text": "Se perdi la chiave non possiamo decifrare i dati. Fai il backup di /data/.fernet_key o del file indicato in CASHPILOT_ENCRYPTION_KEY_FILE."
       },
       "multiAccount": {
         "title": "Nessuno strumento multi-account",
@@ -973,88 +973,89 @@
       },
       "paidRatings": {
         "title": "Nessuna valutazione a pagamento",
-        "text": "I voti ai provider derivano da criteri pubblici e non si possono comprare."
+        "text": "I voti derivano da domande pubbliche e dalle loro fonti. Una valutazione non ha campi per un voto, uno sponsor o una posizione in evidenza, quindi nessuno può pagare per averli."
       },
-      "link": "Leggi l'impegno completo in SECURITY.md"
+      "link": "Guarda dove il codice fa rispettare ogni linea"
     },
     "verify": {
       "title": "Verificaci",
-      "lead": "Le nostre immagini sono firmate con Sigstore e includono SBOM e provenienza di build. Controlla il digest prima di eseguirle.",
+      "lead": "Le nostre immagini firmate hanno una firma Sigstore, una SBOM e la provenienza di build. Controlla il digest prima di eseguirne una.",
       "cosignTitle": "Verifica le firme con cosign",
       "cosignText": "Risolvi il tag in un digest una volta, poi verifica quel digest rispetto al nostro workflow GitHub Actions.",
-      "signedScope": "Immagini firmate: cashpilot, cashpilot-worker, cashpilot-tunnel, xmrig, earnapp, anyone, krig e srbminer-multi. drumsergio/cashpilot-teneo-beacon non è ancora firmata.",
+      "signedScope": "Immagini firmate: drumsergio/cashpilot, cashpilot-worker, cashpilot-tunnel, cashpilot-xmrig, cashpilot-earnapp, cashpilot-anyone, cashpilot-krig e cashpilot-srbminer-multi. I tag pubblicati prima dell'inizio della firma non sono firmati. drumsergio/cashpilot-teneo-beacon non è ancora firmata.",
       "sbomTitle": "Ispeziona SBOM e provenienza",
-      "sbomText": "Ogni immagine CashPilotClub include una SBOM SPDX e l'attestazione di provenienza della build.",
+      "sbomText": "Ogni immagine firmata include anche una SBOM SPDX (distinta base del software) e un'attestazione di provenienza della build.",
       "guideLink": "Istruzioni complete di verifica in SECURITY.md",
       "badgesTitle": "Verifiche pubbliche di sicurezza",
       "scorecardLabel": "OpenSSF Scorecard",
+      "scorecardValue": "Punteggio live",
       "bestPracticesLabel": "OpenSSF Best Practices",
       "bestPracticesStatus": "In corso",
-      "challengeTitle": "Supera la barriera",
-      "challengeText": "Trova un bypass nella barriera LAN, nella policy proxy o nell'API worker in laboratorio. Le segnalazioni valide ricevono credito nella Hall of Fame.",
-      "challengeLink": "Leggi regole e Hall of Fame in SECURITY.md"
+      "challengeTitle": "Trova un bypass",
+      "challengeText": "Hai trovato un modo per aggirare la barriera LAN, la policy del proxy del socket o l'API worker? Segnalalo in privato. Riconosciamo le segnalazioni valide nell'advisory di sicurezza e in SECURITY.md.",
+      "challengeLink": "Come segnalare, in SECURITY.md"
     },
     "limits": {
       "title": "Limiti onesti",
-      "lead": "Cinque limiti reali dal nostro modello di minacce per decidere con tutti i fatti.",
-      "nestedPaths": "Il proxy del socket non è un confine root completo se un percorso consentito è annidato in un altro (incluso CASHPILOT_COMPOSE_DIR). Tieni i percorsi separati.",
-      "rawSocket": "Il socket Docker grezzo raggiunge ancora il container una tantum cashpilot-migrate a compose up e installazioni store senza proxy (TrueNAS, Cosmos, vecchio Unraid).",
-      "compromisedWorker": "Un worker compromesso controlla comunque i propri earner e può avviare un container host-network con NET_ADMIN, necessario all'helper della barriera LAN.",
+      "lead": "Cinque limiti che dovresti conoscere. Il modello di minacce ha l'elenco completo.",
+      "nestedPaths": "Il proxy del socket non è un confine root completo se un percorso di bind consentito è annidato in un altro (incluso CASHPILOT_COMPOSE_DIR). Tieni separati i percorsi host elencati.",
+      "rawSocket": "Il container una tantum cashpilot-migrate ha il socket Docker grezzo, come root e senza rete, a ogni esecuzione di docker compose up. Le installazioni senza proxy (TrueNAS, Cosmos e i worker delle installazioni Unraid precedenti al template con proxy) danno al worker il socket grezzo.",
+      "compromisedWorker": "Un worker compromesso controlla i propri earner. Può anche avviare un container sulla rete dell'host con NET_ADMIN e togliere un earner dalla barriera. Il proxy lo consente perché il container ausiliario della barriera LAN ha bisogno degli stessi permessi.",
       "sharedKernel": "Gli earner condividono il kernel host per impostazione predefinita. Attiva gVisor o Secure VM per chiudere questo confine.",
       "hostRoot": "Root sull'host può leggere tutto, e ogni provider vede il traffico e l'IP che noleggia.",
       "link": "Leggi il modello di minacce completo"
     },
     "compare": {
       "title": "Confronto con altri progetti",
-      "lead": "Nessuno dei quattro rivali verificati fissa per digest o firma le proprie immagini app (money4band af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
-      "igmCredit": "Onore al merito: income-generator (IGM) ha aggiunto una guardia LAN e un proxy sockguard il 2026-12-04 nel commit",
+      "lead": "Nessuno dei quattro rivali verificati fissa per digest le immagini delle app o firma ciò che distribuisce (money4band 5.0.0 al commit af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "igmCredit": "Onore al merito: income-generator (IGM) ha aggiunto una protezione LAN e un proxy del socket sockguard il 2026-12-04, nel commit {commit}.",
       "colControl": "Controllo",
       "fullLink": "Leggi il confronto completo con i link ai file",
       "rows": {
         "socket": {
           "label": "Socket Docker",
-          "cp": "sockguard 3.0.0 (per digest); worker senza socket grezzo. cashpilot-migrate una tantum a compose up.",
+          "cp": "Installazione Compose: sockguard 3.0.0 (fissato per digest) filtra le chiamate del worker; il container una tantum cashpilot-migrate ha il socket grezzo come root a ogni compose up. I worker TrueNAS e quelli delle installazioni Unraid precedenti al template con proxy ricevono ancora il socket grezzo.",
           "m4b": "Watchtower usa il socket grezzo",
-          "igm": "sockguard 2.4.6 (senza digest) su TCP 2375 con Guard attivo; socket grezzo su Watchtower se spento",
-          "ii": "4 helper docker:cli + Watchtower :nightly usano il socket grezzo",
+          "igm": "Guard attivo (predefinito sulle nuove installazioni): sockguard 2.4.6 (tag, senza digest) su una rete interna via TCP 2375 in chiaro. Guard spento: Watchtower ha il socket grezzo",
+          "ii": "Fino a 4 container ausiliari di riavvio docker:cli (app browser, Proxylite) e Watchtower :nightly (spento per impostazione predefinita) hanno il socket grezzo",
           "cf": "Portainer CE :latest su tutte le interfacce + 2 Watchtower"
         },
         "hardening": {
           "label": "Hardening earner",
-          "cp": "cap_drop ALL, no-new-privileges, pids 512, privilegiato rifiutato",
+          "cp": "Tutte le capability rimosse tranne quelle concesse dalla voce di catalogo; no-new-privileges; limite di 512 processi per impostazione predefinita; modalità privilegiata rifiutata",
           "m4b": "no-new-privileges su app non privilegiate",
           "igm": "Nessuno sui servizi app",
-          "ii": "Nessuno (Ebesucher seccomp=unconfined)",
+          "ii": "Solo NetYield (cap_drop ALL, no-new-privileges, sola lettura); Ebesucher gira con seccomp=unconfined",
           "cf": "Nessuno"
         },
         "lan": {
           "label": "Isolamento LAN",
           "cp": "Barriera nftables attiva su nuove installazioni Docker",
           "m4b": "Sottorete bridge propria (non blocca la LAN)",
-          "igm": "IGM Guard: attivo su nuove installazioni, legacy sugli aggiornamenti",
+          "igm": "IGM Guard: attivo sulle nuove installazioni; su un'installazione che esegue già app IGM resta spento finché non lo attivi",
           "ii": "Nessuno",
           "cf": "Nessuno"
         },
         "pinning": {
           "label": "Pinning immagini",
           "cp": "30/30 immagini distribuibili del catalogo fissate per digest",
-          "m4b": "14 :latest",
+          "m4b": "Tutte e 15 su :latest",
           "igm": "Per lo più senza tag (:latest)",
           "ii": "Per lo più :latest",
-          "cf": ":latest o senza tag"
+          "cf": ":latest o senza tag (EarnApp :lite)"
         },
         "signing": {
           "label": "Firma / SBOM / provenienza",
-          "cp": "Sì / Sì / Sì (Sigstore)",
+          "cp": "Sì / Sì / Sì (Sigstore) per le nostre immagini; teneo-beacon non ancora",
           "m4b": "No",
-          "igm": "No (SHA256SUMS dalla stessa release)",
+          "igm": "No (l'installer controlla un file SHA256SUMS della stessa release)",
           "ii": "No",
           "cf": "No"
         },
         "reporting": {
           "label": "Segnalazione privata vulnerabilità",
           "cp": "Attiva (8 repo + security.txt)",
-          "m4b": "Spenta",
+          "m4b": "Spenta (un SECURITY.md chiede di contattare gli sviluppatori)",
           "igm": "Spenta",
           "ii": "Spenta",
           "cf": "Spenta"
