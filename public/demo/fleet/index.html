@@ -1,0 +1,2465 @@
+<!DOCTYPE html>
+
+<html lang="en" dir="ltr" data-theme="classic">
+<head>
+  <script src="/demo/demo.js" data-prefix="/demo/" data-now="1796858929062"></script>
+  <link rel="stylesheet" href="/demo/demo.css">
+  <script defer src="https://umami.geiser.cloud/script.js" data-website-id="5038894d-03c2-4006-8e8f-ea63b96e7109" data-domains="cashpilot.club" data-exclude-search="true" data-exclude-hash="true"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>Demo: Fleet - CashPilotClub</title>
+  <link rel="icon" type="image/svg+xml" href="/demo/static/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/demo/static/css/style.css">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" data-async-style>
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"></noscript>
+  <script nonce="1o6nMgvRq9c8uUCwnUWgTw">
+    (function(){var T={"default": "classic", "ids": ["classic", "dark", "light", "sunrise", "warm"]},d=document.documentElement,ok=function(id){return T.ids.indexOf(id)>=0},s=d.getAttribute('data-theme'),k=null;window.CP_THEMES=T;if(ok(s)&&d.getAttribute('data-theme-fallback')===null){try{localStorage.setItem('cp-theme',s)}catch(e){}return}try{k=localStorage.getItem('cp-theme')}catch(e){}d.setAttribute('data-theme',ok(k)?k:T.default)})();
+  </script>
+  
+  <script nonce="1o6nMgvRq9c8uUCwnUWgTw">
+    // Async font loading used an inline onload= handler, which a nonce cannot
+    // cover — a nonce applies to a script element, never to an inline event
+    // attribute. Same effect, one listener, no 'unsafe-inline'.
+    function asyncStyleSwap() {
+      document.querySelectorAll('link[data-async-style]').forEach((link) => {
+        if (link.rel === 'stylesheet') return;
+        link.addEventListener('load', () => { link.rel = 'stylesheet'; }, { once: true });
+        if (link.sheet) link.rel = 'stylesheet';
+      });
+    }
+    asyncStyleSwap();
+  </script>
+</head>
+<body data-page="fleet">
+
+
+
+  <!-- One bar, no sidebar: the page is the fleet, the chrome stays out of its way. -->
+  <div class="main-content">
+    <header class="topbar">
+      <a href="/demo/" class="topbar-brand" aria-label="CashPilotClub home">
+      <svg width="20" height="20" viewBox="0 0 256 256" role="img" aria-label="CashPilotClub">
+        <defs>
+          <linearGradient id="cpSun" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#FFD54F"/>
+            <stop offset="40%" stop-color="#FF9800"/>
+            <stop offset="72%" stop-color="#E91E63"/>
+            <stop offset="100%" stop-color="#AB47BC"/>
+          </linearGradient>
+          <mask id="cpBands">
+            <rect width="256" height="256" fill="#fff"/>
+            <rect x="16" y="150" width="224" height="10" fill="#000"/>
+            <rect x="16" y="172" width="224" height="13" fill="#000"/>
+            <rect x="16" y="197" width="224" height="16" fill="#000"/>
+          </mask>
+        </defs>
+        <g transform="translate(128,128) scale(1.3333333) translate(-128,-132)">
+          <circle cx="128" cy="132" r="96" fill="url(#cpSun)" mask="url(#cpBands)"/>
+          <g transform="translate(130,112) rotate(-17) scale(1.85)" fill="#000010" opacity="0.65">
+            <path d="M37,1.2 C35.8,-1.8 32,-3.8 26,-3.9 L-22,-3.9 L-36.5,-4.8 L-37.6,-3.2 L-15,3.6 L24,3.8 C30.5,3.8 35,3 37,1.2 Z"/>
+            <path d="M-25,-3.9 L-31.8,-18.4 L-37.2,-18.6 L-36.4,-4.6 Z"/>
+            <path d="M-28.8,-18.6 L-42.5,-19.6 L-42.2,-17.6 L-31,-16.8 Z"/>
+            <path d="M-10,-7.2 L-23,-7.2 C-25.4,-7.2 -25.4,-1.8 -23,-1.8 L-10,-1.8 C-8.4,-1.8 -8.4,-7.2 -10,-7.2 Z"/>
+            <path d="M9,3 L-6,3.4 L-16.8,12.6 L-19.5,9.4 L-20.2,9.6 L-18.6,13.4 L-12.2,13.2 Z"/>
+          </g>
+        </g>
+      </svg>
+        <span>CashPilotClub</span>
+      </a>
+      <nav class="topnav" aria-label="Main">
+        <a href="/demo/" class="sidebar-link " data-key="d">Dashboard</a>
+        <a href="/demo/fleet/" class="sidebar-link active" data-key="f">Fleet</a>
+        <a href="/demo/catalog/" class="sidebar-link " data-key="c">Catalog</a>
+        
+        <!-- Only the owner can deploy (/api/deploy), so the others get no Add
+             button. They still reach the wizard's categories and sign-up links. -->
+        <a href="/setup" class="sidebar-link " data-key="a">Setup</a>
+        
+      </nav>
+      <div class="topbar-right">
+        
+        <div class="topbar-earnings" title="Total balance across every service">
+          <span id="topbar-total">&mdash;</span>
+          <select id="topbar-currency" class="topbar-currency-select" title="Display currency"></select>
+        </div>
+        <div class="topbar-notifications" id="topbar-notifications">
+          <button class="topbar-icon-btn topbar-notify-btn" id="notify-toggle" title="Collector alerts" aria-label="Collector alerts">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/>
+            </svg>
+            <span class="notify-badge" id="notify-badge" style="display:none;">0</span>
+          </button>
+          <div class="notify-dropdown" id="notify-dropdown">
+            <div class="notify-header">Collector alerts</div>
+            <div class="notify-list" id="notify-list"></div>
+          </div>
+        </div>
+        
+        <div class="topbar-avatar-wrap" id="avatar-wrap">
+          <button class="topbar-avatar" id="avatar-toggle" aria-label="User menu">G</button>
+          <div class="avatar-dropdown" id="avatar-dropdown">
+            <div class="avatar-dropdown-header">
+              <span class="avatar-dropdown-name">guest</span>
+              <span class="badge badge-viewer">viewer</span>
+            </div>
+            <div class="avatar-dropdown-divider"></div>
+            <!-- Every signed-in role picks its own theme, saved to its account. -->
+            <div class="avatar-theme" role="group" aria-label="Theme">
+              <span class="avatar-theme-title">Theme</span>
+              <div class="avatar-theme-options">
+                <button type="button" data-theme-choice="classic" aria-pressed="false"><span class="theme-swatch" data-swatch="classic" aria-hidden="true"></span>Classic night <span class="avatar-theme-default">(default)</span></button>
+                <button type="button" data-theme-choice="dark" aria-pressed="false"><span class="theme-swatch" data-swatch="dark" aria-hidden="true"></span>Dark</button>
+                <button type="button" data-theme-choice="light" aria-pressed="false"><span class="theme-swatch" data-swatch="light" aria-hidden="true"></span>Light</button>
+                <button type="button" data-theme-choice="sunrise" aria-pressed="false"><span class="theme-swatch" data-swatch="sunrise" aria-hidden="true"></span>Sunrise</button>
+                <button type="button" data-theme-choice="warm" aria-pressed="false"><span class="theme-swatch" data-swatch="warm" aria-hidden="true"></span>Warm</button>
+              </div>
+            </div>
+            <div class="avatar-dropdown-divider"></div>
+            
+<label class="lang-picker">
+  <span class="lang-picker-title">Language</span>
+  <select class="form-input lang-picker-select" data-lang-choice>
+    <option value="auto" selected>Automatic (browser language)</option>
+    <option value="en" lang="en" dir="ltr">English</option>
+    <option value="es" lang="es" dir="ltr">Español</option>
+    <option value="pt-BR" lang="pt-BR" dir="ltr">Português (Brasil)</option>
+    <option value="fr" lang="fr" dir="ltr">Français</option>
+    <option value="de" lang="de" dir="ltr">Deutsch</option>
+    <option value="it" lang="it" dir="ltr">Italiano</option>
+    <option value="nl" lang="nl" dir="ltr">Nederlands</option>
+    <option value="pl" lang="pl" dir="ltr">Polski</option>
+    <option value="ru" lang="ru" dir="ltr">Русский</option>
+    <option value="uk" lang="uk" dir="ltr">Українська</option>
+    <option value="tr" lang="tr" dir="ltr">Türkçe</option>
+    <option value="ar" lang="ar" dir="rtl">العربية</option>
+    <option value="hi" lang="hi" dir="ltr">हिन्दी</option>
+    <option value="id" lang="id" dir="ltr">Bahasa Indonesia</option>
+    <option value="vi" lang="vi" dir="ltr">Tiếng Việt</option>
+    <option value="th" lang="th" dir="ltr">ไทย</option>
+    <option value="fil" lang="fil" dir="ltr">Filipino</option>
+    <option value="zh-Hans" lang="zh-Hans" dir="ltr">中文（简体）</option>
+    <option value="ja" lang="ja" dir="ltr">日本語</option>
+    <option value="ko" lang="ko" dir="ltr">한국어</option>
+  </select>
+</label>
+            <div class="avatar-dropdown-divider"></div>
+            <button class="avatar-dropdown-item" id="change-password-btn" data-action="openChangePasswordModal">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+              Change password
+            </button>
+            <div class="avatar-dropdown-divider"></div>
+            <form method="post" action="/logout" style="display:contents">
+              <button type="submit" class="avatar-dropdown-item avatar-dropdown-logout">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                Sign out
+              </button>
+            </form>
+          </div>
+        </div>
+        
+      </div>
+    </header>
+
+    <!-- A newer release is available (CashPilot-w0ss). Hidden by default and
+         populated by CP.checkForUpdate(); it stays hidden when the check is off,
+         has not run, failed, or this build is not a release. Unknown is unknown,
+         never "up to date". -->
+    <div class="update-banner" id="update-banner" hidden>
+      <span id="update-banner-text"></span>
+      <a id="update-banner-link" href="#" target="_blank" rel="noopener noreferrer">Release notes</a>
+      <button type="button" id="update-banner-dismiss" aria-label="Dismiss">&times;</button>
+    </div>
+
+    <!-- Page content -->
+    <main class="page-content">
+      <div class="page-head">
+        <h1 class="page-title">Fleet</h1>
+        <div class="page-actions"></div>
+      </div>
+      
+<!-- Fleet Stats -->
+<div class="stats-grid">
+  <div class="stat-card">
+    <div class="stat-label">Boxes</div>
+    <div class="stat-value highlight" id="fleet-total-workers">-</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Reporting</div>
+    <div class="stat-value" id="fleet-online-workers">-</div>
+  </div>
+  
+  <div class="stat-card">
+    <div class="stat-label" title="Counted across workers that are currently online. Containers on an offline worker keep running and earning; they are not included here.">Containers <span class="stat-qual">(online)</span></div>
+    <div class="stat-value" id="fleet-total-containers">-</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label" title="Counted across workers that are currently online. Containers on an offline worker keep running and earning; they are not included here.">Running <span class="stat-qual">(online)</span></div>
+    <div class="stat-value" id="fleet-running-containers">-</div>
+  </div>
+</div>
+<div id="fleet-locked-out-note" class="inline-note inline-note-fail" style="display:none;"></div>
+<div id="fleet-unreachable-note" class="inline-note inline-note-warn" style="display:none;"></div>
+
+
+<section class="fleet-boxes" aria-labelledby="boxes-title">
+  <div class="block-head">
+    <h2 class="block-title" id="boxes-title">Boxes</h2>
+    <span class="block-meta">Each box runs one CashPilotClub worker. Containers list in the order the worker reported them.</span>
+  </div>
+  <div id="fleet-workers" class="table-scroll">
+    <div class="loading-line"><div class="spinner"></div> Loading fleet</div>
+  </div>
+</section>
+
+<!-- Is this fleet worth running?
+     The card needs an electricity price to answer that, and until now there was
+     no way to enter one: the keys existed, the backend read them, and nothing
+     in the app ever wrote them. A user who only uses the app saw "unknown"
+     forever with no route out of it (CashPilot-jm6). The inputs below are that
+     route. The verdict area stays hidden until there is something to say. -->
+<section class="fleet-economics" style="display:none;" id="fleet-economics-card">
+  <div class="block-head">
+    <h2 class="block-title">Running costs</h2>
+    <span class="block-meta" id="fleet-economics-quality"></span>
+  </div>
+
+  <div id="power-settings" class="power-settings">
+    <div>
+      <label for="power-price" class="form-label">Electricity price per kWh</label>
+      <input id="power-price" class="form-input form-input-price" type="number" step="0.001" min="0"
+             placeholder="0.30" aria-describedby="power-help">
+    </div>
+    <div>
+      <label for="power-currency" class="form-label">Currency</label>
+      <input id="power-currency" class="form-input form-input-code" type="text" maxlength="4" placeholder="EUR">
+    </div>
+    <button class="btn btn-primary btn-sm" id="power-save">Save</button>
+    <span id="power-help" class="muted">
+      Your tariff, as it appears on your bill. Figures below are converted to USD.
+    </span>
+  </div>
+
+  <div id="fleet-economics-body" class="costs-grid"></div>
+</section>
+
+
+
+
+
+<details class="add-worker" id="add-worker">
+  <summary>Add a box</summary>
+  <div class="add-worker-body wide">
+    <div class="addbox-layout">
+      <ul class="ways">
+        <li><span class="way">Server or phone</span>
+          <p class="add-worker-text">
+            This build has no release version. Deploy <code>drumsergio/cashpilot-worker:X.Y</code> on each server, with <code>X.Y</code> replaced by a published release, or install the <a href="https://github.com/GeiserX/CashPilot-android">Android app</a> on your phone.
+          </p></li>
+        <li><span class="way">Computer with CashPilotClub Desktop</span>
+          <p class="add-worker-text">
+            On a computer with <a href="https://github.com/GeiserX/CashPilot-Desktop">CashPilotClub Desktop</a>, pick <strong>Join my CashPilotClub</strong> (on first run, or in Settings under <strong>How this computer runs</strong>). Press <strong>Copy</strong> below and paste the block into <strong>Paste from Add a box</strong>.
+          </p></li>
+      </ul>
+      <div>
+        <span class="way">Docker</span>
+        
+        
+        
+        <div class="fleet-identity" id="fleet-identity">
+          
+          <p class="add-worker-text">
+            This UI&#39;s key: <code class="mono" id="ui-key-short" title="974d76483344f50764a9e44b6cc979e6912d63cef6558dfd8a511a9492b4725b">974d764833</code>
+            
+          </p>
+          <div id="ui-key-fallback" class="env-fallback" style="display:none;">
+            <label class="sr-only" for="ui-key-full">This UI&#39;s key:</label>
+            <input readonly class="form-input form-input-wide mono" id="ui-key-full" value="974d76483344f50764a9e44b6cc979e6912d63cef6558dfd8a511a9492b4725b">
+          </div>
+          
+          
+          
+          
+          <p class="inline-note" id="fleet-port-problem">The fleet port 8443 is closed: [Errno 48] Address already in use (while attempting to bind on address (&#39;127.0.0.1&#39;, 8443)). Boxes keep reporting on the dashboard port.</p>
+          
+        </div>
+        <p class="add-worker-text">
+          For Docker workers, set these environment variables:
+        </p>
+        <div class="env-block">
+          <code id="worker-env">CASHPILOT_UI_URL=<span id="env-ui-url"></span>
+CASHPILOT_API_KEY=<span id="env-api-key">••••••••</span>
+CASHPILOT_WORKER_NAME=server-name</code>
+          <div class="env-actions">
+            <span id="api-key-status" class="badge badge-category">Checking…</span>
+            
+          </div>
+          
+          <div id="worker-env-fallback" class="env-fallback" style="display:none;">
+            <label class="sr-only" for="worker-env-fallback-text">For Docker workers, set these environment variables:</label>
+            <textarea readonly rows="5" class="form-input form-input-wide mono" id="worker-env-fallback-text"></textarea>
+          </div>
+        </div>
+        <p class="muted add-worker-text" id="env-ui-url-loopback" style="display:none;">
+          This page is open on a loopback address, which another server cannot reach. Put this server's LAN or Tailscale address in <code>CASHPILOT_UI_URL</code>. The default install listens only on 127.0.0.1, so set <code>CASHPILOT_BIND_ADDR</code> first (<a href="https://github.com/GeiserX/CashPilot/blob/main/docs/fleet.md#adding-remote-workers">how</a>).
+        </p>
+        <p class="muted add-worker-text">
+          This is the enrolment key. It is <code>CASHPILOT_API_KEY</code> on the UI container when that is set. Otherwise CashPilotClub generates it in <code>/fleet/.fleet_key</code>. Use the same key on all workers. Each worker uses it only to join, then gets its own key.
+        </p>
+      </div>
+    </div>
+    
+  </div>
+</details>
+
+
+    </main>
+    <footer class="page-foot">
+      <span class="sidebar-footer-version">CashPilotClub demo</span>
+      <a href="https://github.com/GeiserX/CashPilot" target="_blank" rel="noopener">Source</a>
+      <a href="https://github.com/GeiserX/CashPilot/issues" target="_blank" rel="noopener">Report a problem</a>
+      <a href="https://geiserx.github.io/CashPilot/tools/" target="_blank" rel="noopener">Tools &amp; discounts</a>
+    </footer>
+  </div>
+
+  <!-- Logs Modal (global) -->
+  <div class="modal-overlay" id="logs-modal">
+    <div class="modal modal-xl">
+      <div class="modal-header">
+        <h3 class="modal-title" id="logs-modal-title">Logs</h3>
+        <div class="modal-header-actions">
+          <button class="btn btn-ghost btn-sm" id="log-wrap-toggle" data-action="toggleLogWrap" aria-pressed="false" title="Wrap long lines">Wrap lines</button>
+          <button class="modal-close" data-action="closeModal" data-a1="logs-modal" data-then="stopLogPolling" aria-label="Close">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="log-viewer log-viewer-modal" id="log-content">(no logs)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Service Detail Modal (global) -->
+  <div class="modal-overlay" id="service-detail-modal">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3 class="modal-title" id="service-detail-title">Service</h3>
+        <button class="modal-close" data-action="closeModal" data-a1="service-detail-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="service-detail-body">
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Service Editor (global: opened from the catalog and from a service's detail) -->
+  <div class="modal-overlay" id="custom-service-modal">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3 class="modal-title" id="custom-service-title">Custom service</h3>
+        <button class="modal-close" data-action="closeModal" data-a1="custom-service-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="custom-service-body">
+      </div>
+    </div>
+  </div>
+
+  
+  <!-- Change Password Modal (global) -->
+  <div class="modal-overlay" id="password-modal">
+    <div class="modal modal-sm">
+      <div class="modal-header">
+        <h3 class="modal-title">Change password</h3>
+        <button class="modal-close" data-action="closeModal" data-a1="password-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label class="form-label" for="chpw-current">Current password</label>
+          <input class="form-input" type="password" id="chpw-current" autocomplete="current-password" placeholder="Enter current password">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="chpw-new">New password</label>
+          <input class="form-input" type="password" id="chpw-new" autocomplete="new-password" placeholder="At least 10 characters">
+          <div class="form-hint">Use at least 10 characters.</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="chpw-confirm">Confirm new password</label>
+          <input class="form-input" type="password" id="chpw-confirm" autocomplete="new-password" placeholder="Re-enter new password">
+        </div>
+        <div id="chpw-error" class="form-error" style="display:none;"></div>
+        <div class="modal-actions modal-actions-end">
+          <button class="btn btn-ghost" data-action="closeModal" data-a1="password-modal">Cancel</button>
+          <button class="btn btn-primary" id="pwd-submit" data-action="submitPasswordChange">Change password</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- A wallet seed phrase, shown once after a deploy made it, or on the owner's Reveal (app/wallet_seed.py). -->
+  <div class="modal-overlay" id="wallet-modal">
+    <div class="modal modal-sm" role="dialog" aria-modal="true" aria-labelledby="wallet-modal-title">
+      <div class="modal-header">
+        <h3 class="modal-title" id="wallet-modal-title">Your new wallet</h3>
+        <button class="modal-close" data-action="closeModal" data-a1="wallet-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="wallet-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Password step-up (app/step_up.py): asked before an action that can take a wallet or identity. -->
+  <div class="modal-overlay" id="stepup-modal">
+    <div class="modal modal-sm" role="dialog" aria-modal="true" aria-labelledby="stepup-title">
+      <div class="modal-header">
+        <h3 class="modal-title" id="stepup-title">Confirm with your password</h3>
+        <button class="modal-close" id="stepup-close" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="stepup-message"></p>
+        <div class="form-group">
+          <label class="form-label" for="stepup-password">Password</label>
+          <input class="form-input" type="password" id="stepup-password" autocomplete="current-password">
+        </div>
+        <div class="modal-actions modal-actions-end">
+          <button class="btn btn-ghost" id="stepup-cancel">Cancel</button>
+          <button class="btn btn-primary" id="stepup-submit">Confirm</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+  
+  <script nonce="1o6nMgvRq9c8uUCwnUWgTw">window._userRole = 'viewer';</script>
+  
+  <script async src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js" integrity="sha384-T/4KgSWuZEPozpPz7rnnp/5lDSnpY1VPJCojf1S81uTHS1E38qgLfMgVsAeRCWc4" crossorigin="anonymous"></script>
+  <script src="/demo/i18n/en.js"></script>
+  <script src="/demo/static/js/i18n.js"></script>
+  <script src="/demo/static/js/app.js"></script>
+  
+
+<script nonce="1o6nMgvRq9c8uUCwnUWgTw">
+(function() {
+  const isOwner = false;
+  // The host's guard rewrites the fence state every minute and pushes it into
+  // the VM every 5 minutes; older than 10 is stale (app/layers_ui.py says the same).
+  const STALE_S = 600;
+  const SELFTEST_GAP_S = 300;
+  // "host id:VM worker id or none:host name" -> {install} | {status, verify, remove} | {error}.
+  // Keyed by the VM too, so the install command goes once the VM registers,
+  // and a reply for the old state cannot land in the new one. Keyed by the
+  // host's name too: the install command names it, so a rename loads it again.
+  const commands = {};
+  const asked = {};      // VM worker id -> message after asking for a self-test
+  const open = new Set();
+  const loading = new Set();
+  const RETRY_MS = 30000;
+
+  // Commands are kept once they load. An error is kept only until its retry time.
+  function needsLoad(key) {
+    const c = commands[key];
+    return !c || (c.error !== undefined && Date.now() >= (c.retryAt || 0));
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function vmBlock(sysInfo) {
+    const b = (sysInfo || {}).secure_vm;
+    return ((sysInfo || {}).features || []).includes('secure_vm') && b && typeof b === 'object' ? b : null;
+  }
+
+  // online: whether the VM's worker is online. An offline VM's last report is
+  // old news, so its fence is unknown, never OK.
+  function fenceState(vm, online) {
+    if (!online) return 'unknown';
+    const f = vm.fence;
+    if (!f || typeof f !== 'object') return 'unknown';
+    if (f.state === 'failed') return 'failed';
+    if (f.state !== 'ok') return 'unknown';
+    // An unreadable time is no proof the guard ran: unknown, never OK.
+    const at = Number(f.checked_at);
+    if (!Number.isFinite(at) || at <= 0) return 'unknown';
+    // A time in the future is a wrong clock, not a fresh check (app/layers_ui.py).
+    const age = Date.now() / 1000 - at;
+    if (age < 0) return 'unknown';
+    return age > STALE_S ? 'stale' : 'ok';
+  }
+
+  // The one non-VM worker named as the VM's host. Two with that name means
+  // neither (app/routers/secure_vm.py vm_host says the same).
+  function hostOf(vmInfo, workers) {
+    const name = vmBlock(vmInfo).host;
+    const hosts = (workers || []).filter(x => x.name === name && !vmBlock(x.system_info));
+    return hosts.length === 1 ? hosts[0] : null;
+  }
+
+  function chip(state, text, tip) {
+    const tone = state === 'ok' ? 'ok' : state === 'failed' ? 'warn' : 'plain';
+    return `<span class="flag flag-${tone}"${tip ? ` title="${esc(tip)}"` : ''}>${esc(text)}</span>`;
+  }
+
+  function flag(w, sysInfo) {
+    const vm = vmBlock(sysInfo);
+    if (!vm) return '';
+    const state = fenceState(vm, w.status === 'online');
+    const tip = [t('secure_vm.flag_tip', { host: vm.host }), t(`layers.vm.fence_${state}`), (vm.fence || {}).reason || ''].filter(Boolean).join(' · ');  // i18n-keys: layers.vm.fence_ok, layers.vm.fence_failed, layers.vm.fence_stale, layers.vm.fence_unknown
+    return chip(state, t('secure_vm.flag', { host: vm.host }), tip);
+  }
+
+  function commandBox(cmd, label) {
+    return `<div class="layer-cmd-row"><label class="detail-label">${esc(label)}</label>
+      <textarea class="form-input layer-cmd" readonly rows="3" spellcheck="false">${esc(cmd)}</textarea>
+      <button class="btn btn-ghost btn-sm btn-layer-copy">${esc(t('layers.copy'))}</button></div>`;
+  }
+
+  function renderSelftest(vm) {
+    const s = vm.selftest;
+    if (!s || typeof s !== 'object') return `<div class="iso-line muted">${esc(t('secure_vm.selftest.never'))}</div>`;
+    // checked_at is Unix seconds, from the host's guard.
+    const when = Number(s.checked_at) > 0 ? ` <span class="muted">${esc(new Date(s.checked_at * 1000).toLocaleString())}</span>` : '';
+    if (s.ok && !(s.failed || []).length) return `<div class="iso-line text-ok">${esc(t('secure_vm.selftest.green'))}${when}</div>`;
+    const lines = (s.failed || []).map(l => `<li>${esc(l)}</li>`).join('');
+    return `<div class="iso-line text-fail">${esc(t('secure_vm.selftest.red'))}${when}</div>${lines ? `<ul class="layer-check">${lines}</ul>` : ''}`;
+  }
+
+  function renderCommands(key) {
+    const c = commands[key];
+    if (!c) return `<div class="iso-line muted">…</div>`;
+    if (c.error) return `<div class="iso-line muted">${esc(c.error)}</div>`;
+    if (c.install) return `<div class="iso-line">${esc(t('secure_vm.add_intro'))}</div>${commandBox(c.install, t('secure_vm.install'))}`;
+    return commandBox(c.status, t('secure_vm.status')) + commandBox(c.verify, t('secure_vm.verify'))
+      + commandBox(c.remove, t('secure_vm.remove')) + `<div class="iso-line muted">${esc(t('secure_vm.remove_note'))}</div>`;
+  }
+
+  function row(w, sysInfo, workers) {
+    sysInfo = sysInfo || {};
+    if (vmBlock(sysInfo) || sysInfo.device_type === 'desktop' || sysInfo.device_type === 'android'
+        || String(sysInfo.os || '').trim().toLowerCase() === 'android') return '';
+    const vmWorker = (workers || []).find(x => {
+      if (!vmBlock(x.system_info)) return false;
+      const h = hostOf(x.system_info, workers);
+      return h !== null && h.id === w.id;
+    });
+    const key = `${w.id}:${vmWorker ? vmWorker.id : 'none'}:${w.name}`;
+    const kvm = (sysInfo.layers || {}).kvm;
+    if (!vmWorker && (!isOwner || kvm !== true)) {
+      // Nothing to manage. Say why only when it is a fact, never a guess.
+      return isOwner && kvm === false
+        ? `<tr class="worker-detail"><td colspan="7"><div class="iso-line muted">${esc(t('secure_vm.title'))}: ${esc(t('secure_vm.no_kvm'))}</div></td></tr>`
+        : '';
+    }
+    let summary;
+    let body = '';
+    if (vmWorker) {
+      const vm = vmBlock(vmWorker.system_info);
+      const state = fenceState(vm, vmWorker.status === 'online');
+      summary = `<strong>${esc(vmWorker.name)}</strong> ${chip(state, `${t('layers.vm')}: ${t(`layers.vm.fence_${state}`)}`, (vm.fence || {}).reason || '')}`;  // i18n-keys: layers.vm.fence_ok, layers.vm.fence_failed, layers.vm.fence_stale, layers.vm.fence_unknown
+      body += renderSelftest(vm);
+      if (isOwner && vmWorker.status === 'online') {
+        // The guard runs at most one self-test every 5 minutes. An ask that
+        // comes sooner waits for the gap, so the button waits that long too.
+        const recent = Date.now() / 1000 - Number((vm.selftest || {}).checked_at || 0) < SELFTEST_GAP_S;
+        const note = asked[vmWorker.id] || (recent ? t('secure_vm.selftest.recent') : '');
+        body += `<div class="iso-line"><button class="btn btn-primary btn-sm btn-cpvm-selftest" data-vm-id="${vmWorker.id}" title="${esc(t('secure_vm.selftest.tip'))}"${note ? ' disabled' : ''}>${esc(t('secure_vm.selftest.button'))}</button>`
+          + (note ? ` <span class="muted">${esc(note)}</span>` : '') + `</div>`;
+      }
+    } else {
+      summary = `<span class="muted">${esc(t('secure_vm.install'))}</span>`;
+    }
+    if (isOwner) {
+      body += `<div class="cpvm-commands">${renderCommands(key)}</div>`;
+      // An open panel whose state changed (the VM registered, or went) needs
+      // the commands for the new state; the toggle event will not fire again.
+      if (open.has(String(w.id)) && needsLoad(key)) {
+        setTimeout(() => {
+          const d = document.querySelector(`details.cpvm[data-host-id="${w.id}"]`);
+          if (d && d.open) loadCommands(d);
+        }, 0);
+      }
+    }
+    return `<tr class="worker-detail"><td colspan="7"><details class="layers cpvm" data-host-id="${w.id}" data-cmd-key="${esc(key)}"${open.has(String(w.id)) ? ' open' : ''}>
+      <summary><span class="detail-label">${esc(t('secure_vm.title'))}</span> ${summary}</summary>
+      ${body}
+      <a href="https://geiserx.github.io/CashPilot/secure-vm/" target="_blank" rel="noopener noreferrer">${esc(t('secure_vm.docs'))}</a>
+    </details></td></tr>`;
+  }
+
+  async function loadCommands(details) {
+    const id = details.dataset.hostId;
+    const key = details.dataset.cmdKey;
+    if (!key || !needsLoad(key) || loading.has(key)) return;
+    loading.add(key);
+    let reply;
+    try {
+      reply = await CP.api(`/api/workers/${id}/secure-vm/commands?ui_url=${encodeURIComponent(window.location.origin)}`);
+    } catch (err) {
+      reply = { error: err.message || String(err) };
+    }
+    loading.delete(key);
+    // A failed request is tried again on a later redraw, after RETRY_MS.
+    if (reply.error) reply.retryAt = Date.now() + RETRY_MS;
+    commands[key] = reply;
+    // The fleet page redraws on its own timer; until then, fill this panel in
+    // place, but only while it still shows the state the reply is for.
+    if (details.dataset.cmdKey !== key) return;
+    const slot = details.querySelector('.cpvm-commands');
+    if (slot) slot.innerHTML = renderCommands(key);
+  }
+
+  document.addEventListener('toggle', (e) => {
+    const details = e.target;
+    if (!(details instanceof HTMLElement) || !details.matches('details.cpvm')) return;
+    if (details.open) { open.add(details.dataset.hostId); loadCommands(details); } else open.delete(details.dataset.hostId);
+  }, true);
+
+  document.addEventListener('click', async (e) => {
+    const btn = e.target.closest && e.target.closest('.btn-cpvm-selftest');
+    if (!btn) return;
+    const id = btn.dataset.vmId;
+    btn.disabled = true;
+    try {
+      await CP.api(`/api/workers/${id}/secure-vm/selftest`, { method: 'POST' });
+      asked[id] = t('secure_vm.selftest.asked');
+      CP.toast(asked[id], 'success');
+    } catch (err) {
+      btn.disabled = false;
+      CP.toast(err.message || String(err), 'error');
+      return;
+    }
+    // A later report carries the result, and its time keeps the button off.
+    setTimeout(() => { delete asked[id]; }, SELFTEST_GAP_S * 1000);
+  });
+
+  globalThis.CPSecureVM = { flag, row };
+})();
+</script>
+<script nonce="1o6nMgvRq9c8uUCwnUWgTw">
+(function() {
+  let fleetTimer = null;
+  let _apiKeyRevealed = false;
+  let _apiKey = '';
+  // What the page shows in place of a key it could not get. Never copied as one:
+  // in another language it need not look like "(error)".
+  let _apiKeyNote = '';
+  let _apiKeySet = false;
+  const _isOwner = false;
+
+  // Another server cannot reach this UI at a loopback address, which is what the
+  // page shows on the default install (it listens only on 127.0.0.1).
+  const _loopback = /^(localhost|127\.\d+\.\d+\.\d+|\[::1\])$/i.test(window.location.hostname)
+    || window.location.hostname.toLowerCase().endsWith('.localhost');
+  document.getElementById('env-ui-url').textContent = _loopback
+    ? `${window.location.protocol}//<this-server-address>${window.location.port ? ':' + window.location.port : ''}`
+    : window.location.origin;
+  if (_loopback) document.getElementById('env-ui-url-loopback').style.display = '';
+
+  // The fleet port (step 2a): the same host on its own TLS port, and the UI's
+  // key a box will pin there. _uiKey is empty when the key could not load, and
+  // _fleetOpen is false unless the port is open: then the block keeps only the
+  // lines older workers and Desktop read. Read again here: a variable set in
+  // the content block does not reach this one.
+  
+  const _uiKey = "974d76483344f50764a9e44b6cc979e6912d63cef6558dfd8a511a9492b4725b";
+  const _fleetOpen = false;
+  const _fleetPort = 8443;
+  const _fleetUrl = `https://${_loopback ? '<this-server-address>' : window.location.hostname}:${_fleetPort}`;
+  const _fleetUrlEl = document.getElementById('env-fleet-url');
+  if (_fleetUrlEl) _fleetUrlEl.textContent = _fleetUrl;
+
+  window.copyUiKey = async function() {
+    try {
+      if (!navigator.clipboard) throw new Error('clipboard unavailable');
+      await navigator.clipboard.writeText(_uiKey);
+      CP.toast(t('fleet.add.copied'), 'success');
+    } catch (err) {
+      const box = document.getElementById('ui-key-fallback');
+      const input = document.getElementById('ui-key-full');
+      box.style.display = '';
+      input.focus();
+      input.select();
+      CP.toast(t('fleet.add.copy_selected'), 'warning');
+    }
+  };
+
+  // Fetch only the API-key STATUS on load (no secret value). The plaintext key is
+  // fetched lazily via the owner-only reveal endpoint, on explicit user action.
+  async function loadApiKeyStatus() {
+    const statusEl = document.getElementById('api-key-status');
+    try {
+      const data = await CP.api('/api/fleet/api-key');
+      _apiKeySet = !!data.is_set;
+      if (statusEl) {
+        if (_apiKeySet) {
+          statusEl.textContent = data.source === 'file' ? t('fleet.key.generated')
+            : data.source === 'env' ? t('fleet.key.from_env') : t('fleet.key.configured');
+          statusEl.className = 'badge badge-deployed';
+          statusEl.style.fontSize = '0.72rem';
+        } else {
+          statusEl.textContent = t('fleet.key.not_set');
+          statusEl.className = 'badge badge-category';
+          statusEl.style.fontSize = '0.72rem';
+        }
+      }
+    } catch {
+      if (statusEl) { statusEl.textContent = t('fleet.key.unknown'); statusEl.style.fontSize = '0.72rem'; }
+    }
+  }
+
+  // Lazily fetch the plaintext key (owner-only POST). Returns the key string.
+  async function fetchApiKey() {
+    if (_apiKey || _apiKeyNote) return _apiKey;
+    try {
+      const data = await CP.api('/api/fleet/api-key/reveal', { method: 'POST' });
+      _apiKey = data.api_key || '';
+      if (!_apiKey) _apiKeyNote = t('fleet.key.not_configured');
+    } catch (err) {
+      _apiKeyNote = t('fleet.key.error');
+      CP.toast(t('fleet.key.reveal_failed', { error: err.message || t('fleet.error_word') }), 'error');
+    }
+    return _apiKey;
+  }
+
+  let fleetRequest = 0;
+  let pendingWorkerPowerSaves = 0;
+  // GET /api/layers: {workers: {id: view}, commands: {install, status, undo} | {error}},
+  // or {failed: true} when the request failed, which the row says, apart from "no layers".
+  let _layers = null;
+  async function loadFleet(refreshPowerSettings = true) {
+    const request = ++fleetRequest;
+    try {
+      const [summary, workers, layers] = await Promise.all([
+        CP.api('/api/fleet/summary'),
+        CP.api('/api/workers'),
+        // Security layers (app/layers_ui.py). A failure shows in the layer rows, not the page.
+        CP.api('/api/layers').catch(() => ({failed: true})),
+      ]);
+      _layers = layers;
+      if (request !== fleetRequest || pendingWorkerPowerSaves) return;
+
+      document.getElementById('fleet-total-workers').textContent = summary.total_workers || 0;
+      document.getElementById('fleet-online-workers').textContent = summary.online_workers || 0;
+      document.getElementById('fleet-total-containers').textContent = summary.total_containers || 0;
+      document.getElementById('fleet-running-containers').textContent = summary.running_containers || 0;
+
+      // Locked-out workers are actively refused, not merely offline: never
+      // reassure the operator that CashPilot "just cannot see them right now".
+      const lockedNote = document.getElementById('fleet-locked-out-note');
+      const lockedWorkers = summary.locked_out_workers || 0;
+      const lockedHidden = summary.locked_out_containers || 0;
+      if (lockedNote) {
+        if (lockedWorkers > 0) {
+          lockedNote.textContent = lockedHidden > 0
+            ? t('fleet.locked_out_note_hidden', { hidden: lockedHidden, w: lockedWorkers })
+            : t('fleet.locked_out_note', { w: lockedWorkers });
+          lockedNote.style.display = '';
+        } else {
+          lockedNote.style.display = 'none';
+        }
+      }
+
+      // Name what the two online-only cards leave out, rather than letting the
+      // drop read as containers lost.
+      const note = document.getElementById('fleet-unreachable-note');
+      const hidden = summary.unreachable_containers || 0;
+      const unreachable = summary.unreachable_workers || 0;
+      if (note) {
+        // A worker whose last report listed nothing (it lost Docker, then went
+        // quiet) still leaves out whatever it runs, so it gets the note too.
+        if (unreachable > 0) {
+          note.textContent = hidden > 0
+            ? t('fleet.unreachable_note', { hidden, w: unreachable })
+            : t('fleet.unreachable_note_unknown', { w: unreachable });
+          note.style.display = '';
+        } else {
+          note.style.display = 'none';
+        }
+      }
+
+      renderWorkers(workers);
+      loadFleetEconomics();
+      if (refreshPowerSettings) loadPowerSettings();
+    } catch (err) {
+      if (request !== fleetRequest || pendingWorkerPowerSaves) return;
+      const msg = (err.message || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+      document.getElementById('fleet-workers').innerHTML =
+        `<div class="empty-state"><div class="empty-state-text">${t('fleet.load_failed', { error: msg })}</div></div>`;
+    }
+  }
+
+  // Running costs: per machine, and per service where that can be said honestly.
+  //
+  // Both endpoints already return a finished sentence for every branch —
+  // "not billed by the kilowatt-hour", "costs are known for 1 of 2 machines" —
+  // so this renders those rather than inventing cheerier wording. The verdicts
+  // exist because the answer is often "this machine is not worth leaving on",
+  // and softening that would defeat the point of computing it.
+  let fleetEconomicsRequest = 0;
+  // The heat forms the owner opened, by their config prefix: a refresh keeps them open.
+  const _heatOpen = new Set();
+  // A heat form's current choices, compared with what it rendered with, so
+  // an edit that is undone no longer holds the refresh.
+  function heatState(form) {
+    const months = Array.from(form.querySelectorAll('.heat-month')).filter(box => box.checked).map(box => box.value);
+    return [form.querySelector('.heat-source').value, form.querySelector('.heat-cop').value.trim(),
+      form.querySelector('.heat-price').value.trim(), months.join(',')].join('|');
+  }
+  async function loadFleetEconomics(savedDevice) {
+    const card = document.getElementById('fleet-economics-card');
+    const body = document.getElementById('fleet-economics-body');
+    const quality = document.getElementById('fleet-economics-quality');
+    if (!card || !body) return;
+
+    // The Fleet timer must leave an unfinished device or heat edit in place.
+    const editing = () => Array.from(body.querySelectorAll('.power-device-watts')).some(input =>
+      input.dataset.slug !== savedDevice
+        && (input.value !== input.defaultValue || input.form.matches(':focus-within')
+            || input.form.querySelector('button').disabled)
+    ) || Array.from(body.querySelectorAll('.heat-form')).some(form =>
+      heatState(form) !== form.dataset.initial
+        || (form.dataset.prefix !== savedDevice
+            && (form.matches(':focus-within') || form.querySelector('button').disabled))
+    );
+    if (editing()) return;
+    const request = ++fleetEconomicsRequest;
+    let economics, net;
+    try {
+      [economics, net] = await Promise.all([
+        CP.api('/api/fleet/economics'),
+        CP.api('/api/earnings/net?days=30').catch(() => null),
+      ]);
+    } catch (err) {
+      console.warn('Could not load running costs:', err);
+      // Drop only the stale figures: the tariff controls, and any draft in
+      // them, stay where the user left them.
+      if (request === fleetEconomicsRequest && !editing()) {
+        body.innerHTML = `<p class="muted">${t('fleet.costs.load_failed')}</p>`;
+        if (quality) quality.textContent = '';
+      }
+      return;
+    }
+    if (request !== fleetEconomicsRequest || editing()) return;
+
+    const machines = (economics && economics.machines) || [];
+    if (!machines.length) { card.style.display = 'none'; return; }
+    // Show the controls for either machines or tracked devices before a tariff exists.
+    card.style.display = '';
+
+    const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c =>
+      ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+    // null is genuinely unknown (a machine not reporting, or no tariff), and an
+    // em dash says so. Everything else is USD from the API and is rendered in
+    // whatever currency the viewer reads in.
+    const money = v => (v == null ? '—' : CP.formatCurrency(v));
+    // A rent row's sentence, said again with each amount in the viewer's
+    // currency. The API's own summary carries bare USD figures.
+    const said = m => {
+      const s = m.summary_i18n;
+      if (!s) return m.summary;
+      const params = {...s.params};
+      for (const k of s.money) params[k] = money(params[k]);
+      const tail = s.heat_assumption ? ' ' + t('machine_economics.heat_assumption') : '';
+      return t(s.key, params) + tail; // i18n-keys: machine_economics.rent_no_earnings_read, machine_economics.rent_power_unknown, machine_economics.rent_losing_money, machine_economics.rent_marginal, machine_economics.rent_earns_against, machine_economics.fleet_total, machine_economics.fleet_total_rent
+    };
+
+    // The break-even tariff is a price per kWh in the TARIFF's own unit, read
+    // against an electricity bill. It is not money to display-convert, so it
+    // gets toFixed(3) and the currency code the API returned, never
+    // CP.formatCurrency. "You pay" is added only when both are in one currency.
+    const breakEven = m => {
+      const be = m.break_even_tariff;
+      if (!be || be.price_per_kwh == null) return '';
+      const paid = economics.tariff_price_per_kwh;
+      // One message with selects, so a language can order the clauses: "none" leaves one out.
+      const yours = paid != null && economics.tariff_currency === be.currency ? Number(paid).toFixed(3) : 'none';
+      const bh = m.break_even_tariff_heating;
+      const heating = m.heat_covers_all_in_season
+        ? 'all'
+        : bh && bh.price_per_kwh != null ? Number(bh.price_per_kwh).toFixed(3) : 'none';
+      return `<span class="verdict econ-break-even">${t('fleet.econ.break_even_html', { price: Number(be.price_per_kwh).toFixed(3), currency: esc(be.currency), paid: yours, heating, heat_currency: esc(bh ? bh.currency : '') })}</span>`;
+    };
+
+    // Heat credit. Months are never prefilled: users are worldwide, and the
+    // southern hemisphere heats in June. A source with no months is refused.
+    const HEAT_MONTHS = [t('fleet.month.jan'), t('fleet.month.feb'), t('fleet.month.mar'), t('fleet.month.apr'),
+      t('fleet.month.may'), t('fleet.month.jun'), t('fleet.month.jul'), t('fleet.month.aug'),
+      t('fleet.month.sep'), t('fleet.month.oct'), t('fleet.month.nov'), t('fleet.month.dec')];
+    const HEAT_SOURCES = {
+      none: t('fleet.heat.source.none'),
+      resistive: t('fleet.heat.source.resistive'),
+      heat_pump: t('fleet.heat.source.heat_pump'),
+      fuel: t('fleet.heat.source.fuel'),
+    };
+    // The same sources inside a sentence ("its heat replaces a heat pump").
+    const HEAT_SOURCES_INLINE = {
+      none: t('fleet.heat.inline.none'),
+      resistive: t('fleet.heat.inline.resistive'),
+      heat_pump: t('fleet.heat.inline.heat_pump'),
+      fuel: t('fleet.heat.inline.fuel'),
+    };
+    const heatLine = (m, cls = 'muted') => {
+      if (!m.heat || m.heat_credit == null || m.monthly_cost == null) return '';
+      const months = m.heat.months.map(n => HEAT_MONTHS[n - 1]).join(', ');
+      return `<span class="${cls} econ-heat-line">${t('fleet.heat.credit_line', { money: money(m.heat_credit), source: esc(HEAT_SOURCES_INLINE[m.heat.source]), months: esc(months) })}</span>`;
+    };
+    // The row under a machine that holds its heat form, hidden until its Heat
+    // button opens it. Always in the page, so an open form survives a refresh.
+    // A fixed-price box has no per-kWh cost, so its heat credit is always 0.
+    const heatable = m => _isOwner && m.heat_prefix && m.verdict !== 'not_metered' && m.billed_per_kwh !== false;
+    const heatSource = m => {
+      const hs = m.heat_settings || {};
+      return Object.hasOwn(HEAT_SOURCES, hs.heat) ? hs.heat : 'none';
+    };
+    const heatId = m => `heat-${String(m.heat_prefix).replace(/[^A-Za-z0-9_-]/g, '_')}`;
+    const heatForm = (m, cols) => {
+      // A fixed-price box has no per-kWh cost, so its heat credit is always 0.
+      if (!heatable(m)) return '';
+      const hs = m.heat_settings || {};
+      const source = heatSource(m);
+      const ticked = new Set(String(hs.heat_months || '').split(',').map(m => m.trim()));
+      const id = heatId(m);
+      return `<tr class="heat-row" id="${id}"${_heatOpen.has(m.heat_prefix) ? '' : ' hidden'}><td colspan="${cols}">
+        <form class="heat-form" data-prefix="${esc(m.heat_prefix)}">
+          <div><label class="form-label" for="${id}-source">${t('fleet.heat.replaces')}</label>
+            <select class="form-input heat-source" id="${id}-source">${Object.entries(HEAT_SOURCES).map(([value, label]) =>
+              `<option value="${value}"${value === source ? ' selected' : ''}>${label}</option>`).join('')}</select></div>
+          <div class="heat-cop-field"${source === 'heat_pump' ? '' : ' hidden'}><label class="form-label" for="${id}-cop">${t('fleet.heat.cop')}</label>
+            <input type="number" min="1" max="10" step="any" class="form-input heat-cop" value="${esc(hs.heat_cop)}" id="${id}-cop"></div>
+          <div class="heat-price-field"${source === 'fuel' ? '' : ' hidden'}><label class="form-label" for="${id}-price">${t('fleet.heat.fuel_price', { currency: esc(economics.tariff_currency || '') })}</label>
+            <input type="number" min="0" step="any" class="form-input heat-price" value="${esc(hs.heat_price)}" id="${id}-price"></div>
+          <fieldset class="heat-months heat-months-grid"><legend>${t('fleet.heat.months')}</legend>${HEAT_MONTHS.map((label, i) =>
+            `<label><input type="checkbox" class="heat-month" value="${i + 1}"${ticked.has(String(i + 1)) ? ' checked' : ''}> ${label}</label>`).join('')}</fieldset>
+          <div class="heat-actions"><button class="btn btn-primary btn-sm" type="submit">${t('fleet.save')}</button>${heatLine(m)}</div>
+        </form>
+      </td></tr>`;
+    };
+    const heatToggle = m => {
+      if (!heatable(m)) return '';
+      const source = heatSource(m);
+      const label = source === 'none' ? t('fleet.heat.short_none') : HEAT_SOURCES[source];
+      const open = _heatOpen.has(m.heat_prefix);
+      return `<button class="btn btn-link heat-toggle" type="button" data-heat="${esc(m.heat_prefix)}" aria-expanded="${open}" aria-controls="${heatId(m)}"
+        aria-label="${esc(t('fleet.heat.toggle_label', { machine: m.machine, source: label }))}">${esc(label)}</button>`;
+    };
+
+    // What a pool's reported hashrate should earn, next to what the pool
+    // credited. An estimate from the network's difficulty and recent block
+    // rewards, before the pool's fee and luck: never shown as money owed.
+    const HASH_UNITS = ['H/s', 'kH/s', 'MH/s', 'GH/s', 'TH/s', 'PH/s', 'EH/s'];
+    const hashrate = hs => {
+      let value = Number(hs), unit = 0;
+      while (value >= 1000 && unit < HASH_UNITS.length - 1) { value /= 1000; unit += 1; }
+      return `${value.toFixed(2)} ${HASH_UNITS[unit]}`;
+    };
+    const expectedLine = m => {
+      const ex = m.expected;
+      if (!ex) return '';
+      if (ex.state !== 'known') {
+        return `<span class="verdict econ-expected">${t('fleet.expected.none', { rate: hashrate(ex.hashrate_hs), detail: esc(ex.detail || t('fleet.expected.no_stats')) })}</span>`;
+      }
+      const usd = ex.monthly_usd == null ? '' : t('fleet.expected.about', { money: money(ex.monthly_usd) });
+      // The credit covers only the days with readings, so it is compared with
+      // the estimate for those same days, never with the 30-day figure.
+      const days = Number(ex.credited_days);
+      const sameDays = ex.credited_days_usd == null
+        ? `${Number(ex.credited_days_coin).toFixed(8)} ${esc(ex.currency)}`
+        : money(ex.credited_days_usd);
+      const credited = m.monthly_gross == null || !(days >= 1)
+        ? t('fleet.expected.not_read')
+        : days >= 30
+          ? t('fleet.expected.credited_30', { money: money(m.monthly_gross), expected: sameDays })
+          : t('fleet.expected.credited_days', { days, money: money(m.monthly_gross), expected: sameDays });
+      return `<span class="verdict econ-expected" title="${esc(t('fleet.expected.tip', { source: ex.source }))}">${t('fleet.expected.line_html', { rate: hashrate(ex.hashrate_hs), amount: Number(ex.monthly_coin).toFixed(8), currency: esc(ex.currency), usd, credited })}</span>`;
+    };
+
+    // The machine's own sentence, only where it says what the columns cannot:
+    // not reporting, not billed per kWh, earned nothing, losing money, little
+    // margin. "X earned N last month, without a power draw..." repeats the row.
+    // A rented machine always gets it: only the sentence names the rent.
+    const saysMore = m => m.monthly_gross == null || m.monthly_gross === 0 || m.monthly_rent != null
+      || ['not_metered', 'losing_money', 'marginal'].includes(m.verdict);
+    const hasMinerWatts = (economics.lan_miners || []).some(miner => miner.watts >= 1);
+    const showHeat = machines.some(heatable);
+    const cols = showHeat ? 6 : 5;
+    let missingWatts = false;
+    const rows = machines.map(m => {
+      const losing = m.verdict === 'losing_money';
+      const device = m.kind === 'device';
+      const grossLabel = m.gross_basis === 'accrued' ? t('fleet.econ.accrued') : t('fleet.econ.gross');
+      const watts = m.watts == null || m.watts === '' ? null : Number(m.watts);
+      let power;
+      if (device && _isOwner) {
+        const id = `dev-watts-${String(m.slug).replace(/[^A-Za-z0-9_-]/g, '_')}`;
+        power = `<form class="device-power-form dev-watts">
+              <label for="${id}">${t('fleet.econ.wall_draw')}</label>
+              <input type="number" min="1" step="1" class="form-input power-device-watts" id="${id}"
+                     data-slug="${esc(m.slug)}" value="${esc(m.watts)}">
+              <button class="btn btn-link" type="submit">${t('fleet.save')}</button>
+            </form>${hasMinerWatts && m.gross_basis === 'accrued' ? `
+            <span class="verdict economics-note">${t('fleet.econ.miner_hint')}</span>` : ''}`;
+      } else if (watts != null && watts > 0) {
+        power = `<span class="mono">${esc(watts)} W</span>`;
+      } else if (!device && _isOwner && m.verdict !== 'not_metered' && m.billed_per_kwh !== false && m.client_id) {
+        missingWatts = true;
+        power = `<span class="power-missing"><span class="c-dim" aria-hidden="true">—</span><button class="btn btn-link econ-set-watts" type="button" data-client-id="${esc(m.client_id)}"
+          aria-label="${esc(t('fleet.econ.set_in_boxes_label', { machine: m.machine }))}">${t('fleet.econ.set_in_boxes')}</button></span>`;
+      } else {
+        power = '<span class="c-dim">—</span>';
+      }
+      let electricity;
+      // A rent is part of the cost, so the cell says how much of it is rent.
+      const rentTip = m.billed_per_kwh === false ? t('fleet.econ.cost_rent_only_tip')
+        : m.electricity_unknown ? t('fleet.econ.cost_rent_no_power_tip') : t('fleet.econ.cost_rent_tip');
+      if (m.monthly_rent != null && m.monthly_cost != null) electricity = `<span title="${rentTip}">${money(m.monthly_cost)}</span>`
+        + `<span class="net-sub econ-rent">${t('fleet.econ.incl_rent', { money: money(m.monthly_rent) })}</span>`;
+      else if (m.verdict === 'not_metered') electricity = `<span class="c-dim">${t('fleet.econ.not_billed')}</span>`;
+      else if (m.monthly_cost != null) electricity = `<span title="${t('fleet.econ.cost_tip')}">${money(m.monthly_cost)}</span>`;
+      else if (m.monthly_gross != null && economics.tariff_price_per_kwh == null) electricity = `<span class="c-dim">${t('fleet.econ.needs_price')}</span>`;
+      else electricity = `<span class="c-dim"${economics.cost_unavailable_reason ? ` title="${esc(economics.cost_unavailable_reason)}"` : ''}>—</span>`;
+      const credit = m.heat_credit == null || m.monthly_cost == null ? ''
+        : `<span class="net-sub econ-heat-credit" title="${t('fleet.econ.heat_tip')}">${t('fleet.econ.incl_heat', { money: money(m.heat_credit) })}</span>`;
+      // A per-kWh rented box with no price yet: the net is before electricity.
+      const beforePower = m.monthly_rent != null && m.electricity_unknown && m.monthly_net != null
+        ? `<span class="net-sub econ-before-power">${t('fleet.econ.net_before_power')}</span>` : '';
+      const net = m.monthly_cost == null ? '<span class="c-dim">—</span>'
+        : `<span class="${losing ? 'text-fail' : ''} econ-net" title="${t(beforePower ? 'fleet.econ.net_before_power_tip' : 'fleet.econ.net_tip')}">${money(m.monthly_net)}</span>${beforePower}${credit}`; // i18n-keys: fleet.econ.net_before_power_tip, fleet.econ.net_tip
+      // A viewer has no heat form, so the heat line goes under the machine.
+      const lines = (saysMore(m) ? `<span class="verdict${losing || m.monthly_gross === 0 ? ' text-fail' : ''}">${esc(said(m))}</span>` : '')
+        + breakEven(m) + expectedLine(m) + (heatable(m) ? '' : heatLine(m, 'verdict'));
+      return `
+        <tr class="econ-machine">
+          <td class="c-name" data-label="${t('fleet.econ.col.machine')}"><span class="econ-machine-name">${brk(m.machine)}</span>${device ? ` <small class="muted">${t('fleet.econ.device')}</small>` : ''}${lines}</td>
+          <td class="c-num" data-label="${t('fleet.econ.col.earned')}" title="${grossLabel}">${money(m.monthly_gross)}</td>
+          <td class="c-power" data-label="${t('fleet.econ.col.power')}">${power}</td>
+          <td class="c-num" data-label="${t('fleet.econ.col.electricity')}">${electricity}</td>
+          <td class="c-num" data-label="${t('fleet.econ.col.net')}">${net}</td>${showHeat ? `
+          <td class="c-act" data-label="${t('fleet.econ.col.heat')}">${heatToggle(m)}</td>` : ''}
+        </tr>${heatForm(m, cols)}`;
+    }).join('');
+    const machineTable = `
+      <div class="econ-block">
+        <div class="sub-title"><span>${t('fleet.econ.by_machine')}</span></div>
+        <div class="table-scroll">
+        <table class="fleet-table tidy mach-table">
+          <thead><tr><th>${t('fleet.econ.col.machine')}</th><th class="c-num">${t('fleet.econ.col.earned')}</th><th>${t('fleet.econ.col.power')}</th>
+            <th class="c-num">${t('fleet.econ.col.electricity')}</th><th class="c-num">${t('fleet.econ.col.net')}</th>${showHeat ? `<th class="c-act">${t('fleet.econ.col.heat')}</th>` : ''}</tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+        </div>${missingWatts ? `
+        <p class="tidy-note">${t('fleet.econ.power_note')}</p>` : ''}
+      </div>`;
+
+    // Per-service net, but ONLY the rows whose cost can honestly be attributed.
+    // A container adding 1-3 W to a host that is already on is below what a
+    // smart plug can resolve, so its share is arithmetic, not measurement. The
+    // count of what was withheld is shown rather than the rows being dropped
+    // silently.
+    let services = '';
+    const deviceSlugs = new Set(machines.filter(m => m.kind === 'device').map(m => m.slug));
+    if (net && Array.isArray(net.services)) {
+      const serviceRows = net.services.filter(s => !deviceSlugs.has(s.platform));
+      // Highest net first: the rows that lose money sit together at the bottom.
+      const attributable = serviceRows.filter(s => s.cost_attributable && s.cost != null)
+        .sort((a, b) => (b.net ?? -Infinity) - (a.net ?? -Infinity));
+      const unmetered = serviceRows.filter(s => s.unmetered).length;
+      const withheld = serviceRows.filter(s => !s.unmetered && !s.cost_attributable && s.cost != null).length;
+      const unknown = serviceRows.filter(s => !s.unmetered && s.cost == null).length;
+      const notes = [];
+      if (attributable.length) notes.push(t('fleet.econ.sorted_by_net'));
+      if (attributable.length && machines.some(m => m.heat_credit > 0)) notes.push(t('fleet.econ.no_heat_per_service'));
+      if (withheld > 0) notes.push(t('fleet.econ.withheld', { n: withheld }));
+      if (unmetered > 0) notes.push(t('fleet.econ.unmetered', { n: unmetered }));
+      if (unknown > 0 && net.price_per_kwh != null) notes.push(t('fleet.econ.unknown', { n: unknown }));
+      if (attributable.length || notes.length) {
+        const earning = attributable.filter(s => s.net > 0).length;
+        services = `
+          <div class="econ-block svc-block">
+            <div class="sub-title"><span>${t('fleet.econ.per_service')}</span>${attributable.length ? `<span class="muted">${t('fleet.econ.earn_more', { n: earning, total: attributable.length })}</span>` : ''}</div>${attributable.length ? `
+            <div class="table-scroll">
+            <table class="fleet-table tidy svc-table">
+              <thead><tr><th>${t('fleet.econ.col.service')}</th><th class="c-num">${t('fleet.econ.col.earned')}</th><th class="c-num">${t('fleet.econ.col.electricity')}</th><th class="c-num">${t('fleet.econ.col.net')}</th></tr></thead>
+              <tbody>${attributable.map(s => `
+                <tr><td class="c-name" data-label="${t('fleet.econ.col.service')}">${esc(s.platform)}</td>
+                  <td class="c-num" data-label="${t('fleet.econ.col.earned')}"${s.gross_basis === 'accrued' ? ` title="${t('fleet.econ.accrued')}"` : ''}>${money(s.gross)}</td>
+                  <td class="c-num" data-label="${t('fleet.econ.col.electricity')}">${money(s.cost)}</td>
+                  <td class="c-num${s.negative ? ' text-fail' : ''}" data-label="${t('fleet.econ.col.net')}">${money(s.net)}</td></tr>`).join('')}
+              </tbody>
+            </table>
+            </div>` : ''}${notes.map(n => `
+            <p class="tidy-note economics-note">${n}</p>`).join('')}
+          </div>`;
+      }
+    }
+
+    if (quality) {
+      // The fleet sentence says its amounts in the viewer's currency too.
+      quality.textContent = economics.summary_i18n ? said({summary_i18n: economics.summary_i18n}) : economics.summary || '';
+    }
+    card.style.display = '';
+    body.innerHTML = machineTable + services;
+    body.querySelectorAll('.heat-form').forEach(form => { form.dataset.initial = heatState(form); });
+  }
+
+  // How many workers share each display name.
+  //
+  // A worker redeployed with a new or empty /data registers under a fresh
+  // client_id, and the old row stays forever — offline, same display name,
+  // last-known container pills. The operator then picks one to Remove by
+  // guesswork, and removing the LIVE one takes that host out of the fleet.
+  // Naming the duplicates and showing the id is what makes that choice safe
+  // (CashPilot-3fr).
+  //
+  // Object.create(null), not {}. A worker name is user-controlled
+  // (CASHPILOT_WORKER_NAME), so it can be "__proto__" or "toString". On a plain
+  // object `counts["__proto__"] = ...` hits a setter and the count never
+  // sticks, and `counts["toString"] || 0` reads the inherited FUNCTION —
+  // producing the string "function toString() { [native code] }11" as a count.
+  // Either way two workers with that name are never flagged as duplicates,
+  // which is the one case this whole feature exists for. (CodeRabbit, PR #220.)
+  function countWorkerNames(workers) {
+    const counts = Object.create(null);
+    for (const w of workers || []) {
+      const key = String(w.name || '');
+      counts[key] = (counts[key] || 0) + 1;
+    }
+    return counts;
+  }
+
+  function renderWorkers(workers) {
+    const container = document.getElementById('fleet-workers');
+    if (!container) return;
+
+    // Watts and rent that the user typed but has not saved yet. The rows are
+    // rebuilt below, and without these a refresh wipes what the user types.
+    // A rent draft keeps the currency its label showed, so a rebuild that
+    // picks another label cannot change what the typed number means.
+    const powerDrafts = new Map();
+    for (const kind of ['watts', 'rent']) {
+      for (const input of container.querySelectorAll(`.power-${kind}`)) {
+        // A malformed number reads as "", and keeping that would post an empty rent.
+        if (input.validity?.badInput) continue;
+        const rentCurrencyChanged = kind === 'rent' && input.value !== ''
+          && input.dataset.rentCurrency !== input.dataset.savedCurrency;
+        if (input.value !== input.defaultValue || rentCurrencyChanged) {
+          powerDrafts.set(`${kind}|${input.dataset.clientId}`, {value: input.value, currency: input.dataset.rentCurrency});
+        }
+      }
+    }
+    const billingEdits = new Map(Array.from(container.querySelectorAll('.power-unmetered'))
+      .filter(input => input.checked !== input.defaultChecked)
+      .map(input => [input.dataset.clientId, input.checked]));
+    const nameCounts = countWorkerNames(workers);
+
+    if (workers.length === 0) {
+      container.innerHTML = `<div class="empty-state">
+        <div class="empty-state-title">${t('fleet.empty.title')}</div>
+        <div class="empty-state-text">${t('fleet.empty.text')}</div>
+      </div>`;
+      const add = document.getElementById('add-worker');
+      if (add) add.open = true;
+      return;
+    }
+
+    const flag = (cls, title, text) => `<span class="flag flag-${cls}"${title ? ` title="${title}"` : ''}>${text}</span>`;
+    let rows = '';
+    for (const w of workers) {
+      const isOnline = w.status === 'online';
+      const isLockedOut = Boolean(w.locked_out || w.enrollment === 'incomplete');
+      const sysInfo = w.system_info || {};
+      const isAndroid = (sysInfo.device_type === 'android' || String(sysInfo.os || '').trim().toLowerCase() === 'android');
+      const items = isAndroid ? (w.apps || []) : (w.containers || []);
+      // Reports in but cannot reach Docker: green dot, nothing managed. A phone
+      // or a Desktop sends no docker_available, so only an explicit false counts.
+      const dockerLost = isOnline && !isAndroid && sysInfo.device_type !== 'desktop' && sysInfo.docker_available === false;
+      const cid = esc(w.client_id || w.id);
+      // The currency the rent is read in: the one it was saved with, else the
+      // tariff's, else the viewer's display currency. The save stores it with
+      // the rent, so the rent keeps the unit its label showed.
+      const rentCurrency = w.rent_currency || CP.displayCurrency?.() || 'USD';
+      const flags = [
+        isAndroid ? flag('plain', '', 'Android') : '',
+        globalThis.CPSecureVM ? globalThis.CPSecureVM.flag(w, sysInfo) : '',
+        sysInfo.device_type === 'desktop'
+          ? (w.url
+            ? flag('plain', esc(t('fleet.flag.desktop_tip')), t('fleet.flag.desktop'))
+            : flag('plain', esc(t('fleet.flag.desktop_report_tip')), t('fleet.flag.desktop_report')))
+          : '',
+        dockerLost
+          ? flag('warn', esc(sysInfo.docker_access === 'socket' ? t('fleet.flag.docker_lost_socket')
+                : sysInfo.docker_access === 'proxy' || sysInfo.docker_access === 'proxy_and_socket' ? t('fleet.flag.docker_lost_proxy')
+                : t('fleet.flag.docker_lost_other')),
+              t('fleet.flag.docker_lost'))
+            // The fix as a link anyone can reach: a title shows to a mouse only.
+            + ` <a class="flag-link" href="https://geiserx.github.io/CashPilot/faq/#worker-lost-docker" target="_blank" rel="noopener noreferrer">${t('fleet.flag.how_to_fix')}</a>`
+          : '',
+        w.url_refused ? flag('warn', esc(w.url_refused), t('fleet.flag.url_refused')) : '',
+        nameCounts[String(w.name || '')] > 1 ? flag('warn', esc(t('fleet.flag.duplicate_tip')), t('fleet.flag.duplicate')) : '',
+        isLockedOut
+          ? flag('fail', esc(t('fleet.flag.enroll_incomplete_tip')), `${t('fleet.flag.locked_out')} · ${t('fleet.flag.enroll_incomplete')}`)
+          : w.enrollment === 'pending'
+          ? flag('plain', esc(t('fleet.flag.enrolling_tip')), t('fleet.flag.enrolling'))
+          : '',
+      ].join('');
+      let version;
+      if (typeof sysInfo.version === 'string' && sysInfo.version) {
+        const ref = w.reference_version || w.ui_version || '?';
+        const refVersion = esc(String(ref).replace(/^v/i, ''));
+        const refLabel = isAndroid ? t('fleet.version.latest', { version: refVersion }) : t('fleet.version.ui', { version: refVersion });
+        const why = esc(isAndroid ? t('fleet.version.android_skew', { ref }) : t('fleet.version.worker_skew', { ref }));
+        version = `<span class="num${w.version_skew ? ' text-warn' : ''}"${w.version_skew ? ` title="${why}"` : ''}>v${esc(sysInfo.version)}${w.version_skew ? ` ≠ ${refLabel}` : ''}</span>`;
+        if (w.update_available && w.latest_version) {
+          // The newest release on this worker's own track. Shown, never acted on:
+          // updating is the owner's step (Settings, or their own pipeline).
+          const latest = esc(String(w.latest_version).replace(/^v/i, ''));
+          const tip = isAndroid ? '' : esc(w.upgrade_lock ? t('fleet.version.available_locked_tip') : w.upgrade_mode === 'managed' ? t('fleet.version.available_managed_tip') : t('fleet.version.available_announce_tip'));
+          version += `<div class="cell-sub"${tip ? ` title="${tip}"` : ''}>${esc(t('fleet.version.available', { version: latest }))}</div>`;
+        }
+      } else {
+        version = `<span class="muted" title="${t('fleet.version.unknown_tip')}">${t('fleet.version.unknown')}</span>`;
+      }
+      rows += `
+        <tr class="worker-row${isLockedOut ? ' worker-locked-out' : isOnline ? '' : ' worker-off'}">
+          <td class="w-name">
+            <span class="cell cell-${isOnline && !isLockedOut ? 'ok' : 'fail'}" aria-label="${isLockedOut ? t('fleet.row.locked_out') : isOnline ? t('fleet.row.online') : t('fleet.row.not_reporting')}"></span>
+            <strong class="w-name-text">${brk(w.name)}</strong>${flags}
+            <div class="cell-sub"><code class="worker-id" title="${esc(t('fleet.row.id_tip'))}">${brk(w.client_id || ('#' + w.id))}</code></div>
+            ${w.url_refused ? `<div class="cell-sub text-warn">${esc(w.url_refused)}</div>` : ''}
+          </td>
+          <td class="w-sys" data-label="${t('fleet.col.system')}">
+            <span>${brk(sysInfo.os || '-')}${sysInfo.os_version ? ' ' + brk(sysInfo.os_version) : ''}</span>
+            <div class="cell-sub cell-mono"><span class="w-arch">${brk(sysInfo.arch || '-')}</span> <span>${brk(w.url || '-')}</span></div>
+          </td>
+          <td class="w-ver">${version}</td>
+          <td class="w-seen${isOnline && !isLockedOut ? '' : ' text-fail'}" data-label="${t('fleet.col.last_seen')}" title="${esc(CP.fmtTimestamp(w.last_heartbeat).title)}">${esc(CP.fmtTimestamp(w.last_heartbeat).text)}</td>
+          <td class="w-power" data-label="${t('fleet.col.power')}">
+            <label for="watts-${cid}" class="sr-only">${t('fleet.row.watts_label')}</label>
+            <span class="w-watts"><input id="watts-${cid}" class="power-watts form-input form-input-sm" type="number" min="0" step="1"
+                   data-client-id="${cid}" value="${esc(w.watts ?? '')}"
+                   ${_isOwner ? '' : 'disabled'}
+                   placeholder="65"
+                   title="${t('fleet.row.watts_tip')}"><span class="unit">W</span></span>
+            <label for="rent-${cid}" class="sr-only">${t('fleet.row.rent_label')}</label>
+            <span class="w-watts"><input id="rent-${cid}" class="power-rent form-input form-input-sm" type="number" min="0" step="any"
+                   data-client-id="${cid}" value="${esc(w.rent ?? '')}"
+                   data-rent-currency="${esc(rentCurrency)}" data-saved-currency="${esc(rentCurrency)}"
+                   ${_isOwner ? '' : 'disabled'}
+                   placeholder="0"
+                   title="${t('fleet.row.rent_tip')}"><span class="unit">${t('fleet.row.rent_unit', { currency: esc(rentCurrency) })}</span></span>
+            <label class="w-dedicated">
+              <input type="checkbox" class="power-dedicated" data-client-id="${cid}" ${w.dedicated ? 'checked' : ''} ${_isOwner ? '' : 'disabled'}>
+              ${t('fleet.row.dedicated')}
+            </label>
+            <label class="w-dedicated">
+              <input type="checkbox" class="power-unmetered" data-client-id="${cid}" ${w.unmetered ? 'checked' : ''} ${_isOwner ? '' : 'disabled'}>
+              ${t('fleet.row.unmetered')}
+            </label>
+            <button class="btn btn-link power-save-worker" data-client-id="${cid}" ${_isOwner ? '' : 'disabled'}>${t('fleet.row.save')}</button>
+          </td>
+          <td class="w-ctr" data-label="${isAndroid ? t('fleet.col.apps') : t('fleet.col.containers')}">${items.length ? (isAndroid ? renderApps(items, isOnline, w.last_heartbeat) : renderContainers(w, isOnline)) : `<span class="muted">${t('fleet.row.none')}</span>`}</td>
+          <td class="w-act">
+            ${isLockedOut ? `<div class="worker-lockout-hint">${t('fleet.row.locked_out_action')}</div>` : ''}
+            ${_isOwner && isOnline && !isAndroid && (sysInfo.features || []).includes('isolation_check')
+              ? `<button class="btn btn-ghost btn-sm btn-isolation-check" data-worker-id="${w.id}" title="${t('fleet.row.isolation_tip')}">${_isolation[w.id] === 'running' ? t('fleet.row.checking') : t('fleet.row.check_isolation')}</button>`
+              : ''}
+            ${_isOwner && !isAndroid && (sysInfo.features || []).includes('activity')
+              ? `<a class="btn btn-ghost btn-sm" href="/activity" title="${t('fleet.row.activity_tip')}">${t('fleet.row.activity')}</a>`
+              : ''}
+            ${_isOwner ? `<button class="btn btn-danger btn-sm btn-remove-worker" data-worker-id="${w.id}" data-worker-name="${esc(w.name)}" data-worker-client="${esc(w.client_id || '')}"${sysInfo.device_type === 'desktop' ? ' data-worker-desktop="1"' : ''} title="${t('fleet.row.remove_tip')}">${t('fleet.row.remove')}</button>` : ''}
+          </td>
+        </tr>
+        ${_isolation[w.id] && _isolation[w.id] !== 'running' ? `<tr class="worker-detail"><td colspan="7">${renderIsolation(_isolation[w.id])}</td></tr>` : ''}
+        ${isOnline && !isAndroid ? renderFence(w, sysInfo) : ''}
+        ${!isAndroid && sysInfo.device_type !== 'desktop' ? renderLayers(w, sysInfo, isOnline) : ''}
+        ${globalThis.CPSecureVM ? globalThis.CPSecureVM.row(w, sysInfo, workers) : ''}
+        ${renderMiners(w, sysInfo.miners)}`;
+    }
+    container.innerHTML = `
+      <table class="fleet-table">
+        <thead><tr>
+          <th scope="col">${t('fleet.col.box')}</th><th scope="col">${t('fleet.col.system')}</th><th scope="col">${t('fleet.col.version')}</th><th scope="col">${t('fleet.col.last_seen')}</th>
+          <th scope="col">${t('fleet.col.power')}</th><th scope="col">${t('fleet.col.items')}</th><th scope="col"><span class="sr-only">${t('fleet.col.actions')}</span></th>
+        </tr></thead>
+        <tbody>${rows}</tbody>
+      </table>`;
+    for (const input of container.querySelectorAll('.power-unmetered')) {
+      if (billingEdits.has(input.dataset.clientId)) input.checked = billingEdits.get(input.dataset.clientId);
+    }
+    for (const kind of ['watts', 'rent']) {
+      for (const input of container.querySelectorAll(`.power-${kind}`)) {
+        const draft = powerDrafts.get(`${kind}|${input.dataset.clientId}`);
+        if (draft === undefined) continue;
+        input.value = draft.value;
+        if (draft.currency && draft.currency !== input.dataset.rentCurrency) {
+          input.dataset.rentCurrency = draft.currency;
+          const unit = input.nextElementSibling;
+          if (unit) unit.textContent = t('fleet.row.rent_unit', { currency: draft.currency });
+        }
+      }
+    }
+  }
+
+  function renderMiners(worker, snapshot) {
+    if (!snapshot) return '';
+    const warnings = snapshot.errors.map(error => `<span class="flag flag-warn">${brk(error)}</span>`).join(' ');
+    const number = value => value.toLocaleString(undefined, {maximumSignificantDigits: 5});
+    const difficulty = value => {
+      const units = ['', 'k', 'M', 'G', 'T', 'P', 'E'];
+      const scale = value > 0 ? Math.min(units.length - 1, Math.max(0, Math.floor(Math.log10(value) / 3))) : 0;
+      return number(value / 1000 ** scale) + units[scale];
+    };
+    const devices = snapshot.devices.map(device => {
+      const elapsed = (Date.now() - Date.parse(device.read_at)) / 1000;
+      const ahead = elapsed < 0;
+      const stale = worker.status !== 'online' || ahead || elapsed > 180;
+      const state = stale ? 'unknown' : device.ok ? 'ok' : 'fail';
+      const status = stale ? t('fleet.miner.stale') : device.ok ? t('fleet.miner.reading') : t('fleet.miner.read_failed');
+      const clock = ahead ? t('fleet.miner.ahead')
+        : stale ? t('fleet.miner.last_read_ago', { s: Math.floor(elapsed) }) : t('fleet.miner.read_ago', { s: Math.floor(elapsed) });
+      const when = `<span title="${esc(device.read_at)}">${esc(clock)}</span>`;
+      const label = [device.target, device.model, device.firmware].filter(Boolean).map(brk).join(' · ');
+      const values = [];
+      if (device.ok) {
+        const ths = device.hashrate_ghs == null ? null : device.hashrate_ghs / 1000;
+        if (ths != null) values.push(`${esc(number(ths))} TH/s`);
+        if (device.hashrate_avg_ghs != null) {
+          values.push(esc(t('fleet.miner.avg', { rate: number(device.hashrate_avg_ghs / 1000) })));
+        }
+        if (device.watts != null) {
+          const powerNote = device.protocol === 'axeos'
+            ? t('fleet.miner.power_axeos')
+            : t('fleet.miner.power_device');
+          values.push(`<span title="${powerNote}">${esc(number(device.watts))} W</span>`);
+          const efficiency = device.watts / ths;
+          if (ths > 0 && Number.isFinite(efficiency)) values.push(`${esc(number(efficiency))} J/TH`);
+        }
+        if (device.temp_c != null) values.push(`${esc(number(device.temp_c))} °C`);
+        if (device.vr_temp_c != null) values.push(esc(t('fleet.miner.regulator', { temp: number(device.vr_temp_c) })));
+        if (device.best_diff != null) {
+          values.push(esc(t('fleet.miner.best', { diff: difficulty(device.best_diff) })));
+        }
+        const pool = device.pool_url && device.pool_url.split('://')[1];
+        if (pool) values.push(t('fleet.miner.pool', { pool: brk(pool) }));
+        if (device.pool_user) values.push(t('fleet.miner.user', { user: brk(device.pool_user) }));
+        if (device.uptime_s != null) {
+          const hours = Math.floor(device.uptime_s / 3600);
+          const minutes = Math.floor(device.uptime_s % 3600 / 60);
+          const seconds = device.uptime_s % 60;
+          const uptime = hours ? `${hours} h ${minutes} m` : minutes ? `${minutes} m ${seconds} s` : `${seconds} s`;
+          values.push(esc(t('fleet.miner.up', { uptime })));
+        }
+      } else {
+        values.push(esc(device.error));
+      }
+      values.push(when);
+      return `<li${stale ? ' class="muted"' : ''}>
+        <span class="cell cell-${state}" role="img" aria-label="${status}"></span> ${label}
+        <div class="cell-sub">${values.join(' · ')}</div>
+      </li>`;
+    }).join('');
+    return `<tr class="worker-detail"><td colspan="7">
+      <div class="detail-label">${t('fleet.miner.title')}</div>
+      ${warnings}${devices ? `<ul class="worker-miner-list">${devices}</ul>` : snapshot.read_at ? '' : t('fleet.miner.waiting')}
+    </td></tr>`;
+  }
+
+  // Turning isolation on, per worker id: {busy}, {done}, or {error}.
+  const _fenceSwitch = {};
+  const _movedBehindFence = new Set();
+
+  // The LAN fence of one worker (app/lan_fence.py), from its heartbeat. Says
+  // nothing when the fence holds and every earner sits behind it.
+  function renderFence(w, sysInfo) {
+    const iso = sysInfo.isolation;
+    const sw = _fenceSwitch[w.id];
+    if (!iso || !iso.mode) return '';
+    const fence = iso.fence || {};
+    const outside = iso.earners_outside || [];
+    const stopped = iso.earners_outside_stopped || [];
+    // A redeploy starts the container, so the switch leaves stopped earners
+    // where they are; they move the next time they are deployed.
+    const stoppedNote = stopped.length
+      ? ` <span class="muted">${t('fleet.fence.stopped', { names: esc(stopped.join(', ')) })}</span>`
+      : '';
+    const canSwitch = _isOwner && (sysInfo.features || []).includes('isolation_default');
+    const button = (text) => canSwitch && !(sw && sw.busy)
+      ? ` <button class="btn btn-primary btn-sm btn-fence-on" data-worker-id="${w.id}" data-worker-name="${esc(w.name)}">${text}</button>`
+      : '';
+    let line = '';
+    if (iso.mode === 'unsupported') {
+      line = `<span class="text-warn">${t('fleet.fence.podman')}</span>`;
+    } else if (iso.mode === 'legacy') {
+      line = `<span class="text-warn">${t('fleet.fence.legacy', { names: esc(outside.join(', ') || t('fleet.fence.none_running')) })}</span>${button(t('fleet.fence.turn_on'))}${stoppedNote}`;
+    } else if (iso.mode === 'on' && fence.state === 'failed') {
+      line = `<span class="text-fail">${t('fleet.fence.failed', { error: esc(fence.error || t('fleet.fence.unknown_error')) })}</span>`;
+    } else if (iso.mode === 'on' && outside.length) {
+      line = `<span class="text-warn">${t('fleet.fence.outside', { names: esc(outside.join(', ')) })}</span>${button(t('fleet.fence.move'))}${stoppedNote}`;
+    } else if (iso.mode === 'on' && stopped.length) {
+      line = stoppedNote.trim();
+    } else if (iso.mode === 'operator' && (outside.length || stopped.length)) {
+      // The operator's network carries their own rules, so there is no switch
+      // to offer (the worker refuses it): a redeploy is what moves each one,
+      // stopped or not, so stopped ones alone still get the warning. The
+      // stopped note says which are stopped and that each moves when next deployed.
+      const names = outside.length ? outside : stopped;
+      line = `<span class="text-warn">${t('fleet.fence.outside_operator', { network: esc(iso.network || ''), names: esc(names.join(', ')) })}</span>${stoppedNote}`;
+    } else if (iso.mode === 'off' && outside.length === 0 && fence.state === 'reduced') {
+      line = `<span class="muted">${t('fleet.fence.off')}</span>`;
+    }
+    // Fence-gated earners (Mysterium) the worker holds stopped, with why.
+    const held = Object.entries(iso.guard || {});
+    if (held.length) {
+      line += `${line ? '<div class="iso-line">' : ''}<span class="text-fail">${t('fleet.fence.held', { list: held.map(([n, why]) => `${esc(n)} (${esc(why)})`).join('; ') })}</span>${line ? '</div>' : ''}`;
+    }
+    // A Mysterium from 2.0.6 or earlier, still on the host's network: left
+    // running until its owner redeploys it, which moves it behind the fence.
+    // A node moved from this page stays hidden until the worker stops reporting
+    // it: a heartbeat sent before the move must not offer the move again.
+    for (const key of [..._movedBehindFence]) {
+      if (key.startsWith(`${w.id}:`) && !(iso.unfenced || []).some((u) => key === `${w.id}:${u.slug}`)) _movedBehindFence.delete(key);
+    }
+    const unfenced = (iso.unfenced || []).filter((u) => !_movedBehindFence.has(`${w.id}:${u.slug}`));
+    if (unfenced.length) {
+      const fenced = iso.mode === 'on' || iso.mode === 'operator';
+      const what = unfenced.map((u) => esc(u.service || u.slug)).join(', ');
+      const order = fenced
+        ? t('fleet.unfenced.fenced')
+        : iso.mode === 'unsupported'
+          ? t('fleet.unfenced.podman')
+          : iso.mode === 'off'
+            ? t('fleet.unfenced.off')
+            : t('fleet.unfenced.legacy');
+      const redeploy = _isOwner && fenced && !(sw && sw.busy)
+        ? unfenced.map((u) => ` <button class="btn btn-primary btn-sm btn-unfenced-redeploy" data-worker-id="${w.id}" data-slug="${esc(u.slug)}" data-service="${esc(u.service || u.slug)}">${t('fleet.unfenced.redeploy', { service: esc(u.service || u.slug) })}</button>`).join('')
+        : '';
+      line += `${line ? '<div class="iso-line">' : ''}<span class="text-fail">${t('fleet.unfenced.line', { what, order })}</span>${redeploy}${line ? '</div>' : ''}`;
+    }
+    if (sw) {
+      const tone = sw.error ? 'text-fail' : sw.busy ? 'muted' : 'text-ok';
+      line += `<div class="iso-line ${tone}">${esc(sw.error || sw.busy || sw.done)}</div>`;
+    }
+    return line ? `<tr class="worker-detail"><td colspan="7"><div class="iso-report">${line} <a href="https://geiserx.github.io/CashPilot/isolation/#lan-isolation-by-default" target="_blank" rel="noopener noreferrer">${t('fleet.how_it_works')}</a></div></td></tr>` : '';
+  }
+
+  // Security layers of one worker (app/layers_ui.py): what each earner got,
+  // the runtime choice, and gVisor's install, check and undo. Folded: the
+  // summary line says it all when nothing needs doing.
+  const _layerBusy = {};
+  const _gvisorCheck = {};
+  const _layersOpen = new Set();
+
+  function layerChip(state, text, tip) {
+    const tone = state === true ? 'ok' : state === false ? 'warn' : 'plain';
+    return `<span class="flag flag-${tone}"${tip ? ` title="${esc(tip)}"` : ''}>${esc(text)}</span>`;
+  }
+
+  function runtimeLabel(kind) {
+    return kind === 'gvisor' ? t('layers.runtime.gvisor') : kind === 'runc' ? t('layers.runtime.runc') : t('layers.unknown');
+  }
+
+  function renderCheck(check) {
+    if (!check) return '';
+    if (check.error) return `<div class="iso-line text-fail">${esc(check.error)}</div>`;
+    const tone = check.state === 'green' ? 'text-ok' : check.state === 'red' ? 'text-fail' : 'muted';
+    const head = check.state === 'green' ? t('layers.check.green')
+      : check.state === 'red' ? t('layers.check.red') : t('layers.check.not_installed');
+    const lines = (check.runtimes || []).map(r => `<li>${esc(r.name)}: ${esc(r.error || `${r.kernel_why}; ${r.dns_why}`)}</li>`).join('');
+    const when = check.checked_at ? ` <span class="muted">${esc(CP.fmtTimestamp(check.checked_at).text)}</span>` : '';
+    return `<div class="iso-line ${tone}">${esc(head)} ${esc(check.message || '')}${when}</div>${lines ? `<ul class="layer-check">${lines}</ul>` : ''}`;
+  }
+
+  function commandBox(cmd, label) {
+    return `<div class="layer-cmd-row"><label class="detail-label">${esc(label)}</label>
+      <textarea class="form-input layer-cmd" readonly rows="4" spellcheck="false">${esc(cmd)}</textarea>
+      <button class="btn btn-ghost btn-sm btn-layer-copy">${esc(t('layers.copy'))}</button></div>`;
+  }
+
+  function renderLayers(w, sysInfo, isOnline) {
+    if (_layers && _layers.failed) {
+      return `<tr class="worker-detail"><td colspan="7"><div class="iso-line">
+        <span class="detail-label">${esc(t('layers.title'))}</span> <span class="text-fail">${esc(t('layers.load_failed'))}</span>
+        <button class="btn btn-ghost btn-sm btn-layers-reload">${esc(t('app.retry'))}</button></div></td></tr>`;
+    }
+    const view = _layers && _layers.workers ? _layers.workers[String(w.id)] : null;
+    if (!view) return '';
+    const iso = sysInfo.isolation || {};
+    // An offline worker's last report is stale: its chips say unknown, never on.
+    // A worker on the proxy that still mounts the raw socket is not protected by it.
+    const proxy = !isOnline ? null : sysInfo.docker_access === 'proxy' ? true
+      : sysInfo.docker_access === 'socket' || sysInfo.docker_access === 'proxy_and_socket' ? false : null;
+    // On only once the worker applied the filter; before its first apply it cannot say.
+    const fenceState = (iso.fence || {}).state;
+    const fenceOn = !isOnline ? null : iso.mode === 'on'
+      ? (fenceState === 'applied' ? true : !fenceState || fenceState === 'n/a' ? null : false)
+      : iso.mode ? false : null;
+    const g = view.gvisor || {};
+    const gState = !isOnline ? null : g.state === 'installed' ? true : g.state === 'missing' ? false : null;
+    const gText = !isOnline ? t('layers.unknown') : g.state === 'installed' ? t('layers.gvisor.installed') : g.state === 'missing' ? t('layers.gvisor.missing')
+      : g.state === 'unsupported' ? t('layers.gvisor.unsupported') : t('layers.unknown');
+    // A worker inside a Secure VM shows the VM's fence; any other shows whether its host has KVM.
+    const vm = view.secure_vm;
+    const vmState = vm && isOnline ? (vm.state === 'ok' ? true : vm.state === 'failed' ? false : null) : null;
+    const vmText = !isOnline ? t('layers.unknown') : vm ? t(`layers.vm.fence_${vm.state}`) // i18n-keys: layers.vm.fence_ok, layers.vm.fence_failed, layers.vm.fence_stale, layers.vm.fence_unknown
+      : view.kvm === true ? t('layers.vm.kvm') : view.kvm === false ? t('layers.vm.no_kvm') : t('layers.unknown');
+    const vmTip = vm ? [t('layers.vm.inside', { host: vm.host }), vm.reason].filter(Boolean).join(' ') : t('layers.vm.tip');
+    const summary = [
+      layerChip(proxy, `${t('layers.proxy')}: ${proxy === true ? t('layers.on') : proxy === false ? t('layers.off') : t('layers.unknown')}`,
+        proxy === false ? t('layers.proxy.off_tip') : ''),
+      layerChip(fenceOn, `${t('layers.fence')}: ${fenceOn === true ? t('layers.on') : fenceOn === false ? t('layers.off') : t('layers.unknown')}`),
+      layerChip(gState, `gVisor: ${gText}`, g.why || ''),
+      layerChip(vmState, `${t('layers.vm')}: ${vmText}`, vmTip),
+    ].join(' ');
+    const busy = _layerBusy[w.id];
+    // Controls are off only while a save runs; a finished one leaves its message, not a lock.
+    const working = !!(busy && busy.busy);
+    const owner = _isOwner && isOnline;
+    // The worker refuses a default it cannot take; so does the select, with the reason.
+    const defaultLock = c => {
+      const why = (view.default_locks || {})[c];
+      return why ? ` disabled title="${esc(why)}"` : '';
+    };
+    // Each earner: the layers it really got, and the switch to the other runtime.
+    const earners = (view.earners || []).map(e => {
+      // An offline worker's last report is stale: unknown, as in the chips above.
+      const fence = !isOnline ? t('layers.earner.fence_unknown') : e.fence === true ? t('layers.earner.fenced') : e.fence === false ? t('layers.earner.not_fenced') : t('layers.earner.fence_unknown');
+      const other = (e.choice || e.runtime || 'runc') === 'runc' ? 'gvisor' : 'runc';
+      const button = owner
+        ? (e.locked
+          ? `<button class="btn btn-ghost btn-sm" disabled title="${esc(e.locked)}">${esc(t('layers.earner.locked'))}</button>`
+          : `<button class="btn btn-ghost btn-sm btn-layer-runtime" data-worker-id="${w.id}" data-slug="${esc(e.slug)}" data-service="${esc(e.service)}" data-choice="${other}" data-running="${e.status === 'running' || e.status === 'restarting' ? 1 : 0}"${working ? ' disabled' : ''}>${esc(other === 'gvisor' ? t('layers.earner.to_gvisor') : t('layers.earner.to_runc'))}</button>`)
+        : '';
+      const pending = e.choice && e.runtime && e.choice !== e.runtime
+        ? ` <span class="text-warn">${esc(t('layers.earner.pending', { runtime: runtimeLabel(e.choice) }))}</span>` : '';
+      // A redeploy that failed leaves the choice saved and the old runtime running: offer it again.
+      // A stopped earner takes its choice when it is next deployed, as the pending note says.
+      const retry = owner && pending && !e.locked && (e.status === 'running' || e.status === 'restarting')
+        ? ` <button class="btn btn-ghost btn-sm btn-layer-runtime" data-worker-id="${w.id}" data-slug="${esc(e.slug)}" data-service="${esc(e.service)}" data-choice="${esc(e.choice)}" data-running="${e.status === 'running' || e.status === 'restarting' ? 1 : 0}"${working ? ' disabled' : ''}>${esc(t('layers.earner.retry', { runtime: runtimeLabel(e.choice) }))}</button>` : '';
+      const inVm = vm ? ` · ${esc(!isOnline ? t('layers.earner.vm_unknown') : e.vm === true ? t('layers.earner.vm_ok') : e.vm === false ? t('layers.earner.vm_failed') : t('layers.earner.vm_unknown'))}` : '';
+      return `<li><strong>${esc(e.service)}</strong>: ${esc(fence)} · ${esc(runtimeLabel(isOnline ? e.runtime : null))}${inVm}${pending}${retry} ${button}${e.locked ? ` <span class="muted">${esc(e.locked)}</span>` : ''}</li>`;
+    }).join('');
+    let body = '';
+    if (earners) body += `<ul class="layer-earners">${earners}</ul>`;
+    if (owner && g.state !== 'unsupported' && g.state !== 'unknown') {
+      const select = `<label class="detail-label" for="layer-default-${w.id}">${esc(t('layers.default.label'))}</label>
+        <select id="layer-default-${w.id}" class="form-input form-input-sm layer-default" data-worker-id="${w.id}"${working ? ' disabled' : ''}>
+          <option value=""${!view.default ? ' selected' : ''}>${esc(t('layers.default.docker'))}</option>
+          <option value="runc"${view.default === 'runc' ? ' selected' : ''}${defaultLock('runc')}>${esc(t('layers.runtime.runc'))}</option>
+          <option value="gvisor"${view.default === 'gvisor' ? ' selected' : ''}${defaultLock('gvisor')}>${esc(t('layers.runtime.gvisor'))}</option>
+        </select> <span class="muted">${esc(t('layers.default.note'))}</span>`;
+      body += `<div class="iso-line">${select}</div>`;
+      const cmds = (_layers && _layers.commands) || {};
+      if (cmds.error) {
+        body += `<div class="iso-line muted">${esc(cmds.error)}</div>`;
+      } else if (g.state === 'missing') {
+        body += `<div class="iso-line">${esc(t('layers.gvisor.install_intro'))}</div>${commandBox(cmds.install, t('layers.gvisor.install'))}`;
+      } else {
+        body += commandBox(cmds.undo, t('layers.gvisor.undo')) + `<div class="iso-line muted">${esc(t('layers.gvisor.undo_note'))}</div>`;
+      }
+      if (view.can_check) {
+        const running = _gvisorCheck[w.id] === 'running';
+        body += `<div class="iso-line"><button class="btn btn-primary btn-sm btn-gvisor-check" data-worker-id="${w.id}"${running ? ' disabled' : ''} title="${esc(t('layers.check.tip'))}">${esc(running ? t('layers.check.running') : t('layers.check.button'))}</button></div>`;
+      }
+      const result = _gvisorCheck[w.id] && _gvisorCheck[w.id] !== 'running' ? _gvisorCheck[w.id] : view.check;
+      body += renderCheck(result);
+    } else if (g.why) {
+      body += `<div class="iso-line muted">${esc(g.why)}</div>`;
+    }
+    if (busy) {
+      const tone = busy.error ? 'text-fail' : busy.busy ? 'muted' : 'text-ok';
+      body += `<div class="iso-line ${tone}">${esc(busy.error || busy.busy || busy.done)}</div>`;
+    }
+    const open = busy || _gvisorCheck[w.id] || _layersOpen.has(String(w.id)) ? ' open' : '';
+    return `<tr class="worker-detail"><td colspan="7"><details class="layers" data-worker-id="${w.id}"${open}>
+      <summary><span class="detail-label">${esc(t('layers.title'))}</span> ${summary}</summary>
+      ${body}
+      <a href="https://geiserx.github.io/CashPilot/security-layers/" target="_blank" rel="noopener noreferrer">${esc(t('layers.docs'))}</a>
+    </details></td></tr>`;
+  }
+
+  async function setLayerRuntime(workerId, slug, service, choice, running) {
+    const name = choice === 'gvisor' ? t('layers.runtime.gvisor') : t('layers.runtime.runc');
+    if (running && !confirm(t('layers.earner.confirm', { service, runtime: name }))) return;
+    if (_layerBusy[workerId] && _layerBusy[workerId].busy) return;
+    _layerBusy[workerId] = { busy: t('layers.earner.saving', { service }) };
+    loadFleet();
+    try {
+      await CP.api(`/api/workers/${workerId}/runtime-choice`, { method: 'POST', body: { slug, choice } });
+      if (running) {
+        await CP.api(`/api/deploy/${encodeURIComponent(slug)}?worker_id=${workerId}`, { method: 'POST', body: { replace_existing: true } });
+        _layerBusy[workerId] = { done: t('layers.earner.redeployed', { service, runtime: name }) };
+      } else {
+        _layerBusy[workerId] = { done: t('layers.earner.saved', { service, runtime: name }) };
+      }
+    } catch (err) {
+      _layerBusy[workerId] = { error: err.message || String(err) };
+    }
+    loadFleet();
+  }
+
+  async function setLayerDefault(workerId, choice) {
+    // One save at a time: a second one could land first and leave the older value saved.
+    if (_layerBusy[workerId] && _layerBusy[workerId].busy) { loadFleet(); return; }
+    _layerBusy[workerId] = { busy: t('layers.default.saving') };
+    loadFleet();
+    try {
+      await CP.api(`/api/workers/${workerId}/runtime-choice`, { method: 'POST', body: { slug: null, choice: choice || null } });
+      _layerBusy[workerId] = { done: t('layers.default.saved') };
+    } catch (err) {
+      _layerBusy[workerId] = { error: err.message || String(err) };
+    }
+    loadFleet();
+  }
+
+  async function checkGvisor(workerId) {
+    _gvisorCheck[workerId] = 'running';
+    loadFleet();
+    try {
+      _gvisorCheck[workerId] = await CP.api(`/api/workers/${workerId}/gvisor-check`, { method: 'POST' });
+    } catch (err) {
+      _gvisorCheck[workerId] = { error: err.message || String(err) };
+    }
+    loadFleet();
+  }
+
+  async function moveBehindFence(workerId, slug, service) {
+    if (!confirm(t('fleet.unfenced.confirm', { service }))) return;
+    _fenceSwitch[workerId] = { busy: t('fleet.unfenced.moving', { service }) };
+    loadFleet();
+    try {
+      // Redeploy from the recorded spec. A fence-gated service lands on the fenced bridge.
+      await CP.api(`/api/deploy/${encodeURIComponent(slug)}?worker_id=${workerId}`, { method: 'POST', body: { replace_existing: true } });
+      _movedBehindFence.add(`${workerId}:${slug}`);
+      _fenceSwitch[workerId] = { done: t('fleet.unfenced.done', { service }) };
+    } catch (err) {
+      _fenceSwitch[workerId] = { error: t('fleet.unfenced.failed', { service, error: err.message }) };
+    }
+    loadFleet();
+  }
+
+  async function enableFence(workerId, name) {
+    if (!confirm(t('fleet.fence.confirm', { name }))) return;
+    _fenceSwitch[workerId] = { busy: t('fleet.fence.turning_on') };
+    loadFleet();
+    let slugs;
+    try {
+      const r = await CP.api(`/api/workers/${workerId}/isolation`, { method: 'POST' });
+      slugs = r.earners_outside || [];
+    } catch (err) {
+      _fenceSwitch[workerId] = { error: t('fleet.fence.on_failed', { error: err.message }) };
+      loadFleet();
+      return;
+    }
+    // One earner that cannot be redeployed (retired, broken, no recorded spec)
+    // must not keep the rest exposed, so every one is tried.
+    const moved = [];
+    const failed = [];
+    for (let i = 0; i < slugs.length; i++) {
+      const slug = slugs[i];
+      _fenceSwitch[workerId] = { busy: t('fleet.fence.moving', { slug, i: i + 1, n: slugs.length }) };
+      loadFleet();
+      try {
+        // Redeploy from the recorded spec onto the new network.
+        await CP.api(`/api/deploy/${encodeURIComponent(slug)}?worker_id=${workerId}`, { method: 'POST', body: { replace_existing: true } });
+        moved.push(slug);
+      } catch (err) {
+        failed.push(t('fleet.fence.failed_item', { slug, error: err.message }));
+      }
+    }
+    // A redeploy recreates the instances the UI has recorded. One left running
+    // beyond that (a scale-down that failed) is still outside, so ask the
+    // worker again rather than call a service moved because its deploy passed.
+    if (moved.length) {
+      try {
+        const again = await CP.api(`/api/workers/${workerId}/isolation`, { method: 'POST' });
+        const left = new Set(again.earners_outside || []);
+        for (const slug of moved.filter((s) => left.has(s))) {
+          moved.splice(moved.indexOf(slug), 1);
+          failed.push(t('fleet.fence.still_outside', { slug }));
+        }
+      } catch (err) {
+        // Not confirmed is not moved.
+        for (const slug of moved.splice(0)) failed.push(t('fleet.fence.not_confirmed', { slug, error: err.message }));
+      }
+    }
+    const done = moved.length ? t('fleet.fence.on_moved', { names: moved.join(', ') }) : t('fleet.fence.on');
+    _fenceSwitch[workerId] = failed.length
+      ? { error: t('fleet.fence.on_partial', { done, failed: failed.join('; ') }) }
+      : { done };
+    loadFleet();
+  }
+
+  // The last isolation check per worker id: 'running', a report, or {error}.
+  // Kept outside the cards so the 60 s refresh does not wipe a result.
+  const _isolation = {};
+
+  function renderIsolation(r) {
+    let html = '<div class="iso-report">';
+    const when = r.checked_at ? new Date(r.checked_at) : null;
+    if (when && !Number.isNaN(when.getTime())) {
+      html += `<div class="iso-line muted" title="${esc(r.checked_at)}">${esc(t('fleet.iso.checked', { when: when.toLocaleString() }))}</div>`;
+    }
+    if (r.error) {
+      return html + `<div class="iso-line text-fail">${esc(t('fleet.iso.failed', { error: r.error }))}</div></div>`;
+    }
+    // Isolated can still have reachable lines: the ones the report marks
+    // expected (DNS through the Tailscale rewrite or a LAN DNS exception).
+    const allowed = (r.groups || []).flatMap(g => g.targets).filter(target => target.reachable).map(target => target.address);
+    const head = {
+      isolated: ['text-ok', allowed.length
+        ? t('fleet.iso.isolated_dns', { n: allowed.length, list: allowed.join(', ') })
+        : t('fleet.iso.isolated')],
+      exposed: ['text-fail', t('fleet.iso.exposed')],
+      could_not_test: ['text-warn', t('fleet.iso.could_not_test', { reason: r.reason || '' })],
+    }[r.status] || ['muted', String(r.status)];
+    html += `<div class="iso-head ${head[0]}">${esc(head[1])}</div>`;
+    if (r.status === 'exposed' && r.reason) {
+      html += `<div class="iso-line text-warn">${esc(t('fleet.iso.probe_failed', { reason: r.reason }))}</div>`;
+    }
+    if (r.tested_from) {
+      html += `<div class="iso-line muted">${esc(t('fleet.iso.tested_from', { earner: r.tested_from.earner || t('fleet.iso.a_probe'), network: (r.tested_from.network || []).join(', ') || '?' }))}</div>`;
+    }
+    for (const g of r.groups || []) {
+      html += `<div class="iso-group"><span class="iso-label">${esc(g.label)}</span><span class="iso-targets">`;
+      for (const target of g.targets) {
+        const bad = target.reachable && !target.expected;
+        const tone = target.reachable ? (bad ? 'iso-fail' : 'iso-warn') : 'iso-ok';
+        const tip = `${target.label}${target.note ? '. ' + target.note : ''}`;
+        html += `<span class="iso-target ${tone}" title="${esc(tip)}"><span class="mono">${esc(target.address)}</span> <span class="iso-state">${target.reachable ? t('fleet.iso.reachable') : t('fleet.iso.blocked')}</span></span>`;
+      }
+      html += '</span></div>';
+    }
+    // CashPilot's own fence: each range gets one connect to an unused address,
+    // and the drop rule's packet counter shows whether the fence caught it.
+    if (r.fence && (r.fence.ranges || []).length) {
+      html += `<div class="iso-group"><span class="iso-label" title="${esc(t('fleet.iso.fence_tip'))}">${esc(t('fleet.iso.fence', { backend: r.fence.backend || '?' }))}</span><span class="iso-targets">`;
+      for (const x of r.fence.ranges) {
+        html += `<span class="iso-target ${x.proven ? 'iso-ok' : 'iso-fail'}" title="${esc(t('fleet.iso.rule_tip', { rule: x.rule, address: x.address }))}"><span class="mono">${esc(x.range)}</span> <span class="iso-state">${x.proven ? t('fleet.iso.dropped') : t('fleet.iso.not_caught')}</span></span>`;
+      }
+      html += '</span></div>';
+    }
+    if (r.internet) {
+      html += `<div class="iso-group"><span class="iso-label">${t('fleet.iso.internet')}</span><span class="iso-target ${r.internet.reachable ? 'iso-ok' : 'iso-fail'}"><span class="mono">${esc(r.internet.address)}</span> <span class="iso-state">${r.internet.reachable ? t('fleet.iso.works') : t('fleet.iso.internet_failed')}</span></span></div>`;
+    }
+    for (const f of r.findings || []) {
+      html += `<div class="iso-line ${f.exposure ? 'text-fail' : 'text-warn'}">${esc(f.detail)} <a href="${esc(f.docs)}" target="_blank" rel="noopener noreferrer">${t('fleet.iso.how_to_fix')}</a></div>`;
+    }
+    const m = r.node_firewall;
+    if (m) {
+      html += `<div class="iso-line muted">${esc(t('fleet.iso.node_line', { service: m.service || t('fleet.iso.node'), container: m.container, detail: m.readable ? t('fleet.iso.blackholes', { list: (m.blackholed || []).join(', ') || t('fleet.iso.nothing') }) : (m.detail || '') }))}</div>`;
+    }
+    if ((r.addresses_left_out || []).length) {
+      html += `<div class="iso-line muted" title="${esc(r.addresses_left_out.join(' '))}">${t('fleet.iso.left_out', { n: r.addresses_left_out.length })}</div>`;
+    }
+    if ((r.leftover_probes || []).length) {
+      const names = r.leftover_probes.join(' ');
+      html += `<div class="iso-line text-warn">${t('fleet.iso.leftover_html', { n: r.leftover_probes.length, list: esc(r.leftover_probes.join(', ')), names: esc(names) })}</div>`;
+    }
+    if ((r.not_answering_from_host || []).length) {
+      html += `<div class="iso-line muted" title="${esc(r.not_answering_from_host.join(' '))}">${t('fleet.iso.not_answering', { n: r.not_answering_from_host.length })}</div>`;
+    }
+    return html + '</div>';
+  }
+
+  async function checkIsolation(workerId) {
+    // The UI proxy gives the worker 120 s; stop waiting a little after that,
+    // so a request lost on the way never leaves the button on "Checking…".
+    const deadlineMs = 130000;
+    _isolation[workerId] = 'running';
+    loadFleet();
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), deadlineMs);
+    let result;
+    try {
+      result = await CP.api(`/api/workers/${workerId}/isolation-check`, { method: 'POST', signal: ctrl.signal });
+    } catch (err) {
+      result = {
+        error: err.name === 'AbortError'
+          ? t('fleet.iso.timeout', { s: deadlineMs / 1000 })
+          : (err.message || t('fleet.error_word')),
+      };
+    } finally {
+      clearTimeout(timer);
+    }
+    _isolation[workerId] = Object.assign({}, result, { checked_at: new Date().toISOString() });
+    loadFleet();
+  }
+
+  function fmtBytes(b) {
+    if (!b || b < 1024) return (b || 0) + ' B';
+    if (b < 1048576) return (b / 1024).toFixed(1) + ' KB';
+    if (b < 1073741824) return (b / 1048576).toFixed(1) + ' MB';
+    return (b / 1073741824).toFixed(2) + ' GB';
+  }
+
+  function renderApps(apps, isOnline, lastSeen) {
+    let html = '<div class="ctr-list">';
+    if (isOnline === false) {
+      html += `<div class="ctr-stale">${t('fleet.ctr.stale')}</div>`;
+    }
+    for (const a of apps) {
+      // Same rule as the containers: an unreachable device cannot be reporting
+      // an app as running, whatever its last heartbeat said.
+      const isRunning = isOnline !== false && a.running;
+      const tx = a.net_tx_24h || 0;
+      const rx = a.net_rx_24h || 0;
+      const staleTip = isOnline === false ? esc(staleNote(lastSeen)) : '';
+      const trafficTip = (tx || rx) ? `24h: ↑${fmtBytes(tx)} ↓${fmtBytes(rx)}` : '';
+      const tipText = [staleTip, trafficTip].filter(Boolean).join(' · ');
+      const netTip = tipText ? ` title="${tipText}"` : '';
+      html += `<span class="ctr ctr-${isRunning ? 'ok' : 'idle'}${isOnline === false ? ' ctr-stale-item' : ''}"${netTip}>${esc(a.slug)}</span>`;
+    }
+    return html + '</div>';
+  }
+
+  // A container's colour is a claim about RIGHT NOW, and it can only be made
+  // while the worker is reachable. When it is not, every chip stayed the colour
+  // frozen into the last heartbeat, so a host that is powered off rendered a
+  // row of success-green containers next to a grey dot, and green is the louder
+  // signal. The state is still shown, because "what was running when we last
+  // heard" is useful, but it is shown as a memory rather than a measurement.
+  function staleNote(lastSeen) {
+    return t('fleet.ctr.stale_tip', { when: CP.fmtTimestamp(lastSeen).text });
+  }
+
+  function renderContainers(worker, isOnline) {
+    let html = '<div class="ctr-list">';
+    if (!isOnline) {
+      html += `<div class="ctr-stale">${t('fleet.ctr.stale')}</div>`;
+    }
+    for (const c of worker.containers) {
+      const status = (c.status || 'stopped').toLowerCase();
+      const state = !isOnline ? 'idle' : status === 'running' ? 'ok'
+        : (status === 'exited' || status === 'stopped' || status === 'dead') ? 'fail' : 'warn';
+      const why = status === 'running' ? '' : c.exit_code != null ? t('fleet.ctr.exit_code', { status, code: c.exit_code }) : status;
+      const tip = isOnline ? (why ? ` title="${esc(why)}"` : '') : ` title="${esc(staleNote(worker.last_heartbeat))}"`;
+      html += `<span class="ctr ctr-${state}${isOnline ? '' : ' ctr-stale-item'}"${tip}>${esc(c.slug || c.name)}${state === 'fail' ? ` <span class="ctr-why">${esc(why)}</span>` : ''}</span>`;
+    }
+    return html + '</div>';
+  }
+
+  const brk = CP.brk;
+
+  function esc(str) {
+    // Escape quotes too (the textContent/innerHTML trick doesn't), so values
+    // interpolated into attributes like data-worker-name="..." can't break out.
+    return String(str ?? '')
+      .replaceAll('&', '&amp;')
+      .replaceAll('<', '&lt;')
+      .replaceAll('>', '&gt;')
+      .replaceAll('"', '&quot;')
+      .replaceAll("'", '&#39;');
+  }
+
+  window.toggleApiKey = async function() {
+    const el = document.getElementById('env-api-key');
+    const btn = document.getElementById('reveal-btn');
+    if (_apiKeyRevealed) {
+      el.textContent = '••••••••';
+      btn.textContent = t('fleet.add.reveal');
+      _apiKeyRevealed = false;
+    } else {
+      btn.disabled = true;
+      const prev = btn.textContent;
+      btn.textContent = t('fleet.add.revealing');
+      await fetchApiKey();
+      btn.disabled = false;
+      el.textContent = _apiKey || _apiKeyNote;
+      btn.textContent = t('fleet.add.hide');
+      _apiKeyRevealed = true;
+    }
+  };
+
+  async function removeWorker(workerId, name, clientId, desktop) {
+    // The id is in the prompt because two rows can share a display name — a
+    // host redeployed with a new /data leaves its old row behind — and picking
+    // the wrong one takes the LIVE host out of the fleet (CashPilot-3fr).
+    const which = clientId ? `\n\n${t('fleet.remove.id', { id: clientId })}` : '';
+    // A Desktop never re-enrols by itself and has no /data/.worker_key.
+    const after = desktop
+      ? t('fleet.remove.after_desktop')
+      : t('fleet.remove.after_worker');
+    if (!confirm(`${t('fleet.remove.confirm', { name })}${which}\n\n${after}`)) return;
+    try {
+      await CP.api(`/api/workers/${workerId}`, { method: 'DELETE' });
+      CP.toast(t('fleet.remove.done', { name }), 'success');
+      loadFleet();
+    } catch (err) {
+      CP.toast(t('fleet.failed', { error: err.message }), 'error');
+    }
+  }
+
+  // The tariff the running-costs card needs.
+  let powerSettingsRequest = 0;
+  let powerSavePending = false;
+
+  function setPowerSettings(price, currency, savedPrice, savedCurrency, show = true) {
+    price.dataset.stored = savedPrice;
+    currency.dataset.stored = savedCurrency;
+    if (show) {
+      price.value = savedPrice;
+      currency.value = savedCurrency;
+    }
+  }
+
+  async function loadPowerSettings() {
+    const price = document.getElementById('power-price');
+    const currency = document.getElementById('power-currency');
+    if (!price || !currency) return;
+    const editing = () => price.validity?.badInput || price.value !== (price.dataset.stored || '')
+      || currency.value !== (currency.dataset.stored || '');
+    if (powerSavePending || editing()) return;
+    const request = ++powerSettingsRequest;
+    try {
+      const config = await CP.api('/api/config');
+      if (request !== powerSettingsRequest || powerSavePending || editing()) return;
+      const stored = config.power_price_per_kwh || config.electricity_price_per_kwh || '';
+      setPowerSettings(price, currency, stored, config.power_currency || '');
+    } catch (err) {
+      console.warn('Could not read the power settings:', err);
+    }
+  }
+
+  async function savePowerSettings() {
+    if (powerSavePending) return;
+    const price = document.getElementById('power-price');
+    const currency = document.getElementById('power-currency');
+    const clickedPrice = price.value;
+    const clickedCurrency = currency.value;
+    const raw = clickedPrice.trim();
+    const code = clickedCurrency.trim().toUpperCase();
+    // A number field reads "0,25" as "", which must not count as an emptied price.
+    if (price.validity?.badInput) {
+      CP.toast(t('fleet.costs.bad_price'), 'error');
+      return;
+    }
+    // A currency edit alone must not relabel an existing tariff.
+    const storedPrice = price.dataset.stored || '';
+    const storedCurrency = currency.dataset.stored || '';
+    const currencyChanged = (code || 'EUR') !== (storedCurrency.trim().toUpperCase() || 'EUR');
+    const clearsTariff = raw === '' || (currencyChanged && raw === storedPrice);
+    const checkOnly = raw === '' && !code && !storedPrice;
+    const value = Number(raw);
+    if (!clearsTariff && (!Number.isFinite(value) || value < 0)) {
+      CP.toast(t('fleet.costs.bad_price'), 'error');
+      return;
+    }
+    const data = {};
+    if (!checkOnly) {
+      data.power_price_per_kwh = clearsTariff ? '' : String(value);
+      data.power_currency = code || 'EUR';
+      if (clearsTariff) data.electricity_price_per_kwh = '';
+    }
+    const body = { data };
+    if (clearsTariff) body.expected_tariff = { price: storedPrice, currency: storedCurrency };
+    powerSettingsRequest++;
+    powerSavePending = true;
+    try {
+      const result = await CP.api('/api/config', { method: 'POST', body });
+      const unchanged = !price.validity?.badInput && price.value === clickedPrice && currency.value === clickedCurrency;
+      if (result.status === 'conflict') {
+        if (unchanged) {
+          setPowerSettings(price, currency, result.power_price_per_kwh, result.power_currency);
+          CP.toast(t('fleet.costs.already_saved'), 'info');
+        } else {
+          CP.toast(t('fleet.costs.tariff_changed_draft'), 'info');
+        }
+      } else if (checkOnly) {
+        CP.toast(t('fleet.costs.enter_price'), 'warning');
+        return;
+      } else {
+        setPowerSettings(price, currency, data.power_price_per_kwh, data.power_currency, unchanged);
+        const notice = !clearsTariff ? 'fleet.costs.saved'
+          : result.status === 'cleared' ? 'fleet.costs.price_cleared' : 'fleet.costs.currency_saved';
+        CP.toast(t(notice), 'success'); // i18n-keys: fleet.costs.saved, fleet.costs.price_cleared, fleet.costs.currency_saved
+      }
+      // Refresh the rent labels and costs. The POST already returned the tariff outcome.
+      loadFleet(false);
+    } catch (err) {
+      CP.toast(t('fleet.save_failed', { error: err.message }), 'error');
+    } finally {
+      powerSavePending = false;
+    }
+  }
+
+  document.getElementById('power-save').addEventListener('click', savePowerSettings);
+
+  document.getElementById('fleet-economics-body').addEventListener('submit', async function(e) {
+    const form = e.target.closest('.device-power-form');
+    if (!form) return saveHeat(e);
+    e.preventDefault();
+    const input = form.querySelector('.power-device-watts');
+    const save = form.querySelector('button');
+    if (save.disabled) return;
+    const watts = input.value.trim();
+    save.disabled = true;
+    input.readOnly = true;
+    try {
+      await CP.api('/api/config', { method: 'POST', body: { data: {
+        [`power_device_${input.dataset.slug}_watts`]: watts,
+      } } });
+      input.defaultValue = watts;
+      CP.toast(t('fleet.econ.device_saved'), 'success');
+      await loadFleetEconomics(input.dataset.slug);
+    } catch (err) {
+      CP.toast(t('fleet.save_failed', { error: err.message }), 'error');
+    } finally {
+      save.disabled = false;
+      input.readOnly = false;
+    }
+  });
+
+  async function saveHeat(e) {
+    const form = e.target.closest('.heat-form');
+    if (!form) return;
+    e.preventDefault();
+    const save = form.querySelector('button');
+    if (save.disabled) return;
+    const source = form.querySelector('.heat-source').value;
+    const cop = form.querySelector('.heat-cop').value.trim();
+    const price = form.querySelector('.heat-price').value.trim();
+    const months = Array.from(form.querySelectorAll('.heat-month')).filter(box => box.checked).map(box => box.value);
+    if (source !== 'none' && !months.length) {
+      CP.toast(t('fleet.heat.pick_months'), 'warning');
+      return;
+    }
+    if (source === 'heat_pump' && !(Number(cop) >= 1 && Number(cop) <= 10)) {
+      CP.toast(t('fleet.heat.bad_cop'), 'error');
+      return;
+    }
+    if (source === 'fuel' && !(Number(price) > 0)) {
+      CP.toast(t('fleet.heat.bad_price'), 'error');
+      return;
+    }
+    const prefix = form.dataset.prefix;
+    const submittedState = heatState(form);
+    save.disabled = true;
+    try {
+      await CP.api('/api/config', { method: 'POST', body: { data: {
+        [`${prefix}_heat`]: source,
+        [`${prefix}_heat_cop`]: cop,
+        [`${prefix}_heat_price`]: price,
+        [`${prefix}_heat_months`]: months.join(','),
+      } } });
+      form.dataset.initial = submittedState;
+      fleetEconomicsRequest++;
+      CP.toast(t('fleet.heat.saved'), 'success');
+      await loadFleetEconomics(prefix);
+    } catch (err) {
+      CP.toast(t('fleet.save_failed', { error: err.message }), 'error');
+    } finally {
+      save.disabled = false;
+    }
+  }
+
+  // The COP or fuel price field shows only for the source that uses it.
+  document.getElementById('fleet-economics-body').addEventListener('change', function(e) {
+    if (!e.target.classList || !e.target.classList.contains('heat-source')) return;
+    const form = e.target.closest('.heat-form');
+    form.querySelector('.heat-cop-field').hidden = e.target.value !== 'heat_pump';
+    form.querySelector('.heat-price-field').hidden = e.target.value !== 'fuel';
+  });
+
+  // A machine's Heat button opens and closes the form row under it, and keeps
+  // aria-expanded in step with what shows. "Set in Boxes" goes to the watts
+  // field of that machine's Boxes row and puts the cursor in it.
+  document.getElementById('fleet-economics-body').addEventListener('click', function(e) {
+    const toggle = e.target.closest('.heat-toggle');
+    if (toggle) {
+      const row = document.getElementById(toggle.getAttribute('aria-controls'));
+      if (!row) return;
+      const open = row.hidden;
+      row.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+      if (open) _heatOpen.add(toggle.dataset.heat); else _heatOpen.delete(toggle.dataset.heat);
+      return;
+    }
+    const setWatts = e.target.closest('.econ-set-watts');
+    if (setWatts) {
+      const input = document.getElementById(`watts-${setWatts.dataset.clientId}`);
+      if (!input) return;
+      input.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      input.focus({ preventScroll: true });
+    }
+  });
+
+  document.getElementById('fleet-workers').addEventListener('click', async function(e) {
+    // Per-machine power. machine_economics needs BOTH a tariff and a wattage;
+    // with either missing every machine reports UNKNOWN, which is what the card
+    // did forever because neither had an input (CashPilot-jm6).
+    const powerBtn = e.target.closest('.power-save-worker');
+    if (powerBtn) {
+      if (!_isOwner || powerBtn.disabled) return;
+      const id = powerBtn.dataset.clientId;
+      const watts = document.querySelector(`.power-watts[data-client-id="${CSS.escape(id)}"]`);
+      const dedicated = document.querySelector(`.power-dedicated[data-client-id="${CSS.escape(id)}"]`);
+      const unmetered = document.querySelector(`.power-unmetered[data-client-id="${CSS.escape(id)}"]`);
+      const rent = document.querySelector(`.power-rent[data-client-id="${CSS.escape(id)}"]`);
+      const raw = (watts?.value || '').trim();
+      const value = Number(raw);
+      if (raw !== '' && (!Number.isFinite(value) || value < 0)) {
+        CP.toast(t('fleet.row.bad_watts'), 'error');
+        return;
+      }
+      const rawRent = (rent?.value || '').trim();
+      const rentValue = Number(rawRent);
+      // A number field reads "12,5" as empty, and posting that would clear
+      // the stored rent. badInput is the only sign of it.
+      if (rent?.validity?.badInput || (rawRent !== '' && (!Number.isFinite(rentValue) || rentValue < 0))) {
+        CP.toast(t('fleet.row.bad_rent'), 'error');
+        return;
+      }
+      // Keep an unchanged billing choice out of a watts-only save. Another
+      // tab might have updated it since this row loaded.
+      const data = {
+        [`worker_${id}_watts`]: raw,
+        [`worker_${id}_dedicated`]: dedicated?.checked ? 'true' : 'false',
+      };
+      // Send the rent only when this row changed it. A tab that loaded before
+      // another tab saved a rent must not undo it with a watts-only save.
+      // Clearing the field is a change, so it sends "". A page without the
+      // field sends nothing.
+      // A restored draft can keep the amount and change only the currency.
+      const rentChanged = Boolean(rent) && (rawRent !== (rent.defaultValue || '').trim()
+        || (rawRent !== '' && rent.dataset.rentCurrency !== rent.dataset.savedCurrency));
+      if (rentChanged) data[`worker_${id}_rent`] = rawRent;
+      // The rent goes with the currency its label showed, so it is stored and
+      // read in that unit even if the tariff currency changed since the row loaded.
+      if (rentChanged && rawRent !== '' && rent.dataset.rentCurrency) data[`worker_${id}_rent_currency`] = rent.dataset.rentCurrency;
+      const billingChanged = unmetered && unmetered.checked !== unmetered.defaultChecked;
+      const billedAtFixedPrice = unmetered?.checked ?? false;
+      if (billingChanged) data[`worker_${id}_unmetered`] = billedAtFixedPrice ? 'true' : 'false';
+      powerBtn.disabled = true;
+      pendingWorkerPowerSaves++;
+      try {
+        await CP.api('/api/config', { method: 'POST', body: { data } });
+        // Reads that started before this save carry the previous settings.
+        fleetRequest++;
+        // The saved values are now the loaded ones, so a later save sends the
+        // rent again only if the user changes it again.
+        if (watts) watts.defaultValue = raw;
+        if (rentChanged) {
+          rent.defaultValue = rawRent;
+          rent.dataset.savedCurrency = rent.dataset.rentCurrency;
+        }
+        if (billingChanged) {
+          const draft = unmetered.checked;
+          unmetered.defaultChecked = billedAtFixedPrice;
+          unmetered.checked = draft;
+        }
+        CP.toast(t('fleet.row.saved'), 'success');
+        loadFleetEconomics();
+      } catch (err) {
+        CP.toast(t('fleet.save_failed', { error: err.message }), 'error');
+      } finally {
+        pendingWorkerPowerSaves--;
+        powerBtn.disabled = false;
+      }
+      return;
+    }
+
+    const fenceBtn = e.target.closest('.btn-fence-on');
+    if (fenceBtn) {
+      const id = parseInt(fenceBtn.dataset.workerId, 10);
+      if (!isNaN(id) && !(_fenceSwitch[id] && _fenceSwitch[id].busy)) enableFence(id, fenceBtn.dataset.workerName);
+      return;
+    }
+
+    const unfencedBtn = e.target.closest('.btn-unfenced-redeploy');
+    if (unfencedBtn) {
+      const id = parseInt(unfencedBtn.dataset.workerId, 10);
+      if (!isNaN(id) && !(_fenceSwitch[id] && _fenceSwitch[id].busy)) moveBehindFence(id, unfencedBtn.dataset.slug, unfencedBtn.dataset.service);
+      return;
+    }
+
+    const runtimeBtn = e.target.closest('.btn-layer-runtime');
+    if (runtimeBtn) {
+      const id = parseInt(runtimeBtn.dataset.workerId, 10);
+      if (!isNaN(id) && !(_layerBusy[id] && _layerBusy[id].busy)) {
+        setLayerRuntime(id, runtimeBtn.dataset.slug, runtimeBtn.dataset.service, runtimeBtn.dataset.choice, runtimeBtn.dataset.running === '1');
+      }
+      return;
+    }
+
+    if (e.target.closest('.btn-layers-reload')) {
+      loadFleet();
+      return;
+    }
+
+    const gvBtn = e.target.closest('.btn-gvisor-check');
+    if (gvBtn) {
+      const id = parseInt(gvBtn.dataset.workerId, 10);
+      if (!isNaN(id) && _gvisorCheck[id] !== 'running') checkGvisor(id);
+      return;
+    }
+
+    const copyBtn = e.target.closest('.btn-layer-copy');
+    if (copyBtn) {
+      const box = copyBtn.parentElement.querySelector('.layer-cmd');
+      (async () => {
+        try {
+          if (!navigator.clipboard) throw new Error('clipboard unavailable');
+          await navigator.clipboard.writeText(box.value);
+          CP.toast(t('layers.copied'), 'success');
+        } catch (err) {
+          box.select();
+          CP.toast(t('layers.copy_fallback'), 'warning');
+        }
+      })();
+      return;
+    }
+
+    const isoBtn = e.target.closest('.btn-isolation-check');
+    if (isoBtn) {
+      const id = parseInt(isoBtn.dataset.workerId, 10);
+      if (!isNaN(id) && _isolation[id] !== 'running') checkIsolation(id);
+      return;
+    }
+
+    const btn = e.target.closest('.btn-remove-worker');
+    if (!btn) return;
+    const id = parseInt(btn.dataset.workerId, 10);
+    if (isNaN(id)) return;
+    const name = btn.dataset.workerName;
+    removeWorker(id, name, btn.dataset.workerClient, btn.dataset.workerDesktop === '1');
+  });
+
+  window.copyWorkerEnv = async function() {
+    // Lazily fetch the plaintext key (owner-only reveal endpoint) before copying.
+    await fetchApiKey();
+    const uiUrl = document.getElementById('env-ui-url').textContent;
+    // The key is only worth copying if we actually got one. A failed reveal
+    // leaves _apiKey empty and says why in _apiKeyNote. The old code copied the
+    // literal "(error)" and toasted success, so the user pasted
+    // CASHPILOT_API_KEY=(error) into their compose file and then debugged a
+    // worker that could never enrol (CashPilot-0p4).
+    if (!_apiKey || _apiKey.startsWith('(')) {
+      CP.toast(t('fleet.add.nothing_to_copy', { value: _apiKeyNote || t('fleet.key.as_unset') }), 'error');
+      return;
+    }
+    // The fleet lines are added after CASHPILOT_UI_URL and never replace it:
+    // current workers and Desktop read only the lines they know.
+    const fleetLines = _fleetOpen && _uiKey ? `CASHPILOT_UI_KEY=${_uiKey}\nCASHPILOT_UI_FLEET_URL=${_fleetUrl}\n` : '';
+    const text = `CASHPILOT_UI_URL=${uiUrl}\n${fleetLines}CASHPILOT_API_KEY=${_apiKey}\nCASHPILOT_WORKER_NAME=server-name`;
+    // navigator.clipboard is gated on a SECURE CONTEXT, and docs/fleet.md
+    // documents the normal setup as plain http:// on the LAN. There the object
+    // is undefined, the property access throws inside this async function, and
+    // delegate.js calls it without awaiting -- so the button was simply dead,
+    // with no toast and no explanation, for exactly the multi-server users who
+    // need it most.
+    try {
+      if (!navigator.clipboard) throw new Error('clipboard unavailable');
+      await navigator.clipboard.writeText(text);
+      CP.toast(t('fleet.add.copied'), 'success');
+    } catch (err) {
+      showWorkerEnvFallback(text);
+    }
+  };
+
+  document.getElementById('fleet-workers').addEventListener('change', function(e) {
+    const select = e.target.closest('.layer-default');
+    if (!select) return;
+    const id = parseInt(select.dataset.workerId, 10);
+    if (!isNaN(id)) setLayerDefault(id, select.value);
+  });
+  // A refresh redraws the table; a layers panel the owner opened stays open.
+  document.getElementById('fleet-workers').addEventListener('toggle', function(e) {
+    const panel = e.target.closest && e.target.closest('details.layers');
+    if (!panel) return;
+    if (panel.open) _layersOpen.add(panel.dataset.workerId); else _layersOpen.delete(panel.dataset.workerId);
+  }, true);
+
+  // Selecting the text is the honest fallback: it cannot fail, and it puts the
+  // user one keystroke from the same result.
+  function showWorkerEnvFallback(text) {
+    const box = document.getElementById('worker-env-fallback');
+    if (!box) {
+      CP.toast(t('fleet.add.copy_needs_https'), 'warning');
+      return;
+    }
+    box.style.display = '';
+    box.querySelector('textarea').value = text;
+    box.querySelector('textarea').select();
+    CP.toast(t('fleet.add.copy_selected'), 'warning');
+  }
+
+  // Add a box, new server with a one-time token. The token is in the reply to
+  // the POST and nowhere else: the page shows it once and never asks for it again.
+  (function () {
+    const form = document.getElementById('enroll-form');
+    if (!form) return;
+    const el = id => document.getElementById(id);
+    let current = null;
+    let timer = null;
+    el('enroll-ui-url').value = _loopback ? '' : window.location.origin;
+
+    function stop() { if (timer) { clearTimeout(timer); timer = null; } }
+    function status(text, tone) {
+      const box = el('enroll-status');
+      box.textContent = text;
+      box.className = 'enroll-status' + (tone ? ' is-' + tone : '');
+    }
+    function time(stamp) {
+      const d = new Date(String(stamp).replace(' ', 'T') + 'Z');
+      return isNaN(d) ? String(stamp) : d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    }
+    function showError(message) {
+      const box = el('enroll-error');
+      box.textContent = message;
+      box.hidden = !message;
+    }
+
+    async function poll() {
+      if (!current) return;
+      // "Another server" may show a new token before this reply comes back.
+      // The reply then belongs to a token that is gone from the page.
+      const asked = current;
+      let view;
+      try {
+        view = await CP.api(`/api/fleet/enrollment-tokens/${asked.id}?probe=1`);
+      } catch (err) {
+        if (current !== asked || asked.revoked) return;
+        timer = setTimeout(poll, 10000);
+        return;
+      }
+      if (current !== asked || asked.revoked) return;
+      const w = view.worker;
+      // Only a live token nobody used can be revoked.
+      if (view.state !== 'live') el('enroll-revoke').hidden = true;
+      if (view.state === 'revoked') { status(t('fleet.enroll.status.revoked'), 'muted'); return; }
+      if (!w && view.state === 'expired') { status(t('fleet.enroll.status.expired'), 'warn'); return; }
+      if (!w && view.state === 'used') {
+        // Its server was removed. The token is spent, so nothing can complete it.
+        status(t('fleet.enroll.status.removed'), 'muted');
+        return;
+      }
+      if (!w) { status(t('fleet.enroll.status.waiting')); timer = setTimeout(poll, 5000); return; }
+      if (w.enrollment === 'incomplete') {
+        // Past the confirm window. A server that was off can still confirm the
+        // key it saved, so keep checking, less often.
+        status(t('fleet.enroll.status.incomplete', { name: w.name }), 'warn');
+        timer = setTimeout(poll, 60000);
+        return;
+      }
+      if (w.enrollment !== 'confirmed') {
+        status(t('fleet.enroll.status.joined', { name: w.name }));
+        timer = setTimeout(poll, 5000);
+        return;
+      }
+      if (w.reachable) {
+        status(t('fleet.enroll.status.ready', { name: w.name }), 'ok');
+        loadFleet();
+        return;
+      }
+      status(t('fleet.enroll.status.unreachable', { name: w.name, url: w.url || '', error: w.error || '' }), 'warn');
+      timer = setTimeout(poll, 15000);
+    }
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      showError('');
+      const btn = el('enroll-make');
+      btn.disabled = true;
+      try {
+        current = await CP.api('/api/fleet/enrollment-tokens', {
+          method: 'POST',
+          body: {
+            name: el('enroll-name').value.trim(),
+            ui_url: el('enroll-ui-url').value.trim(),
+            address: el('enroll-address').value.trim(),
+            hostname: el('enroll-hostname').value.trim(),
+            upgrade_mode: el('enroll-mode').value,
+          },
+        });
+      } catch (err) {
+        const field = err.refusal && err.refusal.field;
+        const input = field && el(`enroll-${field.replace('_', '-')}`);
+        if (input) input.focus();
+        showError(err.message || t('fleet.error_word'));
+        btn.disabled = false;
+        return;
+      }
+      btn.disabled = false;
+      el('enroll-command').textContent = current.command;
+      el('enroll-expires').textContent = t('fleet.enroll.expires', { time: time(current.expires_at) });
+      el('enroll-revoke').hidden = false;
+      el('enroll-revoke').disabled = false;
+      form.hidden = true;
+      el('enroll-result').hidden = false;
+      status(t('fleet.enroll.status.waiting'));
+      stop();
+      timer = setTimeout(poll, 5000);
+    });
+
+    el('enroll-copy').addEventListener('click', async function () {
+      const text = el('enroll-command').textContent;
+      try {
+        if (!navigator.clipboard) throw new Error('clipboard unavailable');
+        await navigator.clipboard.writeText(text);
+        CP.toast(t('fleet.add.copied'), 'success');
+      } catch (err) {
+        const range = document.createRange();
+        range.selectNodeContents(el('enroll-command'));
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        CP.toast(t('fleet.add.copy_selected'), 'warning');
+      }
+    });
+
+    el('enroll-revoke').addEventListener('click', async function () {
+      const btn = el('enroll-revoke');
+      if (!current || btn.disabled) return;
+      // As in poll(): "Another server" may show a new token before this answer.
+      const asked = current;
+      btn.disabled = true;
+      try {
+        await CP.api(`/api/fleet/enrollment-tokens/${asked.id}`, { method: 'DELETE' });
+      } catch (err) {
+        // Said even when the panel moved on: the owner asked to cancel that token.
+        CP.toast(t('fleet.enroll.revoke_failed', { error: err.message || t('fleet.error_word') }), 'error');
+        if (current === asked) btn.disabled = false;
+        return;
+      }
+      if (current !== asked) return;
+      // A poll already on its way must not start a new wait for this token.
+      asked.revoked = true;
+      stop();
+      el('enroll-revoke').hidden = true;
+      status(t('fleet.enroll.status.revoked'), 'muted');
+    });
+
+    el('enroll-again').addEventListener('click', function () {
+      stop();
+      current = null;
+      el('enroll-command').textContent = '';
+      el('enroll-result').hidden = true;
+      form.hidden = false;
+      // The dashboard address is the same for the next server; the rest is not.
+      const uiUrl = el('enroll-ui-url').value;
+      form.reset();
+      el('enroll-ui-url').value = uiUrl;
+      el('enroll-name').focus();
+    });
+  })();
+
+  loadApiKeyStatus();
+  loadFleet();
+  fleetTimer = setInterval(loadFleet, 60000);
+})();
+</script>
+
+
+  <script src="/demo/static/js/delegate.js"></script>
+</body>
+</html>
