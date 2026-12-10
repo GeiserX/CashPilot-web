@@ -3,6 +3,7 @@ import Logo from "./Logo.astro";
 import type { Translator } from "../i18n";
 import { docs, repo, feeds, social, CONTACT_EMAIL } from "../lib/links";
 import { getData } from "../data";
+import en from "../i18n/en.json";
 
 interface Props {
   t: Translator;
@@ -10,6 +11,8 @@ interface Props {
 const { t } = Astro.props;
 // The docs page for AI agents is linked only once it is published.
 const { agentsDoc } = await getData();
+// The botnet link stays English until the nightly sync translates it; mark it so.
+const botnetAttrs = t.locale.code !== "en" && t("footer.botnet") === en.footer.botnet ? { lang: "en", dir: "ltr" } : {};
 ---
 <footer class="site-footer">
   <div class="container">
@@ -33,7 +36,7 @@ const { agentsDoc } = await getData();
           <li><a href={t.href("/cash-out/")}>{t("footer.cashOut")}</a></li>
           <li><a href={t.href("/pulse/")}>{t("footer.pulse")}</a></li>
           <li><a href={t.href("/secure-setup/")}>{t("footer.secureSetup")}</a></li>
-          <li><a href={t.href("/is-this-a-botnet/")}>{t("footer.botnet")}</a></li>
+          <li><a href={t.href("/is-this-a-botnet/")} {...botnetAttrs}>{t("footer.botnet")}</a></li>
           {agentsDoc && <li><a href={docs.forAgents}>{t("footer.agents")}</a></li>}
         </ul>
       </nav>
