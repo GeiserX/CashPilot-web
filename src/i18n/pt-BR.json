@@ -996,7 +996,7 @@
       "lan_fence": {
         "title": "Cerca de LAN em instalações novas",
         "body": "Instalações novas isolam os earners da sua LAN, da sua tailnet e de metadados de nuvem. Uma tabela de firewall (nftables, ou iptables onde não há nft) bloqueia RFC1918, CGNAT/tailnet, metadados link-local e o próprio host.",
-        "scope": "Escopo: novas instalações Docker. Uma instalação atualizada cujos earners estão na bridge padrão do Docker continua sem cerca até você ativar o isolamento na página Fleet. Podman e apps sem Docker não têm cerca.",
+        "scope": "Escopo: novas instalações Docker. Uma instalação atualizada cujos earners estão na bridge padrão do Docker fica sem cerca até você ativar o isolamento na página Frota. Um earner que estiver parado nesse momento fica sem cerca até você implantá-lo de novo. Podman e apps fora do Docker não ficam cercados.",
         "test": "Teste a cerca você mesmo pelo painel. Testes automatizados verificam as regras de firewall e o modo de instalação nova.",
         "extra": "Teste a cerca você mesmo pelo painel"
       },
@@ -1015,7 +1015,7 @@
       "encrypted_logins": {
         "title": "Logins criptografados no disco",
         "body": "Credenciais de provedores são criptografadas em repouso com Fernet no banco da UI. Você pode mover a chave para fora da pasta de dados com CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Escopo: credenciais gravadas em disco. Manter senhas fora do docker inspect é opcional via CASHPILOT_EARNER_SECRETS=file.",
+        "scope": "Escopo: credenciais salvas em disco. Manter as senhas dos earners fora do docker inspect é opcional via CASHPILOT_EARNER_SECRETS=file, e os serviços personalizados sempre mantêm as suas no ambiente do contêiner.",
         "test": "Testes verificam persistência da chave, permissões privadas, precedência de chave externa e recusa de inicialização com chave incorreta."
       }
     },
@@ -1024,7 +1024,7 @@
       "lead": "Adicione gVisor ou uma Secure VM com um comando e desfaça da mesma forma. Nada é forçado em instalações existentes.",
       "gvisor": {
         "title": "gVisor (kernel em espaço de usuário por earner)",
-        "body": "Executa cada earner sobre o kernel próprio do gVisor, em espaço de usuário. Assim, um earner que escapar do contêiner encontra o gVisor, não o kernel do seu host. Um comando instala, o painel verifica e um comando remove.",
+        "body": "Roda um earner no kernel próprio do gVisor em espaço de usuário, então um earner que escapa do contêiner encontra o gVisor, não o kernel do seu host. Um comando o instala, mas isso não muda nenhum earner: você escolhe o gVisor por earner ou como padrão do worker. Uma cópia roteada por um dos seus proxies usa o runtime padrão. O painel verifica e um comando remove.",
         "cost": "Custo típico: cerca de 6× a CPU para o mesmo tráfego, com vazão próxima da padrão",
         "scope": "Escopo: Docker no Linux. Não suportado no Unraid ou Docker Desktop.",
         "link": "Ler o guia do gVisor"
@@ -1054,7 +1054,7 @@
       },
       "keyRecovery": {
         "title": "Sem recuperação de chave",
-        "text": "Se você perder sua chave, não conseguimos descriptografar seus dados. Faça backup de /data/.fernet_key, ou do arquivo indicado em CASHPILOT_ENCRYPTION_KEY_FILE."
+        "text": "Se você perder a chave, não conseguimos decifrar seus dados. Faça backup de /data/.fernet_key, do arquivo indicado em CASHPILOT_ENCRYPTION_KEY_FILE ou do valor de CASHPILOT_ENCRYPTION_KEY."
       },
       "multiAccount": {
         "title": "Sem ferramentas multiconta",

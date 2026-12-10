@@ -996,7 +996,7 @@
       "lan_fence": {
         "title": "Yeni kurulumlarda LAN çiti",
         "body": "Yeni kurulumlar kazanç uygulamalarını yerel ağınızdan, tailnet'inizden ve bulut meta verilerinden ayırır. Bir güvenlik duvarı tablosu (nftables, nft yoksa iptables) RFC1918, CGNAT/tailnet, bağlantı-yerel meta verileri ve ana makinenin kendisini düşürür.",
-        "scope": "Kapsam: yeni Docker kurulumları. Kazanç uygulamaları Docker'ın varsayılan köprüsünde duran yükseltilmiş bir kurulum, siz Fleet sayfasından yalıtımı açana kadar çitsiz kalır. Podman ve Docker dışı uygulamalar çitlenmez.",
+        "scope": "Kapsam: yeni Docker kurulumları. Uygulamaları Docker'ın varsayılan köprüsünde duran güncellenmiş bir kurulum, Filo sayfasından yalıtımı açana kadar çitsiz kalır. O anda durdurulmuş bir uygulama, onu yeniden dağıtana kadar çitsiz kalır. Podman ve Docker dışı uygulamalar çitlenmez.",
         "test": "Çiti panodan kendiniz test edin. Otomatik testler güvenlik duvarı kurallarını ve temiz kurulum mod seçimini kontrol eder.",
         "extra": "Çiti panodan kendiniz test edin"
       },
@@ -1015,7 +1015,7 @@
       "encrypted_logins": {
         "title": "Diskinizde şifrelenmiş oturum bilgileri",
         "body": "Sağlayıcı kimlik bilgileri UI veritabanında Fernet ile durağan halde şifrelenir. CASHPILOT_ENCRYPTION_KEY_FILE ile anahtarı veri klasörünün dışına taşıyabilirsiniz.",
-        "scope": "Kapsam: diskte saklanan kimlik bilgileri. Kazanç uygulaması parolalarını docker inspect çıktısından uzak tutmak CASHPILOT_EARNER_SECRETS=file ile isteğe bağlıdır.",
+        "scope": "Kapsam: diskte saklanan kimlik bilgileri. Uygulama parolalarını docker inspect dışında tutmak CASHPILOT_EARNER_SECRETS=file ile isteğe bağlıdır; özel hizmetler kendi parolalarını her zaman kapsayıcı ortamında tutar.",
         "test": "Testler anahtar kalıcılığını, özel dosya izinlerini, harici anahtar önceliğini ve uyumsuz anahtarda başlatmanın reddedilmesini doğrular."
       }
     },
@@ -1024,7 +1024,7 @@
       "lead": "Tek komutla gVisor veya Secure VM ekleyin ve aynı şekilde geri alın. Mevcut kurulumlara hiçbir şey zorlanmaz.",
       "gvisor": {
         "title": "gVisor (her kazanç uygulaması için kullanıcı alanı çekirdeği)",
-        "body": "Her kazanç uygulamasını gVisor'ın kendi kullanıcı alanı çekirdeğinde çalıştırır; böylece konteynerinden kaçan bir kazanç uygulaması ana makinenizin çekirdeğiyle değil, gVisor ile karşılaşır. Tek komutla kurulur, pano onu denetler ve tek komutla kaldırılır.",
+        "body": "Bir uygulamayı gVisor'un kendi kullanıcı alanı çekirdeğinde çalıştırır; böylece kapsayıcısından kaçan bir uygulama ana makinenizin çekirdeğiyle değil gVisor ile karşılaşır. Tek komut onu kurar ama bu hiçbir uygulamayı değiştirmez: gVisor'u uygulama başına ya da worker'ın varsayılanı olarak seçersiniz. Proxy'lerinizden biri üzerinden yönlendirilen bir kopya standart çalışma zamanında çalışır. Panel onu denetler, tek komut kaldırır.",
         "cost": "Tipik maliyet: aynı trafik için yaklaşık 6× CPU, aktarım hızı ise standarda yakın",
         "scope": "Kapsam: Linux üzerinde Docker. Unraid veya Docker Desktop üzerinde desteklenmez.",
         "link": "gVisor kılavuzunu okuyun"
@@ -1054,7 +1054,7 @@
       },
       "keyRecovery": {
         "title": "Anahtar kurtarma yok",
-        "text": "Anahtarınızı kaybederseniz verilerinizi çözemeyiz. /data/.fernet_key dosyasını veya CASHPILOT_ENCRYPTION_KEY_FILE içinde belirtilen dosyayı yedekleyin."
+        "text": "Anahtarınızı kaybederseniz verilerinizi çözemeyiz. /data/.fernet_key dosyasını, CASHPILOT_ENCRYPTION_KEY_FILE içinde adı geçen dosyayı ya da CASHPILOT_ENCRYPTION_KEY değerini yedekleyin."
       },
       "multiAccount": {
         "title": "Çoklu hesap aracı yok",

@@ -1,7 +1,13 @@
 /* Controls that save to an account, which the demo has not got: the theme
    and language pickers, the password form, the power tariff editor and
-   adding a box. The pages show the default theme in English. */
-.avatar-theme, .lang-picker, #change-password-btn, #power-settings, #add-worker { display: none !important; }
+   adding a box. The pages show the default theme in English. There is no
+   session either, so Sign out and the menu's dividers go too. */
+.avatar-theme, .lang-picker, #change-password-btn, #power-settings, #add-worker,
+.avatar-dropdown-divider, form[action="/logout"] { display: none !important; }
+/* A closed dialog is only transparent in the app's stylesheet, so Tab still
+   reaches its fields. Hide it from the keyboard and screen readers too. */
+.modal-overlay:not(.open) { visibility: hidden; transition: opacity 100ms linear, visibility 0s 100ms; }
+.modal-overlay.open { visibility: visible; transition: opacity 100ms linear; }
 #demo-bar {
   position: relative; z-index: 1000;
   display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; align-items: center; justify-content: center;

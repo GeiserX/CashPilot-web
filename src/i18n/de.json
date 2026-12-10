@@ -996,7 +996,7 @@
       "lan_fence": {
         "title": "LAN-Zaun bei Neuinstallationen",
         "body": "Neuinstallationen trennen Earner von deinem LAN, deinem Tailnet und Cloud-Metadaten. Eine Firewall-Tabelle (nftables oder iptables, wo nft fehlt) verwirft RFC1918, CGNAT/Tailnet, Link-Local-Metadaten und den Host selbst.",
-        "scope": "Geltungsbereich: neue Docker-Installationen. Eine aktualisierte Installation, deren Earner im Standard-Bridge-Netz von Docker laufen, bleibt ohne Zaun, bis du die Isolierung auf der Seite „Fleet“ einschaltest. Podman und Nicht-Docker-Apps sind nicht eingezäunt.",
+        "scope": "Geltungsbereich: neue Docker-Installationen. Eine aktualisierte Installation, deren Earner auf Dockers Standard-Bridge laufen, bleibt ohne Zaun, bis du auf der Seite „Fleet“ die Isolation einschaltest. Ein Earner, der in diesem Moment gestoppt ist, bleibt ohne Zaun, bis du ihn neu bereitstellst. Podman und Apps ohne Docker werden nicht abgeschirmt.",
         "test": "Teste den Zaun selbst im Dashboard. Automatisierte Tests prüfen das Firewall-Regelwerk und die Moduswahl bei Neuinstallation.",
         "extra": "Teste den Zaun selbst im Dashboard"
       },
@@ -1015,7 +1015,7 @@
       "encrypted_logins": {
         "title": "Zugangsdaten auf der Platte verschlüsselt",
         "body": "Anbieter-Zugangsdaten werden ruhend mit Fernet in der UI-Datenbank verschlüsselt. Der Schlüssel lässt sich per CASHPILOT_ENCRYPTION_KEY_FILE außerhalb des Datenordners ablegen.",
-        "scope": "Geltungsbereich: gespeicherte Zugangsdaten auf der Platte. Passwörter aus docker inspect fernzuhalten ist per CASHPILOT_EARNER_SECRETS=file optional.",
+        "scope": "Geltungsbereich: gespeicherte Zugangsdaten auf der Festplatte. Passwörter der Earner aus docker inspect herauszuhalten ist optional über CASHPILOT_EARNER_SECRETS=file, und eigene Dienste behalten ihre immer in der Container-Umgebung.",
         "test": "Tests prüfen Schlüsselpersistenz, private Dateirechte, Vorrang externer Schlüssel und Startabbruch bei falschem Schlüssel."
       }
     },
@@ -1024,7 +1024,7 @@
       "lead": "Füge gVisor oder eine Secure VM mit einem Befehl hinzu und mache es genauso rückgängig. Bestehenden Installationen wird nichts aufgezwungen.",
       "gvisor": {
         "title": "gVisor (Userspace-Kernel pro Earner)",
-        "body": "Führt jeden Earner auf dem eigenen Userspace-Kernel von gVisor aus. Ein Earner, der aus seinem Container ausbricht, trifft so auf gVisor, nicht auf den Kernel deines Hosts. Ein Befehl installiert es, das Dashboard prüft es, und ein Befehl entfernt es wieder.",
+        "body": "Führt einen Earner auf gVisors eigenem Kernel im User-Space aus, sodass ein Earner, der aus ihrem Container ausbricht, auf gVisor trifft und nicht auf den Kernel deines Hosts. Ein Befehl installiert es, ändert aber keinen Earner: Du wählst gVisor pro Earner oder als Standard des Workers. Eine Kopie, die über einen deiner Proxys läuft, nutzt die Standard-Runtime. Das Dashboard prüft es, und ein Befehl entfernt es.",
         "cost": "Typische Kosten: etwa 6× so viel CPU bei gleichem Traffic, mit einem Durchsatz nahe am Standard",
         "scope": "Geltungsbereich: Docker unter Linux. Nicht unterstützt auf Unraid oder Docker Desktop.",
         "link": "gVisor-Anleitung lesen"
@@ -1054,7 +1054,7 @@
       },
       "keyRecovery": {
         "title": "Keine Schlüsselwiederherstellung",
-        "text": "Wenn du deinen Schlüssel verlierst, können wir deine Daten nicht entschlüsseln. Sichere /data/.fernet_key oder die Datei, die in CASHPILOT_ENCRYPTION_KEY_FILE angegeben ist."
+        "text": "Wenn du deinen Schlüssel verlierst, können wir deine Daten nicht entschlüsseln. Sichere /data/.fernet_key, die in CASHPILOT_ENCRYPTION_KEY_FILE genannte Datei oder den Wert von CASHPILOT_ENCRYPTION_KEY."
       },
       "multiAccount": {
         "title": "Keine Multi-Account-Tools",

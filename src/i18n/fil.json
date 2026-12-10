@@ -996,7 +996,7 @@
       "lan_fence": {
         "title": "LAN fence sa mga bagong install",
         "body": "Ibinubukod ng mga bagong install ang mga earner mula sa iyong LAN, tailnet, at cloud metadata. Hinaharang ng isang firewall table (nftables, o iptables kung walang nft) ang RFC1918, CGNAT/tailnet, link-local metadata, at ang host mismo.",
-        "scope": "Saklaw: mga bagong install ng Docker. Ang na-upgrade na install na nasa default bridge ng Docker ang mga earner ay mananatiling walang bakod hanggang i-on mo ang isolation mula sa pahinang Fleet. Hindi nababakuran ang Podman at mga non-Docker app.",
+        "scope": "Saklaw: mga bagong install ng Docker. Ang na-upgrade na install na ang mga earner ay nasa default bridge ng Docker ay mananatiling walang bakod hanggang buksan mo ang isolation mula sa pahina ng Fleet. Ang earner na nakahinto sa sandaling iyon ay mananatiling walang bakod hanggang i-deploy mo ito ulit. Hindi binabakuran ang Podman at mga app na hindi Docker.",
         "test": "Subukan mismo ang bakod mula sa dashboard. Sinusuri ng mga awtomatikong test ang firewall ruleset at pagpili ng mode sa bagong install.",
         "extra": "Subukan mismo ang bakod mula sa dashboard"
       },
@@ -1015,7 +1015,7 @@
       "encrypted_logins": {
         "title": "Naka-encrypt na login sa iyong disk",
         "body": "Naka-encrypt ang mga kredensyal ng provider habang nakaimbak gamit ang Fernet sa UI database. Maaari mong ilipat ang susi sa labas ng data folder gamit ang CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Saklaw: mga nakaimbak na kredensyal sa disk. Opsyonal ang pagtatago ng password ng earner mula sa docker inspect gamit ang CASHPILOT_EARNER_SECRETS=file.",
+        "scope": "Saklaw: mga credential na naka-save sa disk. Opsyonal ang pag-iwas ng mga password ng earner sa docker inspect gamit ang CASHPILOT_EARNER_SECRETS=file, at laging nasa environment ng container ang sa mga custom service.",
         "test": "Bineberipika ng mga test ang pananatili ng susi, pribadong permiso, prayoridad ng panlabas na susi, at pagtanggi sa startup kapag hindi tugma ang susi."
       }
     },
@@ -1024,7 +1024,7 @@
       "lead": "Magdagdag ng gVisor o Secure VM sa isang utos, at alisin sa parehong paraan. Walang ipinipilit sa mga kasalukuyang install.",
       "gvisor": {
         "title": "gVisor (user-space kernel bawat earner)",
-        "body": "Pinatatakbo ang bawat earner sa sariling user-space kernel ng gVisor, kaya gVisor ang madaratnan ng earner na makatakas sa container nito, hindi ang kernel ng host mo. Isang utos ang nag-i-install nito, sinusuri ito ng dashboard, at isang utos ang nag-aalis nito.",
+        "body": "Pinapatakbo ang earner sa sariling user-space kernel ng gVisor, kaya ang earner na nakatakas sa container nito ay gVisor ang tatamaan, hindi ang kernel ng host mo. Isang command ang nag-i-install nito, pero walang earner na nababago: pipiliin mo ang gVisor kada earner o bilang default ng worker. Ang kopyang dumadaan sa isa sa mga proxy mo ay tumatakbo sa standard runtime. Sinusuri ito ng dashboard, at isang command ang nag-aalis nito.",
         "cost": "Karaniwang gastos: mga 6× ang CPU para sa parehong trapiko, at halos kapareho ng standard ang throughput",
         "scope": "Saklaw: Docker sa Linux. Hindi suportado sa Unraid o Docker Desktop.",
         "link": "Basahin ang gabay sa gVisor"
@@ -1054,7 +1054,7 @@
       },
       "keyRecovery": {
         "title": "Walang pagbawi ng susi",
-        "text": "Kapag nawala mo ang iyong susi, hindi namin maide-decrypt ang data mo. I-backup ang /data/.fernet_key, o ang file na nakatakda sa CASHPILOT_ENCRYPTION_KEY_FILE."
+        "text": "Kapag nawala ang key mo, hindi namin made-decrypt ang data mo. I-back up ang /data/.fernet_key, ang file na nakasaad sa CASHPILOT_ENCRYPTION_KEY_FILE, o ang value ng CASHPILOT_ENCRYPTION_KEY."
       },
       "multiAccount": {
         "title": "Walang multi-account tooling",

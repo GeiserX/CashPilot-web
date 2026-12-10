@@ -996,7 +996,7 @@
       "lan_fence": {
         "title": "Rào chắn LAN trên bản cài mới",
         "body": "Các bản cài mới cô lập ứng dụng kiếm tiền khỏi mạng LAN, tailnet và siêu dữ liệu đám mây của bạn. Một bảng tường lửa (nftables, hoặc iptables nếu không có nft) chặn RFC1918, CGNAT/tailnet, siêu dữ liệu link-local và chính máy chủ.",
-        "scope": "Phạm vi: bản cài Docker mới. Bản cài nâng cấp có ứng dụng kiếm tiền nằm trên bridge mặc định của Docker sẽ không được rào cho đến khi bạn bật cô lập trên trang Fleet. Podman và ứng dụng ngoài Docker không được rào.",
+        "scope": "Phạm vi: các bản cài Docker mới. Bản cài đã nâng cấp có ứng dụng nằm trên bridge mặc định của Docker vẫn chưa có hàng rào cho đến khi bạn bật cô lập từ trang Đội máy. Ứng dụng đang dừng vào lúc đó vẫn chưa có hàng rào cho đến khi bạn triển khai lại. Podman và ứng dụng ngoài Docker không có hàng rào.",
         "test": "Tự kiểm tra rào chắn từ bảng điều khiển. Các bài kiểm thử tự động kiểm tra bộ quy tắc tường lửa và việc chọn chế độ khi cài mới.",
         "extra": "Tự kiểm tra rào chắn từ bảng điều khiển"
       },
@@ -1015,7 +1015,7 @@
       "encrypted_logins": {
         "title": "Thông tin đăng nhập được mã hóa trên ổ đĩa",
         "body": "Thông tin xác thực nhà cung cấp được mã hóa khi lưu trữ bằng Fernet trong cơ sở dữ liệu giao diện. Bạn có thể chuyển khóa ra ngoài thư mục dữ liệu bằng CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Phạm vi: thông tin xác thực lưu trên ổ đĩa. Việc giữ mật khẩu ứng dụng kiếm tiền khỏi docker inspect là tùy chọn qua CASHPILOT_EARNER_SECRETS=file.",
+        "scope": "Phạm vi: thông tin đăng nhập lưu trên đĩa. Giữ mật khẩu ứng dụng ngoài docker inspect là tùy chọn qua CASHPILOT_EARNER_SECRETS=file, và các dịch vụ tùy chỉnh luôn giữ mật khẩu của chúng trong môi trường container.",
         "test": "Các bài kiểm thử xác minh tính bền vững của khóa, quyền tệp riêng tư, độ ưu tiên khóa ngoài và từ chối khởi động khi khóa không khớp."
       }
     },
@@ -1024,7 +1024,7 @@
       "lead": "Thêm gVisor hoặc Secure VM bằng một lệnh và hoàn tác theo cùng cách. Không ép buộc gì lên các bản cài hiện có.",
       "gvisor": {
         "title": "gVisor (nhân không gian người dùng cho từng ứng dụng)",
-        "body": "Chạy mỗi ứng dụng kiếm tiền trên nhân không gian người dùng riêng của gVisor, nên ứng dụng nào thoát khỏi container sẽ gặp gVisor chứ không phải nhân của máy chủ. Một lệnh để cài đặt, bảng điều khiển kiểm tra nó, và một lệnh để gỡ bỏ.",
+        "body": "Chạy một ứng dụng trên nhân không gian người dùng riêng của gVisor, nên ứng dụng thoát khỏi container sẽ gặp gVisor chứ không phải nhân của máy bạn. Một lệnh cài đặt nó, nhưng việc đó không đổi ứng dụng nào: bạn chọn gVisor cho từng ứng dụng hoặc làm mặc định của worker. Bản sao đi qua một proxy của bạn chạy trên runtime tiêu chuẩn. Bảng điều khiển kiểm tra nó, và một lệnh gỡ nó.",
         "cost": "Chi phí điển hình: khoảng 6× CPU cho cùng lưu lượng, thông lượng gần như bình thường",
         "scope": "Phạm vi: Docker trên Linux. Không hỗ trợ trên Unraid hoặc Docker Desktop.",
         "link": "Đọc hướng dẫn gVisor"
@@ -1054,7 +1054,7 @@
       },
       "keyRecovery": {
         "title": "Không khôi phục khóa",
-        "text": "Nếu bạn mất khóa, chúng tôi không thể giải mã dữ liệu của bạn. Hãy sao lưu /data/.fernet_key, hoặc tệp được chỉ định trong CASHPILOT_ENCRYPTION_KEY_FILE."
+        "text": "Nếu bạn mất khóa, chúng tôi không thể giải mã dữ liệu của bạn. Hãy sao lưu /data/.fernet_key, tệp được nêu trong CASHPILOT_ENCRYPTION_KEY_FILE, hoặc giá trị của CASHPILOT_ENCRYPTION_KEY."
       },
       "multiAccount": {
         "title": "Không công cụ đa tài khoản",

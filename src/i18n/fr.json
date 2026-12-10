@@ -996,7 +996,7 @@
       "lan_fence": {
         "title": "Clôture LAN sur les nouvelles installations",
         "body": "Les nouvelles installations isolent les earners de votre LAN, de votre tailnet et des métadonnées cloud. Une table de pare-feu (nftables, ou iptables si nft est absent) bloque RFC1918, CGNAT/tailnet, les métadonnées link-local et l'hôte lui-même.",
-        "scope": "Portée : nouvelles installations Docker. Une installation mise à jour dont les earners sont sur le bridge par défaut de Docker reste non cloisonnée jusqu'à ce que vous activiez l'isolation depuis la page Fleet. Podman et les apps hors Docker ne sont pas cloisonnés.",
+        "scope": "Portée : nouvelles installations Docker. Une installation mise à jour dont les earners sont sur le bridge par défaut de Docker reste sans clôture jusqu'à ce que vous activiez l'isolation depuis la page Flotte. Un earner arrêté à ce moment-là reste sans clôture jusqu'à son redéploiement. Podman et les applis hors Docker ne sont pas clôturés.",
         "test": "Testez la clôture vous-même depuis le tableau de bord. Les tests automatisés vérifient les règles pare-feu et le mode d'installation neuve.",
         "extra": "Testez la clôture vous-même depuis le tableau de bord"
       },
@@ -1015,7 +1015,7 @@
       "encrypted_logins": {
         "title": "Identifiants chiffrés sur votre disque",
         "body": "Les identifiants des fournisseurs sont chiffrés au repos avec Fernet dans la base de l'UI. Vous pouvez déplacer la clé hors du dossier de données avec CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Portée : identifiants stockés sur disque. Garder les mots de passe hors de docker inspect est optionnel via CASHPILOT_EARNER_SECRETS=file.",
+        "scope": "Portée : identifiants stockés sur disque. Garder les mots de passe des earners hors de docker inspect est optionnel via CASHPILOT_EARNER_SECRETS=file, et les services personnalisés gardent toujours les leurs dans l'environnement du conteneur.",
         "test": "Les tests vérifient la persistance de la clé, les permissions privées, la priorité de la clé externe et le refus au démarrage en cas de clé erronée."
       }
     },
@@ -1024,7 +1024,7 @@
       "lead": "Ajoutez gVisor ou une Secure VM en une commande, et annulez de la même manière. Rien n'est imposé aux installations existantes.",
       "gvisor": {
         "title": "gVisor (noyau en espace utilisateur par earner)",
-        "body": "Exécute chaque earner sur le noyau en espace utilisateur propre à gVisor : un earner qui s'échappe de son conteneur tombe sur gVisor, pas sur le noyau de votre hôte. Une commande l'installe, le tableau de bord le vérifie et une commande le retire.",
+        "body": "Fait tourner un earner sur le noyau en espace utilisateur de gVisor : un earner qui s'échappe de son conteneur tombe sur gVisor, pas sur le noyau de votre machine. Une commande l'installe, mais cela ne change aucun earner : vous choisissez gVisor par earner ou comme valeur par défaut du worker. Une copie qui passe par l'un de vos proxys utilise le runtime standard. Le tableau de bord le vérifie, et une commande le retire.",
         "cost": "Coût typique : environ 6× le CPU pour le même trafic, avec un débit proche du standard",
         "scope": "Portée : Docker sur Linux. Non pris en charge sur Unraid ni Docker Desktop.",
         "link": "Lire le guide gVisor"
@@ -1054,7 +1054,7 @@
       },
       "keyRecovery": {
         "title": "Aucune récupération de clé",
-        "text": "Si vous perdez votre clé, nous ne pouvons pas déchiffrer vos données. Sauvegardez /data/.fernet_key, ou le fichier indiqué dans CASHPILOT_ENCRYPTION_KEY_FILE."
+        "text": "Si vous perdez votre clé, nous ne pouvons pas déchiffrer vos données. Sauvegardez /data/.fernet_key, le fichier indiqué dans CASHPILOT_ENCRYPTION_KEY_FILE ou la valeur de CASHPILOT_ENCRYPTION_KEY."
       },
       "multiAccount": {
         "title": "Aucun outil multi-comptes",

@@ -8,7 +8,7 @@
   const prefix = me.dataset.prefix;
   const frozen = Number(me.dataset.now);
   const pages = { '/': '', '/fleet': 'fleet/', '/catalog': 'catalog/' };
-  const READ_ONLY = 'This is a read-only demo with sample data. Nothing you do here is saved.';
+  const READ_ONLY = 'This is a read-only demo with sample data. Changes to the sample data are not saved.';
 
   // The clock: the time of the export, moving on from there.
   const RealDate = Date;
@@ -33,7 +33,12 @@
     if (method !== 'GET') { notice(READ_ONLY); return json(403, { detail: READ_ONLY }); }
     let all;
     try { all = await answers(); } catch { return json(503, { detail: 'The demo data did not load. Try again.' }); }
-    const key = url.pathname + url.search;
+    let key = url.pathname + url.search;
+    // A usage view asked for before a box is picked shows the box the 7-day view starts on.
+    if (!(key in all) && url.pathname === '/api/usage' && !url.searchParams.has('worker_id')) {
+      const start = all['/api/usage?days=7'];
+      if (start && start.worker_id != null) { url.searchParams.set('worker_id', start.worker_id); key = url.pathname + url.search; }
+    }
     if (!(key in all)) return json(404, { detail: 'Not part of the demo.' });
     const answer = all[key];
     return answer && answer.__status ? json(answer.__status, answer.body) : json(200, answer);
@@ -72,7 +77,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     const bar = document.createElement('div');
     bar.id = 'demo-bar';
-    bar.innerHTML = '<strong>Demo, sample data.</strong> <span>Every box, balance and payout here is invented. Nothing you do is saved.</span> <a href="/download/">Get CashPilotClub</a>';
+    bar.innerHTML = '<strong>Demo, sample data.</strong> <span>Every box, balance and payout here is invented. Changes to the sample data are not saved.</span> <a href="/download/">Get CashPilotClub</a>';
     document.body.prepend(bar);
   });
 })();
