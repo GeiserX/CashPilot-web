@@ -1,0 +1,146 @@
+{
+  "ee2b4bdf3c23": {
+    "en": "Not proven yet. Bandwidth sharing app - $0.10/GB on desktop, $5 minimum via Tremendous",
+    "text": "Aún sin demostrar. App de ancho de banda compartido: $0.10/GB en escritorio, mínimo de $5 vía Tremendous"
+  },
+  "202f098710ea": {
+    "en": "Not proven yet: the only payout reports we found are app-store reviews. Trees App pays for the internet bandwidth your device shares while its app runs. Its help centre gives $0.10 per GB shared on a desktop. Trees Research Inc. sells that bandwidth to its affiliate Proxidize Ltd, which resells it for market research, price comparison and search-results monitoring, and it funds tree planting from qualifying sharing. There is no Docker image and no Linux client, so CashPilotClub cannot deploy it: you install the Windows, macOS or Android app yourself. Only one device per network (IP address) earns. Payouts go through Tremendous from $5, to PayPal, Cash App, Venmo, prepaid cards, gift cards or, in some regions, a bank account.",
+    "text": "Aún sin demostrar: los únicos informes de pagos que encontramos son reseñas en tiendas de apps. Trees App paga por el ancho de banda de internet que comparte tu dispositivo mientras su app está en marcha. Su centro de ayuda da $0.10 por GB compartido en un ordenador. Trees Research Inc. vende ese ancho de banda a su filial Proxidize Ltd, que lo revende para estudios de mercado, comparación de precios y seguimiento de resultados de búsqueda, y financia la plantación de árboles con el uso compartido que cumple los requisitos. No hay imagen de Docker ni cliente para Linux, así que CashPilotClub no puede desplegarla: instalas tú la app de Windows, macOS o Android. Solo genera ingresos un dispositivo por red (dirección IP). Los cobros van a través de Tremendous desde $5, a PayPal, Cash App, Venmo, tarjetas prepago, tarjetas regalo o, en algunas regiones, una cuenta bancaria."
+  },
+  "fe7fd75e4e5d": {
+    "en": "Bandwidth. Trees Research Inc. sells it to its affiliate Proxidize Ltd, which resells access to business customers for uses such as market research, price comparison and search-results monitoring.",
+    "text": "Ancho de banda. Trees Research Inc. lo vende a su filial Proxidize Ltd, que revende el acceso a clientes empresariales para usos como estudios de mercado, comparación de precios y seguimiento de resultados de búsqueda."
+  },
+  "fe752c693600": {
+    "en": "Yes. Your device becomes a node in a proxy network, and websites see Proxidize's customers' traffic as coming from your IP address.",
+    "text": "Sí. Tu dispositivo se convierte en un nodo de una red de proxies, y los sitios web ven el tráfico de los clientes de Proxidize como si viniera de tu dirección IP."
+  },
+  "2dee1894a60a": {
+    "en": "Email, sign-in token, payout method and referral codes; device model, operating system, unique device identifiers, IP address, MAC address and connection metrics; session times, crash logs and diagnostics. Your public IP and a pseudonymous account id (such as a hashed email) go to Proxidize Ltd, and the privacy policy says US state laws may treat this as a sale of personal information. Legal name, date of birth, address, tax and government-ID details are collected where required.",
+    "text": "Correo, token de inicio de sesión, método de pago y códigos de referido; modelo del dispositivo, sistema operativo, identificadores únicos del dispositivo, dirección IP, dirección MAC y métricas de conexión; horas de sesión, registros de fallos y diagnósticos. Tu IP pública y un ID de cuenta seudónimo (como un hash de tu correo) van a Proxidize Ltd, y la política de privacidad dice que las leyes estatales de EE. UU. pueden considerarlo una venta de datos personales. El nombre legal, la fecha de nacimiento, la dirección y los datos fiscales y del documento oficial de identidad se recogen cuando es obligatorio."
+  },
+  "2d283e116ab6": {
+    "en": "Real. Customer traffic exits under your IP, so websites may block you or show security challenges, and your ISP may send abuse notices. The terms warn that some ISPs, landlords and employers restrict bandwidth sharing or proxy use, and make you responsible for following their rules.",
+    "text": "Real. El tráfico de los clientes sale con tu IP, así que los sitios web pueden bloquearte o mostrarte comprobaciones de seguridad, y tu ISP puede enviarte avisos por abuso. Las condiciones advierten de que algunos ISP, caseros y empleadores restringen el ancho de banda compartido o el uso de proxies, y te hacen responsable de cumplir sus normas."
+  },
+  "839cb17f6c30": {
+    "en": "One account per person, 18 or older: no accounts for another person, no duplicate accounts and no sharing or selling an account. Several devices may run under one account, but only one per network (IP address) earns. No self-referrals, bots or purchased accounts for referrals. Devices must be your own or under your control. The terms ban VPNs, virtual machines, emulators, device farms and automated tools used to misrepresent your location, identity, device or traffic. There is nothing to auto-claim: each cash-out is requested by hand.",
+    "text": "Una cuenta por persona, mayor de 18 años: nada de cuentas para otra persona, cuentas duplicadas ni compartir o vender una cuenta. Se pueden usar varios dispositivos con una cuenta, pero solo gana uno por red (dirección IP). Nada de autorreferidos, bots ni cuentas compradas para referidos. Los dispositivos deben ser tuyos o estar bajo tu control. Las condiciones prohíben las VPN, las máquinas virtuales, los emuladores, las granjas de dispositivos y las herramientas automáticas usadas para falsear tu ubicación, identidad, dispositivo o tráfico. No hay nada que reclamar automáticamente: cada cobro se solicita a mano."
+  },
+  "4879e9c95387": {
+    "en": "$5",
+    "text": "$5"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "c3a99b6ac7da": {
+    "en": "$2 sign-up bonus",
+    "text": "Bono de registro de $2"
+  },
+  "5f15c81d3709": {
+    "en": "Each withdrawal pays a processing fee that is not fixed and depends on the method and region.",
+    "text": "Cada retirada paga una comisión de procesamiento que no es fija y depende del método y la región."
+  },
+  "ca0199615ecf": {
+    "en": "The first cash-out is reviewed by hand and takes 1-3 business days.",
+    "text": "El primer cobro se revisa a mano y tarda 1-3 días hábiles."
+  },
+  "c5c494bae662": {
+    "en": "The terms let Trees App withhold, reverse or forfeit rewards for errors, fraud, invalid activity, manipulation or any breach of its terms.",
+    "text": "Las condiciones permiten a Trees App retener, revertir o anular recompensas por errores, fraude, actividad no válida, manipulación o cualquier incumplimiento de sus condiciones."
+  },
+  "955127860665": {
+    "en": "The terms ban VPNs, virtual machines, emulators, device farms and automated tools used to misrepresent a device or location.",
+    "text": "Las condiciones prohíben las VPN, las máquinas virtuales, los emuladores, las granjas de dispositivos y las herramientas automáticas usadas para falsear un dispositivo o una ubicación."
+  },
+  "83ebe5411a98": {
+    "en": "The help centre says each device must be on a different network (IP address), so only one device per network works.",
+    "text": "El centro de ayuda dice que cada dispositivo debe estar en una red distinta (dirección IP), así que solo funciona un dispositivo por red."
+  },
+  "7979c9e8ae4b": {
+    "en": "The terms say Trees App uses customer verification and request logging, but not how Proxidize's customers are checked.",
+    "text": "Las condiciones dicen que Trees App usa verificación de clientes y registro de solicitudes, pero no cómo se verifica a los clientes de Proxidize."
+  },
+  "bf596cb2435b": {
+    "en": "The privacy policy lists device identifiers and the MAC address, sends your IP and a hashed account id to Proxidize Ltd, and says US state laws may treat this as a sale of personal information.",
+    "text": "La política de privacidad enumera los identificadores del dispositivo y la dirección MAC, envía tu IP y un ID de cuenta con hash a Proxidize Ltd, y dice que las leyes estatales de EE. UU. pueden considerarlo una venta de datos personales."
+  },
+  "c8d9ab22da77": {
+    "en": "The terms require any identity or tax information reasonably requested for payouts.",
+    "text": "Las condiciones exigen cualquier dato de identidad o fiscal que se pida razonablemente para los pagos."
+  },
+  "fe2e4895f99b": {
+    "en": "The privacy policy lists government-ID details and sanctions screening where required.",
+    "text": "La política de privacidad incluye datos del documento oficial de identidad y la comprobación de listas de sanciones cuando es obligatorio."
+  },
+  "8aeacd01f0d0": {
+    "en": "The site's llms.txt claims $10-30 a month per device. At the help centre's $0.10/GB that needs 100-300 GB shared a month.",
+    "text": "El llms.txt del sitio asegura $10-30 al mes por dispositivo. A los $0.10/GB del centro de ayuda, eso requiere compartir 100-300 GB al mes."
+  },
+  "d6ad2f615282": {
+    "en": "Several Google Play reviewers say earnings slow down sharply after the first cash-out or near the $5 minimum.",
+    "text": "Varias reseñas de Google Play dicen que las ganancias bajan mucho después del primer cobro o cerca del mínimo de $5."
+  },
+  "f1510b733294": {
+    "en": "The trees.app domain was registered in March 2025.",
+    "text": "El dominio trees.app se registró en marzo de 2025."
+  },
+  "1ea300be239d": {
+    "en": "Several Google Play reviewers say they cashed out between July and December 2026, for example \"already cashed out 7 bucks in one month\" (2 November) and \"made $5 in three days and cashed out\" (18 July).",
+    "text": "Varias reseñas de Google Play dicen que sus autores cobraron entre julio y diciembre de 2026, por ejemplo \"ya he cobrado 7 dólares en un mes\" (2 de noviembre) y \"gané $5 en tres días y los cobré\" (18 de julio)."
+  },
+  "d61def561fa0": {
+    "en": "Cash-outs start at $5 and can go to PayPal, a bank account or gift cards.",
+    "text": "Los cobros empiezan en $5 y pueden ir a PayPal, a una cuenta bancaria o a tarjetas regalo."
+  },
+  "d4b4cac00086": {
+    "en": "The terms name the buyer, Proxidize Ltd, and its customers' uses, such as market research, price comparison and search-results monitoring.",
+    "text": "Las condiciones nombran al comprador, Proxidize Ltd, y los usos de sus clientes, como estudios de mercado, comparación de precios y seguimiento de resultados de búsqueda."
+  },
+  "179bbd1d9e0f": {
+    "en": "The terms name the operator, Trees Research Inc., a Delaware corporation with an address in New York.",
+    "text": "Las condiciones nombran al operador, Trees Research Inc., una sociedad de Delaware con una dirección en Nueva York."
+  },
+  "ccac82830702": {
+    "en": "We read the Google Play and App Store listings and searched Reddit, Trustpilot, AppBrain and review sites. More than ten Google Play reviewers between July and December 2026 say they cashed out. Three describe a problem with a cash-out (one cancelled, one held in review for over a week, one missing until support fixed it), which is rare next to the reports of payouts. We have no payout of our own. Reddit and Trustpilot did not load.",
+    "text": "Leímos las fichas de Google Play y App Store y buscamos en Reddit, Trustpilot, AppBrain y sitios de reseñas. Más de diez reseñas de Google Play entre julio y diciembre de 2026 dicen que cobraron. Tres describen un problema con un cobro (uno cancelado, uno retenido en revisión más de una semana y uno que no llegó hasta que soporte lo arregló), algo poco frecuente frente a los informes de pagos. No tenemos ningún pago propio. Reddit y Trustpilot no cargaron."
+  },
+  "f051925948ae": {
+    "en": "A $5 minimum and PayPal through Tremendous, but the processing fee is not fixed and the first cash-out waits for a manual review.",
+    "text": "Un mínimo de $5 y PayPal a través de Tremendous, pero la comisión de procesamiento no es fija y el primer cobro espera una revisión manual."
+  },
+  "121dd3a2d06a": {
+    "en": "The terms let Trees App withhold, reverse or forfeit rewards for invalid activity or breaches. We found no pattern of bans at cash-out.",
+    "text": "Las condiciones permiten a Trees App retener, revertir o anular recompensas por actividad no válida o por incumplimientos. No encontramos un patrón de bloqueos al cobrar."
+  },
+  "d570ea52551f": {
+    "en": "CashPilotClub does not run Trees App. There is no Docker image and no Linux client, so you install its own Windows, macOS or Android app. The terms name virtual machines and emulators among banned means to misrepresent a device, and only one device per IP earns.",
+    "text": "CashPilotClub no ejecuta Trees App. No hay imagen de Docker ni cliente para Linux, así que instalas su propia app de Windows, macOS o Android. Las condiciones incluyen las máquinas virtuales y los emuladores entre los medios prohibidos para falsear un dispositivo, y solo genera ingresos un dispositivo por IP."
+  },
+  "71299ba30fe1": {
+    "en": "Names the buyer, Proxidize Ltd, and its uses, and says customers are verified, but not how.",
+    "text": "Nombra al comprador, Proxidize Ltd, y sus usos, y dice que los clientes están verificados, pero no cómo."
+  },
+  "eaee2a4a5f52": {
+    "en": "Closed-source app. It collects device identifiers and the MAC address, and passes your IP to Proxidize.",
+    "text": "App de código cerrado. Recoge identificadores del dispositivo y la dirección MAC, y pasa tu IP a Proxidize."
+  },
+  "9c6632175577": {
+    "en": "Sign-in by email code, Google or Apple. The terms reserve identity and tax checks for payouts.",
+    "text": "Inicio de sesión con un código por email, Google o Apple. Las condiciones se reservan comprobaciones de identidad y fiscales para los cobros."
+  },
+  "6f5caadc4c41": {
+    "en": "Trees App answers Google Play reviews, most recently on 7 December 2026. We have no ticket of our own and found no pattern of ticket outcomes.",
+    "text": "Trees App responde a las reseñas de Google Play, la última el 7 de diciembre de 2026. No tenemos ningún ticket propio y no encontramos un patrón en cómo se resuelven los tickets."
+  },
+  "0e55395e7fa7": {
+    "en": "The help centre gives $0.10/GB on desktop. The site's llms.txt claims $10-30 a month per device.",
+    "text": "El centro de ayuda da $0.10/GB en un ordenador. El llms.txt del sitio habla de $10-30 al mes por dispositivo."
+  },
+  "5587ed6338b2": {
+    "en": "Trees Research Inc., a Delaware corporation. The domain dates from March 2025 and the iOS app from July 2026.",
+    "text": "Trees Research Inc., una sociedad de Delaware. El dominio data de marzo de 2025 y la app de iOS de julio de 2026."
+  }
+}

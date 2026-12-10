@@ -1,0 +1,162 @@
+{
+  "8499576f2419": {
+    "en": "Mine Ethereum Classic on an NVIDIA GPU and get account credit in Bitcoin",
+    "text": "Mina Ethereum Classic en una GPU NVIDIA y recibe saldo en Bitcoin en tu cuenta"
+  },
+  "070fc48a5838": {
+    "en": "Mine Ethereum Classic (ETC) with SRBMiner-Multi on one NVIDIA GPU with at least 5 GB of memory. Kryptex converts the rewards to Bitcoin and keeps the balance in your account until you request a withdrawal. Kryptex says ETC mining needs ASICs and calls GPU mining of ETC useless. CashPilotClub has not yet tested the email login with SRBMiner-Multi on this pool.",
+    "text": "Mina Ethereum Classic (ETC) con SRBMiner-Multi en una GPU NVIDIA con al menos 5 GB de memoria. Kryptex convierte las recompensas a Bitcoin y guarda el saldo en tu cuenta hasta que solicitas un retiro. Kryptex dice que la minería de ETC necesita ASIC y considera inútil minar ETC con GPU. CashPilotClub aún no ha probado el inicio de sesión por correo con SRBMiner-Multi en este pool."
+  },
+  "b04a12f6483e": {
+    "en": "compute",
+    "text": "cómputo"
+  },
+  "caefaf3bd998": {
+    "en": "No. SRBMiner-Multi submits mining work to Kryptex Pool.",
+    "text": "No. SRBMiner-Multi envía trabajo de minería a Kryptex Pool."
+  },
+  "0a932e1163a6": {
+    "en": "Kryptex sees your account email, worker name, hashrate and IP address.",
+    "text": "Kryptex ve el correo de tu cuenta, el nombre del worker, el hashrate y la dirección IP."
+  },
+  "6e2ea365730d": {
+    "en": "Some networks and DNS resolvers block mining pool connections.",
+    "text": "Algunas redes y resolutores DNS bloquean las conexiones a pools de minería."
+  },
+  "306380810655": {
+    "en": "Verify your Kryptex account email before mining to it. Kryptex's terms have no rule on several accounts, bots or automation. Its referral FAQ calls inviting yourself fraud. An account with no login or mining for six months can be suspended, and after one year deleted.",
+    "text": "Verifica el correo de tu cuenta de Kryptex antes de minar hacia ella. Las condiciones de Kryptex no tienen ninguna norma sobre varias cuentas, bots o automatización. Sus preguntas frecuentes sobre referidos consideran fraude invitarte a ti mismo. Una cuenta sin inicios de sesión ni minería durante seis meses puede suspenderse, y al cabo de un año eliminarse."
+  },
+  "134616d8ae98": {
+    "en": "0.00001 BTC via Lightning (other methods vary)",
+    "text": "0.00001 BTC por Lightning (otros métodos varían)"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "9b045a2fa40d": {
+    "en": "No bonus, and the referral does not reduce your earnings",
+    "text": "Sin bonificación, y el referido no reduce tus ganancias"
+  },
+  "e685d27abde4": {
+    "en": "Linux amd64, an NVIDIA GPU with at least 5 GB of memory (6 GB or more recommended) and the NVIDIA Container Toolkit",
+    "text": "Linux amd64, una GPU NVIDIA con al menos 5 GB de memoria (se recomiendan 6 GB o más) y NVIDIA Container Toolkit"
+  },
+  "8896f33e3cc8": {
+    "en": "This machine reports a hosting connection. Check your provider's terms before mining. Some providers, including Hetzner Cloud, prohibit it. Check your actual power costs before relying on a profit estimate.",
+    "text": "Esta máquina indica una conexión de hosting. Revisa las condiciones de tu proveedor antes de minar. Algunos proveedores, como Hetzner Cloud, lo prohíben. Comprueba tu coste real de electricidad antes de fiarte de una estimación de beneficios."
+  },
+  "0f6d9f7df580": {
+    "en": "Kryptex says mining Ethereum Classic on graphics cards is useless because of the network's high difficulty.",
+    "text": "Kryptex dice que minar Ethereum Classic con tarjetas gráficas es inútil por la alta dificultad de la red."
+  },
+  "1a40d04b07ad": {
+    "en": "Kryptex can suspend inactive accounts at six months and delete them at one year.",
+    "text": "Kryptex puede suspender las cuentas inactivas a los seis meses y eliminarlas al año."
+  },
+  "05d8f85527c7": {
+    "en": "Withdrawal minimums and fees vary by method.",
+    "text": "Los mínimos y las comisiones de retiro varían según el método."
+  },
+  "f9ca9d75b6e4": {
+    "en": "Kryptex keeps 1% of Ethereum Classic rewards as its pool fee.",
+    "text": "Kryptex se queda con el 1% de las recompensas de Ethereum Classic como comisión del pool."
+  },
+  "ac5a95141277": {
+    "en": "SRBMiner-Multi keeps 0.65% of hashing time on Ethereum Classic as its miner fee.",
+    "text": "SRBMiner-Multi se queda con el 0.65% del tiempo de hash en Ethereum Classic como comisión de minero."
+  },
+  "b2aef0ab418e": {
+    "en": "The miner is closed source, so nobody outside its developer can audit what it runs.",
+    "text": "El minero es de código cerrado, así que nadie fuera de su desarrollador puede auditar lo que ejecuta."
+  },
+  "75c328007375": {
+    "en": "Some hosting providers prohibit cryptocurrency mining.",
+    "text": "Algunos proveedores de hosting prohíben la minería de criptomonedas."
+  },
+  "148c3c69025e": {
+    "en": "The miner sends work to the pool and does not relay anyone else's traffic.",
+    "text": "El minero envía trabajo al pool y no retransmite el tráfico de nadie."
+  },
+  "237bed5d2ca6": {
+    "en": "SRBMiner-Multi uses a published TLS endpoint to submit Ethereum Classic shares to Kryptex Pool.",
+    "text": "SRBMiner-Multi usa un endpoint TLS publicado para enviar los shares de Ethereum Classic a Kryptex Pool."
+  },
+  "464376797028": {
+    "en": "Kryptex pays directly to a mining wallet without requiring a Kryptex account.",
+    "text": "Kryptex paga directamente a una billetera de minería sin exigir una cuenta de Kryptex."
+  },
+  "ca7a556ef722": {
+    "en": "Kryptex documents email confirmation for withdrawals from an auto-convert account.",
+    "text": "Kryptex documenta la confirmación por correo para los retiros desde una cuenta con conversión automática."
+  },
+  "d325c4bfeaf6": {
+    "en": "Kryptex Pool answered our support message in about five hours.",
+    "text": "Kryptex Pool respondió a nuestro mensaje de soporte en unas cinco horas."
+  },
+  "0ecb2a6e1f90": {
+    "en": "xBlock Ventures OÜ identifies itself as the company behind the Kryptex mining platform in a U.S. trademark filing.",
+    "text": "xBlock Ventures OÜ se identifica como la empresa detrás de la plataforma de minería Kryptex en una solicitud de marca registrada en EE. UU."
+  },
+  "3c8d6d513ec6": {
+    "en": "Kryptex opened its mining pools for direct access in August 2022.",
+    "text": "Kryptex abrió sus pools de minería al acceso directo en agosto de 2022."
+  },
+  "6ae2dc47359e": {
+    "en": "Kryptex's ETC payout address sent 1.13015325 ETC to a pool miner on 2026-12-07 (https://etc.blockscout.com/tx/0x089be5d4a772bdab67d6b1e3e0035c54aae7dd3baf890d23654c5d24e8a11e7d), and that miner's pool page lists confirmed payouts every four hours up to 2026-12-09. That shows wallet payouts in ETC only. We found no verifiable report of a Bitcoin withdrawal from account mining of ETC, the mode CashPilotClub runs, and no payout of our own.",
+    "text": "La dirección de pagos ETC de Kryptex envió 1,13015325 ETC a un minero del pool el 2026-12-07 (https://etc.blockscout.com/tx/0x089be5d4a772bdab67d6b1e3e0035c54aae7dd3baf890d23654c5d24e8a11e7d), y la página de ese minero en el pool muestra pagos confirmados cada cuatro horas hasta el 2026-12-09. Eso demuestra pagos a wallet solo en ETC. No encontramos ningún informe verificable de una retirada en Bitcoin desde la minería de ETC con cuenta, el modo que ejecuta CashPilotClub, ni ningún pago propio."
+  },
+  "d443a4d16f43": {
+    "en": "Kryptex holds a BTC balance and charges fees that vary by withdrawal method. Kryptex keeps 1% of rewards as its pool fee, and the miner keeps 0.65% of hashing time.",
+    "text": "Kryptex guarda un saldo en BTC y cobra comisiones que varían según el método de retirada. Kryptex se queda el 1 % de las recompensas como comisión del pool, y el minero se queda el 0,65 % del tiempo de minado."
+  },
+  "cc30ee178310": {
+    "en": "The terms give six months before Kryptex can suspend an inactive account.",
+    "text": "Las condiciones dan seis meses antes de que Kryptex pueda suspender una cuenta inactiva."
+  },
+  "9de25ad2437d": {
+    "en": "The Kryptex terms say nothing about virtual machines, servers or containers. CashPilotClub runs the miner on an owned machine. Check hosting terms before using a VPS.",
+    "text": "Las condiciones de Kryptex no dicen nada de máquinas virtuales, servidores ni contenedores. CashPilotClub ejecuta el minero en una máquina propia. Revisa las condiciones del alojamiento antes de usar un VPS."
+  },
+  "7a90f01b1927": {
+    "en": "Kryptex documents the TLS endpoint where SRBMiner-Multi submits Ethereum Classic shares.",
+    "text": "Kryptex documenta el endpoint TLS al que SRBMiner-Multi envía los shares de Ethereum Classic."
+  },
+  "1a03f9558a80": {
+    "en": "The miner is closed source. Kryptex sees the account email, worker name and IP address.",
+    "text": "El minero es de código cerrado. Kryptex ve el email de la cuenta, el nombre del worker y la dirección IP."
+  },
+  "26f91520d953": {
+    "en": "A direct wallet payout does not require a Kryptex account. Account withdrawals use email confirmation.",
+    "text": "Un pago directo a wallet no requiere una cuenta de Kryptex. Las retiradas desde la cuenta se confirman por email."
+  },
+  "d64f261188ae": {
+    "en": "Kryptex Pool offers direct support. It answered our message the same day.",
+    "text": "Kryptex Pool ofrece soporte directo. Respondió a nuestro mensaje el mismo día."
+  },
+  "500e2ec92dcd": {
+    "en": "Kryptex does not oversell GPU mining of ETC; its own ETC guide calls it useless. Our estimate from the network hashrate, block reward and price on 2026-12-09 is about $0.02 a day for a 60 MH/s card before electricity, so earnings are small for most.",
+    "text": "Kryptex no exagera la minería de ETC con GPU; su propia guía de ETC la llama inútil. Nuestra estimación a partir del hashrate de la red, la recompensa por bloque y el precio del 2026-12-09 es de unos $0.02 al día para una tarjeta de 60 MH/s antes de la electricidad, así que las ganancias son pequeñas para la mayoría."
+  },
+  "7c04ade29cbd": {
+    "en": "Kryptex Pool has operated under its current brand since opening direct access in 2022. Its terms name only Kryptex.com.",
+    "text": "Kryptex Pool opera con su marca actual desde que abrió el acceso directo en 2022. Sus condiciones solo nombran a Kryptex.com."
+  },
+  "5859b93a0ff5": {
+    "en": "Kryptex account email",
+    "text": "Correo de la cuenta de Kryptex"
+  },
+  "3809c99ec5ff": {
+    "en": "The verified email on your Kryptex account.",
+    "text": "El correo verificado de tu cuenta de Kryptex."
+  },
+  "73f1a739a9a5": {
+    "en": "Worker name",
+    "text": "Nombre del worker"
+  },
+  "ec5307c5e6f9": {
+    "en": "Give each machine a distinct name in your Kryptex account. Use up to 32 Latin letters and digits, with no spaces or other characters.",
+    "text": "Dale a cada máquina un nombre distinto en tu cuenta de Kryptex. Usa hasta 32 letras latinas y dígitos, sin espacios ni otros caracteres."
+  }
+}
