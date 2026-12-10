@@ -5,6 +5,7 @@
 import Base from "../../layouts/Base.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { docs, repo } from "../../lib/links";
+import en from "../../i18n/en.json";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
@@ -28,16 +29,22 @@ const incidents = [
   { key: "avast", date: "2026-09-30", url: "https://www.avast.com/c-hidden-risks-of-bandwidth-sharing" },
   { key: "xcpe", date: "2026-11-02", url: "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet" },
 ] as const;
+// Until the nightly sync translates it, a locale's copy of this page is the English
+// text. Mark it as English so screen readers use an English voice; the dates stay
+// in the locale's language. The sync translates every key of the page at once.
+const english = t.locale.code !== "en" && t("botnet.title") === en.botnet.title;
+const enAttrs = english ? { lang: "en", dir: "ltr" } : {};
+const localeAttrs = english ? { lang: t.locale.code, dir: t.locale.dir } : {};
 const list = (key: string) => t.keys(key).map((k) => t(`${key}.${k}`, vars));
 ---
 <Base t={t} route="/is-this-a-botnet/" title={t("botnet.metaTitle")} description={t("botnet.description")}>
   <section class="page-hero">
-    <div class="container">
+    <div class="container" {...enAttrs}>
       <h1>{t("botnet.title")}</h1>
       <p>{t("botnet.lead")}</p>
     </div>
   </section>
-  <div class="container page-body">
+  <div class="container page-body" {...enAttrs}>
     <div class="prose">
       <section aria-labelledby="h-short">
         <h2 id="h-short">{t("botnet.short.title")}</h2>
@@ -80,7 +87,7 @@ const list = (key: string) => t.keys(key).map((k) => t(`${key}.${k}`, vars));
           {
             incidents.map((i) => (
               <tr>
-                <th scope="row"><time datetime={i.date}>{t.date(`${i.date}T00:00:00Z`)}</time></th>
+                <th scope="row"><time datetime={i.date} {...localeAttrs}>{t.date(`${i.date}T00:00:00Z`)}</time></th>
                 <td>{t(`botnet.incidents.items.${i.key}`)}</td>
                 <td><a href={i.url} rel="noopener">{t("botnet.incidents.sourceLabel")}</a></td>
               </tr>

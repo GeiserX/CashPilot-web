@@ -956,7 +956,7 @@
         "fence": "Deja el aislamiento activado. En una instalación actualizada, actívalo desde la página de la flota.",
         "separate": "Ejecuta las apps en una máquina sin nada privado, y nunca en una red de trabajo.",
         "watch": "Vigila tu conexión. Si tu IP acaba en listas de bloqueo o tu proveedor se queja, para las apps de ancho de banda.",
-        "stop": "Puedes parar cualquier app desde el panel, o pararlo todo con <code>docker compose down</code>."
+        "stop": "Para cada app desde el panel. <code>docker compose down</code> solo para CashPilotClub, y las apps que desplegó siguen funcionando."
       }
     },
     "report": {
