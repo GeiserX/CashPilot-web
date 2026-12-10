@@ -766,7 +766,7 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilotClub na ang bagong pangalan ng CashPilot.",
-    "botnet": "Is this a botnet?"
+    "botnet": "Botnet ba ito?"
   },
   "categories": {
     "bandwidth": "Bandwidth sharing",
@@ -895,73 +895,73 @@
     }
   },
   "botnet": {
-    "metaTitle": "Is CashPilotClub a botnet? What these apps do, and the 2026 incidents",
-    "description": "A plain answer with sources: what bandwidth-sharing apps do, what CashPilotClub's isolation does and does not do, and the 2026 botnet cases that named proxy providers.",
-    "title": "Is this a botnet?",
-    "lead": "No. But it is a fair question, and the long answer matters. This page says what these apps do, what CashPilotClub protects and what it cannot protect, and which 2026 incidents involved the same kind of software. Every claim links to its source.",
+    "metaTitle": "Botnet ba ang CashPilotClub? Ano ang ginagawa ng mga app na ito, at ang mga insidente noong 2026",
+    "description": "Isang tuwirang sagot na may mga source: ano ang ginagawa ng mga bandwidth-sharing app, ano ang ginagawa at hindi ginagawa ng isolation ng CashPilotClub, at ang mga kaso ng botnet noong 2026 na nagbanggit ng mga proxy provider.",
+    "title": "Botnet ba ito?",
+    "lead": "Hindi. Pero makatwiran ang tanong, at mahalaga ang mahabang sagot. Sinasabi ng page na ito kung ano ang ginagawa ng mga app na ito, kung ano ang pinoprotektahan ng CashPilotClub at kung ano ang hindi nito kayang protektahan, at kung aling mga insidente noong 2026 ang may kinalaman sa parehong uri ng software. Naka-link sa source nito ang bawat pahayag.",
     "short": {
-      "title": "The short answer",
-      "p1": "A botnet runs on devices whose owners did not agree to it. CashPilotClub runs only on machines you own, only the apps you choose, and only after you install it yourself. You can stop or remove every app at any time.",
-      "p2": "But the bandwidth-sharing apps in the catalog do let strangers send internet traffic through your connection. In 2026, criminals built botnets out of the same kind of proxy software, and some of those cases named providers that CashPilotClub supports. You should know this before you start."
+      "title": "Ang maikling sagot",
+      "p1": "Tumatakbo ang botnet sa mga device na hindi pinayagan ng mga may-ari nito. Tumatakbo lang ang CashPilotClub sa mga makinang pag-aari mo, ang mga app lang na pinili mo, at pagkatapos mo lang itong i-install mismo. Puwede mong ihinto o alisin ang bawat app anumang oras.",
+      "p2": "Pero ang mga bandwidth-sharing app sa katalogo ay talagang nagpapahintulot sa mga estranghero na magpadaan ng internet traffic sa koneksyon mo. Noong 2026, gumawa ang mga kriminal ng mga botnet mula sa parehong uri ng proxy software, at may ilan sa mga kasong iyon na nagbanggit ng mga provider na sinusuportahan ng CashPilotClub. Dapat mo itong malaman bago ka magsimula."
     },
     "what": {
-      "title": "What these apps do",
-      "p1": "A bandwidth-sharing app sells part of your internet connection to a proxy company. The company's customers then send web traffic that leaves from your IP address. The provider pays you for the traffic, and it decides who those customers are.",
-      "p2": "Other apps in the catalog rent out disk space, GPU or CPU time, or mine cryptocurrency. They use your hardware, but they do not send other people's web traffic from your IP address."
+      "title": "Ano ang ginagawa ng mga app na ito",
+      "p1": "Ibinebenta ng isang bandwidth-sharing app ang bahagi ng internet connection mo sa isang proxy company. Pagkatapos, nagpapadala ang mga customer ng kompanya ng web traffic na lumalabas mula sa IP address mo. Binabayaran ka ng provider para sa traffic, at ito ang nagpapasya kung sino ang mga customer na iyon.",
+      "p2": "Ang ibang app sa katalogo ay nagpapaupa ng disk space, oras ng GPU o CPU, o nagmimina ng cryptocurrency. Ginagamit nila ang hardware mo, pero hindi sila nagpapadala ng web traffic ng ibang tao mula sa IP address mo."
     },
     "does": {
-      "title": "What CashPilotClub does",
+      "title": "Ano ang ginagawa ng CashPilotClub",
       "items": {
-        "consent": "You install it, you pick each app, and you can stop each app from the dashboard. Nothing installs itself, and nothing runs on a device you did not set up.",
-        "noSdk": "It starts each provider's own app in its own container. It embeds no proxy SDK in other software, and it refuses providers that pay only through an SDK. The <a href=\"{discontinuedUrl}\">discontinued services</a> page lists the ones it refused.",
-        "lockedDown": "Each app runs with every Linux capability dropped except the ones the catalog grants, with no new privileges and a process limit. Privileged containers are refused. Catalog images are pinned by digest. <a href=\"{defaultsUrl}\">Security defaults</a>.",
-        "fence": "On new Docker installs, a firewall fence keeps the apps off your home network: they reach the internet, but not your router, your other devices or your tailnet. An upgraded install turns it on from the fleet page. Podman is not fenced. <a href=\"{isolationUrl}\">How the fence works</a>.",
-        "open": "The code is open source under GPL-3.0, sends no telemetry, and takes no fee from your earnings."
+        "consent": "Ikaw ang nag-i-install nito, ikaw ang pumipili ng bawat app, at puwede mong ihinto ang bawat app mula sa dashboard. Walang nag-i-install nang kusa, at walang tumatakbo sa device na hindi mo na-set up.",
+        "noSdk": "Sinisimulan nito ang sariling app ng bawat provider sa sarili nitong container. Hindi ito naglalagay ng anumang proxy SDK sa ibang software, at tinatanggihan nito ang mga provider na nagbabayad lang sa pamamagitan ng SDK. Nakalista sa page ng <a href=\"{discontinuedUrl}\">mga itinigil na serbisyo</a> ang mga tinanggihan nito.",
+        "lockedDown": "Tumatakbo ang bawat app nang naka-drop ang lahat ng Linux capability maliban sa mga ibinibigay ng katalogo, nang walang bagong privilege, at may limit sa bilang ng process. Tinatanggihan ang mga privileged container. Naka-pin ayon sa digest ang mga image ng katalogo. <a href=\"{defaultsUrl}\">Mga security default</a>.",
+        "fence": "Sa mga bagong install ng Docker, inilalayo ng isang firewall na bakod ang mga app sa home network mo: naaabot nila ang internet, pero hindi ang router mo, ang iba mong device o ang tailnet mo. Sa na-upgrade na install, ino-on ito mula sa page ng fleet. Walang bakod ang Podman. <a href=\"{isolationUrl}\">Paano gumagana ang bakod</a>.",
+        "open": "Open source ang code sa ilalim ng GPL-3.0, walang ipinapadalang telemetry, at walang kinukuhang bayad mula sa kita mo."
       }
     },
     "doesNot": {
-      "title": "What CashPilotClub cannot do",
+      "title": "Ano ang hindi kayang gawin ng CashPilotClub",
       "items": {
-        "traffic": "It cannot see or filter the traffic that a provider's customers send through your connection. The provider controls that. If a customer misuses the service, the traffic still leaves from your IP address.",
-        "reputation": "The fence protects your home network, not your IP address. Your IP can land on blocklists, websites can show you more CAPTCHAs, and your internet provider may object.",
-        "vouch": "It cannot vouch for a provider's business or customers. The catalog shows ratings and risk notes, but they are no guarantee.",
-        "kernel": "The apps share your machine's kernel. A flaw in the kernel or in Docker could let an app escape its container. gVisor or a separate VM adds a layer, at a cost in speed. <a href=\"{threatUrl}\">Threat model</a>."
+        "traffic": "Hindi nito nakikita o nasasala ang traffic na ipinapadaan ng mga customer ng isang provider sa koneksyon mo. Ang provider ang may kontrol doon. Kung inabuso ng isang customer ang serbisyo, lalabas pa rin ang traffic mula sa IP address mo.",
+        "reputation": "Pinoprotektahan ng bakod ang home network mo, hindi ang IP address mo. Puwedeng mapunta ang IP mo sa mga blocklist, puwedeng magpakita sa iyo ng mas maraming CAPTCHA ang mga website, at puwedeng tumutol ang internet provider mo.",
+        "vouch": "Hindi nito kayang managot para sa negosyo o mga customer ng isang provider. Nagpapakita ang katalogo ng mga rating at tala sa panganib, pero hindi garantiya ang mga ito.",
+        "kernel": "Iisang kernel ng makina mo ang ginagamit ng mga app. Ang isang depekto sa kernel o sa Docker ay puwedeng magpalabas sa isang app mula sa container nito. Nagdaragdag ng isang layer ang gVisor o hiwalay na VM, kapalit ng bilis. <a href=\"{threatUrl}\">Threat model</a>."
       }
     },
     "incidents": {
-      "title": "Known incidents in 2026",
-      "lead": "These reports are about botnets and the proxy networks that sold access to them. None of them says that a provider CashPilotClub supports ran a botnet. Some name providers that CashPilotClub supports and earns referral commissions from, so we list them here.",
-      "caption": "Botnet and proxy incidents in 2026, with sources",
-      "date": "Date",
-      "event": "What happened",
+      "title": "Mga kilalang insidente noong 2026",
+      "lead": "Tungkol ang mga ulat na ito sa mga botnet at sa mga proxy network na nagbenta ng access sa mga ito. Wala sa mga ito ang nagsasabing nagpatakbo ng botnet ang isang provider na sinusuportahan ng CashPilotClub. May ilan na nagbabanggit ng mga provider na sinusuportahan ng CashPilotClub at pinagkakakitaan nito ng referral commission, kaya inilista namin sila rito.",
+      "caption": "Mga insidente ng botnet at proxy noong 2026, kasama ang mga source",
+      "date": "Petsa",
+      "event": "Ano ang nangyari",
       "source": "Source",
       "items": {
-        "kimwolf": "The Kimwolf botnet used residential proxy networks to reach devices inside the home networks of proxy users.",
-        "ipidea": "Google disrupted IPIDEA, one of the largest residential proxy networks. Google warned users to be wary of apps that pay for unused bandwidth. The malware samples included PacketShare, a proxy app CashPilotClub no longer supports.",
-        "ic3": "The FBI listed passive income schemes, apps that pay for your internet bandwidth, among the ways criminals get residential IP addresses.",
-        "netnut": "The FBI and IRS-CI seized the domains of the NetNut proxy platform, which researchers tied to the Popa botnet of at least two million devices.",
-        "avast": "Gen, the company behind Avast, counted 20.8 million blocked attacks on Windows computers linked to residential proxy traffic from January to mid-September 2026, and warned that internet providers often forbid reselling a home connection.",
-        "xcpe": "Google and partners took down the XCPE botnet of more than 1.3 million TV boxes. The malware loaded the proxy SDKs of Honeygain (AppSalt), Traffmonetizer and EarnFM, and turned on Honeygain's SDK consent flag without asking the owner. CashPilotClub supports all three providers and earns referral commissions from them."
+        "kimwolf": "Gumamit ang Kimwolf botnet ng mga residential proxy network para maabot ang mga device sa loob ng mga home network ng mga gumagamit ng proxy.",
+        "ipidea": "Ginambala ng Google ang IPIDEA, isa sa pinakamalalaking residential proxy network. Nagbabala ang Google sa mga user na mag-ingat sa mga app na nagbabayad para sa hindi nagagamit na bandwidth. Kasama sa mga sample ng malware ang PacketShare, isang proxy app na hindi na sinusuportahan ng CashPilotClub.",
+        "ic3": "Inilista ng FBI ang mga passive income scheme, mga app na nagbabayad para sa internet bandwidth mo, sa mga paraan ng mga kriminal para makakuha ng mga residential IP address.",
+        "netnut": "Kinumpiska ng FBI at IRS-CI ang mga domain ng NetNut proxy platform, na iniugnay ng mga researcher sa Popa botnet na may hindi bababa sa dalawang milyong device.",
+        "avast": "Nagbilang ang Gen, ang kompanya sa likod ng Avast, ng 20.8 milyong na-block na atake sa mga Windows computer na konektado sa residential proxy traffic mula Enero hanggang kalagitnaan ng Setyembre 2026, at nagbabala na madalas ipagbawal ng mga internet provider ang muling pagbebenta ng home connection.",
+        "xcpe": "Pinabagsak ng Google at mga partner ang XCPE botnet na may mahigit 1.3 milyong TV box. Nilo-load ng malware ang mga proxy SDK ng Honeygain (AppSalt), Traffmonetizer at EarnFM, at in-on nito ang SDK consent flag ng Honeygain nang hindi tinatanong ang may-ari. Sinusuportahan ng CashPilotClub ang tatlong provider na ito at kumikita ito ng referral commission mula sa kanila."
       },
-      "sourceLabel": "Read the report"
+      "sourceLabel": "Basahin ang ulat"
     },
     "terms": {
-      "title": "Risks the providers list themselves",
-      "p1": "Honeygain's own <a href=\"{honeygainUrl}\">terms of use</a> warn that your internet provider may treat sharing as a breach of its terms and may throttle, suspend or terminate your service, and that your IP address may be added to third-party blocklists. Other providers say similar things. CashPilotClub shows these ISP risk notes in its catalog."
+      "title": "Mga panganib na inilista mismo ng mga provider",
+      "p1": "Nagbababala mismo ang <a href=\"{honeygainUrl}\">terms of use</a> ng Honeygain na puwedeng ituring ng internet provider mo ang sharing bilang paglabag sa mga tuntunin nito at puwede nitong i-throttle, suspindihin o tapusin ang serbisyo mo, at na puwedeng maidagdag ang IP address mo sa mga third-party blocklist. Ganito rin ang sinasabi ng ibang provider. Ipinapakita ng CashPilotClub ang mga tala sa panganib sa ISP na ito sa katalogo nito."
     },
     "you": {
-      "title": "What you can do",
+      "title": "Ano ang puwede mong gawin",
       "items": {
-        "read": "Read your internet provider's terms and each app's terms before you start.",
-        "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
-        "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
-        "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
-        "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
+        "read": "Basahin ang mga tuntunin ng internet provider mo at ng bawat app bago ka magsimula.",
+        "fence": "Panatilihing naka-on ang bakod. Sa na-upgrade na install, i-on ito mula sa page ng fleet.",
+        "separate": "Patakbuhin ang mga app sa makinang walang anumang pribadong laman, at huwag kailanman sa network ng trabaho.",
+        "watch": "Bantayan ang iyong koneksyon. Kapag napunta ang IP mo sa mga blocklist o nagreklamo ang internet provider mo, ihinto ang mga bandwidth app.",
+        "stop": "Ihinto ang bawat app mula sa dashboard. Ang <code>docker compose down</code> ay humihinto lang sa CashPilotClub mismo, at patuloy na tatakbo ang mga app na na-deploy nito."
       }
     },
     "report": {
-      "title": "Found a problem?",
-      "p1": "If you find a security issue in CashPilotClub, report it privately through a <a href=\"{advisoryUrl}\">GitHub security advisory</a>. For questions, use <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+      "title": "May nakitang problema?",
+      "p1": "Kung may makita kang security issue sa CashPilotClub, i-report ito nang pribado sa pamamagitan ng <a href=\"{advisoryUrl}\">GitHub security advisory</a>. Para sa mga tanong, gamitin ang <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     }
   }
 }

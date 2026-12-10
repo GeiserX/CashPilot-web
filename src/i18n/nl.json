@@ -766,7 +766,7 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot heet nu CashPilotClub.",
-    "botnet": "Is this a botnet?"
+    "botnet": "Is dit een botnet?"
   },
   "categories": {
     "bandwidth": "Bandbreedte delen",
@@ -895,73 +895,73 @@
     }
   },
   "botnet": {
-    "metaTitle": "Is CashPilotClub a botnet? What these apps do, and the 2026 incidents",
-    "description": "A plain answer with sources: what bandwidth-sharing apps do, what CashPilotClub's isolation does and does not do, and the 2026 botnet cases that named proxy providers.",
-    "title": "Is this a botnet?",
-    "lead": "No. But it is a fair question, and the long answer matters. This page says what these apps do, what CashPilotClub protects and what it cannot protect, and which 2026 incidents involved the same kind of software. Every claim links to its source.",
+    "metaTitle": "Is CashPilotClub een botnet? Wat deze apps doen, en de incidenten van 2026",
+    "description": "Een eerlijk antwoord met bronnen: wat apps voor het delen van bandbreedte doen, wat de isolatie van CashPilotClub wel en niet doet, en de botnetzaken uit 2026 waarin proxyaanbieders werden genoemd.",
+    "title": "Is dit een botnet?",
+    "lead": "Nee. Maar het is een terechte vraag, en het lange antwoord doet ertoe. Deze pagina legt uit wat deze apps doen, wat CashPilotClub beschermt en wat het niet kan beschermen, en bij welke incidenten in 2026 hetzelfde soort software betrokken was. Elke bewering linkt naar de bron.",
     "short": {
-      "title": "The short answer",
-      "p1": "A botnet runs on devices whose owners did not agree to it. CashPilotClub runs only on machines you own, only the apps you choose, and only after you install it yourself. You can stop or remove every app at any time.",
-      "p2": "But the bandwidth-sharing apps in the catalog do let strangers send internet traffic through your connection. In 2026, criminals built botnets out of the same kind of proxy software, and some of those cases named providers that CashPilotClub supports. You should know this before you start."
+      "title": "Het korte antwoord",
+      "p1": "Een botnet draait op apparaten waarvan de eigenaars daar niet mee hebben ingestemd. CashPilotClub draait alleen op machines die van jou zijn, alleen met de apps die jij kiest, en pas nadat je het zelf hebt geïnstalleerd. Je kunt elke app op elk moment stoppen of verwijderen.",
+      "p2": "Maar met de apps voor het delen van bandbreedte in de catalogus kunnen vreemden wel internetverkeer via je verbinding sturen. In 2026 bouwden criminelen botnets met hetzelfde soort proxysoftware, en in sommige van die zaken werden aanbieders genoemd die CashPilotClub ondersteunt. Dat moet je weten voordat je begint."
     },
     "what": {
-      "title": "What these apps do",
-      "p1": "A bandwidth-sharing app sells part of your internet connection to a proxy company. The company's customers then send web traffic that leaves from your IP address. The provider pays you for the traffic, and it decides who those customers are.",
-      "p2": "Other apps in the catalog rent out disk space, GPU or CPU time, or mine cryptocurrency. They use your hardware, but they do not send other people's web traffic from your IP address."
+      "title": "Wat deze apps doen",
+      "p1": "Een app voor het delen van bandbreedte verkoopt een deel van je internetverbinding aan een proxybedrijf. De klanten van dat bedrijf sturen dan webverkeer dat vanaf jouw IP-adres naar buiten gaat. De aanbieder betaalt je voor het verkeer en bepaalt wie die klanten zijn.",
+      "p2": "Andere apps in de catalogus verhuren schijfruimte, GPU- of CPU-tijd, of minen cryptovaluta. Ze gebruiken je hardware, maar sturen geen webverkeer van anderen vanaf jouw IP-adres."
     },
     "does": {
-      "title": "What CashPilotClub does",
+      "title": "Wat CashPilotClub doet",
       "items": {
-        "consent": "You install it, you pick each app, and you can stop each app from the dashboard. Nothing installs itself, and nothing runs on a device you did not set up.",
-        "noSdk": "It starts each provider's own app in its own container. It embeds no proxy SDK in other software, and it refuses providers that pay only through an SDK. The <a href=\"{discontinuedUrl}\">discontinued services</a> page lists the ones it refused.",
-        "lockedDown": "Each app runs with every Linux capability dropped except the ones the catalog grants, with no new privileges and a process limit. Privileged containers are refused. Catalog images are pinned by digest. <a href=\"{defaultsUrl}\">Security defaults</a>.",
-        "fence": "On new Docker installs, a firewall fence keeps the apps off your home network: they reach the internet, but not your router, your other devices or your tailnet. An upgraded install turns it on from the fleet page. Podman is not fenced. <a href=\"{isolationUrl}\">How the fence works</a>.",
-        "open": "The code is open source under GPL-3.0, sends no telemetry, and takes no fee from your earnings."
+        "consent": "Je installeert het zelf, je kiest elke app, en je kunt elke app stoppen vanuit het dashboard. Niets installeert zichzelf, en niets draait op een apparaat dat je niet zelf hebt ingericht.",
+        "noSdk": "Het start de eigen app van elke aanbieder in een eigen container. Het bouwt geen proxy-SDK in andere software in, en het weigert aanbieders die alleen via een SDK betalen. De pagina <a href=\"{discontinuedUrl}\">stopgezette diensten</a> vermeldt welke het heeft geweigerd.",
+        "lockedDown": "Elke app draait zonder Linux-capabilities, behalve de capabilities die de catalogus toekent, zonder nieuwe privileges en met een proceslimiet. Containers met privileges worden geweigerd. Images uit de catalogus zijn vastgezet op digest. <a href=\"{defaultsUrl}\">Standaardbeveiligingsinstellingen</a>.",
+        "fence": "Bij nieuwe Docker-installaties houdt een firewall-afscherming de apps weg van je thuisnetwerk: ze bereiken het internet, maar niet je router, je andere apparaten of je tailnet. Bij een bijgewerkte installatie zet je de afscherming aan via de vlootpagina. Podman wordt niet afgeschermd. <a href=\"{isolationUrl}\">Hoe de afscherming werkt</a>.",
+        "open": "De code is open source onder GPL-3.0, verstuurt geen telemetrie en rekent geen vergoeding over je inkomsten."
       }
     },
     "doesNot": {
-      "title": "What CashPilotClub cannot do",
+      "title": "Wat CashPilotClub niet kan",
       "items": {
-        "traffic": "It cannot see or filter the traffic that a provider's customers send through your connection. The provider controls that. If a customer misuses the service, the traffic still leaves from your IP address.",
-        "reputation": "The fence protects your home network, not your IP address. Your IP can land on blocklists, websites can show you more CAPTCHAs, and your internet provider may object.",
-        "vouch": "It cannot vouch for a provider's business or customers. The catalog shows ratings and risk notes, but they are no guarantee.",
-        "kernel": "The apps share your machine's kernel. A flaw in the kernel or in Docker could let an app escape its container. gVisor or a separate VM adds a layer, at a cost in speed. <a href=\"{threatUrl}\">Threat model</a>."
+        "traffic": "Het kan het verkeer dat de klanten van een aanbieder via je verbinding sturen niet zien of filteren. Dat bepaalt de aanbieder. Als een klant de dienst misbruikt, gaat het verkeer nog steeds vanaf jouw IP-adres naar buiten.",
+        "reputation": "De afscherming beschermt je thuisnetwerk, niet je IP-adres. Je IP-adres kan op blokkeerlijsten belanden, websites kunnen je vaker CAPTCHA's tonen, en je internetprovider kan bezwaar maken.",
+        "vouch": "Het kan niet instaan voor het bedrijf of de klanten van een aanbieder. De catalogus toont beoordelingen en risico-opmerkingen, maar die zijn geen garantie.",
+        "kernel": "De apps delen de kernel van je machine. Door een fout in de kernel of in Docker zou een app uit zijn container kunnen ontsnappen. gVisor of een aparte VM voegt een extra laag toe, ten koste van snelheid. <a href=\"{threatUrl}\">Dreigingsmodel</a>."
       }
     },
     "incidents": {
-      "title": "Known incidents in 2026",
-      "lead": "These reports are about botnets and the proxy networks that sold access to them. None of them says that a provider CashPilotClub supports ran a botnet. Some name providers that CashPilotClub supports and earns referral commissions from, so we list them here.",
-      "caption": "Botnet and proxy incidents in 2026, with sources",
-      "date": "Date",
-      "event": "What happened",
-      "source": "Source",
+      "title": "Bekende incidenten in 2026",
+      "lead": "Deze rapporten gaan over botnets en de proxynetwerken die toegang daartoe verkochten. Geen ervan zegt dat een aanbieder die CashPilotClub ondersteunt een botnet heeft gerund. Sommige noemen aanbieders die CashPilotClub ondersteunt en waarvan het doorverwijzingscommissies ontvangt, daarom vermelden we ze hier.",
+      "caption": "Botnet- en proxy-incidenten in 2026, met bronnen",
+      "date": "Datum",
+      "event": "Wat er gebeurde",
+      "source": "Bron",
       "items": {
-        "kimwolf": "The Kimwolf botnet used residential proxy networks to reach devices inside the home networks of proxy users.",
-        "ipidea": "Google disrupted IPIDEA, one of the largest residential proxy networks. Google warned users to be wary of apps that pay for unused bandwidth. The malware samples included PacketShare, a proxy app CashPilotClub no longer supports.",
-        "ic3": "The FBI listed passive income schemes, apps that pay for your internet bandwidth, among the ways criminals get residential IP addresses.",
-        "netnut": "The FBI and IRS-CI seized the domains of the NetNut proxy platform, which researchers tied to the Popa botnet of at least two million devices.",
-        "avast": "Gen, the company behind Avast, counted 20.8 million blocked attacks on Windows computers linked to residential proxy traffic from January to mid-September 2026, and warned that internet providers often forbid reselling a home connection.",
-        "xcpe": "Google and partners took down the XCPE botnet of more than 1.3 million TV boxes. The malware loaded the proxy SDKs of Honeygain (AppSalt), Traffmonetizer and EarnFM, and turned on Honeygain's SDK consent flag without asking the owner. CashPilotClub supports all three providers and earns referral commissions from them."
+        "kimwolf": "Het Kimwolf-botnet gebruikte residentiële proxynetwerken om apparaten binnen de thuisnetwerken van proxygebruikers te bereiken.",
+        "ipidea": "Google verstoorde IPIDEA, een van de grootste residentiële proxynetwerken. Google waarschuwde gebruikers op hun hoede te zijn voor apps die betalen voor ongebruikte bandbreedte. Tot de malwaresamples behoorde PacketShare, een proxy-app die CashPilotClub niet langer ondersteunt.",
+        "ic3": "De FBI noemde regelingen voor passief inkomen, apps die betalen voor je internetbandbreedte, als een van de manieren waarop criminelen aan residentiële IP-adressen komen.",
+        "netnut": "De FBI en IRS-CI namen de domeinen van het proxyplatform NetNut in beslag, dat onderzoekers in verband brachten met het Popa-botnet van ten minste twee miljoen apparaten.",
+        "avast": "Gen, het bedrijf achter Avast, telde van januari tot half september 2026 20,8 miljoen geblokkeerde aanvallen op Windows-computers die verband hielden met residentieel proxyverkeer, en waarschuwde dat internetproviders het doorverkopen van een thuisverbinding vaak verbieden.",
+        "xcpe": "Google en partners haalden het XCPE-botnet van meer dan 1,3 miljoen tv-boxen offline. De malware laadde de proxy-SDK's van Honeygain (AppSalt), Traffmonetizer en EarnFM, en zette de SDK-toestemmingsvlag van Honeygain aan zonder het de eigenaar te vragen. CashPilotClub ondersteunt alle drie de aanbieders en ontvangt doorverwijzingscommissies van hen."
       },
-      "sourceLabel": "Read the report"
+      "sourceLabel": "Lees het rapport"
     },
     "terms": {
-      "title": "Risks the providers list themselves",
-      "p1": "Honeygain's own <a href=\"{honeygainUrl}\">terms of use</a> warn that your internet provider may treat sharing as a breach of its terms and may throttle, suspend or terminate your service, and that your IP address may be added to third-party blocklists. Other providers say similar things. CashPilotClub shows these ISP risk notes in its catalog."
+      "title": "Risico's die de aanbieders zelf noemen",
+      "p1": "De eigen <a href=\"{honeygainUrl}\">gebruiksvoorwaarden</a> van Honeygain waarschuwen dat je internetprovider het delen kan beschouwen als een schending van zijn voorwaarden en je internetdienst kan vertragen, opschorten of beëindigen, en dat je IP-adres op blokkeerlijsten van derden kan worden gezet. Andere aanbieders zeggen iets vergelijkbaars. CashPilotClub toont deze risico-opmerkingen over internetproviders in de catalogus."
     },
     "you": {
-      "title": "What you can do",
+      "title": "Wat je zelf kunt doen",
       "items": {
-        "read": "Read your internet provider's terms and each app's terms before you start.",
-        "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
-        "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
-        "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
-        "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
+        "read": "Lees de voorwaarden van je internetprovider en die van elke app voordat je begint.",
+        "fence": "Laat de afscherming aan. Zet haar bij een bijgewerkte installatie aan via de vlootpagina.",
+        "separate": "Draai de apps op een machine zonder iets privés erop, en nooit op een werknetwerk.",
+        "watch": "Houd je verbinding in de gaten. Als je IP-adres op blokkeerlijsten belandt of je internetprovider klaagt, stop dan de bandbreedte-apps.",
+        "stop": "Stop elke app via het dashboard. <code>docker compose down</code> stopt alleen CashPilotClub zelf, en de apps die het heeft uitgerold blijven draaien."
       }
     },
     "report": {
-      "title": "Found a problem?",
-      "p1": "If you find a security issue in CashPilotClub, report it privately through a <a href=\"{advisoryUrl}\">GitHub security advisory</a>. For questions, use <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+      "title": "Een probleem gevonden?",
+      "p1": "Als je een beveiligingsprobleem in CashPilotClub vindt, meld het dan privé via een <a href=\"{advisoryUrl}\">GitHub security advisory</a>. Voor vragen kun je <a href=\"{discussionsUrl}\">GitHub Discussions</a> gebruiken."
     }
   }
 }

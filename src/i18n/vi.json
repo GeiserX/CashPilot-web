@@ -766,7 +766,7 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot nay đã đổi tên thành CashPilotClub.",
-    "botnet": "Is this a botnet?"
+    "botnet": "Đây có phải là botnet không?"
   },
   "categories": {
     "bandwidth": "Chia sẻ băng thông",
@@ -895,73 +895,73 @@
     }
   },
   "botnet": {
-    "metaTitle": "Is CashPilotClub a botnet? What these apps do, and the 2026 incidents",
-    "description": "A plain answer with sources: what bandwidth-sharing apps do, what CashPilotClub's isolation does and does not do, and the 2026 botnet cases that named proxy providers.",
-    "title": "Is this a botnet?",
-    "lead": "No. But it is a fair question, and the long answer matters. This page says what these apps do, what CashPilotClub protects and what it cannot protect, and which 2026 incidents involved the same kind of software. Every claim links to its source.",
+    "metaTitle": "CashPilotClub có phải là botnet không? Các ứng dụng này làm gì, và các sự cố năm 2026",
+    "description": "Câu trả lời thẳng thắn kèm nguồn: các ứng dụng chia sẻ băng thông làm gì, tính năng cách ly của CashPilotClub làm được gì và không làm được gì, và các vụ botnet năm 2026 có nêu tên nhà cung cấp proxy.",
+    "title": "Đây có phải là botnet không?",
+    "lead": "Không. Nhưng đây là một câu hỏi hợp lý, và câu trả lời đầy đủ rất quan trọng. Trang này cho biết các ứng dụng này làm gì, CashPilotClub bảo vệ được gì và không thể bảo vệ được gì, và những sự cố nào trong năm 2026 liên quan đến cùng loại phần mềm. Mọi khẳng định đều có liên kết đến nguồn.",
     "short": {
-      "title": "The short answer",
-      "p1": "A botnet runs on devices whose owners did not agree to it. CashPilotClub runs only on machines you own, only the apps you choose, and only after you install it yourself. You can stop or remove every app at any time.",
-      "p2": "But the bandwidth-sharing apps in the catalog do let strangers send internet traffic through your connection. In 2026, criminals built botnets out of the same kind of proxy software, and some of those cases named providers that CashPilotClub supports. You should know this before you start."
+      "title": "Câu trả lời ngắn gọn",
+      "p1": "Botnet chạy trên các thiết bị mà chủ sở hữu không hề đồng ý. CashPilotClub chỉ chạy trên các máy bạn sở hữu, chỉ chạy những ứng dụng bạn chọn, và chỉ sau khi chính bạn cài đặt nó. Bạn có thể dừng hoặc gỡ bỏ mọi ứng dụng bất cứ lúc nào.",
+      "p2": "Tuy nhiên, các ứng dụng chia sẻ băng thông trong danh mục thực sự cho phép người lạ gửi lưu lượng internet qua kết nối của bạn. Năm 2026, tội phạm đã xây dựng botnet từ cùng loại phần mềm proxy này, và một số vụ việc đã nêu tên các nhà cung cấp mà CashPilotClub hỗ trợ. Bạn nên biết điều này trước khi bắt đầu."
     },
     "what": {
-      "title": "What these apps do",
-      "p1": "A bandwidth-sharing app sells part of your internet connection to a proxy company. The company's customers then send web traffic that leaves from your IP address. The provider pays you for the traffic, and it decides who those customers are.",
-      "p2": "Other apps in the catalog rent out disk space, GPU or CPU time, or mine cryptocurrency. They use your hardware, but they do not send other people's web traffic from your IP address."
+      "title": "Các ứng dụng này làm gì",
+      "p1": "Một ứng dụng chia sẻ băng thông bán một phần kết nối internet của bạn cho một công ty proxy. Sau đó, khách hàng của công ty đó gửi lưu lượng web đi ra từ địa chỉ IP của bạn. Nhà cung cấp trả tiền cho bạn theo lưu lượng, và chính họ quyết định khách hàng đó là ai.",
+      "p2": "Các ứng dụng khác trong danh mục cho thuê dung lượng ổ đĩa, thời gian GPU hoặc CPU, hoặc đào tiền mã hóa. Chúng sử dụng phần cứng của bạn, nhưng không gửi lưu lượng web của người khác từ địa chỉ IP của bạn."
     },
     "does": {
-      "title": "What CashPilotClub does",
+      "title": "CashPilotClub làm gì",
       "items": {
-        "consent": "You install it, you pick each app, and you can stop each app from the dashboard. Nothing installs itself, and nothing runs on a device you did not set up.",
-        "noSdk": "It starts each provider's own app in its own container. It embeds no proxy SDK in other software, and it refuses providers that pay only through an SDK. The <a href=\"{discontinuedUrl}\">discontinued services</a> page lists the ones it refused.",
-        "lockedDown": "Each app runs with every Linux capability dropped except the ones the catalog grants, with no new privileges and a process limit. Privileged containers are refused. Catalog images are pinned by digest. <a href=\"{defaultsUrl}\">Security defaults</a>.",
-        "fence": "On new Docker installs, a firewall fence keeps the apps off your home network: they reach the internet, but not your router, your other devices or your tailnet. An upgraded install turns it on from the fleet page. Podman is not fenced. <a href=\"{isolationUrl}\">How the fence works</a>.",
-        "open": "The code is open source under GPL-3.0, sends no telemetry, and takes no fee from your earnings."
+        "consent": "Bạn tự cài đặt, bạn chọn từng ứng dụng, và bạn có thể dừng từng ứng dụng từ bảng điều khiển. Không có gì tự cài đặt, và không có gì chạy trên thiết bị mà bạn không thiết lập.",
+        "noSdk": "Nó khởi chạy ứng dụng riêng của từng nhà cung cấp trong container riêng. Nó không nhúng SDK proxy nào vào phần mềm khác, và từ chối các nhà cung cấp chỉ trả tiền qua SDK. Trang <a href=\"{discontinuedUrl}\">dịch vụ đã ngừng hỗ trợ</a> liệt kê những nhà cung cấp đã bị từ chối.",
+        "lockedDown": "Mỗi ứng dụng chạy với mọi Linux capability bị loại bỏ, trừ những capability mà danh mục cấp, không có đặc quyền mới và có giới hạn số tiến trình. Container đặc quyền (privileged) bị từ chối. Các image trong danh mục được ghim theo digest. <a href=\"{defaultsUrl}\">Cài đặt bảo mật mặc định</a>.",
+        "fence": "Trên các bản cài Docker mới, một hàng rào tường lửa giữ các ứng dụng tách khỏi mạng gia đình của bạn: chúng truy cập được internet, nhưng không truy cập được router, các thiết bị khác hay tailnet của bạn. Với bản cài được nâng cấp, hãy bật nó từ trang đội máy. Podman không có hàng rào. <a href=\"{isolationUrl}\">Cách hàng rào hoạt động</a>.",
+        "open": "Mã nguồn mở theo giấy phép GPL-3.0, không gửi dữ liệu telemetry, và không thu phí nào từ thu nhập của bạn."
       }
     },
     "doesNot": {
-      "title": "What CashPilotClub cannot do",
+      "title": "Những gì CashPilotClub không thể làm",
       "items": {
-        "traffic": "It cannot see or filter the traffic that a provider's customers send through your connection. The provider controls that. If a customer misuses the service, the traffic still leaves from your IP address.",
-        "reputation": "The fence protects your home network, not your IP address. Your IP can land on blocklists, websites can show you more CAPTCHAs, and your internet provider may object.",
-        "vouch": "It cannot vouch for a provider's business or customers. The catalog shows ratings and risk notes, but they are no guarantee.",
-        "kernel": "The apps share your machine's kernel. A flaw in the kernel or in Docker could let an app escape its container. gVisor or a separate VM adds a layer, at a cost in speed. <a href=\"{threatUrl}\">Threat model</a>."
+        "traffic": "Nó không thể xem hay lọc lưu lượng mà khách hàng của nhà cung cấp gửi qua kết nối của bạn. Nhà cung cấp kiểm soát việc đó. Nếu một khách hàng lạm dụng dịch vụ, lưu lượng đó vẫn đi ra từ địa chỉ IP của bạn.",
+        "reputation": "Hàng rào bảo vệ mạng gia đình của bạn, không bảo vệ địa chỉ IP của bạn. IP của bạn có thể bị đưa vào danh sách chặn, các trang web có thể hiển thị nhiều CAPTCHA hơn, và nhà cung cấp internet của bạn có thể phản đối.",
+        "vouch": "Nó không thể bảo đảm cho hoạt động kinh doanh hay khách hàng của một nhà cung cấp. Danh mục có hiển thị xếp hạng và ghi chú rủi ro, nhưng đó không phải là sự bảo đảm.",
+        "kernel": "Các ứng dụng dùng chung kernel của máy bạn. Một lỗ hổng trong kernel hoặc trong Docker có thể cho phép một ứng dụng thoát khỏi container của nó. gVisor hoặc một VM riêng sẽ thêm một lớp bảo vệ, đổi lại tốc độ chậm hơn. <a href=\"{threatUrl}\">Mô hình mối đe dọa</a>."
       }
     },
     "incidents": {
-      "title": "Known incidents in 2026",
-      "lead": "These reports are about botnets and the proxy networks that sold access to them. None of them says that a provider CashPilotClub supports ran a botnet. Some name providers that CashPilotClub supports and earns referral commissions from, so we list them here.",
-      "caption": "Botnet and proxy incidents in 2026, with sources",
-      "date": "Date",
-      "event": "What happened",
-      "source": "Source",
+      "title": "Các sự cố đã biết trong năm 2026",
+      "lead": "Các báo cáo này nói về botnet và các mạng proxy đã bán quyền truy cập vào chúng. Không báo cáo nào nói rằng một nhà cung cấp được CashPilotClub hỗ trợ đã vận hành botnet. Một số báo cáo nêu tên các nhà cung cấp mà CashPilotClub hỗ trợ và nhận hoa hồng giới thiệu, vì vậy chúng tôi liệt kê chúng ở đây.",
+      "caption": "Các sự cố botnet và proxy năm 2026, kèm nguồn",
+      "date": "Ngày",
+      "event": "Điều gì đã xảy ra",
+      "source": "Nguồn",
       "items": {
-        "kimwolf": "The Kimwolf botnet used residential proxy networks to reach devices inside the home networks of proxy users.",
-        "ipidea": "Google disrupted IPIDEA, one of the largest residential proxy networks. Google warned users to be wary of apps that pay for unused bandwidth. The malware samples included PacketShare, a proxy app CashPilotClub no longer supports.",
-        "ic3": "The FBI listed passive income schemes, apps that pay for your internet bandwidth, among the ways criminals get residential IP addresses.",
-        "netnut": "The FBI and IRS-CI seized the domains of the NetNut proxy platform, which researchers tied to the Popa botnet of at least two million devices.",
-        "avast": "Gen, the company behind Avast, counted 20.8 million blocked attacks on Windows computers linked to residential proxy traffic from January to mid-September 2026, and warned that internet providers often forbid reselling a home connection.",
-        "xcpe": "Google and partners took down the XCPE botnet of more than 1.3 million TV boxes. The malware loaded the proxy SDKs of Honeygain (AppSalt), Traffmonetizer and EarnFM, and turned on Honeygain's SDK consent flag without asking the owner. CashPilotClub supports all three providers and earns referral commissions from them."
+        "kimwolf": "Botnet Kimwolf đã dùng các mạng proxy dân cư để tiếp cận các thiết bị bên trong mạng gia đình của người dùng proxy.",
+        "ipidea": "Google đã triệt phá IPIDEA, một trong những mạng proxy dân cư lớn nhất. Google cảnh báo người dùng nên thận trọng với các ứng dụng trả tiền cho băng thông không dùng đến. Các mẫu mã độc bao gồm PacketShare, một ứng dụng proxy mà CashPilotClub không còn hỗ trợ.",
+        "ic3": "FBI đã liệt kê các mô hình thu nhập thụ động, tức các ứng dụng trả tiền cho băng thông internet của bạn, vào số những cách tội phạm có được địa chỉ IP dân cư.",
+        "netnut": "FBI và IRS-CI đã thu giữ các tên miền của nền tảng proxy NetNut, nền tảng mà các nhà nghiên cứu liên kết với botnet Popa gồm ít nhất hai triệu thiết bị.",
+        "avast": "Gen, công ty đứng sau Avast, đã ghi nhận 20,8 triệu cuộc tấn công bị chặn trên máy tính Windows có liên quan đến lưu lượng proxy dân cư từ tháng 1 đến giữa tháng 9 năm 2026, và cảnh báo rằng các nhà cung cấp internet thường cấm bán lại kết nối gia đình.",
+        "xcpe": "Google và các đối tác đã triệt phá botnet XCPE gồm hơn 1,3 triệu TV box. Mã độc này đã tải các SDK proxy của Honeygain (AppSalt), Traffmonetizer và EarnFM, và bật cờ đồng ý trong SDK của Honeygain mà không hỏi chủ sở hữu. CashPilotClub hỗ trợ cả ba nhà cung cấp này và nhận hoa hồng giới thiệu từ họ."
       },
-      "sourceLabel": "Read the report"
+      "sourceLabel": "Đọc báo cáo"
     },
     "terms": {
-      "title": "Risks the providers list themselves",
-      "p1": "Honeygain's own <a href=\"{honeygainUrl}\">terms of use</a> warn that your internet provider may treat sharing as a breach of its terms and may throttle, suspend or terminate your service, and that your IP address may be added to third-party blocklists. Other providers say similar things. CashPilotClub shows these ISP risk notes in its catalog."
+      "title": "Những rủi ro chính nhà cung cấp liệt kê",
+      "p1": "Chính <a href=\"{honeygainUrl}\">điều khoản sử dụng</a> của Honeygain cảnh báo rằng nhà cung cấp internet của bạn có thể coi việc chia sẻ là vi phạm điều khoản của họ và có thể bóp băng thông, tạm ngưng hoặc chấm dứt dịch vụ của bạn, và địa chỉ IP của bạn có thể bị thêm vào danh sách chặn của bên thứ ba. Các nhà cung cấp khác cũng nói điều tương tự. CashPilotClub hiển thị các ghi chú rủi ro liên quan đến ISP này trong danh mục."
     },
     "you": {
-      "title": "What you can do",
+      "title": "Bạn có thể làm gì",
       "items": {
-        "read": "Read your internet provider's terms and each app's terms before you start.",
-        "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
-        "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
-        "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
-        "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
+        "read": "Đọc điều khoản của nhà cung cấp internet và điều khoản của từng ứng dụng trước khi bắt đầu.",
+        "fence": "Luôn bật hàng rào. Với bản cài được nâng cấp, hãy bật nó từ trang đội máy.",
+        "separate": "Chạy các ứng dụng trên một máy không chứa gì riêng tư, và không bao giờ chạy trên mạng công việc.",
+        "watch": "Theo dõi kết nối của bạn. Nếu IP của bạn bị đưa vào danh sách chặn hoặc nhà mạng của bạn phàn nàn, hãy dừng các ứng dụng băng thông.",
+        "stop": "Dừng từng ứng dụng từ bảng điều khiển. <code>docker compose down</code> chỉ dừng chính CashPilotClub, còn các ứng dụng mà nó đã triển khai vẫn tiếp tục chạy."
       }
     },
     "report": {
-      "title": "Found a problem?",
-      "p1": "If you find a security issue in CashPilotClub, report it privately through a <a href=\"{advisoryUrl}\">GitHub security advisory</a>. For questions, use <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+      "title": "Phát hiện sự cố?",
+      "p1": "Nếu bạn phát hiện lỗi bảo mật trong CashPilotClub, hãy báo cáo riêng tư qua <a href=\"{advisoryUrl}\">GitHub security advisory</a>. Nếu có câu hỏi, hãy dùng <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     }
   }
 }
