@@ -1,32 +1,34 @@
-# CashPilot Trademark Policy
+# CashPilotClub Name and Logo Policy
 
-CashPilot is free software licensed under the [GPL-3.0-or-later](LICENSE) licence. That licence gives you the freedom to use, study, share, modify, and redistribute the source code. **This trademark policy does not restrict any rights granted to you by the GPL.**
+CashPilotClub is free software licensed under the [GPL-3.0-or-later](LICENSE) licence. That licence gives you the freedom to use, study, share, modify and redistribute the source code. **This policy does not restrict any right the GPL gives you.**
 
 ## What this policy covers
 
-The name **"CashPilot"** and the CashPilot logo and visual brand marks are trademarks of the CashPilot project. They exist so users can tell an official CashPilot release from a modified version or an unrelated product.
+This policy covers the name **"CashPilotClub"**, the earlier name **"CashPilot"**, and the project's logo. The project uses them so that people can tell an official release from a modified version or an unrelated product.
 
-## When you do not need permission
+The project has not registered either name or the logo as a trademark in any country. This policy is a request about how to use them. It is not a claim of registered rights.
 
-You may use the CashPilot name without asking when you:
+## When you do not need to ask
 
-- Refer to the CashPilot project in articles, documentation, tutorials, or discussions.
-- Distribute unmodified official builds or packages of CashPilot.
-- Describe a fork or derivative work accurately as being based on the upstream project (for example, *"MyApp, based on CashPilot"* or *"forked from CashPilot"*), provided your own project name and branding are clearly distinct.
-- State compatibility with CashPilot (for example, *"plugin for CashPilot"*), without implying endorsement.
+You can use the name without asking when you:
 
-## When you need permission
+- Refer to the project in articles, documentation, tutorials or discussions.
+- Distribute unmodified official builds or packages.
+- Describe a fork or derivative work accurately as based on this project (for example, *"MyApp, based on CashPilotClub"* or *"forked from CashPilotClub"*), and your own project name and branding are clearly different.
+- State compatibility (for example, *"plugin for CashPilotClub"*), without implying that the project endorses you.
 
-You need written permission before using the **"CashPilot"** name, logo, or confusingly similar marks to:
+## When we ask you to get permission first
 
-- Name or brand a fork, modified build, or redistributed application.
-- Publish an app in an app store, package registry, or container registry under the CashPilot name or logo.
-- Offer a commercial product, hosted service, or merchandise that implies official affiliation with or endorsement by the CashPilot project.
+Please ask for written permission before you use the name, the logo or a confusingly similar name to:
 
-## Third-party marks
+- Name or brand a fork, a modified build or a redistributed application.
+- Publish an app in an app store, a package registry or a container registry under the project's name or logo.
+- Offer a commercial product, a hosted service or merchandise that suggests official links with the project or its endorsement.
 
-Provider, exchange, hardware, and platform names and logos mentioned on the CashPilot website or in its apps belong to their respective owners. Their appearance only indicates compatibility or reference and does not imply endorsement.
+## Third-party names
+
+Provider, exchange, hardware and platform names and logos on the website or in the apps belong to their owners. They appear only to show compatibility or for reference. They do not mean that the owner endorses the project.
 
 ## Contact
 
-For permission requests or trademark questions, email [info@cashpilot.club](mailto:info@cashpilot.club).
+For permission requests or questions about this policy, email [info@cashpilot.club](mailto:info@cashpilot.club).
