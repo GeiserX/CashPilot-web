@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "Guida al primo avvio",
-        "lead": "Un video senza audio che mostra una nuova installazione di CashPilotClub con dati dimostrativi.",
-        "transcript": "Leggi la guida",
+        "lead": "Un video che mostra una nuova installazione di CashPilotClub con dati dimostrativi.",
         "steps": {
           "welcome": "Apri CashPilotClub dopo averlo installato e avvia la procedura di benvenuto.",
           "account": "Crea l’account del proprietario con il token di configurazione monouso nei log del server.",

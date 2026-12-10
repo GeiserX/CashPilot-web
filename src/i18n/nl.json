@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "Rondleiding bij de eerste start",
-        "lead": "Een video zonder geluid van een nieuwe CashPilotClub-installatie met demogegevens.",
-        "transcript": "Lees de rondleiding",
+        "lead": "Een video van een nieuwe CashPilotClub-installatie met demogegevens.",
         "steps": {
           "welcome": "Open CashPilotClub na installatie en start de welkomstwizard.",
           "account": "Maak het eigenaarsaccount aan met het eenmalige configuratietoken uit de serverlogs.",

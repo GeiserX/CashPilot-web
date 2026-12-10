@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "İlk açılış rehberi",
-        "lead": "Demo verileriyle yeni bir CashPilotClub kurulumunu gösteren sessiz video.",
-        "transcript": "Rehberi oku",
+        "lead": "Demo verileriyle yeni bir CashPilotClub kurulumunu gösteren video.",
         "steps": {
           "welcome": "CashPilotClub’ı kurduktan sonra aç ve karşılama sihirbazını başlat.",
           "account": "Sunucu günlüklerindeki tek kullanımlık kurulum belirteciyle sahip hesabını oluştur.",

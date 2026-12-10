@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "Erste Einrichtung im Video",
-        "lead": "Ein stummes Video zeigt eine frische CashPilotClub-Installation mit Demodaten.",
-        "transcript": "Anleitung lesen",
+        "lead": "Ein Video zeigt eine frische CashPilotClub-Installation mit Demodaten.",
         "steps": {
           "welcome": "Öffne CashPilotClub nach der Installation und starte den Einrichtungsassistenten.",
           "account": "Erstelle das Eigentümerkonto mit dem einmaligen Einrichtungstoken aus den Serverprotokollen.",

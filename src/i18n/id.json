@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "Panduan mulai pertama",
-        "lead": "Video tanpa suara yang menunjukkan instalasi baru CashPilotClub dengan data demo.",
-        "transcript": "Baca panduan",
+        "lead": "Video yang menunjukkan instalasi baru CashPilotClub dengan data demo.",
         "steps": {
           "welcome": "Buka CashPilotClub setelah memasangnya dan jalankan panduan sambutan.",
           "account": "Buat akun pemilik dengan token penyiapan sekali pakai dari log server.",
