@@ -175,6 +175,7 @@ const checksumFiles: Record<string, string[]> = {
             <aside class="panel__side warn" aria-labelledby="warn-windows">
               <h3 id="warn-windows">{t("download.windows.warnTitle")}</h3>
               <p>{t("download.windows.warnText")}</p>
+              <p set:html={t("download.signingPolicy", { policyUrl: docs.signingPolicy })} />
             </aside>
             <Checksums t={t} os="windows" files={checksumFiles.windows!} version={bareVersion(desktop.tag)} sums={data.desktopSha256} verify={verifyCmd.windows!} sumsUrl={dl.sums} />
           </section>
@@ -204,6 +205,7 @@ const checksumFiles: Record<string, string[]> = {
                 <li>{t("download.macos.arch")}</li>
                 <li>{t("download.macos.minimum")}</li>
                 <li>{t("download.macos.requires")}</li>
+                <li set:html={t("download.signingPolicy", { policyUrl: docs.signingPolicy })} />
                 <li>{t("download.runtime")}</li>
               </ul>
             </div>

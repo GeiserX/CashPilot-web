@@ -390,7 +390,7 @@
       "type": "Zip-архив",
       "arch": "Apple silicon (M1 и новее).",
       "minimum": "Нужна macOS 12 Monterey или новее.",
-      "requires": "Подписано и нотаризовано Apple. Распакуйте архив и откройте cashpilot-desktop.app.",
+      "requires": "Подписано Apple Developer ID автора и заверено Apple. Распакуйте архив и откройте cashpilot-desktop.app.",
       "intel": "Mac на Intel? Сборки приложения для Intel нет. Вместо этого <a href=\"{dockerUrl}\">запустите сервер через Docker</a>.",
       "verify": "В Терминале:"
     },
@@ -507,7 +507,8 @@
         "title": "Интеграция с Home Assistant",
         "text": "Показывает заработок и сервисы CashPilotClub в Home Assistant."
       }
-    }
+    },
+    "signingPolicy": "В <a href=\"{policyUrl}\">политике подписи кода</a> сказано, какие сборки подписаны и как."
   },
   "hardware": {
     "title": "Оборудование для CashPilotClub",

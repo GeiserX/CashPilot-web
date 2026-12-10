@@ -390,7 +390,7 @@
       "type": "Zip dosyası",
       "arch": "Apple silicon (M1 ve sonrası).",
       "minimum": "macOS 12 Monterey veya daha yenisi gerekir.",
-      "requires": "Apple tarafından imzalanmış ve onaylanmıştır (notarized). Arşivi açın ve cashpilot-desktop.app uygulamasını çalıştırın.",
+      "requires": "Yazarın Apple Developer ID'siyle imzalandı ve Apple tarafından onaylandı. Arşivi açın ve cashpilot-desktop.app'i başlatın.",
       "intel": "Intel işlemcili Mac mi? Masaüstü uygulamasının Intel sürümü yoktur. Bunun yerine <a href=\"{dockerUrl}\">sunucuyu Docker ile çalıştırın</a>.",
       "verify": "Terminal'de:"
     },
@@ -507,7 +507,8 @@
         "title": "Home Assistant entegrasyonu",
         "text": "CashPilotClub kazancınızı ve hizmetlerinizi Home Assistant'ta gösterir."
       }
-    }
+    },
+    "signingPolicy": "<a href=\"{policyUrl}\">Kod imzalama politikası</a>, hangi derlemelerin nasıl imzalandığını açıklar."
   },
   "hardware": {
     "title": "CashPilotClub için donanım",

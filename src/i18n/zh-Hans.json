@@ -390,7 +390,7 @@
       "type": "Zip 文件",
       "arch": "Apple 芯片（M1 及更新机型）。",
       "minimum": "需要 macOS 12 Monterey 或更高版本。",
-      "requires": "已通过 Apple 签名和公证。解压后打开 cashpilot-desktop.app。",
+      "requires": "使用作者的 Apple Developer ID 签名，并经 Apple 公证。解压后打开 cashpilot-desktop.app。",
       "intel": "使用 Intel Mac？桌面应用没有 Intel 版本。请改为<a href=\"{dockerUrl}\">用 Docker 运行服务器版</a>。",
       "verify": "在“终端”中："
     },
@@ -507,7 +507,8 @@
         "title": "Home Assistant 集成",
         "text": "在 Home Assistant 中显示你的 CashPilotClub 收益和服务。"
       }
-    }
+    },
+    "signingPolicy": "哪些版本经过签名、如何签名，见<a href=\"{policyUrl}\">代码签名政策</a>。"
   },
   "hardware": {
     "title": "适合 CashPilotClub 的硬件",

@@ -390,7 +390,7 @@
       "type": "ZIP-Datei",
       "arch": "Apple Silicon (M1 und neuer).",
       "minimum": "Erfordert macOS 12 Monterey oder neuer.",
-      "requires": "Von Apple signiert und notarisiert. Entpacke die Datei und öffne cashpilot-desktop.app.",
+      "requires": "Mit der Apple-Developer-ID des Autors signiert und von Apple notarisiert. Entpacke sie und öffne cashpilot-desktop.app.",
       "intel": "Intel-Mac? Für Intel gibt es keine Version der Desktop-App. <a href=\"{dockerUrl}\">Betreibe stattdessen den Server mit Docker</a>.",
       "verify": "Im Terminal:"
     },
@@ -507,7 +507,8 @@
         "title": "Home-Assistant-Integration",
         "text": "Zeigt deine CashPilotClub-Einnahmen und -Dienste in Home Assistant."
       }
-    }
+    },
+    "signingPolicy": "Die <a href=\"{policyUrl}\">Code-Signing-Richtlinie</a> erklärt, welche Builds signiert werden und wie."
   },
   "hardware": {
     "title": "Hardware für CashPilotClub",
