@@ -390,7 +390,7 @@
       "type": "ไฟล์ zip",
       "arch": "Apple silicon (M1 ขึ้นไป)",
       "minimum": "ต้องใช้ macOS 12 Monterey ขึ้นไป",
-      "requires": "เซ็นและผ่านการรับรอง (notarized) โดย Apple แตกไฟล์ zip แล้วเปิด cashpilot-desktop.app",
+      "requires": "ลงนามด้วย Apple Developer ID ของผู้พัฒนาและผ่านการรับรองจาก Apple แตกไฟล์แล้วเปิด cashpilot-desktop.app",
       "intel": "ใช้ Mac ชิป Intel ใช่ไหม? แอปเดสก์ท็อปไม่มีเวอร์ชันสำหรับ Intel ให้ <a href=\"{dockerUrl}\">รันเซิร์ฟเวอร์ด้วย Docker</a> แทน",
       "verify": "ใน Terminal:"
     },
@@ -507,7 +507,8 @@
         "title": "เชื่อมต่อกับ Home Assistant",
         "text": "แสดงรายได้และบริการ CashPilotClub ของคุณใน Home Assistant"
       }
-    }
+    },
+    "signingPolicy": "<a href=\"{policyUrl}\">นโยบายการลงนามโค้ด</a>บอกว่าบิลด์ใดได้รับการลงนาม และลงนามอย่างไร"
   },
   "hardware": {
     "title": "ฮาร์ดแวร์สำหรับ CashPilotClub",

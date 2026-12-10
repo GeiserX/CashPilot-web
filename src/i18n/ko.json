@@ -390,7 +390,7 @@
       "type": "Zip 파일",
       "arch": "Apple 실리콘 (M1 이상).",
       "minimum": "macOS 12 Monterey 이상이 필요합니다.",
-      "requires": "Apple의 서명과 공증을 받았습니다. 압축을 풀고 cashpilot-desktop.app을 여세요.",
+      "requires": "작성자의 Apple Developer ID로 서명되었고 Apple의 공증을 받았습니다. 압축을 풀고 cashpilot-desktop.app을 여세요.",
       "intel": "Intel Mac인가요? 데스크톱 앱은 Intel용 빌드가 없습니다. 대신 <a href=\"{dockerUrl}\">Docker로 서버를 실행하세요</a>.",
       "verify": "터미널에서:"
     },
@@ -507,7 +507,8 @@
         "title": "Home Assistant 통합",
         "text": "CashPilotClub 수익과 서비스를 Home Assistant에 표시합니다."
       }
-    }
+    },
+    "signingPolicy": "어떤 빌드에 어떻게 서명하는지는 <a href=\"{policyUrl}\">코드 서명 정책</a>에 나와 있습니다."
   },
   "hardware": {
     "title": "CashPilotClub용 하드웨어",

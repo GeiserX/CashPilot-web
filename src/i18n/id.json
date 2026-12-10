@@ -390,7 +390,7 @@
       "type": "File zip",
       "arch": "Apple silicon (M1 dan yang lebih baru).",
       "minimum": "Butuh macOS 12 Monterey atau yang lebih baru.",
-      "requires": "Ditandatangani dan dinotarisasi oleh Apple. Ekstrak file zip lalu buka cashpilot-desktop.app.",
+      "requires": "Ditandatangani dengan Apple Developer ID milik penulis dan dinotarisasi oleh Apple. Ekstrak lalu buka cashpilot-desktop.app.",
       "intel": "Pakai Mac Intel? Tidak ada build Intel untuk aplikasi desktop. Sebagai gantinya, <a href=\"{dockerUrl}\">jalankan server dengan Docker</a>.",
       "verify": "Di Terminal:"
     },
@@ -507,7 +507,8 @@
         "title": "Integrasi Home Assistant",
         "text": "Menampilkan penghasilan dan layanan CashPilotClub Anda di Home Assistant."
       }
-    }
+    },
+    "signingPolicy": "<a href=\"{policyUrl}\">Kebijakan penandatanganan kode</a> menjelaskan build mana yang ditandatangani, dan caranya."
   },
   "hardware": {
     "title": "Hardware untuk CashPilotClub",
