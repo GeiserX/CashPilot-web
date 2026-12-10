@@ -133,7 +133,7 @@
       "fleet": {
         "title": "Parc",
         "text": "Chaque machine, son système et la date de son dernier signal. Une machine qui ne donne plus de nouvelles passe au rouge.",
-        "alt": "La page Flotte : trois machines avec leur système, leur version, leur dernier signalement et les couches de sécurité de chacune."
+        "alt": "La page Parc : trois machines avec leur système, leur version, leur dernier signal et les couches de sécurité de chacune."
       },
       "catalog": {
         "title": "Catalogue",

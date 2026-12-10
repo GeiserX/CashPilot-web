@@ -133,7 +133,7 @@
       "fleet": {
         "title": "Fleet",
         "text": "Mọi máy, hệ điều hành của nó, và lần báo cáo gần nhất. Máy nào ngừng báo cáo sẽ chuyển sang màu đỏ.",
-        "alt": "Trang Đội máy: ba máy với hệ thống, phiên bản, lần báo cáo gần nhất và các lớp bảo mật của từng máy."
+        "alt": "Trang Fleet: ba máy với hệ điều hành, phiên bản, lần báo cáo gần nhất và các lớp bảo mật của từng máy."
       },
       "catalog": {
         "title": "Danh mục",

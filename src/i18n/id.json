@@ -133,7 +133,7 @@
       "fleet": {
         "title": "Fleet",
         "text": "Setiap mesin, sistemnya, dan kapan terakhir kali melapor. Mesin yang berhenti melapor akan berubah merah.",
-        "alt": "Halaman Armada: tiga mesin dengan sistem, versi, waktu laporan terakhir, dan lapisan keamanan masing-masing."
+        "alt": "Halaman Fleet: tiga mesin dengan sistem, versi, waktu laporan terakhir, dan lapisan keamanan masing-masing."
       },
       "catalog": {
         "title": "Katalog",
