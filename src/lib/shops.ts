@@ -135,12 +135,12 @@ export const shops = {
   coinledger: {
     name: "CoinLedger",
     plain: "https://coinledger.io/",
-    url: "https://coinledger.io?fpr=yzipn7",
+    url: "https://coinledger.io/?fpr=yzipn7",
   },
   cointracking: {
     name: "CoinTracking",
     plain: "https://cointracking.info/",
-    url: "https://cointracking.info?ref=G962413",
+    url: "https://cointracking.info/?ref=G962413",
   },
   koinly: {
     name: "Koinly",

@@ -775,16 +775,23 @@ const checksumFiles: Record<string, string[]> = {
   .homelab__table td {
     color: var(--muted);
   }
-  .homelab__table tbody th a {
+  .homelab__table tbody th > a {
     color: var(--text);
     font-weight: 600;
   }
-  .homelab__table tbody th a:hover {
+  .homelab__table tbody th > a:hover {
     color: var(--accent);
   }
   .homelab__text {
     display: block;
     margin-top: 0.15rem;
+    color: var(--muted);
+    font-weight: 400;
+  }
+  /* The Unraid licence line sits in the row header: muted and regular weight like
+     the text above it, not bold like the header. */
+  .homelab__table tbody th :global(.paid-links) {
+    margin-top: 0.35rem;
     color: var(--muted);
     font-weight: 400;
   }
