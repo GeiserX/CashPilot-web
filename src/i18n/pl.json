@@ -134,7 +134,7 @@
       "fleet": {
         "title": "Maszyny",
         "text": "Każda maszyna, jej system i czas ostatniego zgłoszenia. Maszyna, która przestaje się zgłaszać, zmienia kolor na czerwony.",
-        "alt": "Strona Flota: trzy maszyny z systemem, wersją, czasem ostatniego raportu i warstwami zabezpieczeń każdej z nich."
+        "alt": "Strona Maszyny: trzy maszyny z systemem, wersją, czasem ostatniego zgłoszenia i warstwami zabezpieczeń każdej z nich."
       },
       "catalog": {
         "title": "Katalog",
