@@ -19,7 +19,11 @@
   }
   window.Date = DemoDate;
 
-  const bundle = fetch(prefix + 'api.json').then((r) => r.json());
+  // One shared read of the bundle; a failed one is forgotten so the next call retries.
+  let bundle = null;
+  const answers = () => bundle || (bundle = fetch(prefix + 'api.json')
+    .then((r) => { if (!r.ok) throw new Error('api.json: HTTP ' + r.status); return r.json(); })
+    .catch((e) => { bundle = null; throw e; }));
   const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
   const realFetch = window.fetch.bind(window);
   window.fetch = async (input, init = {}) => {
@@ -27,21 +31,26 @@
     const method = (init.method || (typeof input === 'object' && input.method) || 'GET').toUpperCase();
     if (url.origin !== location.origin || !url.pathname.startsWith('/api/')) return realFetch(input, init);
     if (method !== 'GET') { notice(READ_ONLY); return json(403, { detail: READ_ONLY }); }
-    const answers = await bundle;
+    let all;
+    try { all = await answers(); } catch { return json(503, { detail: 'The demo data did not load. Try again.' }); }
     const key = url.pathname + url.search;
-    if (!(key in answers)) return json(404, { detail: 'Not part of the demo.' });
-    const answer = answers[key];
+    if (!(key in all)) return json(404, { detail: 'Not part of the demo.' });
+    const answer = all[key];
     return answer && answer.__status ? json(answer.__status, answer.body) : json(200, answer);
   };
 
-  // Links to the pages the demo has go to their copy; the rest stay closed.
+  // The app's own pages: the three the demo has go to their copy, the rest
+  // stay closed. Any other link (the site's own pages) works as usual.
+  const closed = ['/setup', '/payouts', '/activity', '/settings', '/import', '/login', '/logout', '/onboarding', '/register'];
   document.addEventListener('click', (e) => {
     const a = e.target.closest && e.target.closest('a[href^="/"]');
     if (!a || a.getAttribute('href').startsWith(prefix)) return;
     const url = new URL(a.href);
-    e.preventDefault();
-    if (url.pathname in pages) location.href = prefix + pages[url.pathname] + url.hash;
-    else notice('That page is not part of the demo. Install CashPilotClub to use it.');
+    if (url.pathname in pages) { e.preventDefault(); location.href = prefix + pages[url.pathname] + url.hash; }
+    else if (closed.some((p) => url.pathname === p || url.pathname.startsWith(p + '/'))) {
+      e.preventDefault();
+      notice('That page is not part of the demo. Install CashPilotClub to use it.');
+    }
   }, true);
   document.addEventListener('submit', (e) => { e.preventDefault(); notice(READ_ONLY); }, true);
 
