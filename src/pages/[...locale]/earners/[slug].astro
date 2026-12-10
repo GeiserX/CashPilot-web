@@ -71,7 +71,7 @@ const description =
   isCompose && payAnswer
     ? e("page.seo.metaComposePay", { answer: payAnswer.split(/(?<=\.)\s/)[0]! })
     : isCompose
-      ? `${e("page.seo.metaCompose", { name })} ${metaBits.join(" ")}`
+      ? [e("page.seo.metaCompose", { name }), ...(line.lang ? metaBits.slice(1) : metaBits)].join(" ")
       : metaBits.join(" ");
 const hand = handCompose(s);
 const pick = <T,>(v: { en: T; es: T }) => (lc === "es" ? v.es : v.en);
@@ -282,6 +282,7 @@ const article = {
               {hand.firstRun && <p>{e(`page.hand.firstRun.${hand.firstRun}`)}</p>}
               <p class="earner__file">{e("page.hand.composeFile")}</p>
               <CodeBlock t={t} id={`compose-${s.slug}`} code={hand.compose} />
+              {hand.afterStart && <p>{e(`page.hand.afterStart.${hand.afterStart}`)}</p>}
               {Object.keys(hand.imageByArch).length > 0 && (
                 <>
                   <p>{e("page.hand.archLead")}</p>

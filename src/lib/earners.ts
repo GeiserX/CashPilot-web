@@ -152,16 +152,24 @@ const envDefault = (v: string | null) => (v ?? "").replace(/\{hostname\}/g, "my-
  * page says what the compose file leaves out. Any other blocked entry gets
  * no compose file.
  */
-export const COMPOSE_ALLOWED: Record<string, { blockers: string[]; note?: "storjStop" | "xmrigThreads"; firstRun?: "storjSetup" }> = {
+export const COMPOSE_ALLOWED: Record<
+  string,
+  { blockers: string[]; note?: "storjStop" | "xmrigThreads"; firstRun?: "storjSetup"; loopback?: string[] }
+> = {
   // The wrapper only lets supervisord wait 270 s for the node to stop; the file
   // keeps stop_grace_period. The notes are the identity and the one-time
   // SETUP run, which the page's setup text covers.
-  storj: { blockers: ["entrypoint", "notes"], note: "storjStop", firstRun: "storjSetup" },
+  // The dashboard port goes to 127.0.0.1, as in Storj's own docker run: without
+  // CashPilot's fence, its unauthenticated dashboard would face the LAN.
+  storj: { blockers: ["entrypoint", "notes"], note: "storjStop", firstRun: "storjSetup", loopback: ["14002:14002"] },
   // The wrapper turns CPU_PERCENT into a thread count on ARM and small-cache
   // CPUs. The command already carries XMRig's own --cpu-max-threads-hint.
   xmrig: { blockers: ["entrypoint"], note: "xmrigThreads" },
-  // The notes only say how the daemon logs in from its environment.
-  bitping: { blockers: ["notes"] },
+};
+
+/** A step after `docker compose up` without which the earner earns nothing, per earner. */
+export const AFTER_START: Record<string, "swarmStake"> = {
+  "swarm-bee": "swarmStake",
 };
 
 /**
@@ -210,6 +218,8 @@ export interface HandCompose {
   wrapperLeftOut: "storjStop" | "xmrigThreads" | null;
   /** A one-time step before the first `docker compose up`. */
   firstRun: "storjSetup" | null;
+  /** A step after the first start (AFTER_START). */
+  afterStart: "swarmStake" | null;
   /** The image is built for amd64 alone, so the file pins platform: linux/amd64. */
   amd64Only: boolean;
 }
@@ -253,7 +263,8 @@ export function handCompose(s: Service): HandCompose | null {
   }
   if (d.command) lines.push(`    command:`, ...splitCommand(d.command).map((a) => `      - ${JSON.stringify(guard(a, required))}`));
   if (d.networkMode) lines.push(`    network_mode: ${q(d.networkMode)}`);
-  if (d.ports.length) lines.push(`    ports:`, ...d.ports.map((p) => `      - ${JSON.stringify(p)}`));
+  const loopback = new Set(through ? (allowed!.loopback ?? []) : []);
+  if (d.ports.length) lines.push(`    ports:`, ...d.ports.map((p) => `      - ${JSON.stringify(loopback.has(p) ? `127.0.0.1:${p}` : p)}`));
   if (d.volumes.length) lines.push(`    volumes:`, ...d.volumes.map((v) => `      - ${JSON.stringify(guard(v, inVolumes))}`));
   if (d.capAdd.length) lines.push(`    cap_add:`, ...d.capAdd.map((c) => `      - ${q(c)}`));
   if (d.devices.length) lines.push(`    devices:`, ...d.devices.map((v) => `      - ${JSON.stringify(v)}`));
@@ -264,5 +275,5 @@ export function handCompose(s: Service): HandCompose | null {
   const named = d.volumes.map((v) => v.split(":")[0]!).filter((h) => h && !h.startsWith("/") && !h.startsWith(".") && !h.startsWith("$") && !h.startsWith("~"));
   if (named.length) lines.push(`volumes:`, ...[...new Set(named)].map((n) => `  ${n}:`));
   const env = d.env.map((e) => `${e.key}=${envDefault(e.default)}`).join("\n");
-  return { compose: lines.join("\n"), env, imageByArch: d.imageByArch ?? {}, wrapperLeftOut: wrapper, firstRun: (through && allowed!.firstRun) || null, amd64Only };
+  return { compose: lines.join("\n"), env, imageByArch: d.imageByArch ?? {}, wrapperLeftOut: wrapper, firstRun: (through && allowed!.firstRun) || null, afterStart: AFTER_START[s.slug] ?? null, amd64Only };
 }

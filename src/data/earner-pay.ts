@@ -53,13 +53,13 @@ export const earnerPay: Record<string, ProviderPay> = {
         url: `${HG}30688405604252-What-is-the-minimum-payout-threshold`,
       },
       {
-        en: "Tipalti charges a flat fee of 2.02 per PayPal payout, in USD or EUR. Another currency adds a conversion fee.",
-        es: "Tipalti cobra una comisión fija de 2,02 por cada pago a PayPal, en USD o EUR. Otra moneda añade una comisión de cambio.",
+        en: "Tipalti charges a flat fee of 2.02 per PayPal payout (in USD or EUR). Choosing a currency other than USD adds a conversion fee.",
+        es: "Tipalti cobra una comisión fija de 2,02 por cada pago a PayPal (en USD o EUR). Elegir una moneda distinta del USD añade una comisión de cambio.",
         url: `${HG}30688387290268-What-are-the-payout-fees`,
       },
       {
         en: "A PayPal payout arrives 2 to 3 business days after you finish the Tipalti registration.",
-        es: "Un pago a PayPal llega de 2 a 3 días hábiles después de completar el registro en Tipalti.",
+        es: "Un pago a PayPal llega en un plazo de 2 a 3 días hábiles tras completar el registro en Tipalti.",
         url: `${HG}30688365428636-How-to-request-a-payout`,
       },
       {
@@ -95,9 +95,14 @@ export const earnerPay: Record<string, ProviderPay> = {
         url: `${HG}30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them`,
       },
       {
-        en: "Data center IPs and IPv6 are refused, and a VPN can get the account suspended.",
-        es: "Rechaza las IP de centro de datos e IPv6, y una VPN puede hacer que suspendan la cuenta.",
+        en: "Data center IPs and IPv6 are refused.",
+        es: "Rechaza las IP de centro de datos e IPv6.",
         url: `${HG}30688462743068-Error-Unusable-network`,
+      },
+      {
+        en: "A VPN is not allowed and can get the account suspended.",
+        es: "No permite VPN, y usar una puede hacer que suspendan la cuenta.",
+        url: `${HG}30688484350492-Does-Honeygain-work-with-VPNs`,
       },
     ],
     example: {
@@ -117,11 +122,11 @@ export const earnerPay: Record<string, ProviderPay> = {
       {
         en: "Storj does not pay for garbage data or for anything not in its list of rates, and it can change the rates at any time.",
         es: "Storj no paga por datos basura ni por nada que no esté en su lista de tarifas, y puede cambiar las tarifas en cualquier momento.",
-        url: "https://storj.dev/node/payouts",
+        url: "https://www.storj.io/legal/supplier-terms-conditions/",
       },
       {
-        en: "Earnings are counted in US dollars and paid in USDC on Ethereum to a wallet address you give. The last STORJ payout was for September 2026.",
-        es: "Las ganancias se cuentan en dólares y se pagan en USDC en Ethereum a la dirección de cartera que indiques. El último pago en STORJ fue el de septiembre de 2026.",
+        en: "Earnings are counted in US dollars and paid in USDC on Ethereum to a wallet address you give. Storj no longer pays in STORJ tokens.",
+        es: "Las ganancias se cuentan en dólares y se pagan en USDC en Ethereum a la dirección de cartera que indiques. Storj ya no paga en tokens STORJ.",
         url: "https://storj.dev/node/payouts",
       },
       {
@@ -131,7 +136,7 @@ export const earnerPay: Record<string, ProviderPay> = {
       },
       {
         en: "Payouts go out once a month, in the first two weeks after the month they pay for.",
-        es: "Los pagos salen una vez al mes, en las dos primeras semanas después del mes que pagan.",
+        es: "Los pagos salen una vez al mes, en las dos primeras semanas después del mes correspondiente.",
         url: "https://storj.dev/node/faq/low-payouts",
       },
       {
@@ -140,8 +145,8 @@ export const earnerPay: Record<string, ProviderPay> = {
         url: "https://storj.dev/node/faq/held-back-amount",
       },
       {
-        en: "You need no Storj account to run a node, and Storj publishes no referral reward for node operators.",
-        es: "No necesitas una cuenta de Storj para tener un nodo, y Storj no publica ninguna recompensa por referidos para operadores de nodos.",
+        en: "You need no Storj account to run a node.",
+        es: "No necesitas una cuenta de Storj para tener un nodo.",
         url: "https://storj.dev/node/faq/is-account-required",
       },
     ],
@@ -169,7 +174,7 @@ export const earnerPay: Record<string, ProviderPay> = {
     ],
     example: {
       en: "A node that stores 1 TB for a whole month and sends 0.5 TB to customers would earn $1.35 + $0.50 = $1.85 at these rates, before any held-back amount. This is arithmetic on the published rates, not a forecast.",
-      es: "Un nodo que almacena 1 TB durante un mes entero y envía 0,5 TB a clientes ganaría 1,35 $ + 0,50 $ = 1,85 $ con estas tarifas, antes de cualquier retención. Es una cuenta con las tarifas publicadas, no una previsión.",
+      es: "Un nodo que almacena 1 TB durante un mes entero y envía 0,5 TB a clientes ganaría 1,35 $ + 0,50 $ = 1,85 $ con estas tarifas, antes de cualquier retención. Es un cálculo con las tarifas publicadas, no una previsión.",
     },
   },
 
@@ -221,7 +226,7 @@ export const earnerPay: Record<string, ProviderPay> = {
     ],
     example: {
       en: "100 GB routed would be $10.00 at $0.10 per GB, and $9.70 after the 3% cashout fee, before any PayPal fee. This is arithmetic on the published rate, not a forecast.",
-      es: "100 GB enrutados serían 10,00 $ a 0,10 $ por GB, y 9,70 $ tras la comisión de retiro del 3 %, antes de cualquier comisión de PayPal. Es una cuenta con la tarifa publicada, no una previsión.",
+      es: "100 GB enrutados serían 10,00 $ a 0,10 $ por GB, y 9,70 $ tras la comisión de retiro del 3 %, antes de cualquier comisión de PayPal. Es un cálculo con la tarifa publicada, no una previsión.",
     },
   },
 
@@ -249,8 +254,13 @@ export const earnerPay: Record<string, ProviderPay> = {
         url: "https://traffmonetizer.io/",
       },
       {
-        en: "The home page says payouts take 3 to 5 business days. The affiliate page says 48 hours.",
-        es: "La página de inicio dice que los pagos tardan de 3 a 5 días hábiles. La página de afiliados dice 48 horas.",
+        en: "The home page says payouts take 3 to 5 business days.",
+        es: "La página de inicio dice que los pagos tardan de 3 a 5 días hábiles.",
+        url: "https://traffmonetizer.io/",
+      },
+      {
+        en: "The affiliate page says payment comes within 48 hours of a request.",
+        es: "La página de afiliados dice que el pago llega en 48 horas desde la solicitud.",
         url: "https://traffmonetizer.io/for-affiliates/",
       },
       {
@@ -277,7 +287,7 @@ export const earnerPay: Record<string, ProviderPay> = {
       },
       {
         en: "Only a residential IP is allowed. Servers, VPNs and proxies are forbidden.",
-        es: "Solo se permite una IP residencial. Prohíbe servidores, VPN y proxies.",
+        es: "Solo se permite una IP residencial. Se prohíben los servidores, las VPN y los proxies.",
         url: "https://traffmonetizer.io/terms-of-service",
       },
     ],

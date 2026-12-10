@@ -4,13 +4,19 @@ import type { Service } from "../data/fetch";
 
 /**
  * The site never states an earnings figure as typical (AGENTS.md). A catalog
- * sentence that does ("typical $4-8/month", "typically earns $0.20-0.40/hr")
- * is left out of the page until the catalog drops it.
+ * sentence that does ("typical $4-8/month", "typically earns $0.20-0.40/hr",
+ * "nodes averaged 11.14 xBZZ per month (under $1/month)") is left out of the
+ * page until the catalog drops it.
  */
 export function withoutTypicalEarnings(text: string): string {
   return text
     .split(/(?<=[.!?])\s+/)
-    .filter((sentence) => !/\btypical(ly)?\b[^.]*\$\s?\d/i.test(sentence))
+    .filter(
+      (sentence) =>
+        !/\btypical(ly)?\b[^.]*\$\s?\d/i.test(sentence) &&
+        !/\baverag\w*\b.*\b(per|a|each)\s+(hour|day|week|month|year)\b/i.test(sentence) &&
+        !/\$\s?\d[\d.,]*\s?\/\s?(hr|hour|day|week|mo|month|year)\b/i.test(sentence),
+    )
     .join(" ")
     .trim();
 }

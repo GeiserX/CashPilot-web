@@ -170,6 +170,8 @@ const en = {
     "CashPilotClub also starts XMRig through a short script that turns CPU_PERCENT into a thread count on ARM and on CPUs with a small cache. This file leaves the script out and uses XMRig's own --cpu-max-threads-hint, which follows CPU_PERCENT on most x86 CPUs.",
   "page.hand.firstRun.storjSetup":
     "Before the first start, create your node identity with Storj's identity tool (it can take hours), put it in IDENTITY_DIR, then run the one-time setup with this file: docker compose run --rm -e SETUP=true storj",
+  "page.hand.afterStart.swarmStake":
+    "docker compose up -d starts the node, but it earns nothing until you fund its Gnosis Chain address with xDAI and at least 10 xBZZ, let it sync fully and stake. Swarm says the stake cannot be refunded.",
   "page.hand.amd64": "This image is built for x86-64 only. On ARM, Docker runs it under emulation, if at all.",
   "page.hand.cpInsteadTracked":
     "Or let CashPilotClub run it: the dashboard starts {name} from the same pinned image, fences it off your home network on a new Docker install and reads your balance.",
@@ -368,7 +370,7 @@ const es: Copy = {
   "page.hand.secret": "Secreta",
   "page.hand.default": "Por defecto:",
   "page.seo.titleCompose": "{name} con Docker Compose: instalación, cobros y riesgos",
-  "page.seo.titleComposePay": "{name} con Docker Compose, y cuánto paga {name}",
+  "page.seo.titleComposePay": "{name} con Docker Compose y cuánto paga {name}",
   "page.seo.h1Compose": "Ejecuta {name} con Docker Compose",
   "page.seo.metaCompose": "Archivo de Docker Compose para {name}, con la imagen fijada como en el catálogo de CashPilotClub.",
   "page.seo.metaComposePay": "{answer} Archivo de Docker Compose, condiciones de pago y riesgos.",
@@ -383,6 +385,8 @@ const es: Copy = {
     "CashPilotClub arranca además XMRig con un pequeño script que convierte CPU_PERCENT en un número de hilos en ARM y en CPU con poca caché. Este archivo omite el script y usa la opción --cpu-max-threads-hint de XMRig, que sigue CPU_PERCENT en la mayoría de las CPU x86.",
   "page.hand.firstRun.storjSetup":
     "Antes del primer arranque, crea la identidad del nodo con la herramienta de identidad de Storj (puede tardar horas), ponla en IDENTITY_DIR y haz la configuración inicial, una sola vez, con este archivo: docker compose run --rm -e SETUP=true storj",
+  "page.hand.afterStart.swarmStake":
+    "docker compose up -d arranca el nodo, pero no gana nada hasta que envías xDAI y al menos 10 xBZZ a su dirección de Gnosis Chain, dejas que se sincronice del todo y haces el stake. Swarm dice que el stake no se puede recuperar.",
   "page.hand.amd64": "Esta imagen solo está compilada para x86-64. En ARM, Docker la ejecuta con emulación, si es que la ejecuta.",
   "page.hand.cpInsteadTracked":
     "O deja que lo haga CashPilotClub: el panel arranca {name} con la misma imagen fijada, lo aísla de tu red doméstica en una instalación nueva de Docker y lee tu saldo.",
