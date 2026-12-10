@@ -49,6 +49,13 @@ export const shops = {
     onPage: withParam("tag"),
     notice: "paid.amazonNotice",
   },
+  // Bitaxe.de: Bitaxe and NerdQaxe miners, coolers and spares, shipped from
+  // the EU. Affiliate code cashpilot (active since 2026-12-10).
+  bitaxede: {
+    name: "Bitaxe.de",
+    plain: "https://bitaxe.de/",
+    url: "https://bitaxe.de/?ref=cashpilot",
+  },
   // Crypship: GEODNET, Wingbits and other network devices. https://crypship.io/affiliate/
   crypship: { name: "Crypship", plain: "https://crypship.io/", url: null },
   // FreshMiners: GEODNET, Hivemapper, NATIX, Wingbits and other network devices.
