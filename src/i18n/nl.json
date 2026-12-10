@@ -999,7 +999,7 @@
       "lan_fence": {
         "title": "LAN-hek op nieuwe installaties",
         "body": "Nieuwe installaties schermen earners af van je LAN, je tailnet en cloudmetadata. Een firewalltabel (nftables, of iptables waar nft ontbreekt) blokkeert RFC1918, CGNAT/tailnet, link-local metadata en de host zelf.",
-        "scope": "Bereik: nieuwe Docker-installaties. Een bijgewerkte installatie waarvan de earners op de standaardbridge van Docker staan, blijft onafgeschermd tot je isolatie aanzet op de pagina Fleet. Podman en niet-Docker-apps worden niet afgeschermd.",
+        "scope": "Bereik: nieuwe Docker-installaties. Een bijgewerkte installatie waarvan de earners op Dockers standaardbridge staan, blijft zonder hek tot je isolatie aanzet op de pagina Vloot. Een earner die op dat moment gestopt is, blijft zonder hek tot je hem opnieuw uitrolt. Podman en apps buiten Docker krijgen geen hek.",
         "test": "Test het hek zelf vanuit het dashboard. Geautomatiseerde tests controleren de firewallregels en de moduskeuze bij nieuwe installaties.",
         "extra": "Test het hek zelf vanuit het dashboard"
       },
@@ -1018,7 +1018,7 @@
       "encrypted_logins": {
         "title": "Inloggegevens versleuteld op schijf",
         "body": "Providergegevens worden in rust versleuteld met Fernet in de UI-database. Je kunt de sleutel buiten de datamap plaatsen met CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Bereik: opgeslagen inloggegevens op schijf. Wachtwoorden uit docker inspect houden is opt-in via CASHPILOT_EARNER_SECRETS=file.",
+        "scope": "Bereik: opgeslagen inloggegevens op schijf. Wachtwoorden van earners buiten docker inspect houden is optioneel via CASHPILOT_EARNER_SECRETS=file, en eigen diensten houden die van hen altijd in de containeromgeving.",
         "test": "Tests verifiëren sleutelopslag, privé-rechten, voorrang van externe sleutels en weigering bij opstarten met een verkeerde sleutel."
       }
     },
@@ -1027,7 +1027,7 @@
       "lead": "Voeg gVisor of een Secure VM toe met één commando en maak het op dezelfde manier ongedaan. Niets wordt geforceerd op bestaande installaties.",
       "gvisor": {
         "title": "gVisor (kernel in gebruikersruimte per earner)",
-        "body": "Draait elke earner op de eigen kernel in gebruikersruimte van gVisor. Een earner die uit zijn container ontsnapt, stuit dan op gVisor en niet op de kernel van je host. Eén commando installeert het, het dashboard controleert het en één commando verwijdert het.",
+        "body": "Draait een earner op gVisors eigen kernel in user-space, zodat een earner die uit zijn container ontsnapt gVisor tegenkomt, niet de kernel van je host. Eén commando installeert het, maar dat verandert geen enkele earner: je kiest gVisor per earner of als standaard van de worker. Een kopie die via een van je proxy's loopt, draait op de standaardruntime. Het dashboard controleert het en één commando verwijdert het.",
         "cost": "Typische kosten: ongeveer 6× de CPU voor hetzelfde verkeer, met een doorvoer die dicht bij standaard ligt",
         "scope": "Bereik: Docker op Linux. Niet ondersteund op Unraid of Docker Desktop.",
         "link": "Lees de gVisor-gids"
@@ -1057,7 +1057,7 @@
       },
       "keyRecovery": {
         "title": "Geen sleutelherstel",
-        "text": "Als je je sleutel verliest, kunnen we je gegevens niet ontsleutelen. Maak een back-up van /data/.fernet_key, of van het bestand dat in CASHPILOT_ENCRYPTION_KEY_FILE staat."
+        "text": "Als je je sleutel kwijtraakt, kunnen wij je gegevens niet ontsleutelen. Maak een back-up van /data/.fernet_key, het bestand uit CASHPILOT_ENCRYPTION_KEY_FILE of de waarde van CASHPILOT_ENCRYPTION_KEY."
       },
       "multiAccount": {
         "title": "Geen multi-account-tooling",

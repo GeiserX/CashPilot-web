@@ -999,7 +999,7 @@
       "lan_fence": {
         "title": "Pagar LAN pada pemasangan baru",
         "body": "Pemasangan baru memagari aplikasi penghasil dari LAN, tailnet, dan metadata cloud Anda. Tabel firewall (nftables, atau iptables jika nft tidak ada) membuang RFC1918, CGNAT/tailnet, metadata link-local, dan host itu sendiri.",
-        "scope": "Cakupan: pemasangan Docker baru. Pemasangan hasil peningkatan yang aplikasi penghasilnya berada di bridge bawaan Docker tetap tanpa pagar sampai Anda menyalakan isolasi dari halaman Fleet. Podman dan aplikasi non-Docker tidak dipagari.",
+        "scope": "Cakupan: instalasi Docker baru. Instalasi yang ditingkatkan dengan aplikasi di bridge bawaan Docker tetap tanpa pagar sampai Anda menyalakan isolasi dari halaman Armada. Aplikasi yang sedang berhenti saat itu tetap tanpa pagar sampai Anda men-deploy-nya lagi. Podman dan aplikasi di luar Docker tidak dipagari.",
         "test": "Uji pagarnya sendiri dari dasbor. Pengujian otomatis memeriksa aturan firewall dan pemilihan mode pemasangan baru.",
         "extra": "Uji pagarnya sendiri dari dasbor"
       },
@@ -1018,7 +1018,7 @@
       "encrypted_logins": {
         "title": "Login terenkripsi di disk Anda",
         "body": "Kredensial penyedia dienkripsi saat tersimpan dengan Fernet di basis data UI. Anda dapat memindahkan kunci ke luar folder data dengan CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Cakupan: kredensial tersimpan di disk. Menjaga kata sandi aplikasi penghasil di luar docker inspect bersifat opsional melalui CASHPILOT_EARNER_SECRETS=file.",
+        "scope": "Cakupan: kredensial tersimpan di disk. Menjauhkan kata sandi aplikasi dari docker inspect bersifat opsional lewat CASHPILOT_EARNER_SECRETS=file, dan layanan kustom selalu menyimpan miliknya di lingkungan kontainer.",
         "test": "Pengujian memverifikasi ketahanan kunci, izin berkas privat, prioritas kunci eksternal, dan penolakan startup jika kunci tidak cocok."
       }
     },
@@ -1027,7 +1027,7 @@
       "lead": "Tambahkan gVisor atau Secure VM dengan satu perintah, dan batalkan dengan cara yang sama. Tidak ada yang dipaksakan pada pemasangan yang sudah ada.",
       "gvisor": {
         "title": "gVisor (kernel ruang pengguna per aplikasi penghasil)",
-        "body": "Menjalankan setiap aplikasi penghasil di kernel ruang pengguna milik gVisor sendiri, sehingga aplikasi yang lolos dari kontainernya berhadapan dengan gVisor, bukan kernel host Anda. Satu perintah untuk memasangnya, dasbor memeriksanya, dan satu perintah untuk menghapusnya.",
+        "body": "Menjalankan aplikasi di kernel ruang pengguna milik gVisor, sehingga aplikasi yang lolos dari kontainernya bertemu gVisor, bukan kernel host Anda. Satu perintah memasangnya, tetapi itu tidak mengubah aplikasi apa pun: Anda memilih gVisor per aplikasi atau sebagai bawaan worker. Salinan yang dirutekan lewat salah satu proksi Anda berjalan di runtime standar. Dasbor memeriksanya, dan satu perintah menghapusnya.",
         "cost": "Biaya umum: sekitar 6× CPU untuk lalu lintas yang sama, dengan throughput mendekati standar",
         "scope": "Cakupan: Docker di Linux. Tidak didukung di Unraid atau Docker Desktop.",
         "link": "Baca panduan gVisor"
@@ -1057,7 +1057,7 @@
       },
       "keyRecovery": {
         "title": "Tanpa pemulihan kunci",
-        "text": "Jika kunci hilang, kami tidak dapat mendekripsi data Anda. Cadangkan /data/.fernet_key, atau berkas yang disebut di CASHPILOT_ENCRYPTION_KEY_FILE."
+        "text": "Jika kunci Anda hilang, kami tidak dapat mendekripsi data Anda. Cadangkan /data/.fernet_key, berkas yang disebut di CASHPILOT_ENCRYPTION_KEY_FILE, atau nilai CASHPILOT_ENCRYPTION_KEY."
       },
       "multiAccount": {
         "title": "Tanpa alat multi-akun",
@@ -1129,7 +1129,7 @@
           "cf": "Tidak ada"
         },
         "pinning": {
-          "label": "Pematoakan citra aplikasi",
+          "label": "Pematokan citra aplikasi",
           "cp": "30/30 citra katalog yang dapat diterapkan dipatok digest",
           "m4b": "Semua 15 memakai :latest",
           "igm": "Sebagian besar tanpa tag (:latest)",

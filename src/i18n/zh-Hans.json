@@ -999,7 +999,7 @@
       "lan_fence": {
         "title": "全新安装默认开启局域网围栏",
         "body": "全新安装会将收益应用与您的局域网、tailnet 和云元数据隔离开来。防火墙表（nftables；缺少 nft 时使用 iptables）会丢弃发往 RFC1918、CGNAT/tailnet、链路本地元数据以及宿主机本身的流量。",
-        "scope": "范围：全新 Docker 安装。若升级安装中的收益应用位于 Docker 默认网桥上，则在您从 Fleet 页面开启隔离之前不受围栏保护。Podman 和非 Docker 应用不受此围栏保护。",
+        "scope": "范围：新的 Docker 安装。升级后的安装若其应用位于 Docker 默认网桥上，在你于“机群”页面开启隔离之前一直没有围栏。当时处于停止状态的应用，在你重新部署之前一直没有围栏。Podman 和非 Docker 应用没有围栏。",
         "test": "您可直接从控制面板自行测试围栏。自动化测试会检查防火墙规则集和全新安装模式选择。",
         "extra": "从控制面板自行测试围栏"
       },
@@ -1018,7 +1018,7 @@
       "encrypted_logins": {
         "title": "登录凭据在本地磁盘加密",
         "body": "服务商凭据在界面数据库中通过 Fernet 静态加密存储。您可以使用 CASHPILOT_ENCRYPTION_KEY_FILE 将密钥移出数据目录。",
-        "scope": "范围：磁盘上存储的凭据。通过 CASHPILOT_EARNER_SECRETS=file 可选将收益应用密码移出 docker inspect。",
+        "scope": "范围：存储在磁盘上的凭据。通过 CASHPILOT_EARNER_SECRETS=file 可选择让应用密码不出现在 docker inspect 中，而自定义服务始终把密码保留在容器环境变量里。",
         "test": "测试验证密钥持久化、私有文件权限、外部密钥优先级以及密钥不匹配时拒绝启动。"
       }
     },
@@ -1027,7 +1027,7 @@
       "lead": "一条命令即可添加 gVisor 或 Secure VM，同样一条命令即可撤销。不会强加给现有安装。",
       "gvisor": {
         "title": "gVisor（每个收益应用独立用户态内核）",
-        "body": "在 gVisor 自带的用户态内核上运行每个收益应用，因此逃出容器的收益应用遇到的是 gVisor，而不是宿主机内核。一条命令即可安装，控制面板负责检查，一条命令即可移除。",
+        "body": "让应用运行在 gVisor 自己的用户态内核上，逃出容器的应用遇到的是 gVisor，而不是你主机的内核。一条命令即可安装，但安装本身不会改变任何应用：你需要按应用或作为 worker 的默认值选择 gVisor。经由你的某个代理转发的副本使用标准运行时。仪表板会检查它，一条命令即可移除。",
         "cost": "典型开销：相同流量下 CPU 约为 6×，吞吐量接近标准运行",
         "scope": "范围：Linux 上的 Docker。不支持 Unraid 或 Docker Desktop。",
         "link": "阅读 gVisor 指南"
@@ -1057,7 +1057,7 @@
       },
       "keyRecovery": {
         "title": "无密钥找回",
-        "text": "如果您丢失了密钥，我们无法解密您的数据。请备份 /data/.fernet_key，或 CASHPILOT_ENCRYPTION_KEY_FILE 所指定的文件。"
+        "text": "如果你丢失了密钥，我们无法解密你的数据。请备份 /data/.fernet_key、CASHPILOT_ENCRYPTION_KEY_FILE 指定的文件，或 CASHPILOT_ENCRYPTION_KEY 的值。"
       },
       "multiAccount": {
         "title": "无多账号规避工具",

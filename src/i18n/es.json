@@ -999,7 +999,7 @@
       "lan_fence": {
         "title": "Valla LAN en instalaciones nuevas",
         "body": "Las instalaciones nuevas aíslan los earners de tu LAN, tu tailnet y los metadatos de la nube. Una tabla de cortafuegos (nftables, o iptables si falta nft) descarta RFC1918, CGNAT/tailnet, metadatos link-local y el propio host.",
-        "scope": "Alcance: instalaciones nuevas de Docker. Una instalación actualizada cuyos earners están en la red bridge por defecto de Docker sigue sin valla hasta que actives el aislamiento desde la página Fleet. Podman y las apps sin Docker no tienen valla.",
+        "scope": "Alcance: instalaciones nuevas con Docker. Una instalación actualizada cuyos earners están en el bridge por defecto de Docker sigue sin valla hasta que activas el aislamiento desde la página Fleet. Un earner que esté parado en ese momento sigue sin valla hasta que la vuelvas a desplegar. Podman y las apps que no usan Docker no tienen valla.",
         "test": "Prueba la valla tú mismo desde el panel. Las pruebas automáticas verifican las reglas del cortafuegos y el modo de instalación nueva.",
         "extra": "Prueba la valla tú mismo desde el panel"
       },
@@ -1018,7 +1018,7 @@
       "encrypted_logins": {
         "title": "Credenciales cifradas en tu disco",
         "body": "Las credenciales de proveedores se cifran en reposo con Fernet en la base de datos de la UI. Puedes mover la clave fuera de la carpeta de datos con CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Alcance: credenciales guardadas en disco. Mantener contraseñas fuera de docker inspect es opcional con CASHPILOT_EARNER_SECRETS=file.",
+        "scope": "Alcance: credenciales guardadas en disco. Sacar las contraseñas de los earners de docker inspect es opcional con CASHPILOT_EARNER_SECRETS=file, y los servicios personalizados siempre las mantienen en el entorno del contenedor.",
         "test": "Las pruebas verifican la persistencia de la clave, permisos privados, prioridad de clave externa y rechazo al arrancar con clave incorrecta."
       }
     },
@@ -1027,7 +1027,7 @@
       "lead": "Añade gVisor o una Secure VM con un solo comando, y deshazlo de la misma forma. Nada se impone a instalaciones existentes.",
       "gvisor": {
         "title": "gVisor (kernel en espacio de usuario por earner)",
-        "body": "Ejecuta cada earner sobre el propio kernel en espacio de usuario de gVisor, así que un earner que escape de su contenedor se topa con gVisor, no con el kernel de tu host. Un comando lo instala, el panel lo comprueba y otro comando lo quita.",
+        "body": "Ejecuta un earner sobre el kernel propio de gVisor en espacio de usuario, así que un earner que escapa de su contenedor se topa con gVisor, no con el kernel de tu equipo. Un comando lo instala, pero eso no cambia ningún earner: eliges gVisor por earner o como valor por defecto del worker. Una copia que sale por uno de tus proxies usa el runtime estándar. El panel lo comprueba y un comando lo quita.",
         "cost": "Coste típico: unas 6× la CPU para el mismo tráfico, con un rendimiento cercano al estándar",
         "scope": "Alcance: Docker en Linux. No soportado en Unraid ni Docker Desktop.",
         "link": "Leer la guía de gVisor"
@@ -1057,7 +1057,7 @@
       },
       "keyRecovery": {
         "title": "Sin recuperación de claves",
-        "text": "Si pierdes tu clave, no podemos descifrar tus datos. Haz copia de /data/.fernet_key o del archivo indicado en CASHPILOT_ENCRYPTION_KEY_FILE."
+        "text": "Si pierdes la clave, no podemos descifrar tus datos. Haz copia de /data/.fernet_key, del archivo indicado en CASHPILOT_ENCRYPTION_KEY_FILE o del valor de CASHPILOT_ENCRYPTION_KEY."
       },
       "multiAccount": {
         "title": "Sin herramientas multicuentas",
