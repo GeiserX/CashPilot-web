@@ -59,8 +59,8 @@ export const tokens: Token[] = [
   { symbol: "MYST", authorised: [], other: ["MEXC", "QuickSwap", "Uniswap (Ethereum)", "Uniswap (Polygon)"] },
   { symbol: "SC", authorised: ["bit2me", "cryptocom", "kraken"], other: [] },
   { symbol: "STORJ", authorised: ["bit2me", "cryptocom", "kraken"], other: [], note: "storj" },
-  // Kraken and KuCoin are on XMR's first page, but Kraken delisted XMR in the
-  // EEA in 2024 and KuCoin EU does not trade it. AMLR (Regulation (EU)
+  // Kraken is on XMR's first page, but it delisted XMR in the EEA in 2024
+  // (KuCoin EU is barred, see the top of this file). AMLR (Regulation (EU)
   // 2024/1624) Art. 79 bars these venues from it from 10 July 2027.
   { symbol: "XMR", authorised: [], other: [], note: "xmr" },
 ];
