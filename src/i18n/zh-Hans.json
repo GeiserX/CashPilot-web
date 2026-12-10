@@ -766,7 +766,7 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot 现已更名为 CashPilotClub。",
-    "botnet": "Is this a botnet?"
+    "botnet": "这是僵尸网络吗？"
   },
   "categories": {
     "bandwidth": "带宽共享",
@@ -895,73 +895,73 @@
     }
   },
   "botnet": {
-    "metaTitle": "Is CashPilotClub a botnet? What these apps do, and the 2026 incidents",
-    "description": "A plain answer with sources: what bandwidth-sharing apps do, what CashPilotClub's isolation does and does not do, and the 2026 botnet cases that named proxy providers.",
-    "title": "Is this a botnet?",
-    "lead": "No. But it is a fair question, and the long answer matters. This page says what these apps do, what CashPilotClub protects and what it cannot protect, and which 2026 incidents involved the same kind of software. Every claim links to its source.",
+    "metaTitle": "CashPilotClub 是僵尸网络吗？这些应用做什么，以及 2026 年的事件",
+    "description": "附带来源的直白回答：带宽共享应用做什么，CashPilotClub 的隔离能做到什么、做不到什么，以及 2026 年点名代理提供商的僵尸网络案件。",
+    "title": "这是僵尸网络吗？",
+    "lead": "不是。但这是个合理的问题，详细的回答很重要。本页说明这些应用做什么，CashPilotClub 能保护什么、不能保护什么，以及 2026 年有哪些事件涉及同类软件。每一项说法都附有来源链接。",
     "short": {
-      "title": "The short answer",
-      "p1": "A botnet runs on devices whose owners did not agree to it. CashPilotClub runs only on machines you own, only the apps you choose, and only after you install it yourself. You can stop or remove every app at any time.",
-      "p2": "But the bandwidth-sharing apps in the catalog do let strangers send internet traffic through your connection. In 2026, criminals built botnets out of the same kind of proxy software, and some of those cases named providers that CashPilotClub supports. You should know this before you start."
+      "title": "简短回答",
+      "p1": "僵尸网络运行在所有者并未同意的设备上。CashPilotClub 只在你自己拥有的机器上运行，只运行你选择的应用，而且只在你亲自安装之后才运行。你可以随时停止或移除每一个应用。",
+      "p2": "但目录中的带宽共享应用确实会让陌生人通过你的网络连接发送互联网流量。2026 年，犯罪分子利用同类代理软件搭建了僵尸网络，其中一些案件点名了 CashPilotClub 支持的提供商。开始之前，你应该了解这一点。"
     },
     "what": {
-      "title": "What these apps do",
-      "p1": "A bandwidth-sharing app sells part of your internet connection to a proxy company. The company's customers then send web traffic that leaves from your IP address. The provider pays you for the traffic, and it decides who those customers are.",
-      "p2": "Other apps in the catalog rent out disk space, GPU or CPU time, or mine cryptocurrency. They use your hardware, but they do not send other people's web traffic from your IP address."
+      "title": "这些应用做什么",
+      "p1": "带宽共享应用会把你的一部分网络连接出售给代理公司。该公司的客户随后发送的网页流量会从你的 IP 地址发出。提供商为这些流量向你付费，并由它决定这些客户是谁。",
+      "p2": "目录中的其他应用出租磁盘空间、GPU 或 CPU 时间，或者挖掘加密货币。它们使用你的硬件，但不会从你的 IP 地址发送他人的网页流量。"
     },
     "does": {
-      "title": "What CashPilotClub does",
+      "title": "CashPilotClub 做什么",
       "items": {
-        "consent": "You install it, you pick each app, and you can stop each app from the dashboard. Nothing installs itself, and nothing runs on a device you did not set up.",
-        "noSdk": "It starts each provider's own app in its own container. It embeds no proxy SDK in other software, and it refuses providers that pay only through an SDK. The <a href=\"{discontinuedUrl}\">discontinued services</a> page lists the ones it refused.",
-        "lockedDown": "Each app runs with every Linux capability dropped except the ones the catalog grants, with no new privileges and a process limit. Privileged containers are refused. Catalog images are pinned by digest. <a href=\"{defaultsUrl}\">Security defaults</a>.",
-        "fence": "On new Docker installs, a firewall fence keeps the apps off your home network: they reach the internet, but not your router, your other devices or your tailnet. An upgraded install turns it on from the fleet page. Podman is not fenced. <a href=\"{isolationUrl}\">How the fence works</a>.",
-        "open": "The code is open source under GPL-3.0, sends no telemetry, and takes no fee from your earnings."
+        "consent": "由你安装，由你挑选每个应用，你也可以在仪表板中停止每个应用。没有任何东西会自行安装，也没有任何东西会在你未设置的设备上运行。",
+        "noSdk": "它在各自独立的容器中启动每个提供商自己的应用。它不会在其他软件中嵌入任何代理 SDK，并拒绝只通过 SDK 付费的提供商。<a href=\"{discontinuedUrl}\">已停止支持的服务</a>页面列出了它拒绝的提供商。",
+        "lockedDown": "每个应用运行时都会移除目录授予之外的所有 Linux capability，禁止获取新权限，并设有进程数限制。特权容器会被拒绝。目录中的镜像按 digest 固定。<a href=\"{defaultsUrl}\">安全默认设置</a>。",
+        "fence": "在新的 Docker 安装上，防火墙隔离墙会把这些应用挡在你的家庭网络之外：它们可以访问互联网，但无法访问你的路由器、你的其他设备或你的 tailnet。升级而来的安装可在机群页面开启它。Podman 没有隔离墙。<a href=\"{isolationUrl}\">隔离墙的工作原理</a>。",
+        "open": "代码以 GPL-3.0 开源，不发送任何遥测数据，也不从你的收益中抽取任何费用。"
       }
     },
     "doesNot": {
-      "title": "What CashPilotClub cannot do",
+      "title": "CashPilotClub 做不到什么",
       "items": {
-        "traffic": "It cannot see or filter the traffic that a provider's customers send through your connection. The provider controls that. If a customer misuses the service, the traffic still leaves from your IP address.",
-        "reputation": "The fence protects your home network, not your IP address. Your IP can land on blocklists, websites can show you more CAPTCHAs, and your internet provider may object.",
-        "vouch": "It cannot vouch for a provider's business or customers. The catalog shows ratings and risk notes, but they are no guarantee.",
-        "kernel": "The apps share your machine's kernel. A flaw in the kernel or in Docker could let an app escape its container. gVisor or a separate VM adds a layer, at a cost in speed. <a href=\"{threatUrl}\">Threat model</a>."
+        "traffic": "它无法查看或过滤提供商的客户通过你的网络连接发送的流量。这由提供商控制。如果某个客户滥用该服务，流量仍然从你的 IP 地址发出。",
+        "reputation": "隔离墙保护的是你的家庭网络，而不是你的 IP 地址。你的 IP 可能被列入黑名单，网站可能向你显示更多验证码，你的网络服务商也可能提出异议。",
+        "vouch": "它无法为提供商的业务或客户担保。目录会显示评级和风险说明，但这些并不是保证。",
+        "kernel": "这些应用共享你机器的内核。内核或 Docker 中的漏洞可能让应用逃逸出其容器。gVisor 或单独的虚拟机可以多加一层防护，但会牺牲速度。<a href=\"{threatUrl}\">威胁模型</a>。"
       }
     },
     "incidents": {
-      "title": "Known incidents in 2026",
-      "lead": "These reports are about botnets and the proxy networks that sold access to them. None of them says that a provider CashPilotClub supports ran a botnet. Some name providers that CashPilotClub supports and earns referral commissions from, so we list them here.",
-      "caption": "Botnet and proxy incidents in 2026, with sources",
-      "date": "Date",
-      "event": "What happened",
-      "source": "Source",
+      "title": "2026 年的已知事件",
+      "lead": "这些报告涉及僵尸网络以及出售其访问权限的代理网络。其中没有任何一份报告称 CashPilotClub 支持的提供商运营了僵尸网络。有些报告点名了 CashPilotClub 支持并从中赚取推荐佣金的提供商，因此我们在此列出。",
+      "caption": "2026 年的僵尸网络和代理事件及其来源",
+      "date": "日期",
+      "event": "发生了什么",
+      "source": "来源",
       "items": {
-        "kimwolf": "The Kimwolf botnet used residential proxy networks to reach devices inside the home networks of proxy users.",
-        "ipidea": "Google disrupted IPIDEA, one of the largest residential proxy networks. Google warned users to be wary of apps that pay for unused bandwidth. The malware samples included PacketShare, a proxy app CashPilotClub no longer supports.",
-        "ic3": "The FBI listed passive income schemes, apps that pay for your internet bandwidth, among the ways criminals get residential IP addresses.",
-        "netnut": "The FBI and IRS-CI seized the domains of the NetNut proxy platform, which researchers tied to the Popa botnet of at least two million devices.",
-        "avast": "Gen, the company behind Avast, counted 20.8 million blocked attacks on Windows computers linked to residential proxy traffic from January to mid-September 2026, and warned that internet providers often forbid reselling a home connection.",
-        "xcpe": "Google and partners took down the XCPE botnet of more than 1.3 million TV boxes. The malware loaded the proxy SDKs of Honeygain (AppSalt), Traffmonetizer and EarnFM, and turned on Honeygain's SDK consent flag without asking the owner. CashPilotClub supports all three providers and earns referral commissions from them."
+        "kimwolf": "Kimwolf 僵尸网络利用住宅代理网络，访问代理用户家庭网络内部的设备。",
+        "ipidea": "Google 瓦解了最大的住宅代理网络之一 IPIDEA。Google 提醒用户警惕为闲置带宽付费的应用。恶意软件样本中包括 PacketShare，这是一款 CashPilotClub 已不再支持的代理应用。",
+        "ic3": "FBI 将被动收入计划（为你的网络带宽付费的应用）列为犯罪分子获取住宅 IP 地址的途径之一。",
+        "netnut": "FBI 和 IRS-CI 查封了 NetNut 代理平台的域名，研究人员将该平台与至少两百万台设备组成的 Popa 僵尸网络联系在一起。",
+        "avast": "Avast 背后的公司 Gen 统计，2026 年 1 月至 9 月中旬，其在 Windows 电脑上拦截了 2080 万次与住宅代理流量相关的攻击，并提醒网络服务商通常禁止转售家庭网络连接。",
+        "xcpe": "Google 及其合作伙伴摧毁了由超过 130 万台电视盒子组成的 XCPE 僵尸网络。该恶意软件加载了 Honeygain (AppSalt)、Traffmonetizer 和 EarnFM 的代理 SDK，并在未询问所有者的情况下开启了 Honeygain SDK 的同意标志。CashPilotClub 支持这三个提供商，并从中赚取推荐佣金。"
       },
-      "sourceLabel": "Read the report"
+      "sourceLabel": "阅读报告"
     },
     "terms": {
-      "title": "Risks the providers list themselves",
-      "p1": "Honeygain's own <a href=\"{honeygainUrl}\">terms of use</a> warn that your internet provider may treat sharing as a breach of its terms and may throttle, suspend or terminate your service, and that your IP address may be added to third-party blocklists. Other providers say similar things. CashPilotClub shows these ISP risk notes in its catalog."
+      "title": "提供商自己列出的风险",
+      "p1": "Honeygain 自己的<a href=\"{honeygainUrl}\">使用条款</a>警告说，你的网络服务商可能将共享视为违反其条款，并可能限速、暂停或终止你的服务，你的 IP 地址也可能被加入第三方黑名单。其他提供商也有类似说法。CashPilotClub 会在其目录中显示这些网络服务商相关的风险说明。"
     },
     "you": {
-      "title": "What you can do",
+      "title": "你可以做什么",
       "items": {
-        "read": "Read your internet provider's terms and each app's terms before you start.",
-        "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
-        "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
-        "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
-        "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
+        "read": "开始之前，请阅读你的网络服务商的条款以及每个应用的条款。",
+        "fence": "保持隔离墙开启。对于升级而来的安装，请在机群页面开启它。",
+        "separate": "在没有任何私人数据的机器上运行这些应用，切勿在工作网络中运行。",
+        "watch": "留意你的网络连接。如果你的 IP 被列入黑名单，或你的网络服务商提出投诉，请停止带宽类应用。",
+        "stop": "请在仪表板中逐个停止应用。<code>docker compose down</code> 只会停止 CashPilotClub 本身，它部署的应用仍会继续运行。"
       }
     },
     "report": {
-      "title": "Found a problem?",
-      "p1": "If you find a security issue in CashPilotClub, report it privately through a <a href=\"{advisoryUrl}\">GitHub security advisory</a>. For questions, use <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+      "title": "发现问题？",
+      "p1": "如果你在 CashPilotClub 中发现安全问题，请通过 <a href=\"{advisoryUrl}\">GitHub 安全公告</a>私下报告。如有疑问，请使用 <a href=\"{discussionsUrl}\">GitHub Discussions</a>。"
     }
   }
 }
