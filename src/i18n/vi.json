@@ -124,7 +124,6 @@
         "steps": {
           "welcome": "Mở CashPilotClub sau khi cài đặt và khởi động trình hướng dẫn chào mừng.",
           "account": "Tạo tài khoản chủ sở hữu bằng mã thiết lập dùng một lần trong nhật ký máy chủ.",
-          "providers": "Xem các lựa chọn đăng ký nhà cung cấp rồi tiếp tục.",
           "services": "Mở Thêm dịch vụ và chọn các danh mục muốn thiết lập."
         }
       },

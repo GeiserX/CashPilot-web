@@ -124,7 +124,6 @@
         "steps": {
           "welcome": "Abra o CashPilotClub após a instalação e inicie o assistente de boas-vindas.",
           "account": "Crie a conta do proprietário com o token de configuração de uso único disponível nos logs do servidor.",
-          "providers": "Confira os cadastros opcionais nos provedores e prossiga.",
           "services": "Abra «Adicionar serviços» e escolha quais categorias configurar."
         }
       },

@@ -124,7 +124,6 @@
         "steps": {
           "welcome": "Ouvrez CashPilotClub après l’installation et lancez l’assistant de bienvenue.",
           "account": "Créez le compte propriétaire à l’aide du jeton de configuration à usage unique indiqué dans les journaux du serveur.",
-          "providers": "Consultez les inscriptions facultatives auprès des fournisseurs, puis continuez.",
           "services": "Ouvrez « Ajouter des services » et choisissez les catégories à configurer."
         }
       },

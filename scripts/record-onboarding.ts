@@ -13,10 +13,11 @@ import { spawn, spawnSync } from "node:child_process";
 import { mkdtempSync, rmSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import { chromium, type Locator, type Page } from "playwright";
 import sharp from "sharp";
 
-const ROOT = resolve(new URL("..", import.meta.url).pathname);
+const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const OUT_MP4 = join(ROOT, "public/media/onboarding.mp4");
 const OUT_POSTER = join(ROOT, "public/media/onboarding-poster.webp");
 
@@ -45,8 +46,9 @@ function parseArgs() {
 async function waitForHttp(url: string, timeoutMs = 30_000) {
   const deadline = Date.now() + timeoutMs;
   while (Date.now() < deadline) {
+    const remaining = Math.max(1, deadline - Date.now());
     try {
-      const res = await fetch(url);
+      const res = await fetch(url, { signal: AbortSignal.timeout(Math.min(remaining, 5_000)) });
       if (res.ok) return;
     } catch {
       // server still booting
@@ -90,21 +92,6 @@ async function startDemoServer(cashpilotDir: string, port: number) {
     }
   };
 
-  const deadline = Date.now() + 30_000;
-  while (!token && Date.now() < deadline) {
-    if (proc.exitCode !== null) {
-      throw new Error(`ui_demo_seed.py exited early (${proc.exitCode}):\n${logs}`);
-    }
-    await new Promise((r) => setTimeout(r, 150));
-  }
-  if (!token) {
-    killGroup("SIGTERM");
-    throw new Error(`Could not find setup token in ui_demo_seed.py output:\n${logs}`);
-  }
-
-  const onboardingUrl = `http://127.0.0.1:${port + 1}/onboarding`;
-  await waitForHttp(onboardingUrl);
-
   const stop = async () => {
     proc.stdout.destroy();
     proc.stderr.destroy();
@@ -123,6 +110,25 @@ async function startDemoServer(cashpilotDir: string, port: number) {
       rmSync(seedDir + suffix, { recursive: true, force: true });
     }
   };
+
+  const onboardingUrl = `http://127.0.0.1:${port + 1}/onboarding`;
+  try {
+    const deadline = Date.now() + 30_000;
+    while (!token && Date.now() < deadline) {
+      if (proc.exitCode !== null) {
+        throw new Error(`ui_demo_seed.py exited early (${proc.exitCode}):\n${logs}`);
+      }
+      await new Promise((r) => setTimeout(r, 150));
+    }
+    if (!token) {
+      throw new Error(`Could not find setup token in ui_demo_seed.py output:\n${logs}`);
+    }
+
+    await waitForHttp(onboardingUrl);
+  } catch (err) {
+    await stop();
+    throw err;
+  }
 
   return { onboardingUrl, token, stop };
 }
@@ -311,8 +317,14 @@ function probeDuration(file: string): number {
     ["-v", "error", "-show_entries", "format=duration", "-of", "default=nk=1:nw=1", file],
     { encoding: "utf8" },
   );
+  if (res.error || res.status !== 0) {
+    throw new Error(`ffprobe failed on ${file}: ${res.error?.message ?? res.stderr}`);
+  }
   const val = Number.parseFloat((res.stdout || "").trim());
-  return Number.isFinite(val) ? val : 0;
+  if (!Number.isFinite(val) || val <= 0) {
+    throw new Error(`ffprobe returned no usable duration for ${file}: ${res.stdout}`);
+  }
+  return val;
 }
 
 async function main() {

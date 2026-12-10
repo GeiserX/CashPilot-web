@@ -124,7 +124,6 @@
         "steps": {
           "welcome": "Open CashPilotClub na installatie en start de welkomstwizard.",
           "account": "Maak het eigenaarsaccount aan met het eenmalige configuratietoken uit de serverlogs.",
-          "providers": "Bekijk de optionele aanmeldingen bij aanbieders en ga verder.",
           "services": "Open ‘Diensten toevoegen’ en kies welke categorieën je wilt instellen."
         }
       },

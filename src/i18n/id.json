@@ -124,7 +124,6 @@
         "steps": {
           "welcome": "Buka CashPilotClub setelah memasangnya dan jalankan panduan sambutan.",
           "account": "Buat akun pemilik dengan token penyiapan sekali pakai dari log server.",
-          "providers": "Tinjau pilihan pendaftaran penyedia yang bersifat opsional, lalu lanjutkan.",
           "services": "Buka Tambah layanan dan pilih kategori yang ingin disiapkan."
         }
       },
