@@ -391,7 +391,7 @@
       "type": "Tệp zip",
       "arch": "Apple silicon (M1 trở lên).",
       "minimum": "Cần macOS 12 Monterey trở lên.",
-      "requires": "Được Apple ký và công chứng (notarized). Giải nén rồi mở cashpilot-desktop.app.",
+      "requires": "Được ký bằng Apple Developer ID của tác giả và được Apple công chứng. Giải nén rồi mở cashpilot-desktop.app.",
       "intel": "Dùng Mac Intel? Ứng dụng máy tính không có bản cho Intel. Thay vào đó, hãy <a href=\"{dockerUrl}\">chạy máy chủ bằng Docker</a>.",
       "verify": "Trong Terminal:"
     },
@@ -508,7 +508,8 @@
         "title": "Tích hợp Home Assistant",
         "text": "Hiển thị thu nhập và dịch vụ CashPilotClub của bạn trong Home Assistant."
       }
-    }
+    },
+    "signingPolicy": "<a href=\"{policyUrl}\">Chính sách ký mã</a> cho biết bản dựng nào được ký và ký như thế nào."
   },
   "hardware": {
     "title": "Phần cứng cho CashPilotClub",

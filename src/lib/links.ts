@@ -61,6 +61,8 @@ export const docs = {
   homeSecurity: `${DOCS}/home-network-security/`,
   isolation: `${DOCS}/isolation/`,
   threatModel: `${DOCS}/threat-model/`,
+  // The Desktop README's "Code signing policy" section: what is signed, and how.
+  signingPolicy: `${repo.desktop}#code-signing-policy`,
   securityDefaults: `${DOCS}/security-defaults/`,
   comparison: `${DOCS}/comparison/`,
   discontinued: `${DOCS}/discontinued-services/`,

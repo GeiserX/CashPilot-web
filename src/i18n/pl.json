@@ -391,7 +391,7 @@
       "type": "Plik ZIP",
       "arch": "Apple silicon (M1 i nowsze).",
       "minimum": "Wymaga macOS 12 Monterey lub nowszego.",
-      "requires": "Podpisany i poświadczony notarialnie przez Apple. Rozpakuj plik i otwórz cashpilot-desktop.app.",
+      "requires": "Podpisana identyfikatorem Apple Developer ID autora i poświadczona przez Apple. Rozpakuj ją i otwórz cashpilot-desktop.app.",
       "intel": "Mac z procesorem Intel? Nie ma wersji aplikacji na komputer dla procesorów Intel. <a href=\"{dockerUrl}\">Uruchom zamiast tego serwer z Dockerem</a>.",
       "verify": "W Terminalu:"
     },
@@ -508,7 +508,8 @@
         "title": "Integracja z Home Assistant",
         "text": "Pokazuje twoje zarobki i usługi CashPilotClub w Home Assistant."
       }
-    }
+    },
+    "signingPolicy": "<a href=\"{policyUrl}\">Zasady podpisywania kodu</a> mówią, które kompilacje są podpisane i jak."
   },
   "hardware": {
     "title": "Sprzęt dla CashPilotClub",

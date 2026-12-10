@@ -391,7 +391,7 @@
       "type": "Zip-bestand",
       "arch": "Apple silicon (M1 en nieuwer).",
       "minimum": "Vereist macOS 12 Monterey of nieuwer.",
-      "requires": "Ondertekend en genotariseerd door Apple. Pak het bestand uit en open cashpilot-desktop.app.",
+      "requires": "Ondertekend met de Apple Developer ID van de auteur en genotariseerd door Apple. Pak het uit en open cashpilot-desktop.app.",
       "intel": "Intel-Mac? Er is geen Intel-versie van de desktop-app. <a href=\"{dockerUrl}\">Draai in plaats daarvan de server met Docker</a>.",
       "verify": "In Terminal:"
     },
@@ -508,7 +508,8 @@
         "title": "Home Assistant-integratie",
         "text": "Toont je CashPilotClub-inkomsten en -diensten in Home Assistant."
       }
-    }
+    },
+    "signingPolicy": "Het <a href=\"{policyUrl}\">beleid voor code-ondertekening</a> zegt welke builds ondertekend zijn, en hoe."
   },
   "hardware": {
     "title": "Hardware voor CashPilotClub",

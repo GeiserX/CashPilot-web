@@ -391,7 +391,7 @@
       "type": "ملف Zip",
       "arch": "Apple silicon ‏(M1 وأحدث).",
       "minimum": "يتطلب macOS 12 Monterey أو أحدث.",
-      "requires": "موقّع وموثّق من Apple. فك ضغطه وافتح cashpilot-desktop.app.",
+      "requires": "موقّع بمعرّف Apple Developer ID الخاص بالمؤلف وموثّق من Apple. فكّ الضغط وافتح cashpilot-desktop.app.",
       "intel": "جهاز Mac بمعالج Intel؟ لا توجد نسخة Intel من تطبيق سطح المكتب. <a href=\"{dockerUrl}\">شغّل الخادم عبر Docker</a> بدلًا من ذلك.",
       "verify": "في Terminal:"
     },
@@ -508,7 +508,8 @@
         "title": "تكامل Home Assistant",
         "text": "يعرض أرباح CashPilotClub وخدماته في Home Assistant."
       }
-    }
+    },
+    "signingPolicy": "توضّح <a href=\"{policyUrl}\">سياسة توقيع الشيفرة</a> أيّ الإصدارات موقّعة وكيف."
   },
   "hardware": {
     "title": "العتاد المناسب لـ CashPilotClub",

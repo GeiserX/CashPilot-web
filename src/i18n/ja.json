@@ -391,7 +391,7 @@
       "type": "Zip ファイル",
       "arch": "Apple シリコン（M1 以降）。",
       "minimum": "macOS 12 Monterey 以降が必要です。",
-      "requires": "Apple による署名と公証済みです。解凍して cashpilot-desktop.app を開いてください。",
+      "requires": "作者の Apple Developer ID で署名され、Apple の公証を受けています。解凍して cashpilot-desktop.app を開いてください。",
       "intel": "Intel Mac をお使いですか？デスクトップアプリには Intel 版がありません。代わりに<a href=\"{dockerUrl}\">Docker でサーバーを動かしてください</a>。",
       "verify": "ターミナルで："
     },
@@ -508,7 +508,8 @@
         "title": "Home Assistant 連携",
         "text": "CashPilotClub の収益とサービスを Home Assistant に表示します。"
       }
-    }
+    },
+    "signingPolicy": "どのビルドにどう署名しているかは、<a href=\"{policyUrl}\">コード署名ポリシー</a>に書いてあります。"
   },
   "hardware": {
     "title": "CashPilotClub 向けハードウェア",

@@ -391,7 +391,7 @@
       "type": "Zip फ़ाइल",
       "arch": "Apple silicon (M1 और नए)।",
       "minimum": "macOS 12 Monterey या नया चाहिए।",
-      "requires": "Apple द्वारा साइन और नोटराइज़ किया गया। इसे अनज़िप करें और cashpilot-desktop.app खोलें।",
+      "requires": "लेखक के Apple Developer ID से साइन किया गया और Apple द्वारा नोटराइज़ किया गया। इसे अनज़िप करें और cashpilot-desktop.app खोलें।",
       "intel": "Intel Mac है? डेस्कटॉप ऐप का Intel बिल्ड नहीं है। इसकी जगह <a href=\"{dockerUrl}\">Docker से सर्वर चलाएँ</a>।",
       "verify": "Terminal में:"
     },
@@ -508,7 +508,8 @@
         "title": "Home Assistant इंटीग्रेशन",
         "text": "Home Assistant में आपकी CashPilotClub कमाई और सेवाएँ दिखाता है।"
       }
-    }
+    },
+    "signingPolicy": "<a href=\"{policyUrl}\">कोड साइनिंग नीति</a> बताती है कि कौन-से बिल्ड साइन किए जाते हैं, और कैसे।"
   },
   "hardware": {
     "title": "CashPilotClub के लिए हार्डवेयर",
