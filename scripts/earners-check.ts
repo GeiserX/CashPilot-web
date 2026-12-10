@@ -8,7 +8,7 @@
 //   es and x-default, and no hreflang for a locale it does not exist in;
 // - every internal link and every asset on these pages resolves to a file in dist/;
 // - every page is in the sitemap;
-// - no retired referral code is left.
+// - no retired referral code is left, and no catalog markup shows as text.
 //
 // Exit 1 on any failure, with each problem listed.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -99,6 +99,8 @@ for (const page of pages) {
     if (ref.startsWith("#") && ref.length > 1 && !html.includes(`id="${ref.slice(1)}"`)) fail(page, `anchor ${ref} has no target`);
   }
   for (const code of RETIRED) if (html.includes(code)) fail(page, `still shows the retired referral code ${code}`);
+  const raw = html.match(/&lt;\/?(a|b|code)\b/);
+  if (raw) fail(page, `shows catalog markup as text: ${raw[0]}`);
 }
 
 if (errors.length) {

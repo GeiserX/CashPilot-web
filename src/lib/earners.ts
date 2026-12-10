@@ -121,6 +121,28 @@ export function checkEarners(data: SiteData): string[] {
 }
 
 
+/** True when the referee gets something; the catalog writes "Nothing extra" when they do not. */
+export const hasBonus = (s: Service) => Boolean(s.bonusReferee?.trim()) && !/^nothing extra\b/i.test(s.bonusReferee!.trim());
+
+/**
+ * Catalog text split into its inline markup, so a page can render it: the
+ * catalog writes <a href="https://...">, <code> and <b> in setup notes and
+ * setting help. Any other markup stays text, escaped by Astro.
+ */
+export type RichPart = { text: string; href?: string; tag?: "code" | "b" };
+export function richParts(text: string): RichPart[] {
+  const out: RichPart[] = [];
+  const re = /<a href=(["'])(https:\/\/[^"'<>]+)\1[^>]*>([^<]*)<\/a>|<(code|b)>([^<]*)<\/\4>/g;
+  let last = 0;
+  for (const m of text.matchAll(re)) {
+    if (m.index! > last) out.push({ text: text.slice(last, m.index) });
+    out.push(m[2] ? { text: m[3]!, href: m[2] } : { text: m[5]!, tag: m[4] as "code" | "b" });
+    last = m.index! + m[0].length;
+  }
+  if (last < text.length) out.push({ text: text.slice(last) });
+  return out;
+}
+
 /** The value a compose .env line gets: the catalog default, with CashPilot's {hostname} placeholder made concrete. */
 const envDefault = (v: string | null) => (v ?? "").replace(/\{hostname\}/g, "my-device");
 
@@ -138,7 +160,8 @@ export function handCompose(s: Service): { compose: string; env: string } | null
     lines.push(`    environment:`);
     for (const e of d.env) lines.push(`      ${e.key}: \${${e.key}}`);
   }
-  if (d.command) lines.push(`    command: ${JSON.stringify(d.command)}`);
+  // An argument list, so a value with spaces or | (a Traffmonetizer token) stays one argument after interpolation.
+  if (d.command) lines.push(`    command: [${d.command.trim().split(/\s+/).map((a) => JSON.stringify(a)).join(", ")}]`);
   if (d.networkMode) lines.push(`    network_mode: ${q(d.networkMode)}`);
   if (d.ports.length) lines.push(`    ports:`, ...d.ports.map((p) => `      - ${JSON.stringify(p)}`));
   if (d.volumes.length) lines.push(`    volumes:`, ...d.volumes.map((v) => `      - ${JSON.stringify(v)}`));

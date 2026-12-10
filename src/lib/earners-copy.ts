@@ -56,6 +56,7 @@ const en = {
   "list.overlap.us": "CashPilotClub",
   "list.overlap.usOneClick": "One click in Docker",
   "list.overlap.usTracked": "Tracked",
+  "list.overlap.usGuide": "Setup guide",
   "list.overlap.at": "{name} at {commit}",
   // Provider pages
   "page.titleDocker": "Run {name} in Docker: setup, payout and risks",
@@ -236,6 +237,7 @@ const es: Copy = {
   "list.overlap.us": "CashPilotClub",
   "list.overlap.usOneClick": "Docker con un clic",
   "list.overlap.usTracked": "Seguimiento",
+  "list.overlap.usGuide": "Guía de instalación",
   "list.overlap.at": "{name} en {commit}",
   "page.titleDocker": "Ejecuta {name} en Docker: instalación, cobros y riesgos",
   "page.titleApp": "Usa {name} con CashPilotClub: instalación, cobros y riesgos",
