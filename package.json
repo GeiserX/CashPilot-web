@@ -13,7 +13,8 @@
     "a11y": "bun scripts/a11y.ts",
     "overflow": "bun scripts/overflow.ts",
     "earners:check": "bun scripts/earners-check.ts",
-    "earners:i18n": "bun scripts/earners-i18n.ts"
+    "earners:i18n": "bun scripts/earners-i18n.ts",
+    "links:check": "bun scripts/links-check.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

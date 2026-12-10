@@ -1,15 +1,15 @@
 // Shops and hosts that the site links to, so a visitor can buy what a page
 // describes.
 //
-// Every entry renders a plain link to the shop's own page (`plain`). The
-// affiliates lane fills `url` once the project has an affiliate code with the
-// shop, and nothing else changes: the paid link then shows with a "Paid link"
-// label, the plain link stays beside it, and the shop is also listed on
+// An entry without a code renders a plain link to the shop's own page
+// (`plain`). The affiliates lane fills `url` once the project has an affiliate
+// code with the shop: from then on only the paid link shows, with a "Paid
+// link" label, never the plain link beside it, and the shop is also listed on
 // /referrals/, under "Shops". Pages list shops in alphabetical order. A
 // commission never changes the order or the words around a link.
 export interface Shop {
   name: string;
-  /** The shop's own page, with no affiliate code. */
+  /** The shop's own page, with no affiliate code. Shown only while `url` is null. */
   plain: string;
   /** The affiliate link, or null while the project has no code with this shop. */
   url: string | null;
@@ -48,6 +48,13 @@ export const shops = {
     url: null,
     onPage: withParam("tag"),
     notice: "paid.amazonNotice",
+  },
+  // Bitaxe.de: Bitaxe and NerdQaxe miners, coolers and spares, shipped from
+  // the EU. Affiliate code cashpilot (active since 2026-12-10).
+  bitaxede: {
+    name: "Bitaxe.de",
+    plain: "https://bitaxe.de/",
+    url: "https://bitaxe.de/?ref=cashpilot",
   },
   // Crypship: GEODNET, Wingbits and other network devices. https://crypship.io/affiliate/
   crypship: { name: "Crypship", plain: "https://crypship.io/", url: null },
@@ -181,7 +188,7 @@ export interface ShopLink {
   plain?: string;
 }
 
-// A paid link must open the same page as the plain link beside it. A shop
+// A paid link must open the same page as the plain link it replaces. A shop
 // with onPage is checked where a page links deeper; every other paid link must
 // keep its plain link's origin and path, so the build fails here otherwise.
 // This also covers the /referrals/ list.

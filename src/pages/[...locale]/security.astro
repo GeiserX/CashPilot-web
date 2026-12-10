@@ -1,0 +1,576 @@
+---
+import Base from "../../layouts/Base.astro";
+import CodeBlock from "../../components/CodeBlock.astro";
+import HostileEarnerDemo from "../../components/HostileEarnerDemo.astro";
+import { localeFromPath, localeParams, useT } from "../../i18n";
+import { getVerifiedStamps } from "../../data/verified";
+import { CONTACT_EMAIL, SECURITY_PROOF_SHA, cashPilotBlob, docs, repo, securityLinks } from "../../lib/links";
+
+export const getStaticPaths = () => localeParams();
+const t = useT(localeFromPath(Astro.params.locale));
+const stamps = await getVerifiedStamps();
+
+const verifyCmd = `digest=$(docker buildx imagetools inspect drumsergio/cashpilot:3 --format '{{.Manifest.Digest}}')
+cosign verify "drumsergio/cashpilot@$digest" \\
+  --certificate-identity https://github.com/GeiserX/CashPilot/.github/workflows/build.yml@refs/heads/main \\
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com`;
+
+const sbomCmd = `docker buildx imagetools inspect drumsergio/cashpilot:3 --format '{{ json (index .SBOM "linux/amd64").SPDX }}'`;
+
+interface ProofLink {
+  url: string;
+  /** Shown as code: a file and its lines. */
+  label?: string;
+  /** Or a translated label. */
+  labelKey?: string;
+}
+
+interface ControlCard {
+  id: string;
+  links: ProofLink[];
+}
+
+const defaultControls: ControlCard[] = [
+  {
+    id: "socket_proxy",
+    links: [
+      { url: cashPilotBlob("docker-compose.yml#L146-L209"), label: "docker-compose.yml:146-209" },
+      { url: cashPilotBlob("docker-compose.yml#L336-L356"), label: "docker-compose.yml:336-356" },
+      { url: cashPilotBlob("tests/test_socket_proxy.py#L339-L348"), label: "tests/test_socket_proxy.py:339-348" },
+      { url: cashPilotBlob("app/worker_api.py#L2281-L2282"), labelKey: "security.defaults.socket_proxy.extra" },
+      { url: cashPilotBlob("tests/test_worker_api_coverage.py#L150-L154"), label: "tests/test_worker_api_coverage.py:150-154" },
+    ],
+  },
+  {
+    id: "lan_fence",
+    links: [
+      { url: cashPilotBlob("app/lan_fence.py#L109-L119"), label: "app/lan_fence.py:109-119" },
+      { url: cashPilotBlob("app/lan_fence.py#L933-L951"), label: "app/lan_fence.py:933-951" },
+      { url: cashPilotBlob("tests/test_lan_fence.py#L61"), label: "tests/test_lan_fence.py" },
+      { url: docs.isolationCheck, labelKey: "security.defaults.lan_fence.extra" },
+    ],
+  },
+  {
+    id: "min_capabilities",
+    links: [
+      { url: cashPilotBlob("app/orchestrator.py#L1922-L1929"), label: "app/orchestrator.py:1922-1929" },
+      { url: cashPilotBlob("tests/test_worker_resources.py#L235"), label: "tests/test_worker_resources.py" },
+    ],
+  },
+  {
+    id: "digest_pinning",
+    links: [
+      { url: `${repo.web}/tree/${SECURITY_PROOF_SHA}/services`, label: "services/" },
+      { url: cashPilotBlob("tests/test_catalog_image_pins.py#L16-L46"), label: "tests/test_catalog_image_pins.py:16-46" },
+    ],
+  },
+  {
+    id: "encrypted_logins",
+    links: [
+      { url: cashPilotBlob("app/database.py#L143-L301"), label: "app/database.py:143-301" },
+      { url: cashPilotBlob("app/database.py#L376-L438"), label: "app/database.py:376-438" },
+      { url: cashPilotBlob("tests/test_encryption_key.py#L58"), label: "tests/test_encryption_key.py" },
+    ],
+  },
+];
+
+const neverDoKeys = ["telemetry", "fee", "keyServer", "keyRecovery", "multiAccount", "paidRatings"] as const;
+const limitKeys = ["nestedPaths", "rawSocket", "compromisedWorker", "sharedKernel", "hostRoot"] as const;
+const compareRowKeys = ["socket", "hardening", "lan", "pinning", "signing", "reporting"] as const;
+
+const rivals = [
+  { key: "m4b", name: "money4band", sha: "af9d903", url: securityLinks.rivals.money4band },
+  { key: "igm", name: "IGM", sha: "79f0193", url: securityLinks.rivals.igm },
+  { key: "ii", name: "InternetIncome", sha: "91c3389", url: securityLinks.rivals.internetIncome },
+  { key: "cf", name: "CashFactory", sha: "0ff4bd0", url: securityLinks.rivals.cashFactory },
+] as const;
+
+// The commit link sits where each language puts {commit} in the sentence.
+const [creditBefore, creditAfter = ""] = t("security.compare.igmCredit").split("{commit}");
+
+function stampLabel(controlId: string): string {
+  const entry = stamps[controlId];
+  if (entry && entry.passed && entry.verified_at) {
+    return t("security.defaults.lastVerified", { date: entry.verified_at });
+  }
+  return t("security.defaults.notYetVerified");
+}
+---
+<Base t={t} route="/security/" title={t("security.metaTitle")} description={t("security.description")}>
+  {/* 1. Hero */}
+  <section class="page-hero sec-hero">
+    <div class="container">
+      <span class="pill">{t("security.hero.pill")}</span>
+      <h1>{t("security.hero.title")}</h1>
+      <p>{t("security.hero.lead")}</p>
+      <p class="sec-hero__scope">{t("security.hero.scope")}</p>
+    </div>
+  </section>
+
+  {/* 2. Hostile-earner demo clip placeholder slot */}
+  <HostileEarnerDemo t={t} />
+
+  <div class="container page-body">
+    {/* 3. What is on from the first start */}
+    <section class="sec-block" aria-labelledby="h-defaults">
+      <div class="sec-block__head">
+        <h2 id="h-defaults">{t("security.defaults.title")}</h2>
+        <p>{t("security.defaults.lead")}</p>
+      </div>
+      <div class="sec-grid">
+        {
+          defaultControls.map((c) => (
+            <article class="card sec-card">
+              <div class="sec-card__top">
+                <h3>{t(`security.defaults.${c.id}.title`)}</h3>
+                <span class="sec-stamp" data-verified-control={c.id}>{stampLabel(c.id)}</span>
+              </div>
+              <p class="sec-card__body">{t(`security.defaults.${c.id}.body`)}</p>
+              <p class="sec-card__scope">{t(`security.defaults.${c.id}.scope`)}</p>
+              <div class="sec-card__proof">
+                <p class="sec-card__test-label">{t("security.defaults.howWeTest")}</p>
+                <p class="sec-card__test-text">{t(`security.defaults.${c.id}.test`)}</p>
+                <ul class="sec-card__links">
+                  {c.links.map((l) => (
+                    <li>
+                      <a href={l.url}>{l.labelKey ? t(l.labelKey) : <code>{l.label}</code>}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+
+    {/* 4. Layers you can add */}
+    <section class="sec-block" aria-labelledby="h-layers">
+      <div class="sec-block__head">
+        <h2 id="h-layers">{t("security.layers.title")}</h2>
+        <p>{t("security.layers.lead")}</p>
+      </div>
+      <div class="sec-grid sec-grid--two">
+        <article class="card sec-card">
+          <h3>{t("security.layers.gvisor.title")}</h3>
+          <p class="sec-card__body">{t("security.layers.gvisor.body")}</p>
+          <p class="sec-card__cost">{t("security.layers.gvisor.cost")}</p>
+          <p class="sec-card__scope">{t("security.layers.gvisor.scope")}</p>
+          <p class="sec-card__action">
+            <a href={docs.securityLayers}>{t("security.layers.gvisor.link")}</a>
+          </p>
+        </article>
+        <article class="card sec-card">
+          <h3>{t("security.layers.vm.title")}</h3>
+          <p class="sec-card__body">{t("security.layers.vm.body")}</p>
+          <p class="sec-card__cost">{t("security.layers.vm.cost")}</p>
+          <p class="sec-card__scope">{t("security.layers.vm.scope")}</p>
+          <p class="sec-card__action">
+            <a href={docs.secureVm}>{t("security.layers.vm.link")}</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    {/* 5. What we will never do */}
+    <section class="sec-block" aria-labelledby="h-never">
+      <div class="sec-block__head">
+        <h2 id="h-never">{t("security.never.title")}</h2>
+        <p>{t("security.never.lead")}</p>
+      </div>
+      <ul class="sec-never-grid">
+        {
+          neverDoKeys.map((k) => (
+            <li class="card sec-never-item">
+              <h3>{t(`security.never.${k}.title`)}</h3>
+              <p>{t(`security.never.${k}.text`)}</p>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="sec-block__foot">
+        <a href={securityLinks.neverDo}>{t("security.never.link")}</a>
+      </p>
+    </section>
+
+    {/* 6. Verify us */}
+    <section class="sec-block" aria-labelledby="h-verify">
+      <div class="sec-block__head">
+        <h2 id="h-verify">{t("security.verify.title")}</h2>
+        <p>{t("security.verify.lead")}</p>
+      </div>
+      <div class="sec-verify-stack">
+        <div class="card sec-card">
+          <h3>{t("security.verify.cosignTitle")}</h3>
+          <p class="sec-card__body">{t("security.verify.cosignText")}</p>
+          <CodeBlock t={t} id="sec-cosign-cmd" code={verifyCmd} />
+          <p class="sec-card__scope">{t("security.verify.signedScope")}</p>
+        </div>
+
+        <div class="card sec-card">
+          <h3>{t("security.verify.sbomTitle")}</h3>
+          <p class="sec-card__body">{t("security.verify.sbomText")}</p>
+          <CodeBlock t={t} id="sec-sbom-cmd" code={sbomCmd} />
+          <p class="sec-card__action">
+            <a href={securityLinks.verifyImage}>{t("security.verify.guideLink")}</a>
+          </p>
+        </div>
+
+        <div class="sec-grid sec-grid--two">
+          <div class="card sec-card">
+            <h3>{t("security.verify.badgesTitle")}</h3>
+            <ul class="sec-badges">
+              <li>
+                <a class="sec-badge-link" href={securityLinks.scorecard}>
+                  <span class="sec-badge-link__name">{t("security.verify.scorecardLabel")}</span>
+                  <span class="sec-badge-link__val">{t("security.verify.scorecardValue")}</span>
+                </a>
+              </li>
+              <li>
+                <a class="sec-badge-link" href={securityLinks.bestPractices}>
+                  <span class="sec-badge-link__name">{t("security.verify.bestPracticesLabel")}</span>
+                  <span class="sec-badge-link__val">{t("security.verify.bestPracticesStatus")}</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card sec-card">
+            <h3>{t("security.verify.challengeTitle")}</h3>
+            <p class="sec-card__body">{t("security.verify.challengeText")}</p>
+            <p class="sec-card__action">
+              <a href={securityLinks.policy}>{t("security.verify.challengeLink")}</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* 7. Honest limits */}
+    <section class="sec-block" aria-labelledby="h-limits">
+      <div class="sec-block__head">
+        <h2 id="h-limits">{t("security.limits.title")}</h2>
+        <p>{t("security.limits.lead")}</p>
+      </div>
+      <div class="card">
+        <ul class="sec-limits">
+          {limitKeys.map((k) => <li>{t(`security.limits.${k}`)}</li>)}
+        </ul>
+        <p class="sec-limits__more">
+          <a href={docs.threatModelLimits}>{t("security.limits.link")}</a>
+        </p>
+      </div>
+    </section>
+
+    {/* 8. How others compare */}
+    <section class="sec-block" aria-labelledby="h-compare">
+      <div class="sec-block__head">
+        <h2 id="h-compare">{t("security.compare.title")}</h2>
+        <p>{t("security.compare.lead")}</p>
+        <p class="sec-compare__credit">
+          {creditBefore}<a href={securityLinks.rivals.igmGuard}><code>79f0193</code></a>{creditAfter}
+        </p>
+      </div>
+      <div class="table-wrap">
+        <table class="sec-table">
+          <thead>
+            <tr>
+              <th scope="col">{t("security.compare.colControl")}</th>
+              <th scope="col">CashPilotClub</th>
+              {
+                rivals.map((r) => (
+                  <th scope="col">
+                    {r.name}
+                    <span class="sec-table__sha">
+                      <a href={r.url}><code>{r.sha}</code></a>
+                    </span>
+                  </th>
+                ))
+              }
+            </tr>
+          </thead>
+          <tbody>
+            {
+              compareRowKeys.map((row) => (
+                <tr>
+                  <th scope="row">{t(`security.compare.rows.${row}.label`)}</th>
+                  <td>{t(`security.compare.rows.${row}.cp`)}</td>
+                  <td>{t(`security.compare.rows.${row}.m4b`)}</td>
+                  <td>{t(`security.compare.rows.${row}.igm`)}</td>
+                  <td>{t(`security.compare.rows.${row}.ii`)}</td>
+                  <td>{t(`security.compare.rows.${row}.cf`)}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="sec-block__foot">
+        <a href={docs.comparison}>{t("security.compare.fullLink")}</a>
+      </p>
+    </section>
+
+    {/* 9. Report a problem */}
+    <section class="sec-block" aria-labelledby="h-report">
+      <div class="sec-block__head">
+        <h2 id="h-report">{t("security.report.title")}</h2>
+        <p>{t("security.report.lead")}</p>
+      </div>
+      <div class="card sec-report">
+        <ul class="sec-report__list">
+          <li>
+            <strong>{t("security.report.advisoryLabel")}:</strong>{" "}
+            <a href={securityLinks.advisoryWeb}>github.com/GeiserX/CashPilot/security/advisories/new</a>
+          </li>
+          <li>
+            <strong>{t("security.report.siteAdvisoryLabel")}:</strong>{" "}
+            <a href={securityLinks.advisorySite}>github.com/GeiserX/CashPilot-web/security/advisories/new</a>
+          </li>
+          <li>
+            <strong>{t("security.report.emailLabel")}:</strong>{" "}
+            <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+          </li>
+          <li>
+            <strong>{t("security.report.policyLabel")}:</strong>{" "}
+            <a href={securityLinks.policy}>SECURITY.md</a>
+            {" · "}
+            <a href={securityLinks.securityTxt}><code>/.well-known/security.txt</code></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .sec-hero .pill {
+    margin-bottom: 1rem;
+  }
+  .sec-hero__scope {
+    margin-top: 0.75rem;
+    color: var(--faint);
+    font-size: 0.9375rem;
+  }
+  .page-body {
+    padding-bottom: var(--section);
+    display: grid;
+    gap: clamp(2.5rem, 5vw, 4rem);
+  }
+  .sec-block {
+    display: grid;
+    gap: 1.25rem;
+    min-width: 0;
+  }
+  .sec-block > * {
+    min-width: 0;
+  }
+  .sec-block__head {
+    display: grid;
+    gap: 0.5rem;
+    max-width: 66ch;
+    min-width: 0;
+  }
+  .sec-block__head h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+  .sec-block__head p {
+    color: var(--muted);
+  }
+  .sec-block__foot {
+    font-size: 0.9375rem;
+  }
+  .sec-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: 1.15rem;
+  }
+  .sec-grid--two {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  }
+  .sec-card {
+    display: grid;
+    gap: 0.75rem;
+    align-content: start;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .sec-card__top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  .sec-card h3 {
+    font-size: 1.125rem;
+  }
+  .sec-stamp {
+    font-size: 0.78rem;
+    font-family: var(--font-mono);
+    color: var(--muted);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.15rem 0.6rem;
+    white-space: nowrap;
+  }
+  .sec-card__body {
+    color: var(--text);
+    font-size: 0.9688rem;
+  }
+  .sec-card__cost {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .sec-card__scope {
+    color: var(--faint);
+    font-size: 0.875rem;
+  }
+  .sec-card__proof {
+    margin-top: 0.25rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border);
+    display: grid;
+    gap: 0.4rem;
+  }
+  .sec-card__test-label {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .sec-card__test-text {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .sec-card__links {
+    list-style: none;
+    margin: 0.25rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.9rem;
+    font-size: 0.85rem;
+  }
+  .sec-card__action {
+    margin-top: 0.25rem;
+    font-size: 0.9375rem;
+  }
+  .sec-never-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 1rem;
+  }
+  .sec-never-item {
+    display: grid;
+    gap: 0.45rem;
+    align-content: start;
+  }
+  .sec-never-item h3 {
+    font-size: 1.05rem;
+  }
+  .sec-never-item p {
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+  .sec-verify-stack {
+    display: grid;
+    gap: 1.15rem;
+    min-width: 0;
+  }
+  .sec-badges {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.65rem;
+  }
+  .sec-badge-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.65rem 0.9rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--bg-alt);
+    text-decoration: none;
+    color: var(--text);
+  }
+  .sec-badge-link:hover {
+    border-color: var(--accent-line);
+    color: var(--text);
+  }
+  .sec-badge-link__name {
+    font-weight: 600;
+    font-size: 0.9375rem;
+  }
+  .sec-badge-link__val {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--accent);
+  }
+  .sec-limits {
+    margin: 0;
+    padding-inline-start: 1.25rem;
+    display: grid;
+    gap: 0.65rem;
+    color: var(--text);
+    font-size: 0.9688rem;
+  }
+  .sec-limits__more {
+    margin-top: 1rem;
+    font-size: 0.9375rem;
+  }
+  .sec-compare__credit {
+    color: var(--text);
+    font-size: 0.9375rem;
+  }
+  .sec-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  .sec-table th,
+  .sec-table td {
+    padding: 0.75rem 0.85rem;
+    border-bottom: 1px solid var(--border);
+    text-align: start;
+    vertical-align: top;
+  }
+  .sec-table thead th {
+    color: var(--text);
+    font-weight: 600;
+    background: var(--surface);
+    white-space: nowrap;
+  }
+  .sec-table__sha {
+    display: block;
+    font-weight: 400;
+    font-size: 0.78rem;
+    margin-top: 0.2rem;
+  }
+  .sec-table tbody th {
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+  }
+  .sec-table tbody td {
+    color: var(--muted);
+    min-width: 10rem;
+  }
+  .sec-report__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.65rem;
+    font-size: 0.9688rem;
+    overflow-wrap: anywhere;
+  }
+</style>

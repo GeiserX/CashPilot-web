@@ -11,7 +11,8 @@
     "github": "GitHub",
     "download": "I-download",
     "main": "Pangunahin",
-    "stars": "star"
+    "stars": "star",
+    "security": "Seguridad"
   },
   "lang": {
     "label": "Wika",
@@ -120,12 +121,10 @@
     "tour": {
       "demo": {
         "title": "Gabay sa unang pagbukas",
-        "lead": "Isang video na walang tunog na nagpapakita ng bagong install ng CashPilotClub gamit ang demo data.",
-        "transcript": "Basahin ang gabay",
+        "lead": "Isang video na nagpapakita ng bagong install ng CashPilotClub gamit ang demo data.",
         "steps": {
           "welcome": "Buksan ang CashPilotClub pagkatapos itong i-install at simulan ang welcome wizard.",
           "account": "Gumawa ng account ng may-ari gamit ang minsanang setup token mula sa mga log ng server.",
-          "providers": "Tingnan ang mga opsyonal na pagpaparehistro sa provider at magpatuloy.",
           "services": "Buksan ang Add services at piliin kung aling mga kategorya ang ise-set up."
         }
       },
@@ -555,7 +554,7 @@
     "deeperDisclosure": "Kung bibili ka sa link na ito, magbabayad ang Deeper ng komisyon sa proyekto. Hindi nito tinataasan ang presyo mo.",
     "how": {
       "title": "Paano namin pinipili ang mga shop link",
-      "p1": "Bawat shop link ay papunta sa sariling page ng shop, at nakaayos ang mga shop ayon sa alpabeto. Kapag may affiliate code ang proyekto sa isang shop, nakasulat sa link nito ang \"Bayad na link\", at may direktang link na walang code sa tabi nito. Pareho silang nagbubukas ng parehong page. Ang link papunta sa isang serbisyo sa katalogo ng CashPilotClub, gaya ng Deeper Network, ay laging may referral code ng proyekto. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod o ang sinasabi ng page na ito."
+      "p1": "Bawat shop link ay papunta sa sariling page ng shop, at nakaayos ang mga shop ayon sa alpabeto. Kapag may affiliate code ang proyekto sa isang shop, dala ng link nito ang code na iyon at nakasulat dito ang \"Bayad na link\". Ang link papunta sa isang serbisyo sa katalogo ng CashPilotClub, gaya ng Deeper Network, ay laging may referral code ng proyekto. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod o ang sinasabi ng page na ito."
     }
   },
   "vps": {
@@ -597,7 +596,7 @@
     },
     "how": {
       "title": "Paano namin pinipili ang mga link ng host",
-      "p1": "Papunta sa sariling page ng host ang bawat link ng host. Batay sa billing at presyo ang pagkakasunod-sunod, gaya ng sinasabi ng table. Kapag may affiliate code ang project sa isang host, may nakasulat na \"Bayad na link\" sa link nito, at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
+      "p1": "Papunta sa sariling page ng host ang bawat link ng host. Batay sa billing at presyo ang pagkakasunod-sunod, gaya ng sinasabi ng table. Kapag may affiliate code ang project sa isang host, dala ng link nito ang code na iyon at nakasulat dito ang \"Bayad na link\". Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   },
   "cashOut": {
@@ -645,7 +644,7 @@
     },
     "how": {
       "title": "Paano namin pinipili ang mga link ng venue",
-      "p1": "Bawat venue ay naka-link sa sarili nitong site, at nakaayos ang mga venue ayon sa alpabeto. Kapag may affiliate code ang project sa isang venue, may nakasulat na \"Bayad na link\" sa link nito, at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon kung aling mga venue ang nakalista, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
+      "p1": "Bawat venue ay naka-link sa sarili nitong site, at nakaayos ang mga venue ayon sa alpabeto. Kapag may affiliate code ang project sa isang venue, dala ng link nito ang code na iyon at nakasulat dito ang \"Bayad na link\". Hindi binabago ng komisyon kung aling mga venue ang nakalista, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   },
   "referrals": {
@@ -766,7 +765,8 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilotClub na ang bagong pangalan ng CashPilot.",
-    "botnet": "Is this a botnet?"
+    "botnet": "Is this a botnet?",
+    "security": "Seguridad"
   },
   "categories": {
     "bandwidth": "Bandwidth sharing",
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Bayad na link",
-    "direct": "direktang link",
     "amazonNotice": "Bilang Amazon Associate, kumikita ako mula sa mga kwalipikadong pagbili.",
     "packetstreamNotice": "Kumikita ako ng komisyon kapag nag-sign up ka sa PacketStream gamit ang link na ito. Hindi tataas ang presyo mo."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Paano namin pinipili ang mga link",
-      "p1": "Nakaayos ayon sa alpabeto ang mga tool at hardware wallet. Kapag may affiliate code ang proyekto sa isang vendor, nakasulat na \"Bayad na link\" sa link nito, at may katabi itong direktang link na walang code. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng pahinang ito."
+      "p1": "Nakaayos ayon sa alpabeto ang mga tool at hardware wallet. Kapag may affiliate code ang proyekto sa isang vendor, dala ng link nito ang code na iyon at nakasulat dito ang \"Bayad na link\". Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng pahinang ito."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Paano namin pinipili ang mga link ng provider",
-      "p1": "Nakaayos ayon sa alpabeto ang mga proxy provider. Kapag may affiliate code ang proyekto sa isang provider, nakasulat sa link nito ang \"Bayad na link\", at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
+      "p1": "Nakaayos ayon sa alpabeto ang mga proxy provider. Kapag may affiliate code ang proyekto sa isang provider, dala ng link nito ang code na iyon at nakasulat dito ang \"Bayad na link\". Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   },
   "botnet": {
@@ -962,6 +961,203 @@
     "report": {
       "title": "Found a problem?",
       "p1": "If you find a security issue in CashPilotClub, report it privately through a <a href=\"{advisoryUrl}\">GitHub security advisory</a>. For questions, use <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+    }
+  },
+  "security": {
+    "metaTitle": "Seguridad",
+    "description": "Paano binabakuran, pinatatatag at pini-pin sa digest ng CashPilotClub ang mga third-party earning app at nilalagdaan ang sarili nitong mga image — may code, mga test, tapat na limitasyon at paghahambing sa iba.",
+    "hero": {
+      "pill": "May bakod, naka-pin sa digest, may lagda at open source",
+      "title": "Ang mga earner ay closed-source na app mula sa mga estranghero. Pinatatakbo sila ng CashPilotClub na parang mapanganib.",
+      "lead": "Open source, GPL-3.0. Bawat default na kontrol sa ibaba ay nakalink sa code at test na nagpapanatiling totoo nito.",
+      "scope": "Nasa loopback ang dashboard bilang default sa Docker Compose. Naglalathala ang Unraid ng 8080, 8081 at 8443."
+    },
+    "demo": {
+      "badge": "Nakaplanong demo",
+      "title": "Parehong mapanganib na container, dalawang setup",
+      "lead": "Gumagawa kami ng isang ligtas na probe container na kumikilos na parang mapanganib na earner. Ipapakita ng clip kung ano ang maaabot nito sa mga default ng CashPilotClub at sa isang karaniwang stack.",
+      "comingSoon": "Hindi pa naire-record",
+      "placeholderNote": "Lalabas dito ang naka-record na run at pampublikong script kapag nailathala na.",
+      "rerun": "Subukan mo mismo"
+    },
+    "defaults": {
+      "title": "Ano ang naka-on mula sa unang pagtakbo",
+      "lead": "Aktibo ang bawat kontrol sa ibaba sa bagong install ng Docker Compose nang walang binabago. Bawat card ay nakalink sa code at test na nagpapatupad nito.",
+      "howWeTest": "Paano namin ito sinusubukan",
+      "lastVerified": "Huling naberipika {date}",
+      "notYetVerified": "Hindi pa naberipika",
+      "socket_proxy": {
+        "title": "Socket proxy at walang privileged mode",
+        "body": "Sa install ng Docker Compose, hindi kailanman hinahawakan ng worker ang raw Docker socket. Sinasala ng digest-pinned na sockguard proxy ang bawat tawag sa API. Tinatanggihan nito ang mga privileged container, ang PID, IPC, user at cgroup namespace ng host, at mga host folder na wala sa isang eksaktong listahan.",
+        "scope": "Saklaw: Docker Compose (at mga bagong Unraid install na may proxy template). Hindi kasama ang TrueNAS, Cosmos, ang CasaOS PR, o mga Unraid install mula bago ang proxy template.",
+        "test": "Sinusuri ng CI ang patakaran ng proxy ng bawat compose file laban sa katalogo at ipinapakitang kayang bumagsak ng bawat policy check. Tinitiyak ng mga test ng worker API na 403 ang natatanggap ng isang privileged deploy spec.",
+        "extra": "Tinatanggihan ng worker API ang mga privileged container"
+      },
+      "lan_fence": {
+        "title": "LAN fence sa mga bagong install",
+        "body": "Ibinubukod ng mga bagong install ang mga earner mula sa iyong LAN, tailnet, at cloud metadata. Hinaharang ng isang firewall table (nftables, o iptables kung walang nft) ang RFC1918, CGNAT/tailnet, link-local metadata, at ang host mismo.",
+        "scope": "Saklaw: mga bagong install ng Docker. Ang na-upgrade na install na ang mga earner ay nasa default bridge ng Docker ay mananatiling walang bakod hanggang buksan mo ang isolation mula sa pahina ng Fleet. Ang earner na nakahinto sa sandaling iyon ay mananatiling walang bakod hanggang i-deploy mo ito ulit. Hindi binabakuran ang Podman at mga app na hindi Docker.",
+        "test": "Subukan mismo ang bakod mula sa dashboard. Sinusuri ng mga awtomatikong test ang firewall ruleset at pagpili ng mode sa bagong install.",
+        "extra": "Subukan mismo ang bakod mula sa dashboard"
+      },
+      "min_capabilities": {
+        "title": "Pinakamababang kapabilidad at pagpapatatag",
+        "body": "Nawawala sa bawat earner ang lahat ng Linux capability maliban sa kailangan ng entry nito sa katalogo, walang bagong pribilehiyo, at may limitasyon sa proseso.",
+        "scope": "Saklaw: laging naka-on para sa bawat naka-deploy na earner container, walang off switch.",
+        "test": "Tinitiyak ng mga worker test na itinatakda ng isang deploy ang cap_drop ALL, no-new-privileges, privileged=False at isang pids limit, at na hindi mahihiling sa deploy function ang privileged mode."
+      },
+      "digest_pinning": {
+        "title": "Mga image na naka-pin sa digest",
+        "body": "Lahat ng 30 deployable na catalog earner image ay naka-pin sa digest.",
+        "scope": "Saklaw: mga catalog image. Pinatatatag ang mga custom image na idinaragdag mo, ngunit hindi namin sila naka-pin sa digest.",
+        "test": "Bumabagsak ang CI kung may aktibo o beta na catalog image na walang @sha256 digest."
+      },
+      "encrypted_logins": {
+        "title": "Naka-encrypt na login sa iyong disk",
+        "body": "Naka-encrypt ang mga kredensyal ng provider habang nakaimbak gamit ang Fernet sa UI database. Maaari mong ilipat ang susi sa labas ng data folder gamit ang CASHPILOT_ENCRYPTION_KEY_FILE.",
+        "scope": "Saklaw: mga credential na naka-save sa disk. Opsyonal ang pag-iwas ng mga password ng earner sa docker inspect gamit ang CASHPILOT_EARNER_SECRETS=file, at laging nasa environment ng container ang sa mga custom service.",
+        "test": "Bineberipika ng mga test ang pananatili ng susi, pribadong permiso, prayoridad ng panlabas na susi, at pagtanggi sa startup kapag hindi tugma ang susi."
+      }
+    },
+    "layers": {
+      "title": "Mga layer na maaari mong idagdag",
+      "lead": "Magdagdag ng gVisor o Secure VM sa isang utos, at alisin sa parehong paraan. Walang ipinipilit sa mga kasalukuyang install.",
+      "gvisor": {
+        "title": "gVisor (user-space kernel bawat earner)",
+        "body": "Pinapatakbo ang earner sa sariling user-space kernel ng gVisor, kaya ang earner na nakatakas sa container nito ay gVisor ang tatamaan, hindi ang kernel ng host mo. Isang command ang nag-i-install nito, pero walang earner na nababago: pipiliin mo ang gVisor kada earner o bilang default ng worker. Ang kopyang dumadaan sa isa sa mga proxy mo ay tumatakbo sa standard runtime. Sinusuri ito ng dashboard, at isang command ang nag-aalis nito.",
+        "cost": "Karaniwang gastos: mga 6× ang CPU para sa parehong trapiko, at halos kapareho ng standard ang throughput",
+        "scope": "Saklaw: Docker sa Linux. Hindi suportado sa Unraid o Docker Desktop.",
+        "link": "Basahin ang gabay sa gVisor"
+      },
+      "vm": {
+        "title": "Secure VM (isang VM bawat computer)",
+        "body": "Nagdaragdag ng pangalawang worker sa loob ng isang virtual machine sa parehong computer. Ang mga earner na ide-deploy mo rito ay tatakbo sa VM, nakabakod mula sa iyong LAN, sa host at sa iyong tailnet. Sa Linux, tig-isang utos ang pag-install, pagsuri at pag-alis nito.",
+        "cost": "Karaniwang gastos: 580 hanggang 810 MB na RAM sa isang earner (2 GB sa pinakamataas), at mga 1.7 GB na disk",
+        "scope": "Saklaw: x86_64 Linux na may KVM, o Windows 11 Pro na may Hyper-V sa CashPilotClub Desktop.",
+        "link": "Basahin ang gabay sa Secure VM"
+      }
+    },
+    "never": {
+      "title": "Ano ang hindi namin kailanman gagawin",
+      "lead": "Anim na hangganang hindi namin lalampasan.",
+      "telemetry": {
+        "title": "Walang telemetry",
+        "text": "Walang analytics at walang usage data. Walang ipinapadalang identifier ang araw-araw na pagsuri ng release, at pinahihinto ito ng CASHPILOT_UPDATE_CHECK=off. Kinukuha pa rin ng dashboard ang mga font nito mula sa Google Fonts."
+      },
+      "fee": {
+        "title": "Walang bayad",
+        "text": "Libreng GPL-3.0 software. Walang idinadagdag na bayad ang CashPilotClub at sa wallet mo lang ito nagmimina. Ang tanging kita namin ay mga referral link, at may marka ang bawat isa."
+      },
+      "keyServer": {
+        "title": "Walang key server",
+        "text": "Hindi namin kailanman itatago ang iyong mga encryption key, passphrase, o wallet seed sa server na kontrolado namin."
+      },
+      "keyRecovery": {
+        "title": "Walang pagbawi ng susi",
+        "text": "Kapag nawala ang key mo, hindi namin made-decrypt ang data mo. I-back up ang /data/.fernet_key, ang file na nakasaad sa CASHPILOT_ENCRYPTION_KEY_FILE, o ang value ng CASHPILOT_ENCRYPTION_KEY."
+      },
+      "multiAccount": {
+        "title": "Walang multi-account tooling",
+        "text": "Hindi kami kailanman maglalabas ng kasangkapan para lampasan ang limitasyon ng account bawat sambahayan ng provider."
+      },
+      "paidRatings": {
+        "title": "Walang bayad na rating",
+        "text": "Nagmumula ang mga marka sa mga pampublikong tanong at sa mga pinagmulan ng mga ito. Walang field ang isang rating para sa marka, sponsor o featured na puwesto, kaya walang makakabayad para dito."
+      },
+      "link": "Tingnan kung saan ipinapatupad sa code ang bawat hangganan"
+    },
+    "verify": {
+      "title": "I-verify kami",
+      "lead": "May Sigstore signature, SBOM at build provenance ang aming mga nilagdaang image. Suriin ang digest bago mo patakbuhin ang isa.",
+      "cosignTitle": "I-verify ang mga lagda gamit ang cosign",
+      "cosignText": "I-resolve ang tag sa digest nang isang beses, pagkatapos ay i-verify ang digest na iyon laban sa aming GitHub Actions build workflow.",
+      "signedScope": "Mga nilagdaang image: drumsergio/cashpilot, cashpilot-worker, cashpilot-tunnel, cashpilot-xmrig, cashpilot-earnapp, cashpilot-anyone, cashpilot-krig at cashpilot-srbminer-multi. Hindi nilagdaan ang mga tag na nailathala bago nagsimula ang paglagda. Hindi pa nilalagdaan ang drumsergio/cashpilot-teneo-beacon.",
+      "sbomTitle": "Suriin ang SBOM at provenance",
+      "sbomText": "May kasama ring SPDX Software Bill of Materials at build provenance attestation ang bawat nilagdaang image.",
+      "guideLink": "Buong tagubilin sa pag-verify sa SECURITY.md",
+      "badgesTitle": "Mga pampublikong pagsusuri sa seguridad",
+      "scorecardLabel": "OpenSSF Scorecard",
+      "scorecardValue": "Live na score",
+      "bestPracticesLabel": "OpenSSF Best Practices",
+      "bestPracticesStatus": "Isinasagawa",
+      "challengeTitle": "Humanap ng bypass",
+      "challengeText": "May nakita ka bang paraan para malusutan ang LAN fence, ang patakaran ng socket proxy o ang worker API? Iulat ito nang pribado. Kinikilala namin ang mga wastong ulat sa advisory at sa SECURITY.md.",
+      "challengeLink": "Paano mag-ulat, sa SECURITY.md"
+    },
+    "limits": {
+      "title": "Tapat na mga limitasyon",
+      "lead": "Limang limitasyong dapat mong malaman. Nasa threat model ang buong listahan.",
+      "nestedPaths": "Hindi ganap na root boundary ang socket proxy kung ang isang pinapayagang bind path ay nasa loob ng isa pa (kasama ang CASHPILOT_COMPOSE_DIR). Paghiwalayin ang mga nakalistang host path.",
+      "rawSocket": "Hawak ng one-shot na cashpilot-migrate container (tumatakbo nang isang beses at humihinto) ang raw Docker socket, bilang root at walang network, sa bawat pagtakbo ng docker compose up. Sa mga install na walang proxy (TrueNAS, Cosmos, at mga Unraid worker na na-set up bago ang proxy template), raw socket ang ibinibigay sa worker.",
+      "compromisedWorker": "Kontrolado ng nakompromisong worker ang sarili nitong mga earner. Maaari rin itong magsimula ng host-network container na may NET_ADMIN at alisin ang isang earner sa bakod. Pinapayagan ito ng proxy dahil kailangan ng LAN fence helper ang parehong mga karapatan.",
+      "sharedKernel": "Nakikibahagi ang mga earner sa host kernel bilang default. Piliin ang gVisor o Secure VM upang isara ang hangganang iyon.",
+      "hostRoot": "Mababasa ng root sa host ang lahat, at nakikita ng bawat provider ang trapiko at IP na inuupahan nito.",
+      "link": "Basahin ang buong threat model"
+    },
+    "compare": {
+      "title": "Paano maihahambing ang iba",
+      "lead": "Wala sa apat na karibal na sinuri namin ang nagpi-pin ng kanilang app image sa digest o naglalagda ng kanilang inilalabas (money4band 5.0.0 sa af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "igmCredit": "Pagkilala kung saan nararapat: nagdagdag ang income-generator (IGM) ng LAN guard at sockguard socket proxy noong 2026-12-04, sa commit na {commit}.",
+      "colControl": "Kontrol",
+      "fullLink": "Basahin ang buong paghahambing na may mga link sa file",
+      "rows": {
+        "socket": {
+          "label": "Docker socket",
+          "cp": "Compose install: sinasala ng sockguard 3.0.0 (digest-pinned) ang mga tawag ng worker; hawak ng one-shot na cashpilot-migrate ang raw socket bilang root sa bawat compose up. Raw socket pa rin ang nakukuha ng mga worker sa TrueNAS at sa Unraid na na-set up bago ang proxy template.",
+          "m4b": "Hawak ng Watchtower ang raw socket",
+          "igm": "Naka-on ang Guard (default sa mga bagong install): sockguard 2.4.6 (tag, walang digest) sa internal network gamit ang plain TCP 2375. Naka-off ang Guard: hawak ng Watchtower ang raw socket",
+          "ii": "Hanggang 4 na docker:cli restart helper (mga browser app, Proxylite) at Watchtower :nightly (naka-off bilang default) ang may hawak ng raw socket",
+          "cf": "Portainer CE :latest sa lahat ng interface + 2 Watchtower"
+        },
+        "hardening": {
+          "label": "Pagpapatatag ng earner",
+          "cp": "Inaalis ang lahat ng capability maliban sa ibinibigay ng entry sa katalogo; no-new-privileges; limitasyong 512 proseso bilang default; tinatanggihan ang privileged",
+          "m4b": "no-new-privileges sa mga non-privileged app",
+          "igm": "Wala sa mga app service",
+          "ii": "NetYield lamang (cap_drop ALL, no-new-privileges, read-only); tumatakbo ang Ebesucher nang seccomp=unconfined",
+          "cf": "Wala"
+        },
+        "lan": {
+          "label": "Pagbukod ng LAN",
+          "cp": "Naka-on ang nftables fence para sa mga bagong Docker install",
+          "m4b": "Sariling bridge subnet (hindi hinaharang ang LAN)",
+          "igm": "IGM Guard: naka-on para sa mga bagong install; ang install na may tumatakbo nang IGM app ay mananatiling naka-off hanggang i-on mo ito",
+          "ii": "Wala",
+          "cf": "Wala"
+        },
+        "pinning": {
+          "label": "Pag-pin ng app image",
+          "cp": "30/30 deployable na catalog image naka-pin sa digest",
+          "m4b": "Lahat ng 15 ay nasa :latest",
+          "igm": "Karamihan walang tag (:latest)",
+          "ii": "Karamihan :latest",
+          "cf": ":latest o walang tag (EarnApp :lite)"
+        },
+        "signing": {
+          "label": "Nilagdaan / SBOM / provenance",
+          "cp": "Oo / Oo / Oo (Sigstore) para sa sarili naming mga image; hindi pa ang teneo-beacon",
+          "m4b": "Hindi",
+          "igm": "Hindi (sinusuri ng installer ang isang SHA256SUMS file mula sa parehong release)",
+          "ii": "Hindi",
+          "cf": "Hindi"
+        },
+        "reporting": {
+          "label": "Pribadong pag-uulat ng kahinaan",
+          "cp": "Naka-on (8 repo + security.txt)",
+          "m4b": "Naka-off (hinihiling ng isang SECURITY.md na kontakin mo ang mga developer)",
+          "igm": "Naka-off",
+          "ii": "Naka-off",
+          "cf": "Naka-off"
+        }
+      }
+    },
+    "report": {
+      "title": "Mag-ulat ng problema",
+      "lead": "Huwag magbukas ng pampublikong issue para sa security bug. Gamitin ang aming mga pribadong channel sa security.txt.",
+      "advisoryLabel": "Mga advisory ng CashPilotClub (mas pinipili)",
+      "siteAdvisoryLabel": "Mga advisory ng website",
+      "emailLabel": "Email",
+      "policyLabel": "Patakaran at RFC 9116 file"
     }
   }
 }

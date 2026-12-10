@@ -11,7 +11,8 @@
     "github": "GitHub",
     "download": "İndir",
     "main": "Ana menü",
-    "stars": "yıldız"
+    "stars": "yıldız",
+    "security": "Güvenlik"
   },
   "lang": {
     "label": "Dil",
@@ -120,12 +121,10 @@
     "tour": {
       "demo": {
         "title": "İlk açılış rehberi",
-        "lead": "Demo verileriyle yeni bir CashPilotClub kurulumunu gösteren sessiz video.",
-        "transcript": "Rehberi oku",
+        "lead": "Demo verileriyle yeni bir CashPilotClub kurulumunu gösteren video.",
         "steps": {
           "welcome": "CashPilotClub’ı kurduktan sonra aç ve karşılama sihirbazını başlat.",
           "account": "Sunucu günlüklerindeki tek kullanımlık kurulum belirteciyle sahip hesabını oluştur.",
-          "providers": "İsteğe bağlı sağlayıcı kayıtlarını gözden geçir ve devam et.",
           "services": "Hizmet ekle bölümünü aç ve kuracağın kategorileri seç."
         }
       },
@@ -555,7 +554,7 @@
     "deeperDisclosure": "Bu bağlantı üzerinden satın alırsanız Deeper projeye komisyon öder. Bu, ödediğiniz fiyatı artırmaz.",
     "how": {
       "title": "Mağaza bağlantılarını nasıl seçiyoruz",
-      "p1": "Her mağaza bağlantısı mağazanın kendi sayfasına gider ve mağazalar alfabetik sırayla gösterilir. Projenin bir mağazayla ortaklık kodu varsa o mağazanın bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz doğrudan bir bağlantı bulunur. İkisi de aynı sayfayı açar. CashPilotClub katalogundaki bir hizmete, örneğin Deeper Network'e giden bağlantı her zaman projenin referans kodunu taşır. Komisyon; ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
+      "p1": "Her mağaza bağlantısı mağazanın kendi sayfasına gider ve mağazalar alfabetik sırayla gösterilir. Projenin bir mağazayla ortaklık kodu varsa o mağazanın bağlantısı bu kodu taşır ve üzerinde \"Ücretli bağlantı\" yazar. CashPilotClub katalogundaki bir hizmete, örneğin Deeper Network'e giden bağlantı her zaman projenin referans kodunu taşır. Komisyon; ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
     }
   },
   "vps": {
@@ -597,7 +596,7 @@
     },
     "how": {
       "title": "Barındırma firması bağlantılarını nasıl seçiyoruz",
-      "p1": "Her barındırma firması bağlantısı, firmanın kendi sayfasına gider. Sıralama, tabloda belirtildiği gibi faturalandırma ve fiyata göre belirlenir. Projenin bir barındırma firmasıyla ortaklık kodu olduğunda, bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz bir doğrudan bağlantı bulunur. Komisyon; fiyatınızı, sıralamayı veya bu sayfanın söylediklerini değiştirmez."
+      "p1": "Her barındırma firması bağlantısı, firmanın kendi sayfasına gider. Sıralama, tabloda belirtildiği gibi faturalandırma ve fiyata göre belirlenir. Projenin bir barındırma firmasıyla ortaklık kodu olduğunda, bağlantısı bu kodu taşır ve üzerinde \"Ücretli bağlantı\" yazar. Komisyon; fiyatınızı, sıralamayı veya bu sayfanın söylediklerini değiştirmez."
     }
   },
   "cashOut": {
@@ -645,7 +644,7 @@
     },
     "how": {
       "title": "Platform bağlantılarını nasıl seçiyoruz",
-      "p1": "Her platform kendi sitesine bağlantı verir ve platformlar alfabetik sırayla gösterilir. Projenin bir platformla ortaklık kodu olduğunda, bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz bir doğrudan bağlantı bulunur. Komisyon; hangi platformların listelendiğini, sıralamayı veya bu sayfanın söylediklerini değiştirmez."
+      "p1": "Her platform kendi sitesine bağlantı verir ve platformlar alfabetik sırayla gösterilir. Projenin bir platformla ortaklık kodu olduğunda, bağlantısı bu kodu taşır ve üzerinde \"Ücretli bağlantı\" yazar. Komisyon; hangi platformların listelendiğini, sıralamayı veya bu sayfanın söylediklerini değiştirmez."
     }
   },
   "referrals": {
@@ -766,7 +765,8 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot'un yeni adı CashPilotClub.",
-    "botnet": "Is this a botnet?"
+    "botnet": "Is this a botnet?",
+    "security": "Güvenlik"
   },
   "categories": {
     "bandwidth": "Bant genişliği paylaşımı",
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Ücretli bağlantı",
-    "direct": "doğrudan bağlantı",
     "amazonNotice": "Bir Amazon Ortağı olarak, uygun satın alımlardan kazanç elde ediyorum.",
     "packetstreamNotice": "Bu bağlantıyla PacketStream'e kaydolursanız komisyon kazanırım. Bu, ödediğiniz fiyatı artırmaz."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Bağlantıları nasıl seçiyoruz",
-      "p1": "Araçlar ve donanım cüzdanları alfabetik sırayla listelenir. Projenin bir satıcıyla ortaklık kodu olduğunda, bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodu içermeyen doğrudan bir bağlantı bulunur. Komisyon, ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
+      "p1": "Araçlar ve donanım cüzdanları alfabetik sırayla listelenir. Projenin bir satıcıyla ortaklık kodu olduğunda, bağlantısı bu kodu taşır ve üzerinde \"Ücretli bağlantı\" yazar. Komisyon, ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Sağlayıcı bağlantılarını nasıl seçiyoruz",
-      "p1": "Proxy sağlayıcıları alfabetik sırayla listelenir. Projenin bir sağlayıcıyla ortaklık (affiliate) kodu olduğunda, o sağlayıcının bağlantısında \"Ücretli bağlantı\" yazar ve yanında kod içermeyen doğrudan bir bağlantı bulunur. Komisyon, ödeyeceğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
+      "p1": "Proxy sağlayıcıları alfabetik sırayla listelenir. Projenin bir sağlayıcıyla ortaklık (affiliate) kodu olduğunda, o sağlayıcının bağlantısı bu kodu taşır ve üzerinde \"Ücretli bağlantı\" yazar. Komisyon, ödeyeceğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
     }
   },
   "botnet": {
@@ -962,6 +961,203 @@
     "report": {
       "title": "Found a problem?",
       "p1": "If you find a security issue in CashPilotClub, report it privately through a <a href=\"{advisoryUrl}\">GitHub security advisory</a>. For questions, use <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+    }
+  },
+  "security": {
+    "metaTitle": "Güvenlik",
+    "description": "CashPilotClub üçüncü taraf kazanç uygulamalarını nasıl yalıtır, sıkılaştırır ve digest ile sabitler, kendi imajlarını nasıl imzalar: kod, testler, dürüst sınırlar ve diğerleriyle karşılaştırma.",
+    "hero": {
+      "pill": "Çitli, sabitlenmiş, imzalı ve açık kaynak",
+      "title": "Kazanç uygulamaları yabancılardan gelen kapalı kaynak yazılımlardır. CashPilotClub onları düşmancılmış gibi çalıştırır.",
+      "lead": "Açık kaynak, GPL-3.0. Aşağıdaki her varsayılan denetim, onu doğru tutan koda ve teste bağlanır.",
+      "scope": "Docker Compose'da pano varsayılan olarak loopback üzerindedir. Unraid 8080, 8081 ve 8443 portlarını yayınlar."
+    },
+    "demo": {
+      "badge": "Planlanan demo",
+      "title": "Aynı düşmanca konteyner, iki kurulum",
+      "lead": "Düşmanca bir kazanç uygulaması gibi davranan zararsız bir yoklama konteyneri hazırlıyoruz. Video, bu konteynerin CashPilotClub varsayılanlarında ve tipik bir kurulumda nelere erişebildiğini gösterecek.",
+      "comingSoon": "Henüz kaydedilmedi",
+      "placeholderNote": "Kayıtlı çalıştırma ve herkese açık yeniden çalıştırma betiği yayımlandığında burada görünecektir.",
+      "rerun": "Kendiniz çalıştırın"
+    },
+    "defaults": {
+      "title": "İlk başlatmadan itibaren açık olanlar",
+      "lead": "Aşağıdaki her denetim, temiz bir Docker Compose kurulumunda düzenleme yapmadan etkindir. Her kart bunu zorunlu kılan koda ve teste bağlanır.",
+      "howWeTest": "Nasıl test ediyoruz",
+      "lastVerified": "Son doğrulama {date}",
+      "notYetVerified": "Henüz doğrulanmadı",
+      "socket_proxy": {
+        "title": "Soket vekili ve ayrıcalıklı mod yok",
+        "body": "Docker Compose kurulumunda worker ham Docker soketine asla dokunmaz. Digest ile sabitlenmiş bir sockguard vekili her API çağrısını filtreler. Ayrıcalıklı konteynerleri, ana makinenin PID, IPC, user ve cgroup ad alanlarını ve kesin bir listenin dışındaki ana makine klasörlerini reddeder.",
+        "scope": "Kapsam: Docker Compose (ve vekil şablonuyla yapılan yeni Unraid kurulumları). TrueNAS, Cosmos, CasaOS PR'ı ve vekil şablonundan önce yapılmış Unraid kurulumları dahil değildir.",
+        "test": "CI, her compose dosyasının vekil politikasını katalogla karşılaştırır ve her politika denetiminin başarısız olabildiğini gösterir. Worker API testleri, ayrıcalıklı bir dağıtım tanımının 403 aldığını doğrular.",
+        "extra": "Worker API ayrıcalıklı konteynerleri reddeder"
+      },
+      "lan_fence": {
+        "title": "Yeni kurulumlarda LAN çiti",
+        "body": "Yeni kurulumlar kazanç uygulamalarını yerel ağınızdan, tailnet'inizden ve bulut meta verilerinden ayırır. Bir güvenlik duvarı tablosu (nftables, nft yoksa iptables) RFC1918, CGNAT/tailnet, bağlantı-yerel meta verileri ve ana makinenin kendisini düşürür.",
+        "scope": "Kapsam: yeni Docker kurulumları. Uygulamaları Docker'ın varsayılan köprüsünde duran güncellenmiş bir kurulum, Filo sayfasından yalıtımı açana kadar çitsiz kalır. O anda durdurulmuş bir uygulama, onu yeniden dağıtana kadar çitsiz kalır. Podman ve Docker dışı uygulamalar çitlenmez.",
+        "test": "Çiti panodan kendiniz test edin. Otomatik testler güvenlik duvarı kurallarını ve temiz kurulum mod seçimini kontrol eder.",
+        "extra": "Çiti panodan kendiniz test edin"
+      },
+      "min_capabilities": {
+        "title": "En az yetenek ve sıkılaştırma",
+        "body": "Her kazanç uygulaması, katalog girdisinin gerektirdikleri dışındaki tüm Linux yeteneklerini kaybeder, yeni ayrıcalık alamaz ve bir süreç sınırına tabi olur.",
+        "scope": "Kapsam: dağıtılan her kazanç konteyneri için her zaman açıktır, kapatma anahtarı yoktur.",
+        "test": "Worker testleri, bir dağıtımın cap_drop ALL, no-new-privileges, privileged=False ve bir pids sınırı ayarladığını ve dağıtım işlevinden ayrıcalıklı mod istenemeyeceğini doğrular."
+      },
+      "digest_pinning": {
+        "title": "Digest ile sabitlenmiş imajlar",
+        "body": "Katalogdaki dağıtılabilir 30 kazanç uygulaması imajının tamamı digest ile sabitlenmiştir.",
+        "scope": "Kapsam: katalog imajları. Eklediğiniz özel imajlar sıkılaştırılır ancak bizim tarafımızdan digest ile sabitlenmez.",
+        "test": "Aktif veya beta bir katalog imajında @sha256 digest yoksa CI başarısız olur."
+      },
+      "encrypted_logins": {
+        "title": "Diskinizde şifrelenmiş oturum bilgileri",
+        "body": "Sağlayıcı kimlik bilgileri UI veritabanında Fernet ile durağan halde şifrelenir. CASHPILOT_ENCRYPTION_KEY_FILE ile anahtarı veri klasörünün dışına taşıyabilirsiniz.",
+        "scope": "Kapsam: diskte saklanan kimlik bilgileri. Uygulama parolalarını docker inspect dışında tutmak CASHPILOT_EARNER_SECRETS=file ile isteğe bağlıdır; özel hizmetler kendi parolalarını her zaman kapsayıcı ortamında tutar.",
+        "test": "Testler anahtar kalıcılığını, özel dosya izinlerini, harici anahtar önceliğini ve uyumsuz anahtarda başlatmanın reddedilmesini doğrular."
+      }
+    },
+    "layers": {
+      "title": "Ekleyebileceğiniz katmanlar",
+      "lead": "Tek komutla gVisor veya Secure VM ekleyin ve aynı şekilde geri alın. Mevcut kurulumlara hiçbir şey zorlanmaz.",
+      "gvisor": {
+        "title": "gVisor (her kazanç uygulaması için kullanıcı alanı çekirdeği)",
+        "body": "Bir uygulamayı gVisor'un kendi kullanıcı alanı çekirdeğinde çalıştırır; böylece kapsayıcısından kaçan bir uygulama ana makinenizin çekirdeğiyle değil gVisor ile karşılaşır. Tek komut onu kurar ama bu hiçbir uygulamayı değiştirmez: gVisor'u uygulama başına ya da worker'ın varsayılanı olarak seçersiniz. Proxy'lerinizden biri üzerinden yönlendirilen bir kopya standart çalışma zamanında çalışır. Panel onu denetler, tek komut kaldırır.",
+        "cost": "Tipik maliyet: aynı trafik için yaklaşık 6× CPU, aktarım hızı ise standarda yakın",
+        "scope": "Kapsam: Linux üzerinde Docker. Unraid veya Docker Desktop üzerinde desteklenmez.",
+        "link": "gVisor kılavuzunu okuyun"
+      },
+      "vm": {
+        "title": "Secure VM (bilgisayar başına bir sanal makine)",
+        "body": "Aynı bilgisayardaki bir sanal makinenin içine ikinci bir worker ekler. Buna dağıttığınız kazanç uygulamaları sanal makinede çalışır ve yerel ağınızdan, ana makineden ve tailnet'inizden çitle ayrılır. Linux'ta kurma, denetleme ve kaldırma birer komutla yapılır.",
+        "cost": "Tipik maliyet: tek kazanç uygulamasıyla 580 ila 810 MB RAM (en fazla 2 GB) ve yaklaşık 1,7 GB disk",
+        "scope": "Kapsam: KVM destekli x86_64 Linux veya CashPilotClub Desktop'ta Hyper-V ile Windows 11 Pro.",
+        "link": "Secure VM kılavuzunu okuyun"
+      }
+    },
+    "never": {
+      "title": "Asla yapmayacaklarımız",
+      "lead": "Aşmayacağımız altı çizgi.",
+      "telemetry": {
+        "title": "Telemetri yok",
+        "text": "Analitik yok, kullanım verisi yok. Günlük sürüm denetimi hiçbir tanımlayıcı göndermez ve CASHPILOT_UPDATE_CHECK=off onu durdurur. Pano yazı tiplerini yine de Google Fonts'tan yükler."
+      },
+      "fee": {
+        "title": "Ücret yok",
+        "text": "Ücretsiz, GPL-3.0 yazılım. CashPilotClub hiçbir ücret eklemez ve yalnızca sizin cüzdanınıza madencilik yapar. Tek gelirimiz yönlendirme bağlantılarıdır ve her biri işaretlidir."
+      },
+      "keyServer": {
+        "title": "Anahtar sunucusu yok",
+        "text": "Şifreleme anahtarlarınızı, parolalarınızı veya cüzdan kurtarma ifadelerinizi kontrolümüzdeki bir sunucuda asla tutmayız."
+      },
+      "keyRecovery": {
+        "title": "Anahtar kurtarma yok",
+        "text": "Anahtarınızı kaybederseniz verilerinizi çözemeyiz. /data/.fernet_key dosyasını, CASHPILOT_ENCRYPTION_KEY_FILE içinde adı geçen dosyayı ya da CASHPILOT_ENCRYPTION_KEY değerini yedekleyin."
+      },
+      "multiAccount": {
+        "title": "Çoklu hesap aracı yok",
+        "text": "Bir sağlayıcının hane başına hesap sınırlarını aşmaya yönelik araçları asla dağıtmayız."
+      },
+      "paidRatings": {
+        "title": "Ücretli derecelendirme yok",
+        "text": "Notlar herkese açık sorulardan ve bunların kaynaklarından gelir. Bir değerlendirmede not, sponsor veya öne çıkarılmış yer için alan yoktur; bu yüzden kimse bunun için para ödeyemez."
+      },
+      "link": "Her çizginin kodda nerede uygulandığını görün"
+    },
+    "verify": {
+      "title": "Bizi doğrulayın",
+      "lead": "İmzalı imajlarımız bir Sigstore imzası, bir SBOM ve derleme kökeni belgesi taşır. Çalıştırmadan önce digest değerini kontrol edin.",
+      "cosignTitle": "İmzaları cosign ile doğrulayın",
+      "cosignText": "Etiketi bir kez digest değerine çözümleyin, ardından bu digest'i GitHub Actions derleme iş akışımıza karşı doğrulayın.",
+      "signedScope": "İmzalı imajlar: drumsergio/cashpilot, cashpilot-worker, cashpilot-tunnel, cashpilot-xmrig, cashpilot-earnapp, cashpilot-anyone, cashpilot-krig ve cashpilot-srbminer-multi. İmzalamaya başlamadan önce yayımlanan etiketler imzalı değildir. drumsergio/cashpilot-teneo-beacon henüz imzalı değil.",
+      "sbomTitle": "SBOM ve derleme kökenini inceleyin",
+      "sbomText": "Her imzalı imaj ayrıca bir SPDX Yazılım Malzeme Listesi ve derleme kökeni doğrulamasıyla gelir.",
+      "guideLink": "SECURITY.md içindeki tam doğrulama yönergeleri",
+      "badgesTitle": "Herkese açık güvenlik denetimleri",
+      "scorecardLabel": "OpenSSF Scorecard",
+      "scorecardValue": "Güncel puan",
+      "bestPracticesLabel": "OpenSSF Best Practices",
+      "bestPracticesStatus": "Devam ediyor",
+      "challengeTitle": "Bir aşma yolu bulun",
+      "challengeText": "LAN çitini, soket vekili politikasını veya worker API'yi aşmanın bir yolunu mu buldunuz? Bize gizlice bildirin. Geçerli bildirimlerin sahiplerini güvenlik bülteninde ve SECURITY.md'de anarız.",
+      "challengeLink": "Nasıl bildirilir: SECURITY.md"
+    },
+    "limits": {
+      "title": "Dürüst sınırlar",
+      "lead": "Bilmeniz gereken beş sınır. Tam liste tehdit modelinde.",
+      "nestedPaths": "İzin verilen bir bağlama yolu bir diğerinin içinde yer alıyorsa (CASHPILOT_COMPOSE_DIR dahil), soket vekili tam bir root sınırı değildir. Listelenen ana makine yollarını ayrı tutun.",
+      "rawSocket": "Tek seferlik cashpilot-migrate konteyneri, docker compose up her çalıştığında ham Docker soketini root olarak ve ağ olmadan tutar. Vekilsiz kurulumlar (TrueNAS, Cosmos ve vekil şablonundan önce kurulmuş Unraid worker'ları) worker'a ham soketi verir.",
+      "compromisedWorker": "Ele geçirilmiş bir worker kendi kazanç uygulamalarını kontrol eder. Ayrıca NET_ADMIN ile ana makine ağında bir konteyner başlatıp bir kazanç uygulamasını çitin dışına çıkarabilir. LAN çiti yardımcısı aynı haklara ihtiyaç duyduğu için vekil buna izin verir.",
+      "sharedKernel": "Kazanç uygulamaları varsayılan olarak ana makine çekirdeğini paylaşır. Bu sınırı kapatmak için gVisor veya Secure VM'yi etkinleştirin.",
+      "hostRoot": "Ana makinedeki root her şeyi okuyabilir ve her sağlayıcı kiraladığı trafiği ve IP'yi görür.",
+      "link": "Tehdit modelinin tamamını okuyun"
+    },
+    "compare": {
+      "title": "Diğerleri nasıl karşılaştırılır",
+      "lead": "İncelediğimiz dört rakibin hiçbiri uygulama imajlarını digest ile sabitlemiyor veya dağıttığını imzalamıyor (money4band 5.0.0 / af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "igmCredit": "Hakkını teslim edelim: income-generator (IGM), 2026-12-04 tarihinde {commit} commit'iyle bir LAN koruması ve bir sockguard soket vekili ekledi.",
+      "colControl": "Denetim",
+      "fullLink": "Dosya bağlantılarıyla yan yana tam karşılaştırmayı okuyun",
+      "rows": {
+        "socket": {
+          "label": "Docker soketi",
+          "cp": "Compose kurulumu: sockguard 3.0.0 (digest ile sabitlenmiş) worker'ın çağrılarını filtreler; tek seferlik cashpilot-migrate her compose up'ta ham soketi root olarak tutar. TrueNAS ve vekil şablonundan önce kurulmuş Unraid worker'ları hâlâ ham soketi alır.",
+          "m4b": "Watchtower ham soketi tutar",
+          "igm": "Guard açık (yeni kurulumlarda varsayılan): dahili bir ağda düz TCP 2375 üzerinden sockguard 2.4.6 (etiket, digest yok). Guard kapalı: ham soketi Watchtower tutar",
+          "ii": "En fazla 4 docker:cli yeniden başlatma yardımcısı (tarayıcı uygulamaları, Proxylite) ve Watchtower :nightly (varsayılan olarak kapalı) ham soketi tutar",
+          "cf": "Tüm arayüzlerde Portainer CE :latest + 2 Watchtower"
+        },
+        "hardening": {
+          "label": "Kazanç uygulaması sıkılaştırması",
+          "cp": "Katalog girdisinin verdikleri dışında tüm yetenekler kaldırılır; no-new-privileges; varsayılan olarak 512 süreç sınırı; ayrıcalıklı mod reddedilir",
+          "m4b": "Ayrıcalıklı olmayan uygulamalarda no-new-privileges",
+          "igm": "Uygulama servislerinde yok",
+          "ii": "Yalnızca NetYield (cap_drop ALL, no-new-privileges, salt okunur); Ebesucher seccomp=unconfined ile çalışır",
+          "cf": "Yok"
+        },
+        "lan": {
+          "label": "LAN yalıtımı",
+          "cp": "Yeni Docker kurulumlarında nftables çiti açık",
+          "m4b": "Kendi köprü alt ağı (LAN'ı engellemez)",
+          "igm": "IGM Guard: yeni kurulumlarda açık; zaten IGM uygulamaları çalıştıran bir kurulumda siz açana kadar kapalı kalır",
+          "ii": "Yok",
+          "cf": "Yok"
+        },
+        "pinning": {
+          "label": "Uygulama imajı sabitleme",
+          "cp": "30/30 dağıtılabilir katalog imajı digest ile sabitlenmiş",
+          "m4b": "15'inin tamamı :latest",
+          "igm": "Çoğunlukla etiketsiz (:latest)",
+          "ii": "Çoğunlukla :latest",
+          "cf": ":latest veya etiketsiz (EarnApp :lite)"
+        },
+        "signing": {
+          "label": "İmzalı / SBOM / köken",
+          "cp": "Kendi imajlarımız için Evet / Evet / Evet (Sigstore); teneo-beacon henüz değil",
+          "m4b": "Hayır",
+          "igm": "Hayır (kurulum betiği aynı sürümdeki bir SHA256SUMS dosyasını denetler)",
+          "ii": "Hayır",
+          "cf": "Hayır"
+        },
+        "reporting": {
+          "label": "Gizli güvenlik açığı bildirimi",
+          "cp": "Açık (8 depo + security.txt)",
+          "m4b": "Kapalı (bir SECURITY.md geliştiricilerle iletişime geçmenizi ister)",
+          "igm": "Kapalı",
+          "ii": "Kapalı",
+          "cf": "Kapalı"
+        }
+      }
+    },
+    "report": {
+      "title": "Sorun bildirin",
+      "lead": "Güvenlik açığı için lütfen herkese açık bir issue açmayın. security.txt içindeki özel kanallarımızı kullanın.",
+      "advisoryLabel": "CashPilotClub güvenlik bildirimleri (tercih edilen)",
+      "siteAdvisoryLabel": "Web sitesi güvenlik bildirimleri",
+      "emailLabel": "E-posta",
+      "policyLabel": "Politika ve RFC 9116 dosyası"
     }
   }
 }

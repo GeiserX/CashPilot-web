@@ -11,7 +11,8 @@
     "github": "GitHub",
     "download": "Download",
     "main": "Main",
-    "stars": "stars"
+    "stars": "stars",
+    "security": "Security"
   },
   "lang": {
     "label": "Language",
@@ -120,12 +121,10 @@
     "tour": {
       "demo": {
         "title": "First-run walkthrough",
-        "lead": "A silent walkthrough of a fresh CashPilotClub install using demo data.",
-        "transcript": "Read the walkthrough",
+        "lead": "A walkthrough of a fresh CashPilotClub install, with demo data.",
         "steps": {
           "welcome": "Open CashPilotClub after installing it and start the welcome wizard.",
           "account": "Create the owner account using the one-time setup token from the server logs.",
-          "providers": "Review the optional provider sign-ups and continue.",
           "services": "Open Add services and choose which categories to set up."
         }
       },
@@ -555,7 +554,7 @@
     "deeperDisclosure": "If you buy through this link, Deeper pays the project a commission. It does not raise your price.",
     "how": {
       "title": "How we choose shop links",
-      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. Both open the same page. A link to a service in the CashPilotClub catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
+      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link carries that code and says \"Paid link\". A link to a service in the CashPilotClub catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
     }
   },
   "vps": {
@@ -597,7 +596,7 @@
     },
     "how": {
       "title": "How we choose host links",
-      "p1": "Each host link goes to the host's own page. The order comes from billing and price, as the table says. When the project has an affiliate code with a host, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "p1": "Each host link goes to the host's own page. The order comes from billing and price, as the table says. When the project has an affiliate code with a host, its link carries that code and says \"Paid link\". The commission does not change your price, the order or what this page says."
     }
   },
   "cashOut": {
@@ -645,7 +644,7 @@
     },
     "how": {
       "title": "How we choose venue links",
-      "p1": "Every venue links to its own site, and venues show in alphabetical order. When the project has an affiliate code with a venue, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change which venues are listed, the order or what this page says."
+      "p1": "Every venue links to its own site, and venues show in alphabetical order. When the project has an affiliate code with a venue, its link carries that code and says \"Paid link\". The commission does not change which venues are listed, the order or what this page says."
     }
   },
   "referrals": {
@@ -766,7 +765,8 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot is now called CashPilotClub.",
-    "botnet": "Is this a botnet?"
+    "botnet": "Is this a botnet?",
+    "security": "Security"
   },
   "categories": {
     "bandwidth": "Bandwidth sharing",
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Paid link",
-    "direct": "direct link",
     "amazonNotice": "As an Amazon Associate I earn from qualifying purchases.",
     "packetstreamNotice": "I earn a commission if you sign up for PacketStream through this link. It does not raise your price."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "How we choose links",
-      "p1": "Tools and hardware wallets appear in alphabetical order. When the project has an affiliate code with a vendor, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "p1": "Tools and hardware wallets appear in alphabetical order. When the project has an affiliate code with a vendor, its link carries that code and says \"Paid link\". The commission does not change your price, the order or what this page says."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link carries that code and says \"Paid link\". The commission does not change your price, the order or what this page says."
     }
   },
   "botnet": {
@@ -962,6 +961,203 @@
     "report": {
       "title": "Found a problem?",
       "p1": "If you find a security issue in CashPilotClub, report it privately through a <a href=\"{advisoryUrl}\">GitHub security advisory</a>. For questions, use <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+    }
+  },
+  "security": {
+    "metaTitle": "Security",
+    "description": "How CashPilotClub fences, hardens and pins third-party earning apps and signs its own images, with code, tests, honest limits and how others compare.",
+    "hero": {
+      "pill": "Fenced, pinned, signed and open source",
+      "title": "Earners are closed-source apps from strangers. CashPilotClub runs them as if they were hostile.",
+      "lead": "Open source, GPL-3.0. Each default control below links to the code and the test that keep it true.",
+      "scope": "Dashboard on loopback by default in Docker Compose. Unraid publishes 8080, 8081 and 8443."
+    },
+    "demo": {
+      "badge": "Planned demo",
+      "title": "Same hostile container, two setups",
+      "lead": "We are building a harmless probe container that acts like a hostile earner. The clip will show what it can reach under CashPilotClub defaults and under a typical stack.",
+      "comingSoon": "Not recorded yet",
+      "placeholderNote": "The recorded run and public rerun script will appear here once published.",
+      "rerun": "Run it yourself"
+    },
+    "defaults": {
+      "title": "What is on from the first start",
+      "lead": "Every control below is active on a fresh Docker Compose install with no edits. Each card links to the code and the test that enforces it.",
+      "howWeTest": "How we test it",
+      "lastVerified": "Last verified {date}",
+      "notYetVerified": "Not yet verified",
+      "socket_proxy": {
+        "title": "Socket proxy and no privileged mode",
+        "body": "In the Docker Compose install, the worker never touches the raw Docker socket. A digest-pinned sockguard proxy filters every API call. It refuses privileged containers, the host's PID, IPC, user and cgroup namespaces, and host folders outside an exact list.",
+        "scope": "Scope: Docker Compose (and new Unraid installs with the proxy template). Not TrueNAS, not Cosmos, not the CasaOS PR, and not Unraid installs from before the proxy template.",
+        "test": "CI checks every compose file's proxy policy against the catalog and shows that each policy check can fail. Worker API tests check that a privileged deploy spec gets a 403.",
+        "extra": "Worker API refuses privileged containers"
+      },
+      "lan_fence": {
+        "title": "LAN fence on new installs",
+        "body": "New installs fence earners off your LAN, your tailnet and cloud metadata. A firewall table (nftables, or iptables where nft is missing) drops RFC1918, CGNAT/tailnet, link-local metadata and the host itself.",
+        "scope": "Scope: new Docker installs. An upgraded install whose earners sit on Docker's default bridge stays unfenced until you turn isolation on from the Fleet page. An earner that is stopped at that moment stays unfenced until you redeploy it. Podman and non-Docker apps are not fenced.",
+        "test": "Test the fence yourself from the dashboard. Automated tests check the firewall ruleset and fresh-install mode selection.",
+        "extra": "Test the fence yourself from the dashboard"
+      },
+      "min_capabilities": {
+        "title": "Minimum capabilities and hardening",
+        "body": "Every earner loses all Linux capabilities except the ones its catalog entry needs, gets no new privileges and a process limit.",
+        "scope": "Scope: always on for every deployed earner container, with no off switch.",
+        "test": "Worker tests assert that a deploy sets cap_drop ALL, no-new-privileges, privileged=False and a pids limit, and that the deploy function cannot be asked for privileged mode."
+      },
+      "digest_pinning": {
+        "title": "Images pinned by digest",
+        "body": "All 30 deployable catalog earner images are pinned by digest.",
+        "scope": "Scope: catalog images. Custom images you add are hardened, not digest-pinned by us.",
+        "test": "CI fails if any active or beta catalog image lacks a @sha256 digest."
+      },
+      "encrypted_logins": {
+        "title": "Logins encrypted on your disk",
+        "body": "Provider credentials are encrypted at rest with Fernet in the UI database. You can move the key outside the data folder with CASHPILOT_ENCRYPTION_KEY_FILE.",
+        "scope": "Scope: stored credentials on disk. Keeping earner passwords out of docker inspect is opt-in via CASHPILOT_EARNER_SECRETS=file, and custom services always keep theirs in the container environment.",
+        "test": "Tests verify key persistence, private permissions, external key precedence, and startup refusal on a mismatched key."
+      }
+    },
+    "layers": {
+      "title": "Layers you can add",
+      "lead": "Add gVisor or a Secure VM with one command, and undo it the same way. Nothing is forced on existing installs.",
+      "gvisor": {
+        "title": "gVisor (user-space kernel per earner)",
+        "body": "Runs an earner on gVisor's own user-space kernel, so an earner that escapes its container meets gVisor, not your host's kernel. One command installs it, but that changes no earner: you choose gVisor per earner or as the worker's default. A copy routed through one of your proxies runs on the standard runtime. The dashboard checks it, and one command removes it.",
+        "cost": "Typical cost: about 6× the CPU for the same traffic, with throughput close to standard",
+        "scope": "Scope: Docker on Linux. Not supported on Unraid or Docker Desktop.",
+        "link": "Read the gVisor guide"
+      },
+      "vm": {
+        "title": "Secure VM (one VM per computer)",
+        "body": "Adds a second worker inside a virtual machine on the same computer. Earners you deploy to it run in the VM, fenced off your LAN, the host and your tailnet. On Linux, one command each installs, checks and removes it.",
+        "cost": "Typical cost: 580 to 810 MB of RAM with one earner (2 GB at most), and about 1.7 GB of disk",
+        "scope": "Scope: x86_64 Linux with KVM, or Windows 11 Pro with Hyper-V in CashPilotClub Desktop.",
+        "link": "Read the Secure VM guide"
+      }
+    },
+    "never": {
+      "title": "What we will never do",
+      "lead": "Six lines we will not cross.",
+      "telemetry": {
+        "title": "No telemetry",
+        "text": "No analytics and no usage data. The daily release check sends no identifier, and CASHPILOT_UPDATE_CHECK=off stops it. The dashboard still loads its fonts from Google Fonts."
+      },
+      "fee": {
+        "title": "No fee",
+        "text": "Free, GPL-3.0 software. CashPilotClub adds no fee and mines only to your wallet. Our only income is referral links, and each one is marked."
+      },
+      "keyServer": {
+        "title": "No key server",
+        "text": "We will never hold your encryption keys, passphrases, or wallet seeds on a server we control."
+      },
+      "keyRecovery": {
+        "title": "No key recovery",
+        "text": "If you lose your key, we cannot decrypt your data. Back up /data/.fernet_key, the file named in CASHPILOT_ENCRYPTION_KEY_FILE, or the value of CASHPILOT_ENCRYPTION_KEY."
+      },
+      "multiAccount": {
+        "title": "No multi-account tooling",
+        "text": "We will never ship tooling designed to evade a provider's per-household account limits."
+      },
+      "paidRatings": {
+        "title": "No paid ratings",
+        "text": "Grades come from public questions and their sources. A rating has no field for a grade, a sponsor or a featured spot, so nobody can pay for one."
+      },
+      "link": "See where each line is enforced in the code"
+    },
+    "verify": {
+      "title": "Verify us",
+      "lead": "Our signed images carry a Sigstore signature, an SBOM and build provenance. Check the digest before you run one.",
+      "cosignTitle": "Verify signatures with cosign",
+      "cosignText": "Resolve the tag to a digest once, then verify that digest against our GitHub Actions build workflow.",
+      "signedScope": "Signed images: drumsergio/cashpilot, cashpilot-worker, cashpilot-tunnel, cashpilot-xmrig, cashpilot-earnapp, cashpilot-anyone, cashpilot-krig and cashpilot-srbminer-multi. Tags published before signing started are not signed. drumsergio/cashpilot-teneo-beacon is not signed yet.",
+      "sbomTitle": "Inspect the SBOM and provenance",
+      "sbomText": "Each signed image also ships an SPDX Software Bill of Materials and a build provenance attestation.",
+      "guideLink": "Full verification instructions in SECURITY.md",
+      "badgesTitle": "Public security checks",
+      "scorecardLabel": "OpenSSF Scorecard",
+      "scorecardValue": "Live score",
+      "bestPracticesLabel": "OpenSSF Best Practices",
+      "bestPracticesStatus": "In progress",
+      "challengeTitle": "Find a bypass",
+      "challengeText": "Found a way past the LAN fence, the socket proxy policy or the worker API? Report it privately. We credit valid reports in the advisory and in SECURITY.md.",
+      "challengeLink": "How to report, in SECURITY.md"
+    },
+    "limits": {
+      "title": "Honest limits",
+      "lead": "Five limits you should know. The threat model has the full list.",
+      "nestedPaths": "The socket proxy is not a full root boundary if one allowed bind path sits inside another (including CASHPILOT_COMPOSE_DIR). Keep listed host paths separate.",
+      "rawSocket": "The one-shot cashpilot-migrate container holds the raw Docker socket, as root with no network, each time docker compose up runs. Installs without the proxy (TrueNAS, Cosmos, and Unraid workers set up before the proxy template) give the worker the raw socket.",
+      "compromisedWorker": "A compromised worker controls its own earners. It can also start a host-network container with NET_ADMIN and take an earner off the fence. The proxy allows this because the LAN fence helper needs the same rights.",
+      "sharedKernel": "Earners share the host kernel by default. Opt into gVisor or the Secure VM to close that boundary.",
+      "hostRoot": "Root on the host can read everything, and each provider sees the traffic and IP it rents.",
+      "link": "Read the full threat model"
+    },
+    "compare": {
+      "title": "How others compare",
+      "lead": "None of the four rivals we checked pins its app images by digest or signs what it ships (money4band 5.0.0 at af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "igmCredit": "Credit where due: income-generator (IGM) added a LAN guard and a sockguard socket proxy on 2026-12-04, in commit {commit}.",
+      "colControl": "Control",
+      "fullLink": "Read the full side-by-side comparison with file links",
+      "rows": {
+        "socket": {
+          "label": "Docker socket",
+          "cp": "Compose install: sockguard 3.0.0 (digest-pinned) filters the worker's calls; the one-shot cashpilot-migrate holds the raw socket as root at each compose up. TrueNAS and pre-proxy Unraid workers still get the raw socket.",
+          "m4b": "Watchtower holds raw socket",
+          "igm": "Guard on (default for new installs): sockguard 2.4.6 (tag, no digest) on an internal network over plain TCP 2375. Guard off: Watchtower holds the raw socket",
+          "ii": "Up to 4 docker:cli restart helpers (browser apps, Proxylite) and Watchtower :nightly (off by default) hold the raw socket",
+          "cf": "Portainer CE :latest on all interfaces + 2 Watchtowers"
+        },
+        "hardening": {
+          "label": "Earner hardening",
+          "cp": "All capabilities dropped except those the catalog entry grants; no-new-privileges; 512-process limit by default; privileged refused",
+          "m4b": "no-new-privileges on non-privileged apps",
+          "igm": "None on app services",
+          "ii": "Only NetYield (cap_drop ALL, no-new-privileges, read-only); Ebesucher runs seccomp=unconfined",
+          "cf": "None"
+        },
+        "lan": {
+          "label": "LAN isolation",
+          "cp": "nftables fence on for new Docker installs",
+          "m4b": "Own bridge subnet (does not block LAN)",
+          "igm": "IGM Guard: on for new installs; an install already running IGM apps stays off until you turn it on",
+          "ii": "None",
+          "cf": "None"
+        },
+        "pinning": {
+          "label": "App image pinning",
+          "cp": "30/30 deployable catalog images pinned by digest",
+          "m4b": "All 15 on :latest",
+          "igm": "Mostly untagged (:latest)",
+          "ii": "Mostly :latest",
+          "cf": ":latest or untagged (EarnApp :lite)"
+        },
+        "signing": {
+          "label": "Signed / SBOM / provenance",
+          "cp": "Yes / Yes / Yes (Sigstore) for our own images; teneo-beacon not yet",
+          "m4b": "No",
+          "igm": "No (installer checks a SHA256SUMS file from the same release)",
+          "ii": "No",
+          "cf": "No"
+        },
+        "reporting": {
+          "label": "Private vulnerability reporting",
+          "cp": "On (8 repos + security.txt)",
+          "m4b": "Off (a SECURITY.md asks you to contact the developers)",
+          "igm": "Off",
+          "ii": "Off",
+          "cf": "Off"
+        }
+      }
+    },
+    "report": {
+      "title": "Report a problem",
+      "lead": "Please do not open a public issue for a security bug. Use our private channels from security.txt.",
+      "advisoryLabel": "CashPilotClub advisories (preferred)",
+      "siteAdvisoryLabel": "Website advisories",
+      "emailLabel": "Email",
+      "policyLabel": "Policy and RFC 9116 file"
     }
   }
 }

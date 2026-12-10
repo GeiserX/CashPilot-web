@@ -63,7 +63,7 @@ Service strings from the catalog (the bonus and the minimum payout) are translat
 | `src/assets/shots/` | Product screenshots, cropped by `scripts/prepare-images.ts` |
 | `public/` | `CNAME`, favicon, link preview image (`scripts/make-og.ts`), first-run video and poster (`media/`) |
 
-To recapture the first-run walkthrough, run `uv run python scripts/ui_demo_seed.py /tmp/cashpilot-tour --serve 8100` in a CashPilot server checkout. Record the first-run instance at `http://127.0.0.1:8101/onboarding` at 1280 × 800 in dark mode. Use the demo account details and mask the setup token. Capture the welcome screen for the WebP poster and export the recording as a silent H.264 MP4 with the playback metadata at the start of the file.
+To recapture the first-run walkthrough, run `bun scripts/record-onboarding.ts --cashpilot-dir ../CashPilot`. The script starts a throwaway demo instance via `uv run python scripts/ui_demo_seed.py`, records `http://127.0.0.1:8101/onboarding` at 1280 × 800 (2× scale) in dark mode with the demo account and a masked setup token, captures the welcome screen as `public/media/onboarding-poster.webp`, and downscales the recording to a silent H.264 MP4 (`public/media/onboarding.mp4`) with `+faststart`. You can also point it at an already running instance with `--url` and `--token`.
 
 ## Deploy
 
