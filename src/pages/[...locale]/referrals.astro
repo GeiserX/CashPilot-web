@@ -10,12 +10,14 @@ import { docs } from "../../lib/links";
 import { CATEGORY_ORDER, categoryIcon } from "../../lib/catalog";
 import { catalogText } from "../../lib/catalog-text";
 import { allLinked, notices } from "../../lib/shops";
+import { hasBonus } from "../../lib/earners";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
 const data = await getData();
 const referrals = data.services.filter((s) => isLive(s) && isReferral(s));
-const bonus = (s: (typeof referrals)[number]) => catalogText(data, t, s, "referral.bonus.referee");
+// A catalog "Nothing extra" is no bonus: the cell stays empty rather than say so.
+const bonus = (s: (typeof referrals)[number]) => (hasBonus(s) ? catalogText(data, t, s, "referral.bonus.referee") : null);
 const groups = CATEGORY_ORDER.map((key) => ({
   key,
   services: referrals.filter((s) => s.category === key),
@@ -87,7 +89,7 @@ const shops = allLinked();
                     <td class:list={{ "ref__empty": !s.code }} data-label={t("referrals.code")}>
                       {s.code && <code dir="ltr">{s.code}</code>}
                     </td>
-                    <td class:list={{ "ref__empty": !s.bonusReferee }} data-label={t("referrals.youGet")} lang={bonus(s)?.lang}>
+                    <td class:list={{ "ref__empty": !hasBonus(s) }} data-label={t("referrals.youGet")} lang={bonus(s)?.lang}>
                       {bonus(s)?.text}
                     </td>
                     <td class="ref__links">

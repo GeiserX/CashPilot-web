@@ -40,3 +40,6 @@ jobs:
 
       - name: Check the earner pages
         run: bun run earners:check
+
+      - name: Check that no plain link sits beside a paid link
+        run: bun run links:check

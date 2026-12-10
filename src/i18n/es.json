@@ -555,7 +555,7 @@
     "deeperDisclosure": "Si compras a través de este enlace, Deeper le paga una comisión al proyecto. Esto no aumenta tu precio.",
     "how": {
       "title": "Cómo elegimos los enlaces a tiendas",
-      "p1": "Cada enlace a una tienda lleva a la página de la propia tienda, y las tiendas aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con una tienda, su enlace indica \"Enlace remunerado\", y al lado hay un enlace directo sin el código. Ambos abren la misma página. Un enlace a un servicio del catálogo de CashPilotClub, como Deeper Network, siempre lleva el código de referido del proyecto. La comisión no cambia tu precio, el orden ni lo que dice esta página."
+      "p1": "Cada enlace a una tienda lleva a la página de la propia tienda, y las tiendas aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con una tienda, su enlace lleva ese código e indica \"Enlace remunerado\". Un enlace a un servicio del catálogo de CashPilotClub, como Deeper Network, siempre lleva el código de referido del proyecto. La comisión no cambia tu precio, el orden ni lo que dice esta página."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Cómo elegimos los enlaces de hosting",
-      "p1": "Cada enlace de hosting lleva a la página del propio proveedor de hosting. El orden se basa en la facturación y el precio, como indica la tabla. Cuando el proyecto tiene un código de afiliado con un proveedor de hosting, su enlace dice \"Enlace remunerado\", y al lado hay un enlace directo sin el código. La comisión no cambia tu precio, el orden ni lo que dice esta página."
+      "p1": "Cada enlace de hosting lleva a la página del propio proveedor de hosting. El orden se basa en la facturación y el precio, como indica la tabla. Cuando el proyecto tiene un código de afiliado con un proveedor de hosting, su enlace lleva ese código e indica \"Enlace remunerado\". La comisión no cambia tu precio, el orden ni lo que dice esta página."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Cómo elegimos los enlaces de plataformas",
-      "p1": "Cada plataforma enlaza a su propia web, y las plataformas aparecen por orden alfabético. Cuando el proyecto tiene un código de afiliado con una plataforma, su enlace dice \"Enlace remunerado\", y al lado hay un enlace directo sin el código. La comisión no cambia qué plataformas aparecen, el orden ni lo que dice esta página."
+      "p1": "Cada plataforma enlaza a su propia web, y las plataformas aparecen por orden alfabético. Cuando el proyecto tiene un código de afiliado con una plataforma, su enlace lleva ese código e indica \"Enlace remunerado\". La comisión no cambia qué plataformas aparecen, el orden ni lo que dice esta página."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Enlace remunerado",
-    "direct": "enlace directo",
     "amazonNotice": "Como Afiliado de Amazon, obtengo ingresos por las compras que cumplen los requisitos aplicables.",
     "packetstreamNotice": "Gano una comisión si te registras en PacketStream con este enlace. No sube tu precio."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Cómo elegimos los enlaces",
-      "p1": "Las herramientas y las billeteras de hardware aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con un vendedor, su enlace indica \"Enlace remunerado\", y a su lado hay un enlace directo sin el código. La comisión no cambia tu precio, el orden ni lo que dice esta página."
+      "p1": "Las herramientas y las billeteras de hardware aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con un vendedor, su enlace lleva ese código e indica \"Enlace remunerado\". La comisión no cambia tu precio, el orden ni lo que dice esta página."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Cómo elegimos los enlaces de proveedores",
-      "p1": "Los proveedores de proxies aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con un proveedor, su enlace indica \"Enlace pagado\" y, a su lado, hay un enlace directo sin el código. La comisión no cambia tu precio, el orden ni lo que dice esta página."
+      "p1": "Los proveedores de proxies aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con un proveedor, su enlace lleva ese código e indica \"Enlace remunerado\". La comisión no cambia tu precio, el orden ni lo que dice esta página."
     }
   },
   "botnet": {

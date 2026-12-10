@@ -555,7 +555,7 @@
     "deeperDisclosure": "If you buy through this link, Deeper pays the project a commission. It does not raise your price.",
     "how": {
       "title": "How we choose shop links",
-      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link says \"Paid link\", and a direct link without the code sits beside it. Both open the same page. A link to a service in the CashPilotClub catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
+      "p1": "Each shop link goes to the shop's own page, and the shops show in alphabetical order. When the project has an affiliate code with a shop, its link carries that code and says \"Paid link\". A link to a service in the CashPilotClub catalog, such as Deeper Network, always carries the project's referral code. The commission does not change your price, the order or what this page says."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "How we choose host links",
-      "p1": "Each host link goes to the host's own page. The order comes from billing and price, as the table says. When the project has an affiliate code with a host, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "p1": "Each host link goes to the host's own page. The order comes from billing and price, as the table says. When the project has an affiliate code with a host, its link carries that code and says \"Paid link\". The commission does not change your price, the order or what this page says."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "How we choose venue links",
-      "p1": "Every venue links to its own site, and venues show in alphabetical order. When the project has an affiliate code with a venue, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change which venues are listed, the order or what this page says."
+      "p1": "Every venue links to its own site, and venues show in alphabetical order. When the project has an affiliate code with a venue, its link carries that code and says \"Paid link\". The commission does not change which venues are listed, the order or what this page says."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Paid link",
-    "direct": "direct link",
     "amazonNotice": "As an Amazon Associate I earn from qualifying purchases.",
     "packetstreamNotice": "I earn a commission if you sign up for PacketStream through this link. It does not raise your price."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "How we choose links",
-      "p1": "Tools and hardware wallets appear in alphabetical order. When the project has an affiliate code with a vendor, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "p1": "Tools and hardware wallets appear in alphabetical order. When the project has an affiliate code with a vendor, its link carries that code and says \"Paid link\". The commission does not change your price, the order or what this page says."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "How we choose provider links",
-      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link says \"Paid link\", and a direct link without the code sits beside it. The commission does not change your price, the order or what this page says."
+      "p1": "Proxy providers appear in alphabetical order. When the project has an affiliate code with a provider, its link carries that code and says \"Paid link\". The commission does not change your price, the order or what this page says."
     }
   },
   "botnet": {

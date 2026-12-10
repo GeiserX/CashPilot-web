@@ -555,7 +555,7 @@
     "deeperDisclosure": "Se você comprar por este link, a Deeper paga uma comissão ao projeto. Isso não aumenta o seu preço.",
     "how": {
       "title": "Como escolhemos os links de lojas",
-      "p1": "Cada link de loja leva à página da própria loja, e as lojas aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com uma loja, o link dela diz \"Link pago\", e ao lado fica um link direto sem o código. Os dois abrem a mesma página. Um link para um serviço do catálogo do CashPilotClub, como a Deeper Network, sempre leva o código de indicação do projeto. A comissão não muda o seu preço, a ordem nem o que esta página diz."
+      "p1": "Cada link de loja leva à página da própria loja, e as lojas aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com uma loja, o link dela leva esse código e diz \"Link pago\". Um link para um serviço do catálogo do CashPilotClub, como a Deeper Network, sempre leva o código de indicação do projeto. A comissão não muda o seu preço, a ordem nem o que esta página diz."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Como escolhemos os links de hospedagens",
-      "p1": "Cada link de hospedagem leva à página da própria hospedagem. A ordem vem da forma de cobrança e do preço, como a tabela indica. Quando o projeto tem um código de afiliado com uma hospedagem, o link dela diz \"Link pago\", e um link direto sem o código fica ao lado. A comissão não muda o seu preço, a ordem nem o que esta página diz."
+      "p1": "Cada link de hospedagem leva à página da própria hospedagem. A ordem vem da forma de cobrança e do preço, como a tabela indica. Quando o projeto tem um código de afiliado com uma hospedagem, o link dela leva esse código e diz \"Link pago\". A comissão não muda o seu preço, a ordem nem o que esta página diz."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Como escolhemos os links de plataformas",
-      "p1": "Cada plataforma tem um link para o próprio site, e as plataformas aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com uma plataforma, o link dela diz \"Link pago\", e um link direto sem o código fica ao lado. A comissão não muda quais plataformas são listadas, a ordem nem o que esta página diz."
+      "p1": "Cada plataforma tem um link para o próprio site, e as plataformas aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com uma plataforma, o link dela leva esse código e diz \"Link pago\". A comissão não muda quais plataformas são listadas, a ordem nem o que esta página diz."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Link pago",
-    "direct": "link direto",
     "amazonNotice": "Como Associado da Amazon, recebo por compras qualificadas.",
     "packetstreamNotice": "Eu ganho uma comissão se você se cadastrar no PacketStream por este link. Isso não aumenta o seu preço."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Como escolhemos os links",
-      "p1": "As ferramentas e as carteiras de hardware aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com um fornecedor, o link dele indica \"Link pago\", e um link direto sem o código fica ao lado. A comissão não altera o seu preço, a ordem nem o que esta página diz."
+      "p1": "As ferramentas e as carteiras de hardware aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com um fornecedor, o link dele leva esse código e indica \"Link pago\". A comissão não altera o seu preço, a ordem nem o que esta página diz."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Como escolhemos os links dos provedores",
-      "p1": "Os provedores de proxy aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com um provedor, o link dele diz \"Link pago\", e um link direto sem o código fica ao lado. A comissão não muda o seu preço, a ordem nem o que esta página diz."
+      "p1": "Os provedores de proxy aparecem em ordem alfabética. Quando o projeto tem um código de afiliado com um provedor, o link dele leva esse código e diz \"Link pago\". A comissão não muda o seu preço, a ordem nem o que esta página diz."
     }
   },
   "botnet": {

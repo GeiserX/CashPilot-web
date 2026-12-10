@@ -555,7 +555,7 @@
     "deeperDisclosure": "Jeśli kupisz przez ten link, Deeper zapłaci projektowi prowizję. Nie podnosi to twojej ceny.",
     "how": {
       "title": "Jak wybieramy linki do sklepów",
-      "p1": "Każdy link do sklepu prowadzi do własnej strony sklepu, a sklepy są wyświetlane w kolejności alfabetycznej. Gdy projekt ma kod partnerski w danym sklepie, jego link ma oznaczenie „Link płatny”, a obok jest link bezpośredni bez kodu. Oba otwierają tę samą stronę. Link do usługi z katalogu CashPilotClub, takiej jak Deeper Network, zawsze zawiera kod polecający projektu. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
+      "p1": "Każdy link do sklepu prowadzi do własnej strony sklepu, a sklepy są wyświetlane w kolejności alfabetycznej. Gdy projekt ma kod partnerski w danym sklepie, jego link zawiera ten kod i ma oznaczenie „Link płatny”. Link do usługi z katalogu CashPilotClub, takiej jak Deeper Network, zawsze zawiera kod polecający projektu. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Jak wybieramy linki do firm hostingowych",
-      "p1": "Każdy link prowadzi do własnej strony firmy hostingowej. Kolejność wynika ze sposobu rozliczania i ceny, jak podaje tabela. Gdy projekt ma kod partnerski u danej firmy, jej link jest oznaczony jako „Link płatny”, a obok znajduje się bezpośredni link bez kodu. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
+      "p1": "Każdy link prowadzi do własnej strony firmy hostingowej. Kolejność wynika ze sposobu rozliczania i ceny, jak podaje tabela. Gdy projekt ma kod partnerski u danej firmy, jej link zawiera ten kod i jest oznaczony jako „Link płatny”. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Jak wybieramy linki do platform",
-      "p1": "Każda platforma ma link do własnej strony, a platformy są wyświetlane w kolejności alfabetycznej. Gdy projekt ma kod partnerski u danej platformy, jej link jest oznaczony jako „Link płatny”, a obok znajduje się bezpośredni link bez kodu. Prowizja nie zmienia tego, które platformy są wymienione, ich kolejności ani treści tej strony."
+      "p1": "Każda platforma ma link do własnej strony, a platformy są wyświetlane w kolejności alfabetycznej. Gdy projekt ma kod partnerski u danej platformy, jej link zawiera ten kod i jest oznaczony jako „Link płatny”. Prowizja nie zmienia tego, które platformy są wymienione, ich kolejności ani treści tej strony."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Link płatny",
-    "direct": "link bezpośredni",
     "amazonNotice": "Jako partner programu Amazon Associates zarabiam na kwalifikujących się zakupach.",
     "packetstreamNotice": "Dostaję prowizję, jeśli zarejestrujesz się w PacketStream przez ten link. Twoja cena nie rośnie."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Jak wybieramy linki",
-      "p1": "Narzędzia i portfele sprzętowe są wymienione w kolejności alfabetycznej. Gdy projekt ma kod afiliacyjny u danego sprzedawcy, jego link jest oznaczony jako „Link płatny”, a obok znajduje się link bezpośredni bez kodu. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
+      "p1": "Narzędzia i portfele sprzętowe są wymienione w kolejności alfabetycznej. Gdy projekt ma kod afiliacyjny u danego sprzedawcy, jego link zawiera ten kod i jest oznaczony jako „Link płatny”. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Jak wybieramy linki do dostawców",
-      "p1": "Dostawcy proxy są wymienieni w kolejności alfabetycznej. Gdy projekt ma kod afiliacyjny u danego dostawcy, jego link jest oznaczony jako „Link płatny”, a obok znajduje się bezpośredni link bez kodu. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
+      "p1": "Dostawcy proxy są wymienieni w kolejności alfabetycznej. Gdy projekt ma kod afiliacyjny u danego dostawcy, jego link zawiera ten kod i jest oznaczony jako „Link płatny”. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
     }
   },
   "botnet": {

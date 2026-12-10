@@ -555,7 +555,7 @@
     "deeperDisclosure": "Se acquisti tramite questo link, Deeper paga una commissione al progetto. Il tuo prezzo non aumenta.",
     "how": {
       "title": "Come scegliamo i link ai negozi",
-      "p1": "Ogni link a un negozio porta alla pagina del negozio stesso, e i negozi sono elencati in ordine alfabetico. Quando il progetto ha un codice di affiliazione con un negozio, il suo link riporta \"Link a pagamento\" e accanto c'è un link diretto senza il codice. Entrambi aprono la stessa pagina. Un link a un servizio del catalogo di CashPilotClub, come Deeper Network, contiene sempre il codice referral del progetto. La commissione non cambia il tuo prezzo, l'ordine né quanto dice questa pagina."
+      "p1": "Ogni link a un negozio porta alla pagina del negozio stesso, e i negozi sono elencati in ordine alfabetico. Quando il progetto ha un codice di affiliazione con un negozio, il suo link contiene quel codice e riporta \"Link a pagamento\". Un link a un servizio del catalogo di CashPilotClub, come Deeper Network, contiene sempre il codice referral del progetto. La commissione non cambia il tuo prezzo, l'ordine né quanto dice questa pagina."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Come scegliamo i link degli host",
-      "p1": "Ogni link di un host porta alla pagina dell'host stesso. L'ordine dipende dalla fatturazione e dal prezzo, come indicato nella tabella. Quando il progetto ha un codice di affiliazione con un host, il suo link riporta \"Link a pagamento\", e accanto c'è un link diretto senza il codice. La commissione non cambia il tuo prezzo, l'ordine né quello che dice questa pagina."
+      "p1": "Ogni link di un host porta alla pagina dell'host stesso. L'ordine dipende dalla fatturazione e dal prezzo, come indicato nella tabella. Quando il progetto ha un codice di affiliazione con un host, il suo link contiene quel codice e riporta \"Link a pagamento\". La commissione non cambia il tuo prezzo, l'ordine né quello che dice questa pagina."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Come scegliamo i link delle piattaforme",
-      "p1": "Ogni piattaforma rimanda al proprio sito, e le piattaforme sono in ordine alfabetico. Quando il progetto ha un codice di affiliazione con una piattaforma, il suo link riporta \"Link a pagamento\", e accanto c'è un link diretto senza il codice. La commissione non cambia quali piattaforme sono elencate, l'ordine né quello che dice questa pagina."
+      "p1": "Ogni piattaforma rimanda al proprio sito, e le piattaforme sono in ordine alfabetico. Quando il progetto ha un codice di affiliazione con una piattaforma, il suo link contiene quel codice e riporta \"Link a pagamento\". La commissione non cambia quali piattaforme sono elencate, l'ordine né quello che dice questa pagina."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Link a pagamento",
-    "direct": "link diretto",
     "amazonNotice": "In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei.",
     "packetstreamNotice": "Ricevo una commissione se ti iscrivi a PacketStream tramite questo link. Il tuo prezzo non aumenta."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Come scegliamo i link",
-      "p1": "Strumenti e hardware wallet sono elencati in ordine alfabetico. Quando il progetto ha un codice di affiliazione con un venditore, il relativo link riporta \"Link a pagamento\" e accanto c'è un link diretto senza il codice. La commissione non cambia il tuo prezzo, l'ordine né ciò che dice questa pagina."
+      "p1": "Strumenti e hardware wallet sono elencati in ordine alfabetico. Quando il progetto ha un codice di affiliazione con un venditore, il relativo link contiene quel codice e riporta \"Link a pagamento\". La commissione non cambia il tuo prezzo, l'ordine né ciò che dice questa pagina."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Come scegliamo i link dei fornitori",
-      "p1": "I fornitori di proxy sono elencati in ordine alfabetico. Quando il progetto ha un codice di affiliazione con un fornitore, il suo link riporta \"Link a pagamento\" e accanto c'è un link diretto senza il codice. La commissione non cambia il tuo prezzo, l'ordine né il contenuto di questa pagina."
+      "p1": "I fornitori di proxy sono elencati in ordine alfabetico. Quando il progetto ha un codice di affiliazione con un fornitore, il suo link contiene quel codice e riporta \"Link a pagamento\". La commissione non cambia il tuo prezzo, l'ordine né il contenuto di questa pagina."
     }
   },
   "botnet": {

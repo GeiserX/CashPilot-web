@@ -555,7 +555,7 @@
     "deeperDisclosure": "Kung bibili ka sa link na ito, magbabayad ang Deeper ng komisyon sa proyekto. Hindi nito tinataasan ang presyo mo.",
     "how": {
       "title": "Paano namin pinipili ang mga shop link",
-      "p1": "Bawat shop link ay papunta sa sariling page ng shop, at nakaayos ang mga shop ayon sa alpabeto. Kapag may affiliate code ang proyekto sa isang shop, nakasulat sa link nito ang \"Bayad na link\", at may direktang link na walang code sa tabi nito. Pareho silang nagbubukas ng parehong page. Ang link papunta sa isang serbisyo sa katalogo ng CashPilotClub, gaya ng Deeper Network, ay laging may referral code ng proyekto. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod o ang sinasabi ng page na ito."
+      "p1": "Bawat shop link ay papunta sa sariling page ng shop, at nakaayos ang mga shop ayon sa alpabeto. Kapag may affiliate code ang proyekto sa isang shop, dala ng link nito ang code na iyon at nakasulat dito ang \"Bayad na link\". Ang link papunta sa isang serbisyo sa katalogo ng CashPilotClub, gaya ng Deeper Network, ay laging may referral code ng proyekto. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod o ang sinasabi ng page na ito."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Paano namin pinipili ang mga link ng host",
-      "p1": "Papunta sa sariling page ng host ang bawat link ng host. Batay sa billing at presyo ang pagkakasunod-sunod, gaya ng sinasabi ng table. Kapag may affiliate code ang project sa isang host, may nakasulat na \"Bayad na link\" sa link nito, at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
+      "p1": "Papunta sa sariling page ng host ang bawat link ng host. Batay sa billing at presyo ang pagkakasunod-sunod, gaya ng sinasabi ng table. Kapag may affiliate code ang project sa isang host, dala ng link nito ang code na iyon at nakasulat dito ang \"Bayad na link\". Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Paano namin pinipili ang mga link ng venue",
-      "p1": "Bawat venue ay naka-link sa sarili nitong site, at nakaayos ang mga venue ayon sa alpabeto. Kapag may affiliate code ang project sa isang venue, may nakasulat na \"Bayad na link\" sa link nito, at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon kung aling mga venue ang nakalista, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
+      "p1": "Bawat venue ay naka-link sa sarili nitong site, at nakaayos ang mga venue ayon sa alpabeto. Kapag may affiliate code ang project sa isang venue, dala ng link nito ang code na iyon at nakasulat dito ang \"Bayad na link\". Hindi binabago ng komisyon kung aling mga venue ang nakalista, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Bayad na link",
-    "direct": "direktang link",
     "amazonNotice": "Bilang Amazon Associate, kumikita ako mula sa mga kwalipikadong pagbili.",
     "packetstreamNotice": "Kumikita ako ng komisyon kapag nag-sign up ka sa PacketStream gamit ang link na ito. Hindi tataas ang presyo mo."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Paano namin pinipili ang mga link",
-      "p1": "Nakaayos ayon sa alpabeto ang mga tool at hardware wallet. Kapag may affiliate code ang proyekto sa isang vendor, nakasulat na \"Bayad na link\" sa link nito, at may katabi itong direktang link na walang code. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng pahinang ito."
+      "p1": "Nakaayos ayon sa alpabeto ang mga tool at hardware wallet. Kapag may affiliate code ang proyekto sa isang vendor, dala ng link nito ang code na iyon at nakasulat dito ang \"Bayad na link\". Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng pahinang ito."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Paano namin pinipili ang mga link ng provider",
-      "p1": "Nakaayos ayon sa alpabeto ang mga proxy provider. Kapag may affiliate code ang proyekto sa isang provider, nakasulat sa link nito ang \"Bayad na link\", at may direktang link na walang code sa tabi nito. Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
+      "p1": "Nakaayos ayon sa alpabeto ang mga proxy provider. Kapag may affiliate code ang proyekto sa isang provider, dala ng link nito ang code na iyon at nakasulat dito ang \"Bayad na link\". Hindi binabago ng komisyon ang presyo mo, ang pagkakasunod-sunod, o ang sinasabi ng page na ito."
     }
   },
   "botnet": {

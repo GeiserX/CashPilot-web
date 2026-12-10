@@ -555,7 +555,7 @@
     "deeperDisclosure": "Wenn du über diesen Link kaufst, zahlt Deeper dem Projekt eine Provision. Dein Preis steigt dadurch nicht.",
     "how": {
       "title": "Wie wir Shop-Links auswählen",
-      "p1": "Jeder Shop-Link führt auf die eigene Seite des Shops, und die Shops erscheinen in alphabetischer Reihenfolge. Hat das Projekt bei einem Shop einen Affiliate-Code, steht an dessen Link „Bezahlter Link“, und daneben steht ein direkter Link ohne den Code. Beide öffnen dieselbe Seite. Ein Link zu einem Dienst im CashPilotClub-Katalog, etwa Deeper Network, enthält immer den Empfehlungscode des Projekts. Die Provision ändert weder deinen Preis noch die Reihenfolge noch das, was auf dieser Seite steht."
+      "p1": "Jeder Shop-Link führt auf die eigene Seite des Shops, und die Shops erscheinen in alphabetischer Reihenfolge. Hat das Projekt bei einem Shop einen Affiliate-Code, enthält dessen Link diesen Code und ist mit „Bezahlter Link“ gekennzeichnet. Ein Link zu einem Dienst im CashPilotClub-Katalog, etwa Deeper Network, enthält immer den Empfehlungscode des Projekts. Die Provision ändert weder deinen Preis noch die Reihenfolge noch das, was auf dieser Seite steht."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Wie wir Hoster-Links auswählen",
-      "p1": "Jeder Hoster-Link führt zur eigenen Seite des Hosters. Die Reihenfolge ergibt sich aus Abrechnung und Preis, wie in der Tabelle angegeben. Wenn das Projekt einen Affiliate-Code bei einem Hoster hat, steht an seinem Link „Bezahlter Link“, und daneben steht ein direkter Link ohne den Code. Die Provision ändert weder deinen Preis noch die Reihenfolge noch den Inhalt dieser Seite."
+      "p1": "Jeder Hoster-Link führt zur eigenen Seite des Hosters. Die Reihenfolge ergibt sich aus Abrechnung und Preis, wie in der Tabelle angegeben. Wenn das Projekt einen Affiliate-Code bei einem Hoster hat, enthält sein Link diesen Code und ist mit „Bezahlter Link“ gekennzeichnet. Die Provision ändert weder deinen Preis noch die Reihenfolge noch den Inhalt dieser Seite."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Wie wir Links zu Handelsplätzen auswählen",
-      "p1": "Jeder Handelsplatz verlinkt auf seine eigene Website, und die Handelsplätze erscheinen in alphabetischer Reihenfolge. Wenn das Projekt einen Affiliate-Code bei einem Handelsplatz hat, steht an seinem Link „Bezahlter Link“, und daneben steht ein direkter Link ohne den Code. Die Provision ändert weder, welche Handelsplätze aufgeführt sind, noch die Reihenfolge noch den Inhalt dieser Seite."
+      "p1": "Jeder Handelsplatz verlinkt auf seine eigene Website, und die Handelsplätze erscheinen in alphabetischer Reihenfolge. Wenn das Projekt einen Affiliate-Code bei einem Handelsplatz hat, enthält sein Link diesen Code und ist mit „Bezahlter Link“ gekennzeichnet. Die Provision ändert weder, welche Handelsplätze aufgeführt sind, noch die Reihenfolge noch den Inhalt dieser Seite."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Bezahlter Link",
-    "direct": "direkter Link",
     "amazonNotice": "Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.",
     "packetstreamNotice": "Ich erhalte eine Provision, wenn du dich über diesen Link bei PacketStream anmeldest. Dein Preis steigt dadurch nicht."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Wie wir Links auswählen",
-      "p1": "Tools und Hardware-Wallets erscheinen in alphabetischer Reihenfolge. Wenn das Projekt einen Affiliate-Code bei einem Händler hat, steht an dessen Link „Bezahlter Link“, und daneben steht ein direkter Link ohne den Code. Die Provision ändert weder deinen Preis noch die Reihenfolge oder den Inhalt dieser Seite."
+      "p1": "Tools und Hardware-Wallets erscheinen in alphabetischer Reihenfolge. Wenn das Projekt einen Affiliate-Code bei einem Händler hat, enthält dessen Link diesen Code und ist mit „Bezahlter Link“ gekennzeichnet. Die Provision ändert weder deinen Preis noch die Reihenfolge oder den Inhalt dieser Seite."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Wie wir Anbieter-Links auswählen",
-      "p1": "Proxy-Anbieter erscheinen in alphabetischer Reihenfolge. Hat das Projekt einen Affiliate-Code bei einem Anbieter, ist dessen Link mit „Bezahlter Link“ gekennzeichnet, und daneben steht ein direkter Link ohne den Code. Die Provision ändert weder deinen Preis noch die Reihenfolge noch den Inhalt dieser Seite."
+      "p1": "Proxy-Anbieter erscheinen in alphabetischer Reihenfolge. Hat das Projekt einen Affiliate-Code bei einem Anbieter, enthält dessen Link diesen Code und ist mit „Bezahlter Link“ gekennzeichnet. Die Provision ändert weder deinen Preis noch die Reihenfolge noch den Inhalt dieser Seite."
     }
   },
   "botnet": {

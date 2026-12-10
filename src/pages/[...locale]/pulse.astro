@@ -114,14 +114,6 @@ const checkedDate = (s: Service): string => {
                       <>
                         <a href={s.signupUrl} rel="sponsored noopener">{t("pulse.table.signUp")}</a>{" "}
                         <span class="pulse__label">({t("paid.label")})</span>
-                        {s.website && (
-                          <>
-                            {" "}
-                            <span class="pulse__label">
-                              (<a href={s.website} rel="noopener">{t("paid.direct")}</a>)
-                            </span>
-                          </>
-                        )}
                       </>
                     ) : s.website ? (
                       <a href={s.website} rel="noopener">{t("pulse.table.website")}</a>

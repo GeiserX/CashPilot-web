@@ -555,7 +555,7 @@
     "deeperDisclosure": "Bu bağlantı üzerinden satın alırsanız Deeper projeye komisyon öder. Bu, ödediğiniz fiyatı artırmaz.",
     "how": {
       "title": "Mağaza bağlantılarını nasıl seçiyoruz",
-      "p1": "Her mağaza bağlantısı mağazanın kendi sayfasına gider ve mağazalar alfabetik sırayla gösterilir. Projenin bir mağazayla ortaklık kodu varsa o mağazanın bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz doğrudan bir bağlantı bulunur. İkisi de aynı sayfayı açar. CashPilotClub katalogundaki bir hizmete, örneğin Deeper Network'e giden bağlantı her zaman projenin referans kodunu taşır. Komisyon; ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
+      "p1": "Her mağaza bağlantısı mağazanın kendi sayfasına gider ve mağazalar alfabetik sırayla gösterilir. Projenin bir mağazayla ortaklık kodu varsa o mağazanın bağlantısı bu kodu taşır ve üzerinde \"Ücretli bağlantı\" yazar. CashPilotClub katalogundaki bir hizmete, örneğin Deeper Network'e giden bağlantı her zaman projenin referans kodunu taşır. Komisyon; ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Barındırma firması bağlantılarını nasıl seçiyoruz",
-      "p1": "Her barındırma firması bağlantısı, firmanın kendi sayfasına gider. Sıralama, tabloda belirtildiği gibi faturalandırma ve fiyata göre belirlenir. Projenin bir barındırma firmasıyla ortaklık kodu olduğunda, bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz bir doğrudan bağlantı bulunur. Komisyon; fiyatınızı, sıralamayı veya bu sayfanın söylediklerini değiştirmez."
+      "p1": "Her barındırma firması bağlantısı, firmanın kendi sayfasına gider. Sıralama, tabloda belirtildiği gibi faturalandırma ve fiyata göre belirlenir. Projenin bir barındırma firmasıyla ortaklık kodu olduğunda, bağlantısı bu kodu taşır ve üzerinde \"Ücretli bağlantı\" yazar. Komisyon; fiyatınızı, sıralamayı veya bu sayfanın söylediklerini değiştirmez."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Platform bağlantılarını nasıl seçiyoruz",
-      "p1": "Her platform kendi sitesine bağlantı verir ve platformlar alfabetik sırayla gösterilir. Projenin bir platformla ortaklık kodu olduğunda, bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodsuz bir doğrudan bağlantı bulunur. Komisyon; hangi platformların listelendiğini, sıralamayı veya bu sayfanın söylediklerini değiştirmez."
+      "p1": "Her platform kendi sitesine bağlantı verir ve platformlar alfabetik sırayla gösterilir. Projenin bir platformla ortaklık kodu olduğunda, bağlantısı bu kodu taşır ve üzerinde \"Ücretli bağlantı\" yazar. Komisyon; hangi platformların listelendiğini, sıralamayı veya bu sayfanın söylediklerini değiştirmez."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Ücretli bağlantı",
-    "direct": "doğrudan bağlantı",
     "amazonNotice": "Bir Amazon Ortağı olarak, uygun satın alımlardan kazanç elde ediyorum.",
     "packetstreamNotice": "Bu bağlantıyla PacketStream'e kaydolursanız komisyon kazanırım. Bu, ödediğiniz fiyatı artırmaz."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Bağlantıları nasıl seçiyoruz",
-      "p1": "Araçlar ve donanım cüzdanları alfabetik sırayla listelenir. Projenin bir satıcıyla ortaklık kodu olduğunda, bağlantısında \"Ücretli bağlantı\" yazar ve yanında kodu içermeyen doğrudan bir bağlantı bulunur. Komisyon, ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
+      "p1": "Araçlar ve donanım cüzdanları alfabetik sırayla listelenir. Projenin bir satıcıyla ortaklık kodu olduğunda, bağlantısı bu kodu taşır ve üzerinde \"Ücretli bağlantı\" yazar. Komisyon, ödediğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Sağlayıcı bağlantılarını nasıl seçiyoruz",
-      "p1": "Proxy sağlayıcıları alfabetik sırayla listelenir. Projenin bir sağlayıcıyla ortaklık (affiliate) kodu olduğunda, o sağlayıcının bağlantısında \"Ücretli bağlantı\" yazar ve yanında kod içermeyen doğrudan bir bağlantı bulunur. Komisyon, ödeyeceğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
+      "p1": "Proxy sağlayıcıları alfabetik sırayla listelenir. Projenin bir sağlayıcıyla ortaklık (affiliate) kodu olduğunda, o sağlayıcının bağlantısı bu kodu taşır ve üzerinde \"Ücretli bağlantı\" yazar. Komisyon, ödeyeceğiniz fiyatı, sıralamayı veya bu sayfada yazanları değiştirmez."
     }
   },
   "botnet": {
