@@ -133,7 +133,7 @@
       "fleet": {
         "title": "Makineler",
         "text": "Her makine, sistemi ve en son ne zaman rapor verdiği. Rapor vermeyi bırakan makine kırmızıya döner.",
-        "alt": "Fleet sayfası: sistemleri, sürümleri ve en son rapor verme zamanlarıyla beş makine. Bir makine çevrimdışı."
+        "alt": "Filo sayfası: sistemi, sürümü, son raporu ve her birinin güvenlik katmanlarıyla üç makine."
       },
       "catalog": {
         "title": "Katalog",

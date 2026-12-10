@@ -133,7 +133,7 @@
       "fleet": {
         "title": "Fleet",
         "text": "Bawat makina, ang system nito, at kung kailan ito huling nag-report. Nagiging pula ang makinang tumigil sa pag-report.",
-        "alt": "Ang Fleet page: limang makina kasama ang kanilang system, bersyon at kung kailan huling nag-report ang bawat isa. Offline ang isang makina."
+        "alt": "Ang pahina ng Fleet: tatlong makina, bawat isa may sistema, bersyon, huling ulat, at mga layer ng seguridad nito."
       },
       "catalog": {
         "title": "Catalog",
