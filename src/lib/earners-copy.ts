@@ -153,6 +153,42 @@ const en = {
   "page.hand.required": "Required",
   "page.hand.secret": "Secret",
   "page.hand.default": "Default:",
+  // Long-tail search: "<name> docker compose" and "how much does <name> pay" (src/lib/earner-seo.ts)
+  "page.seo.titleCompose": "{name} with Docker Compose: setup, payout and risks",
+  "page.seo.titleComposePay": "{name} with Docker Compose, and how much {name} pays",
+  "page.seo.h1Compose": "Run {name} with Docker Compose",
+  "page.seo.metaCompose": "Docker Compose file for {name}, with the image pinned as the CashPilotClub catalog pins it.",
+  "page.seo.metaComposePay": "{answer} Docker Compose file, payout terms and risks.",
+  "page.hand.titleCompose": "Run {name} with Docker Compose",
+  "page.hand.fromCatalog":
+    "The site builds this file from the {name} entry in the CashPilotClub catalog, with the image pinned by digest as the catalog pins it.",
+  "page.hand.guard": "If a required value in .env is empty, docker compose up stops and names it.",
+  "page.hand.archLead": "Docker does not pick the ARM build of this image by itself. On ARM, put the matching image on the image line:",
+  "page.hand.wrapper.storjStop":
+    "CashPilotClub also starts Storj through a short script that gives the node 270 seconds to stop. This file leaves the script out, so the node can get less time to stop than under CashPilotClub. It keeps a 300-second stop grace, as Storj's own instructions do.",
+  "page.hand.wrapper.xmrigThreads":
+    "CashPilotClub also starts XMRig through a short script that turns CPU_PERCENT into a thread count on ARM and on CPUs with a small cache. This file leaves the script out and uses XMRig's own --cpu-max-threads-hint, which follows CPU_PERCENT on most x86 CPUs.",
+  "page.hand.firstRun.storjSetup":
+    "Before the first start, create your node identity with Storj's identity tool (it can take hours), put it in IDENTITY_DIR, then run the one-time setup with this file: docker compose run --rm -e SETUP=true storj",
+  "page.hand.afterStart.swarmStake":
+    "docker compose up -d starts the node, but it earns nothing until you fund its Gnosis Chain address with xDAI and at least 10 xBZZ, let it sync fully and stake. Swarm says the stake cannot be refunded.",
+  "page.hand.amd64": "This image is built for x86-64 only. On ARM, Docker runs it under emulation, if at all.",
+  "page.hand.cpInsteadTracked":
+    "Or let CashPilotClub run it: the dashboard starts {name} from the same pinned image, fences it off your home network on a new Docker install and reads your balance.",
+  "page.hand.cpInstead":
+    "Or let CashPilotClub run it: the dashboard starts {name} from the same pinned image and fences it off your home network on a new Docker install.",
+  "page.pay.title": "How much does {name} pay?",
+  "page.pay.published": "What {name} publishes",
+  "page.pay.factors": "What changes what you get",
+  "page.pay.source": "source",
+  "page.pay.example": "Example, from the published numbers:",
+  "page.pay.read": "We read these pages on {date}. {name} can change its terms, so check the source before you rely on them.",
+  "page.pay.noReal":
+    "We do not publish anyone's real earnings, ours included. Nobody can promise you a figure: it depends on demand, your location and your connection.",
+  "page.faq.composeQ": "How do I run {name} with Docker Compose?",
+  "page.faq.composeA":
+    "Save the compose.yaml file on this page, put your {name} settings in a .env file next to it, and run docker compose up -d. The image is pinned by digest as the CashPilotClub catalog pins it.",
+  "page.faq.payQ": "How much does {name} pay?",
   "page.caveats.title": "Before you start: the caveats",
   "page.caveats.beta": "{name} is in beta in CashPilotClub: support for it is new.",
   "page.caveats.payoutUnverified": "Nobody has proven yet that {name} pays: we have no payout of our own and no independent report of one.",
@@ -333,6 +369,41 @@ const es: Copy = {
   "page.hand.required": "Obligatoria",
   "page.hand.secret": "Secreta",
   "page.hand.default": "Por defecto:",
+  "page.seo.titleCompose": "{name} con Docker Compose: instalación, cobros y riesgos",
+  "page.seo.titleComposePay": "{name} con Docker Compose y cuánto paga {name}",
+  "page.seo.h1Compose": "Ejecuta {name} con Docker Compose",
+  "page.seo.metaCompose": "Archivo de Docker Compose para {name}, con la imagen fijada como en el catálogo de CashPilotClub.",
+  "page.seo.metaComposePay": "{answer} Archivo de Docker Compose, condiciones de pago y riesgos.",
+  "page.hand.titleCompose": "Ejecuta {name} con Docker Compose",
+  "page.hand.fromCatalog":
+    "La web genera este archivo a partir de la entrada de {name} en el catálogo de CashPilotClub, con la imagen fijada por digest igual que en el catálogo.",
+  "page.hand.guard": "Si un valor obligatorio del .env está vacío, docker compose up se detiene y dice cuál falta.",
+  "page.hand.archLead": "Docker no elige por sí solo la versión ARM de esta imagen. En ARM, pon en la línea image la imagen que corresponda:",
+  "page.hand.wrapper.storjStop":
+    "CashPilotClub arranca además Storj con un pequeño script que da al nodo 270 segundos para detenerse. Este archivo omite el script, así que el nodo puede tener menos tiempo para detenerse que con CashPilotClub. Mantiene un margen de parada de 300 segundos, como las instrucciones de Storj.",
+  "page.hand.wrapper.xmrigThreads":
+    "CashPilotClub arranca además XMRig con un pequeño script que convierte CPU_PERCENT en un número de hilos en ARM y en CPU con poca caché. Este archivo omite el script y usa la opción --cpu-max-threads-hint de XMRig, que sigue CPU_PERCENT en la mayoría de las CPU x86.",
+  "page.hand.firstRun.storjSetup":
+    "Antes del primer arranque, crea la identidad del nodo con la herramienta de identidad de Storj (puede tardar horas), ponla en IDENTITY_DIR y haz la configuración inicial, una sola vez, con este archivo: docker compose run --rm -e SETUP=true storj",
+  "page.hand.afterStart.swarmStake":
+    "docker compose up -d arranca el nodo, pero no gana nada hasta que envías xDAI y al menos 10 xBZZ a su dirección de Gnosis Chain, dejas que se sincronice del todo y haces el stake. Swarm dice que el stake no se puede recuperar.",
+  "page.hand.amd64": "Esta imagen solo está compilada para x86-64. En ARM, Docker la ejecuta con emulación, si es que la ejecuta.",
+  "page.hand.cpInsteadTracked":
+    "O deja que lo haga CashPilotClub: el panel arranca {name} con la misma imagen fijada, lo aísla de tu red doméstica en una instalación nueva de Docker y lee tu saldo.",
+  "page.hand.cpInstead":
+    "O deja que lo haga CashPilotClub: el panel arranca {name} con la misma imagen fijada y lo aísla de tu red doméstica en una instalación nueva de Docker.",
+  "page.pay.title": "¿Cuánto paga {name}?",
+  "page.pay.published": "Lo que publica {name}",
+  "page.pay.factors": "Qué cambia lo que recibes",
+  "page.pay.source": "fuente",
+  "page.pay.example": "Ejemplo, con las cifras publicadas:",
+  "page.pay.read": "Leímos estas páginas el {date}. {name} puede cambiar sus condiciones, así que consulta la fuente antes de fiarte de ellas.",
+  "page.pay.noReal":
+    "No publicamos las ganancias reales de nadie, tampoco las nuestras. Nadie puede prometerte una cifra: depende de la demanda, de tu ubicación y de tu conexión.",
+  "page.faq.composeQ": "¿Cómo ejecuto {name} con Docker Compose?",
+  "page.faq.composeA":
+    "Guarda el archivo compose.yaml de esta página, pon tus ajustes de {name} en un archivo .env junto a él y ejecuta docker compose up -d. La imagen está fijada por digest igual que en el catálogo de CashPilotClub.",
+  "page.faq.payQ": "¿Cuánto paga {name}?",
   "page.caveats.title": "Antes de empezar: lo que debes saber",
   "page.caveats.beta": "{name} está en beta en CashPilotClub: su soporte es reciente.",
   "page.caveats.payoutUnverified": "Nadie ha demostrado todavía que {name} pague: no tenemos un cobro propio ni un informe independiente de uno.",

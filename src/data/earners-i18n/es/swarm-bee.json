@@ -3,9 +3,9 @@
     "en": "Ethereum Swarm Bee storage node - official Docker image, earn xBZZ on Gnosis Chain",
     "text": "Nodo de almacenamiento Ethereum Swarm Bee: imagen de Docker oficial, gana xBZZ en Gnosis Chain"
   },
-  "c4129baebce2": {
-    "en": "Swarm is a decentralized storage and content distribution network on Gnosis Chain. Run the official Ethereum Swarm Bee full node to store encrypted chunks and participate in storage redistribution rounds for xBZZ rewards. You must supply a Gnosis Chain RPC endpoint and stake at least 10 xBZZ (non-refundable) before the node can earn, and keep a small amount of xDAI in the node's wallet for gas. In Swarm's July 2026 State of the Network report, active staking nodes averaged 11.14 xBZZ per month (under $1/month at observed prices).",
-    "text": "Swarm es una red descentralizada de almacenamiento y distribución de contenidos sobre Gnosis Chain. Ejecuta el nodo completo oficial Ethereum Swarm Bee para guardar fragmentos (chunks) cifrados y participar en las rondas de redistribución del almacenamiento a cambio de recompensas en xBZZ. Antes de que el nodo pueda ganar, tienes que aportar un endpoint RPC de Gnosis Chain y hacer staking de al menos 10 xBZZ (no reembolsables), y mantener una pequeña cantidad de xDAI en la cartera del nodo para el gas. Según el informe State of the Network de Swarm de julio de 2026, los nodos activos con staking ganaron de media 11.14 xBZZ al mes (menos de $1 al mes a los precios observados)."
+  "5ae7d7161c7e": {
+    "en": "Swarm is a decentralized storage and content distribution network on Gnosis Chain. Run the official Ethereum Swarm Bee full node to store encrypted chunks and participate in storage redistribution rounds for xBZZ rewards. You must supply a Gnosis Chain RPC endpoint and stake at least 10 xBZZ (non-refundable) before the node can earn, and keep a small amount of xDAI in the node's wallet for gas.",
+    "text": "Swarm es una red descentralizada de almacenamiento y distribución de contenidos sobre Gnosis Chain. Ejecuta el nodo completo oficial Ethereum Swarm Bee para guardar fragmentos (chunks) cifrados y participar en las rondas de redistribución del almacenamiento a cambio de recompensas en xBZZ. Antes de que el nodo pueda ganar, tienes que aportar un endpoint RPC de Gnosis Chain y hacer staking de al menos 10 xBZZ (no reembolsables), y mantener una pequeña cantidad de xDAI en la cartera del nodo para el gas."
   },
   "69076864ac29": {
     "en": "Disk space and bandwidth for Swarm's decentralized chunk store.",
