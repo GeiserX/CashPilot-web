@@ -124,7 +124,6 @@
         "steps": {
           "welcome": "Open CashPilotClub after installing it and start the welcome wizard.",
           "account": "Create the owner account using the one-time setup token from the server logs.",
-          "providers": "Review the optional provider sign-ups and continue.",
           "services": "Open Add services and choose which categories to set up."
         }
       },

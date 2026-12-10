@@ -124,7 +124,6 @@
         "steps": {
           "welcome": "Po instalacji otwórz CashPilotClub i uruchom kreator powitalny.",
           "account": "Utwórz konto właściciela za pomocą jednorazowego tokenu konfiguracji z dzienników serwera.",
-          "providers": "Przejrzyj opcjonalne rejestracje u dostawców i przejdź dalej.",
           "services": "Otwórz „Dodaj usługi” i wybierz kategorie do skonfigurowania."
         }
       },

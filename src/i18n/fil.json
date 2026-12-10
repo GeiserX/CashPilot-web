@@ -124,7 +124,6 @@
         "steps": {
           "welcome": "Buksan ang CashPilotClub pagkatapos itong i-install at simulan ang welcome wizard.",
           "account": "Gumawa ng account ng may-ari gamit ang minsanang setup token mula sa mga log ng server.",
-          "providers": "Tingnan ang mga opsyonal na pagpaparehistro sa provider at magpatuloy.",
           "services": "Buksan ang Add services at piliin kung aling mga kategorya ang ise-set up."
         }
       },

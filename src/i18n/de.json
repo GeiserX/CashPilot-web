@@ -124,7 +124,6 @@
         "steps": {
           "welcome": "Öffne CashPilotClub nach der Installation und starte den Einrichtungsassistenten.",
           "account": "Erstelle das Eigentümerkonto mit dem einmaligen Einrichtungstoken aus den Serverprotokollen.",
-          "providers": "Sieh dir die optionalen Anbieteranmeldungen an und fahre fort.",
           "services": "Öffne „Dienste hinzufügen“ und wähle die Kategorien für die Einrichtung aus."
         }
       },

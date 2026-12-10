@@ -124,7 +124,6 @@
         "steps": {
           "welcome": "CashPilotClub’ı kurduktan sonra aç ve karşılama sihirbazını başlat.",
           "account": "Sunucu günlüklerindeki tek kullanımlık kurulum belirteciyle sahip hesabını oluştur.",
-          "providers": "İsteğe bağlı sağlayıcı kayıtlarını gözden geçir ve devam et.",
           "services": "Hizmet ekle bölümünü aç ve kuracağın kategorileri seç."
         }
       },
