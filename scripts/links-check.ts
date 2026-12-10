@@ -100,8 +100,10 @@ const site = (href: string): string | null => {
 };
 
 // Elements that group links a reader sees together. A row of a table counts
-// as one group as well as each of its cells.
+// as one group as well as each of its cells. Any other element (a div, a span)
+// groups the links that are its direct children.
 const BLOCKS = new Set(["p", "li", "td", "th", "dd", "dt", "tr", "figcaption", "blockquote", "h1", "h2", "h3", "h4", "h5", "h6"]);
+const VOID = new Set(["area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"]);
 interface Link {
   href: string;
   sponsored: boolean;
@@ -109,8 +111,9 @@ interface Link {
 }
 interface Block {
   tag: string;
+  /** A BLOCKS element: it groups every link inside it, not only its direct children. */
+  group: boolean;
   links: Link[];
-  text: string;
 }
 
 const attr = (attrs: string, name: string) =>
@@ -131,7 +134,6 @@ const checkPage = (file: string, raw: string) => {
     if (text !== undefined) {
       const t = decode(text);
       pageText += t;
-      for (const b of stack) b.text += t;
       if (link) link.text += t;
       continue;
     }
@@ -146,11 +148,13 @@ const checkPage = (file: string, raw: string) => {
       if (!href) continue;
       link = { href: decode(href), sponsored: rel.includes("sponsored"), text: "" };
       if (link.sponsored) sponsoredOnPage = true;
-      for (const b of stack) b.links.push(link);
+      const holders = new Set(stack.filter((b) => b.group));
+      if (stack.length) holders.add(stack[stack.length - 1]);
+      for (const b of holders) b.links.push(link);
       continue;
     }
-    if (!BLOCKS.has(tag)) continue;
-    if (!slash) stack.push({ tag, links: [], text: "" });
+    if (VOID.has(tag) || attrs.trimEnd().endsWith("/")) continue;
+    if (!slash) stack.push({ tag, group: BLOCKS.has(tag), links: [] });
     else {
       const i = stack.map((b) => b.tag).lastIndexOf(tag);
       if (i >= 0) closed.push(...stack.splice(i).reverse());
