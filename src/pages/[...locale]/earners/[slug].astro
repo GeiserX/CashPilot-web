@@ -1,6 +1,7 @@
 ---
 // /earners/<slug>/: one page per live earner, from its catalog entry. A new
 // entry in GeiserX/CashPilot gets its page at the next build.
+import RichText from "../../../components/RichText.astro";
 import Base from "../../../layouts/Base.astro";
 import Disclosure from "../../../components/Disclosure.astro";
 import TypedCode from "../../../components/TypedCode.astro";
@@ -204,7 +205,7 @@ const article = {
             </ol>
           )
         }
-        {d.setup && (() => { const c = x(d.setup)!; return <p><strong>{e("page.cp.setup")}:</strong> <span lang={c.lang}>{c.text}</span></p>; })()}
+        {d.setup && (() => { const c = x(d.setup)!; return <p><strong>{e("page.cp.setup")}:</strong> <span lang={c.lang}><RichText text={c.text} /></span></p>; })()}
         <p set:html={e("page.cp.guide", { link: `<a href="${guide}">${e("page.cp.guideLink", { name })}</a>` })} />
       </section>
 
@@ -250,7 +251,7 @@ const article = {
                       <th scope="row"><code dir="ltr">{v.key}</code></th>
                       <td>
                         <span lang={label.lang}>{label.text}</span>
-                        {desc && <span class="earner__sub" lang={desc.lang}>{desc.text}</span>}
+                        {desc && <span class="earner__sub" lang={desc.lang}><RichText text={desc.text} /></span>}
                         {v.default && <span class="earner__sub">{e("page.hand.default")} <code dir="ltr">{v.default}</code></span>}
                       </td>
                       <td>{v.required ? e("page.yes") : e("page.no")}</td>
