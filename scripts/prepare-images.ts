@@ -27,9 +27,9 @@ const crops: [string, string, Box | null][] = [
   [`${desktop}/docs/images/screenshots/02-dashboard.png`, "desktop-dashboard.png", screen],
   [`${android}/app/src/test/screenshots/screens/home_healthy_dark.png`, "android-home.png", null],
   // Crops for the tour.
-  [`${shots}/fleet.png`, "fleet-crop.png", { left: 29, top: 497, width: 1075, height: 753 }],
-  [`${shots}/catalog.png`, "catalog-crop.png", { left: 29, top: 202, width: 1411, height: 857 }],
-  [`${shots}/payouts.png`, "payouts-crop.png", { left: 43, top: 666, width: 1498, height: 530 }],
+  // Boxes for the 2026-12-10 demo screens (three boxes, security layers shown).
+  [`${shots}/fleet.png`, "fleet-crop.png", { left: 40, top: 410, width: 995, height: 914 }],
+  [`${shots}/payouts.png`, "payouts-crop.png", { left: 43, top: 1310, width: 1498, height: 490 }],
   [`${desktop}/docs/images/screenshots/02-dashboard.png`, "desktop-crop.png", { left: 0, top: 0, width: 1555, height: 533 }],
   [`${android}/app/src/test/screenshots/screens/home_healthy_dark.png`, "android-crop.png", { left: 0, top: 0, width: 822, height: 1345 }],
   // The phone hero: the balance cards, without the "Needs attention" list.
@@ -46,6 +46,9 @@ for (const [src, name, box] of crops) {
 // to the placement grid and the "Earned per day" chart. The "Needs attention"
 // list between them is left out: a first visit should see the product working.
 // The tour and the docs still show how CashPilot reports problems.
+// The hero.png in the repo (2880x1300) was cut this way from the demo-seed
+// dashboard of 2026-12-10. Measure these two boxes again before you run this
+// on a new dashboard.png: the boxes below match the older, 1135 px tall cut.
 const top: Box = { left: 0, top: 0, width: 2880, height: 482 };
 const bottom: Box = { left: 0, top: 1037, width: 2880, height: 653 };
 const [a, b] = await Promise.all([
@@ -60,3 +63,18 @@ await sharp({ create: { width: 2880, height: top.height + bottom.height, channel
   .png({ compressionLevel: 9 })
   .toFile(`${out}/hero.png`);
 console.log("wrote hero.png");
+
+// The catalog crop: the group filter joined to the services running in the
+// fleet. The "Your custom services" line between them is left out, because it
+// is too wide to read at the size the tour shows.
+const tabs: Box = { left: 40, top: 205, width: 1330, height: 80 };
+const table: Box = { left: 40, top: 462, width: 1330, height: 660 };
+const [t1, t2] = await Promise.all([tabs, table].map((x) => sharp(`${shots}/catalog.png`).extract(x).png().toBuffer()));
+await sharp({ create: { width: tabs.width, height: tabs.height + table.height, channels: 4, background: "#000" } })
+  .composite([
+    { input: t1, top: 0, left: 0 },
+    { input: t2, top: tabs.height, left: 0 },
+  ])
+  .png({ compressionLevel: 9 })
+  .toFile(`${out}/catalog-crop.png`);
+console.log("wrote catalog-crop.png");

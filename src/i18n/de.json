@@ -133,7 +133,7 @@
       "fleet": {
         "title": "Geräte",
         "text": "Jedes Gerät, sein System und wann es sich zuletzt gemeldet hat. Ein Gerät, das sich nicht mehr meldet, wird rot.",
-        "alt": "Die Seite „Fleet“: fünf Geräte mit System, Version und letzter Meldung. Ein Gerät ist offline."
+        "alt": "Die Seite „Fleet“: drei Geräte mit System, Version und letzter Meldung sowie den Sicherheitsschichten, die jedes Gerät nutzt."
       },
       "catalog": {
         "title": "Katalog",

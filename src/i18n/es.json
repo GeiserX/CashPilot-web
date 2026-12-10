@@ -133,7 +133,7 @@
       "fleet": {
         "title": "Flota",
         "text": "Cada máquina, su sistema y cuándo informó por última vez. Una máquina que deja de informar se pone en rojo.",
-        "alt": "La página Flota: cinco máquinas con su sistema, su versión y cuándo informó cada una por última vez. Una máquina está desconectada."
+        "alt": "La página Flota: tres máquinas con su sistema, su versión, cuándo informó cada una por última vez y las capas de seguridad que usa cada una."
       },
       "catalog": {
         "title": "Catálogo",
