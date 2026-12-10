@@ -242,10 +242,10 @@ export function handCompose(s: Service): HandCompose | null {
   if (!d.image || !(d.handCompose || through)) return null;
   const wrapper = through && d.composeBlockers.includes("entrypoint") ? (allowed!.note ?? null) : null;
   const q = (v: string) => (/^[\w./:@-]+$/.test(v) && !/^[-:]/.test(v) ? v : JSON.stringify(v));
-  const required = new Set(d.env.filter((e) => e.required && !e.default).map((e) => e.key));
+  const required = new Set(d.env.filter((e) => e.required).map((e) => e.key));
   const inCommand = d.command ? varsIn(d.command) : new Set<string>();
   const inVolumes = new Set(d.volumes.flatMap((v) => [...varsIn(v)]));
-  // A required value, or a host path, that is empty makes Compose stop and name it.
+  // A required value, or a host path, that is empty makes Compose stop and name it, even one with a default: .env still carries the default.
   const guard = (text: string, keys: Set<string>) =>
     text.replace(/\$\{(\w+)\}/g, (all, k: string) => (keys.has(k) ? `\${${k}:?set ${k} in .env}` : all));
 
