@@ -133,7 +133,7 @@
       "fleet": {
         "title": "Machines",
         "text": "Elke machine, het systeem en wanneer die zich voor het laatst meldde. Een machine die zich niet meer meldt, wordt rood.",
-        "alt": "De pagina Vloot: drie machines met hun systeem, versie, laatste melding en de beveiligingslagen van elke machine."
+        "alt": "De pagina Machines: drie machines met hun systeem, versie, laatste melding en de beveiligingslagen van elke machine."
       },
       "catalog": {
         "title": "Catalogus",
