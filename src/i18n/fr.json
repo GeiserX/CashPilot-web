@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "Guide du premier démarrage",
-        "lead": "Une vidéo sans son qui montre une installation neuve de CashPilotClub avec des données de démonstration.",
-        "transcript": "Lire le guide",
+        "lead": "Une vidéo qui montre une installation neuve de CashPilotClub avec des données de démonstration.",
         "steps": {
           "welcome": "Ouvrez CashPilotClub après l’installation et lancez l’assistant de bienvenue.",
           "account": "Créez le compte propriétaire à l’aide du jeton de configuration à usage unique indiqué dans les journaux du serveur.",

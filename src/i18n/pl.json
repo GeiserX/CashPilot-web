@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "Przewodnik po pierwszym uruchomieniu",
-        "lead": "Film bez dźwięku pokazuje świeżą instalację CashPilotClub z danymi demonstracyjnymi.",
-        "transcript": "Przeczytaj przewodnik",
+        "lead": "Film pokazuje świeżą instalację CashPilotClub z danymi demonstracyjnymi.",
         "steps": {
           "welcome": "Po instalacji otwórz CashPilotClub i uruchom kreator powitalny.",
           "account": "Utwórz konto właściciela za pomocą jednorazowego tokenu konfiguracji z dzienników serwera.",

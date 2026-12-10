@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "Guía del primer inicio",
-        "lead": "Un vídeo sin sonido que muestra una instalación nueva de CashPilotClub con datos de prueba.",
-        "transcript": "Leer la guía",
+        "lead": "Un vídeo que muestra una instalación nueva de CashPilotClub con datos de prueba.",
         "steps": {
           "welcome": "Abre CashPilotClub después de instalarlo e inicia el asistente de bienvenida.",
           "account": "Crea la cuenta del propietario con el código de configuración de un solo uso que aparece en los registros del servidor.",

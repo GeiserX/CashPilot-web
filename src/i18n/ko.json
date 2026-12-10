@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "첫 실행 안내",
-        "lead": "데모 데이터로 새 CashPilotClub 설치 환경을 보여 주는 무음 영상입니다.",
-        "transcript": "안내 읽기",
+        "lead": "데모 데이터로 새 CashPilotClub 설치 환경을 보여 주는 영상입니다.",
         "steps": {
           "welcome": "CashPilotClub을 설치한 뒤 열고 시작 마법사를 실행하세요.",
           "account": "서버 로그에 표시된 일회용 설정 토큰으로 소유자 계정을 만드세요.",

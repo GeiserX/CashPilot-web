@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "Gabay sa unang pagbukas",
-        "lead": "Isang video na walang tunog na nagpapakita ng bagong install ng CashPilotClub gamit ang demo data.",
-        "transcript": "Basahin ang gabay",
+        "lead": "Isang video na nagpapakita ng bagong install ng CashPilotClub gamit ang demo data.",
         "steps": {
           "welcome": "Buksan ang CashPilotClub pagkatapos itong i-install at simulan ang welcome wizard.",
           "account": "Gumawa ng account ng may-ari gamit ang minsanang setup token mula sa mga log ng server.",

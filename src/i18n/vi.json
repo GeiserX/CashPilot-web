@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "Hướng dẫn lần chạy đầu",
-        "lead": "Video không có âm thanh minh họa bản cài đặt CashPilotClub mới bằng dữ liệu mẫu.",
-        "transcript": "Đọc hướng dẫn",
+        "lead": "Video minh họa bản cài đặt CashPilotClub mới bằng dữ liệu mẫu.",
         "steps": {
           "welcome": "Mở CashPilotClub sau khi cài đặt và khởi động trình hướng dẫn chào mừng.",
           "account": "Tạo tài khoản chủ sở hữu bằng mã thiết lập dùng một lần trong nhật ký máy chủ.",

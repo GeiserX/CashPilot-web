@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "First-run walkthrough",
-        "lead": "A silent walkthrough of a fresh CashPilotClub install using demo data.",
-        "transcript": "Read the walkthrough",
+        "lead": "A walkthrough of a fresh CashPilotClub install, with demo data.",
         "steps": {
           "welcome": "Open CashPilotClub after installing it and start the welcome wizard.",
           "account": "Create the owner account using the one-time setup token from the server logs.",

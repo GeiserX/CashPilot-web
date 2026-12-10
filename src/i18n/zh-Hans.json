@@ -120,8 +120,7 @@
     "tour": {
       "demo": {
         "title": "首次运行演示",
-        "lead": "使用演示数据展示全新 CashPilotClub 安装的无声视频。",
-        "transcript": "阅读操作步骤",
+        "lead": "使用演示数据展示全新 CashPilotClub 安装的视频。",
         "steps": {
           "welcome": "安装后打开 CashPilotClub，启动欢迎向导。",
           "account": "使用服务器日志中的一次性设置令牌创建所有者账户。",
