@@ -13,6 +13,7 @@
 import { sourceHash, type Service, type SiteData } from "../data/fetch";
 import { catalogText, type CatalogText } from "./catalog-text";
 import type { Translator } from "../i18n";
+import { typedCode } from "./typed-codes";
 
 type Memory = Record<string, { en: string; text: string }>;
 const files = import.meta.glob<Memory>("../data/earners-i18n/*/*.json", { eager: true, import: "default" });
@@ -38,7 +39,7 @@ export function trField(data: SiteData, t: Translator, s: Service, field: "refer
   if (!own || !own.lang) return own;
   const mine = tr(t.locale.code, s.slug, own.text);
   // A referral code named in the English must survive the translation byte for byte.
-  const codes = [s.code, s.codeEntry].filter((c): c is string => Boolean(c) && own.text.includes(c!));
+  const codes = [s.code, s.codeEntry, typedCode(s)?.code].filter((c): c is string => Boolean(c) && own.text.includes(c!));
   return mine && !mine.lang && codes.every((c) => mine.text.includes(c)) ? mine : own;
 }
 

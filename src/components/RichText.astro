@@ -1,0 +1,9 @@
+---
+// Catalog text with its inline links, <code> and <b> rendered (see richParts).
+import { richParts } from "../lib/earners";
+interface Props {
+  text: string;
+}
+const { text } = Astro.props;
+---
+{richParts(text).map((p) => (p.href ? <a href={p.href} rel="noopener">{p.text}</a> : p.tag === "code" ? <code>{p.text}</code> : p.tag === "b" ? <strong>{p.text}</strong> : p.text))}

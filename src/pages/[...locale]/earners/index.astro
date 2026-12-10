@@ -8,7 +8,7 @@ import { localeFromPath, localizedPath, useT } from "../../../i18n";
 import { getData } from "../../../data";
 import { CATEGORY_ORDER } from "../../../lib/catalog";
 import { SITE, docs, repo } from "../../../lib/links";
-import { EARNER_LOCALES, earnerCounts, earnerLocaleParams, grade, liveEarners, oneClick, referralFor, tracked } from "../../../lib/earners";
+import { EARNER_LOCALES, earnerCounts, earnerLocaleParams, grade, liveEarners, oneClick, referralFor, tracked, hasBonus } from "../../../lib/earners";
 import { earnerT, listOf } from "../../../lib/earners-copy";
 import { tr, trField } from "../../../lib/earners-i18n";
 import { oneLine } from "../../../lib/earner-text";
@@ -149,9 +149,9 @@ const app = {
                       oneClick(s) && "docker",
                       tracked(data, s) && "tracked",
                       s.vpsIp === true && "vps",
-                      s.residentialIp === true && "home",
+                      s.residentialIp === true && s.vpsIp !== true && "home",
                       vm(s.slug) && "vm",
-                      bonus && "bonus",
+                      hasBonus(s) && "bonus",
                     ].filter(Boolean);
                     return (
                       <tr data-earner data-cat={s.category} data-plat={plats.join(" ")} data-flags={flags.join(" ")}>
@@ -233,7 +233,7 @@ const app = {
                   <th scope="row">
                     <a href={pageUrl(s.slug)}>{s.name}</a>
                   </th>
-                  <td>{oneClick(s) ? e("list.overlap.usOneClick") : e("list.overlap.usTracked")}</td>
+                  <td>{oneClick(s) ? e("list.overlap.usOneClick") : tracked(data, s) ? e("list.overlap.usTracked") : e("list.overlap.usGuide")}</td>
                   {rivals.map((r) => {
                     const link = rows[s.slug]?.[r.key];
                     return (
