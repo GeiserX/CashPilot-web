@@ -555,7 +555,7 @@
     "deeperDisclosure": "Als je via deze link koopt, betaalt Deeper het project een commissie. Je betaalt daardoor niet meer.",
     "how": {
       "title": "Hoe we winkellinks kiezen",
-      "p1": "Elke winkellink gaat naar de eigen pagina van de winkel, en de winkels staan in alfabetische volgorde. Als het project een affiliatecode bij een winkel heeft, staat er bij de link \"Betaalde link\", met daarnaast een directe link zonder de code. Beide openen dezelfde pagina. Een link naar een dienst in de CashPilotClub-catalogus, zoals Deeper Network, bevat altijd de verwijzingscode van het project. De commissie verandert niets aan je prijs, de volgorde of wat er op deze pagina staat."
+      "p1": "Elke winkellink gaat naar de eigen pagina van de winkel, en de winkels staan in alfabetische volgorde. Als het project een affiliatecode bij een winkel heeft, bevat de link die code en staat erbij \"Betaalde link\". Een link naar een dienst in de CashPilotClub-catalogus, zoals Deeper Network, bevat altijd de verwijzingscode van het project. De commissie verandert niets aan je prijs, de volgorde of wat er op deze pagina staat."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Hoe we hostlinks kiezen",
-      "p1": "Elke hostlink gaat naar de eigen pagina van de host. De volgorde volgt uit facturering en prijs, zoals de tabel aangeeft. Als het project een affiliatecode bij een host heeft, staat bij de link \"Betaalde link\" en staat er een directe link zonder de code naast. De commissie verandert niets aan je prijs, de volgorde of wat deze pagina zegt."
+      "p1": "Elke hostlink gaat naar de eigen pagina van de host. De volgorde volgt uit facturering en prijs, zoals de tabel aangeeft. Als het project een affiliatecode bij een host heeft, bevat de link die code en staat erbij \"Betaalde link\". De commissie verandert niets aan je prijs, de volgorde of wat deze pagina zegt."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Hoe we links naar handelsplatforms kiezen",
-      "p1": "Elk handelsplatform linkt naar zijn eigen site, en de handelsplatforms staan in alfabetische volgorde. Als het project een affiliatecode bij een handelsplatform heeft, staat bij de link \"Betaalde link\" en staat er een directe link zonder de code naast. De commissie verandert niets aan welke handelsplatforms worden vermeld, de volgorde of wat deze pagina zegt."
+      "p1": "Elk handelsplatform linkt naar zijn eigen site, en de handelsplatforms staan in alfabetische volgorde. Als het project een affiliatecode bij een handelsplatform heeft, bevat de link die code en staat erbij \"Betaalde link\". De commissie verandert niets aan welke handelsplatforms worden vermeld, de volgorde of wat deze pagina zegt."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Betaalde link",
-    "direct": "directe link",
     "amazonNotice": "Als Amazon-partner verdien ik aan in aanmerking komende aankopen.",
     "packetstreamNotice": "Ik krijg een commissie als je je via deze link bij PacketStream aanmeldt. Je betaalt er niet meer door."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Hoe we links kiezen",
-      "p1": "Tools en hardware wallets staan in alfabetische volgorde. Als het project een affiliatecode bij een verkoper heeft, staat bij de link \"Betaalde link\" en staat er een directe link zonder de code naast. De commissie verandert niets aan je prijs, de volgorde of wat er op deze pagina staat."
+      "p1": "Tools en hardware wallets staan in alfabetische volgorde. Als het project een affiliatecode bij een verkoper heeft, bevat de link die code en staat erbij \"Betaalde link\". De commissie verandert niets aan je prijs, de volgorde of wat er op deze pagina staat."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Hoe we links naar aanbieders kiezen",
-      "p1": "Proxyaanbieders staan in alfabetische volgorde. Als het project een affiliatecode bij een aanbieder heeft, staat bij de link \"Betaalde link\", met ernaast een directe link zonder de code. De commissie verandert niets aan je prijs, de volgorde of wat deze pagina zegt."
+      "p1": "Proxyaanbieders staan in alfabetische volgorde. Als het project een affiliatecode bij een aanbieder heeft, bevat de link die code en staat erbij \"Betaalde link\". De commissie verandert niets aan je prijs, de volgorde of wat deze pagina zegt."
     }
   },
   "botnet": {

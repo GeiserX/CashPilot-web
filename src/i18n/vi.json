@@ -555,7 +555,7 @@
     "deeperDisclosure": "Nếu bạn mua qua liên kết này, Deeper sẽ trả hoa hồng cho dự án. Điều đó không làm tăng giá bạn phải trả.",
     "how": {
       "title": "Cách chúng tôi chọn liên kết cửa hàng",
-      "p1": "Mỗi liên kết cửa hàng dẫn đến trang riêng của cửa hàng đó, và các cửa hàng được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một cửa hàng, liên kết đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Cả hai đều mở cùng một trang. Liên kết đến một dịch vụ trong danh mục CashPilotClub, chẳng hạn Deeper Network, luôn kèm mã giới thiệu của dự án. Hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
+      "p1": "Mỗi liên kết cửa hàng dẫn đến trang riêng của cửa hàng đó, và các cửa hàng được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một cửa hàng, liên kết đó chứa mã này và ghi \"Liên kết trả phí\". Liên kết đến một dịch vụ trong danh mục CashPilotClub, chẳng hạn Deeper Network, luôn kèm mã giới thiệu của dự án. Hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Cách chúng tôi chọn liên kết nhà cung cấp hosting",
-      "p1": "Mỗi liên kết dẫn đến trang riêng của nhà cung cấp hosting đó. Thứ tự dựa trên cách tính phí và giá, như bảng đã nêu. Khi dự án có mã affiliate với một nhà cung cấp hosting, liên kết đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Hoa hồng không thay đổi giá bạn trả, thứ tự hay nội dung của trang này."
+      "p1": "Mỗi liên kết dẫn đến trang riêng của nhà cung cấp hosting đó. Thứ tự dựa trên cách tính phí và giá, như bảng đã nêu. Khi dự án có mã affiliate với một nhà cung cấp hosting, liên kết đó chứa mã này và ghi \"Liên kết trả phí\". Hoa hồng không thay đổi giá bạn trả, thứ tự hay nội dung của trang này."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Cách chúng tôi chọn liên kết sàn giao dịch",
-      "p1": "Mỗi sàn đều liên kết đến trang riêng của mình, và các sàn được hiển thị theo thứ tự bảng chữ cái. Khi dự án có mã affiliate với một sàn, liên kết của sàn đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Hoa hồng không thay đổi việc sàn nào được liệt kê, thứ tự hay nội dung của trang này."
+      "p1": "Mỗi sàn đều liên kết đến trang riêng của mình, và các sàn được hiển thị theo thứ tự bảng chữ cái. Khi dự án có mã affiliate với một sàn, liên kết của sàn đó chứa mã này và ghi \"Liên kết trả phí\". Hoa hồng không thay đổi việc sàn nào được liệt kê, thứ tự hay nội dung của trang này."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Liên kết trả phí",
-    "direct": "liên kết trực tiếp",
     "amazonNotice": "Là thành viên Amazon Associate, tôi kiếm tiền từ các giao dịch mua đủ điều kiện.",
     "packetstreamNotice": "Tôi nhận hoa hồng nếu bạn đăng ký PacketStream qua liên kết này. Giá của bạn không tăng."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Cách chúng tôi chọn liên kết",
-      "p1": "Công cụ và ví phần cứng được xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một nhà bán, liên kết đó ghi \"Liên kết trả phí\", và một liên kết trực tiếp không có mã nằm ngay bên cạnh. Hoa hồng không thay đổi giá bạn trả, thứ tự hay nội dung của trang này."
+      "p1": "Công cụ và ví phần cứng được xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một nhà bán, liên kết đó chứa mã này và ghi \"Liên kết trả phí\". Hoa hồng không thay đổi giá bạn trả, thứ tự hay nội dung của trang này."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Cách chúng tôi chọn liên kết nhà cung cấp",
-      "p1": "Các nhà cung cấp proxy được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một nhà cung cấp, liên kết đó sẽ ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Khoản hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
+      "p1": "Các nhà cung cấp proxy được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một nhà cung cấp, liên kết đó chứa mã này và ghi \"Liên kết trả phí\". Khoản hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
     }
   },
   "botnet": {

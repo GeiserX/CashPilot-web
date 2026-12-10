@@ -1,7 +1,7 @@
 ---
-// One shop's link. With an affiliate code, the paid link comes first with a
-// "Paid link" label and a direct link without the code beside it. Without
-// one, a plain link to the shop's own page.
+// One shop's link. With an affiliate code, only the paid link shows, with a
+// "Paid link" label; never a link without the code beside it. Without one, a
+// plain link to the shop's own page.
 import type { Translator } from "../i18n";
 import type { Shop } from "../lib/shops";
 
@@ -14,10 +14,7 @@ const { t, shop } = Astro.props;
 {
   shop.url ? (
     <>
-      <a href={shop.url} rel="sponsored noopener">{shop.name}</a> <span class="shop-link__label">({t("paid.label")})</span>{" "}
-      <span class="shop-link__label">
-        (<a href={shop.plain} rel="noopener">{t("paid.direct")}</a>)
-      </span>
+      <a href={shop.url} rel="sponsored noopener">{shop.name}</a> <span class="shop-link__label">({t("paid.label")})</span>
     </>
   ) : (
     <a href={shop.plain} rel="noopener">{shop.name}</a>

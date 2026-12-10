@@ -555,7 +555,7 @@
     "deeperDisclosure": "Jika Anda membeli melalui tautan ini, Deeper membayar komisi kepada proyek ini. Hal itu tidak menaikkan harga Anda.",
     "how": {
       "title": "Cara kami memilih tautan toko",
-      "p1": "Setiap tautan toko mengarah ke halaman milik toko itu sendiri, dan toko ditampilkan menurut urutan abjad. Jika proyek ini memiliki kode afiliasi dengan sebuah toko, tautannya bertuliskan \"Tautan berbayar\", dan tautan langsung tanpa kode tersebut ada di sebelahnya. Keduanya membuka halaman yang sama. Tautan ke layanan dalam katalog CashPilotClub, seperti Deeper Network, selalu menyertakan kode referal proyek ini. Komisi tidak mengubah harga Anda, urutan, maupun isi halaman ini."
+      "p1": "Setiap tautan toko mengarah ke halaman milik toko itu sendiri, dan toko ditampilkan menurut urutan abjad. Jika proyek ini memiliki kode afiliasi dengan sebuah toko, tautannya menyertakan kode tersebut dan bertuliskan \"Tautan berbayar\". Tautan ke layanan dalam katalog CashPilotClub, seperti Deeper Network, selalu menyertakan kode referal proyek ini. Komisi tidak mengubah harga Anda, urutan, maupun isi halaman ini."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Cara kami memilih tautan penyedia hosting",
-      "p1": "Setiap tautan penyedia hosting mengarah ke halaman milik penyedia hosting itu sendiri. Urutannya berdasarkan penagihan dan harga, seperti yang tertera di tabel. Jika proyek memiliki kode afiliasi dengan suatu penyedia hosting, tautannya bertuliskan \"Tautan berbayar\", dan tautan langsung tanpa kode tersebut ada di sebelahnya. Komisi tidak mengubah harga Anda, urutan, maupun isi halaman ini."
+      "p1": "Setiap tautan penyedia hosting mengarah ke halaman milik penyedia hosting itu sendiri. Urutannya berdasarkan penagihan dan harga, seperti yang tertera di tabel. Jika proyek memiliki kode afiliasi dengan suatu penyedia hosting, tautannya menyertakan kode tersebut dan bertuliskan \"Tautan berbayar\". Komisi tidak mengubah harga Anda, urutan, maupun isi halaman ini."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Cara kami memilih tautan platform",
-      "p1": "Setiap platform ditautkan ke situsnya sendiri, dan platform ditampilkan menurut abjad. Jika proyek memiliki kode afiliasi dengan suatu platform, tautannya bertuliskan \"Tautan berbayar\", dan tautan langsung tanpa kode tersebut ada di sebelahnya. Komisi tidak mengubah platform mana yang dicantumkan, urutan, maupun isi halaman ini."
+      "p1": "Setiap platform ditautkan ke situsnya sendiri, dan platform ditampilkan menurut abjad. Jika proyek memiliki kode afiliasi dengan suatu platform, tautannya menyertakan kode tersebut dan bertuliskan \"Tautan berbayar\". Komisi tidak mengubah platform mana yang dicantumkan, urutan, maupun isi halaman ini."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Tautan berbayar",
-    "direct": "tautan langsung",
     "amazonNotice": "Sebagai Amazon Associate, saya mendapat penghasilan dari pembelian yang memenuhi syarat.",
     "packetstreamNotice": "Saya mendapat komisi jika Anda mendaftar di PacketStream lewat tautan ini. Harga Anda tidak naik."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Cara kami memilih tautan",
-      "p1": "Alat dan dompet perangkat keras ditampilkan menurut urutan abjad. Jika proyek ini memiliki kode afiliasi dengan suatu vendor, tautannya bertuliskan \"Tautan berbayar\", dan tautan langsung tanpa kode tersebut ada di sebelahnya. Komisi tidak mengubah harga Anda, urutan, maupun isi halaman ini."
+      "p1": "Alat dan dompet perangkat keras ditampilkan menurut urutan abjad. Jika proyek ini memiliki kode afiliasi dengan suatu vendor, tautannya menyertakan kode tersebut dan bertuliskan \"Tautan berbayar\". Komisi tidak mengubah harga Anda, urutan, maupun isi halaman ini."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Cara kami memilih tautan penyedia",
-      "p1": "Penyedia proxy ditampilkan menurut urutan abjad. Jika proyek ini memiliki kode afiliasi dengan suatu penyedia, tautannya bertuliskan \"Tautan berbayar\", dan tautan langsung tanpa kode tersebut ada di sebelahnya. Komisi tidak mengubah harga Anda, urutan, maupun isi halaman ini."
+      "p1": "Penyedia proxy ditampilkan menurut urutan abjad. Jika proyek ini memiliki kode afiliasi dengan suatu penyedia, tautannya menyertakan kode tersebut dan bertuliskan \"Tautan berbayar\". Komisi tidak mengubah harga Anda, urutan, maupun isi halaman ini."
     }
   },
   "botnet": {

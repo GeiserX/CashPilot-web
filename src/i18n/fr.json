@@ -555,7 +555,7 @@
     "deeperDisclosure": "Si vous achetez via ce lien, Deeper verse une commission au projet. Cela n'augmente pas votre prix.",
     "how": {
       "title": "Comment nous choisissons les liens vers les boutiques",
-      "p1": "Chaque lien mène à la page de la boutique elle-même, et les boutiques sont affichées par ordre alphabétique. Lorsque le projet a un code d'affiliation avec une boutique, son lien porte la mention « Lien rémunéré », et un lien direct sans le code figure à côté. Les deux ouvrent la même page. Un lien vers un service du catalogue CashPilotClub, comme Deeper Network, contient toujours le code de parrainage du projet. La commission ne change ni votre prix, ni l'ordre, ni ce que dit cette page."
+      "p1": "Chaque lien mène à la page de la boutique elle-même, et les boutiques sont affichées par ordre alphabétique. Lorsque le projet a un code d'affiliation avec une boutique, son lien contient ce code et porte la mention « Lien rémunéré ». Un lien vers un service du catalogue CashPilotClub, comme Deeper Network, contient toujours le code de parrainage du projet. La commission ne change ni votre prix, ni l'ordre, ni ce que dit cette page."
     }
   },
   "vps": {
@@ -597,7 +597,7 @@
     },
     "how": {
       "title": "Comment nous choisissons les liens d'hébergeurs",
-      "p1": "Chaque lien d'hébergeur mène à la page de l'hébergeur lui-même. L'ordre dépend de la facturation et du prix, comme l'indique le tableau. Lorsque le projet dispose d'un code d'affiliation chez un hébergeur, son lien porte la mention « Lien rémunéré », et un lien direct sans le code figure à côté. La commission ne change ni votre prix, ni l'ordre, ni ce que dit cette page."
+      "p1": "Chaque lien d'hébergeur mène à la page de l'hébergeur lui-même. L'ordre dépend de la facturation et du prix, comme l'indique le tableau. Lorsque le projet dispose d'un code d'affiliation chez un hébergeur, son lien contient ce code et porte la mention « Lien rémunéré ». La commission ne change ni votre prix, ni l'ordre, ni ce que dit cette page."
     }
   },
   "cashOut": {
@@ -645,7 +645,7 @@
     },
     "how": {
       "title": "Comment nous choisissons les liens de plateformes",
-      "p1": "Chaque plateforme renvoie vers son propre site, et les plateformes s'affichent par ordre alphabétique. Lorsque le projet dispose d'un code d'affiliation chez une plateforme, son lien porte la mention « Lien rémunéré », et un lien direct sans le code figure à côté. La commission ne change ni les plateformes listées, ni l'ordre, ni ce que dit cette page."
+      "p1": "Chaque plateforme renvoie vers son propre site, et les plateformes s'affichent par ordre alphabétique. Lorsque le projet dispose d'un code d'affiliation chez une plateforme, son lien contient ce code et porte la mention « Lien rémunéré ». La commission ne change ni les plateformes listées, ni l'ordre, ni ce que dit cette page."
     }
   },
   "referrals": {
@@ -787,7 +787,6 @@
   },
   "paid": {
     "label": "Lien rémunéré",
-    "direct": "lien direct",
     "amazonNotice": "En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.",
     "packetstreamNotice": "Je touche une commission si vous vous inscrivez sur PacketStream via ce lien. Cela n’augmente pas votre prix."
   },
@@ -818,7 +817,7 @@
     },
     "how": {
       "title": "Comment nous choisissons les liens",
-      "p1": "Les outils et les portefeuilles matériels apparaissent par ordre alphabétique. Lorsque le projet dispose d'un code d'affiliation auprès d'un vendeur, son lien porte la mention « Lien rémunéré », et un lien direct sans ce code figure à côté. La commission ne change ni votre prix, ni l'ordre, ni le contenu de cette page."
+      "p1": "Les outils et les portefeuilles matériels apparaissent par ordre alphabétique. Lorsque le projet dispose d'un code d'affiliation auprès d'un vendeur, son lien contient ce code et porte la mention « Lien rémunéré ». La commission ne change ni votre prix, ni l'ordre, ni le contenu de cette page."
     }
   },
   "pulse": {
@@ -891,7 +890,7 @@
     },
     "how": {
       "title": "Comment nous choisissons les liens des fournisseurs",
-      "p1": "Les fournisseurs de proxies apparaissent par ordre alphabétique. Lorsque le projet dispose d'un code d'affiliation auprès d'un fournisseur, son lien porte la mention « Lien rémunéré », et un lien direct sans le code figure à côté. La commission ne change ni votre prix, ni l'ordre, ni ce que dit cette page."
+      "p1": "Les fournisseurs de proxies apparaissent par ordre alphabétique. Lorsque le projet dispose d'un code d'affiliation auprès d'un fournisseur, son lien contient ce code et porte la mention « Lien rémunéré ». La commission ne change ni votre prix, ni l'ordre, ni ce que dit cette page."
     }
   },
   "botnet": {
