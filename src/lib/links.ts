@@ -65,7 +65,6 @@ export const docs = {
   securityLayers: `${DOCS}/security-layers/`,
   secureVm: `${DOCS}/secure-vm/`,
   isolationCheck: `${DOCS}/isolation-check/`,
-  threatModel: `${DOCS}/threat-model/`,
   threatModelLimits: `${DOCS}/threat-model/#limits`,
   comparison: `${DOCS}/comparison/`,
   discontinued: `${DOCS}/discontinued-services/`,
