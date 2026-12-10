@@ -134,7 +134,7 @@
       "fleet": {
         "title": "Frota",
         "text": "Cada máquina, o sistema dela e quando ela se comunicou pela última vez. Uma máquina que para de se comunicar fica vermelha.",
-        "alt": "A página Frota: cinco máquinas com seus sistemas, versões e quando cada uma se comunicou pela última vez. Uma máquina está offline."
+        "alt": "A página Frota: três máquinas com sistema, versão, quando cada uma informou pela última vez e as camadas de segurança de cada uma."
       },
       "catalog": {
         "title": "Catálogo",

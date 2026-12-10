@@ -134,7 +134,7 @@
       "fleet": {
         "title": "Flotta",
         "text": "Ogni macchina, il suo sistema e quando ha inviato l'ultimo segnale. Una macchina che smette di farsi sentire diventa rossa.",
-        "alt": "La pagina Flotta: cinque macchine con il loro sistema, la versione e quando ognuna ha inviato l'ultimo segnale. Una macchina è offline."
+        "alt": "La pagina Flotta: tre macchine con sistema, versione, ultimo rapporto e i livelli di sicurezza di ciascuna."
       },
       "catalog": {
         "title": "Catalogo",

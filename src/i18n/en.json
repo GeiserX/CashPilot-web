@@ -134,7 +134,7 @@
       "fleet": {
         "title": "Fleet",
         "text": "Every machine, its system, and when it last reported. A machine that stops reporting turns red.",
-        "alt": "The Fleet page: five machines with their systems, versions and when each one last reported. One machine is offline."
+        "alt": "The Fleet page: three machines with their systems, versions and when each one last reported, and the security layers each one runs."
       },
       "catalog": {
         "title": "Catalog",
