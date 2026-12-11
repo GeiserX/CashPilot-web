@@ -57,3 +57,9 @@ export function translatable(s: Service): string[] {
   ];
   return [...new Set(out.filter((x): x is string => typeof x === "string" && x.trim() !== ""))];
 }
+
+/** Only flag a benefit the catalog actually describes for the new user. */
+export function hasBonus(s: Pick<Service, "bonusReferee">): boolean {
+  const text = s.bonusReferee?.trim();
+  return !!text && !/^(?:nothing extra|nothing published|none published|no bonus)\b/i.test(text);
+}

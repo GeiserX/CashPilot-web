@@ -5,7 +5,7 @@
 import type { RatingRules, Service, SiteData } from "../data/fetch";
 import { isLive, isReferral } from "../data";
 import { getLocale, type Locale } from "../i18n";
-export { oneLine } from "./earner-text";
+export { hasBonus, oneLine } from "./earner-text";
 
 /** The locales the earner pages are built in. Twenty locales times 63 pages would be over a thousand thin pages. */
 export const EARNER_LOCALES: Locale[] = [getLocale("en"), getLocale("es")];
@@ -119,10 +119,6 @@ export function checkEarners(data: SiteData): string[] {
   }
   return errors;
 }
-
-
-/** True when the referee gets something; the catalog writes "Nothing extra" when they do not. */
-export const hasBonus = (s: Service) => Boolean(s.bonusReferee?.trim()) && !/^nothing extra\b/i.test(s.bonusReferee!.trim());
 
 /**
  * Catalog text split into its inline markup, so a page can render it: the
