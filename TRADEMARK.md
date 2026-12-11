@@ -13,7 +13,7 @@ The project has not registered either name or the logo as a trademark in any cou
 You can use the name without asking when you:
 
 - Refer to the project in articles, documentation, tutorials or discussions.
-- Distribute unmodified official builds or packages.
+- Distribute unmodified official builds or packages, for example as a mirror, as long as you do not present yourself as their publisher.
 - Describe a fork or derivative work accurately as based on this project (for example, *"MyApp, based on CashPilotClub"* or *"forked from CashPilotClub"*), and your own project name and branding are clearly different.
 - State compatibility (for example, *"plugin for CashPilotClub"*), without implying that the project endorses you.
 
@@ -22,7 +22,7 @@ You can use the name without asking when you:
 Please ask for written permission before you use the name, the logo or a confusingly similar name to:
 
 - Name or brand a fork, a modified build or a redistributed application.
-- Publish an app in an app store, a package registry or a container registry under the project's name or logo.
+- Publish your own listing in an app store, a package registry or a container registry under the project's name or logo. This applies even when the listing carries an unmodified official build, because the listing makes you look like the official publisher.
 - Offer a commercial product, a hosted service or merchandise that suggests official links with the project or its endorsement.
 
 ## Third-party names
