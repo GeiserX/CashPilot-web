@@ -30,6 +30,9 @@ jobs:
 
       - run: bun install --frozen-lockfile
 
+      - name: Test catalog and referral rules
+        run: bun test scripts/
+
       - name: Check translations
         run: bun run i18n:check --strict --all
 

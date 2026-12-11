@@ -151,7 +151,7 @@ const app = {
                       s.vpsIp === true && "vps",
                       s.residentialIp === true && s.vpsIp !== true && "home",
                       vm(s.slug) && "vm",
-                      hasBonus(s) && "bonus",
+                      bonus && "bonus",
                     ].filter(Boolean);
                     return (
                       <tr data-earner data-cat={s.category} data-plat={plats.join(" ")} data-flags={flags.join(" ")}>
