@@ -9,13 +9,20 @@ function statesTypicalEarnings(sentence: string): boolean {
   for (const match of sentence.matchAll(amount)) {
     const before = sentence.slice(0, match.index);
     const after = sentence.slice(match.index + match[0].length);
-    if (/^\s*(?:\/|per\s+)(?:[kmgt]i?b|bytes?)\b/i.test(after)) continue;
-    const time = after.match(/^\s*(?:\/\s*|(?:per|a|an)\s+)(?:hrs?|hours?|days?|weeks?|mo|months?|years?)\b/i);
+    const time = after.match(/^\s*(?:\/\s*|(?:per|each|a|an)\s+)(?:hrs?|hours?|days?|weeks?|mo|months?|years?)\b/i);
     if (/^\s+(?:subscription\s+)?fees?\b/i.test(after.slice(time?.[0].length ?? 0))) continue;
     if (/\b(?:fee|cost|price)\s+(?:(?:of|is)\s+)?$/i.test(before)) continue;
     if (time || /\b(?:typical(?:ly)?|expected|estimated)\b/i.test(before)) return true;
   }
-  return /\baverag\w*\b.*\b(per|a|each)\s+(hour|day|week|month|year)\b/i.test(sentence);
+  // Token averages can lack a dollar amount. Require a quantity and a
+  // monetary unit, so uptime and bandwidth averages remain valid.
+  const average = sentence.match(
+    /\baverag\w*\b.*?\b\d[\d.,]*\s+(\w+)\s+(?:per|a|each)\s+(?:hour|day|week|month|year)\b/i,
+  );
+  if (!average) return false;
+  const unit = average[1]!;
+  if (/^(?:[KMGT]i?B|[KMGT]?bps|[KMGT]?Wh)$/i.test(unit)) return false;
+  return /^(?:tokens?|coins?|dollars?|cents?)$/i.test(unit) || /^x?[A-Z][A-Z0-9]+$/.test(unit);
 }
 
 const sentences = (text: string) => text.split(/(?<=[.!?])\s+/);
