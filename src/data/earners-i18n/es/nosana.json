@@ -1,7 +1,7 @@
 {
-  "317724b762f3": {
-    "en": "GPU compute on Solana - NOS tokens, RTX 3060 ~$0.048/hr",
-    "text": "Cómputo de GPU en Solana: tokens NOS, RTX 3060 ~$0.048/h"
+  "5c0c1354d098": {
+    "en": "GPU compute on Solana - NOS tokens",
+    "text": "Cómputo con GPU en Solana con pagos en tokens NOS"
   },
   "7080d0f3bdf5": {
     "en": "Nosana is a decentralized GPU compute marketplace built on Solana. It connects GPU owners with AI workload demand, paying in NOS tokens. The platform focuses on AI inference workloads and uses the Solana blockchain for job scheduling and payment settlement. Nodes run containerized workloads via the Nosana CLI.",

@@ -544,7 +544,7 @@
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect, Deeper Network üzerinde kazanç sağlayan bir yönlendiricidir. Önce cihazı yaklaşık $200 ile $500 arasında bir fiyata satın alırsınız. CashPilotClub onu çalıştırmaz ve okumaz. CashPilotClub katalogu, cihazın ayda {low} ile {high} arası kazanmasını bekliyor; ödeme, fiyatı düşebilen bir token olan {token} ile yapılır. Ödüller ayrıca yavaş artan bir kredi puanına da bağlıdır. Cihaz kendini hiçbir zaman amorti etmeyebilir."
+        "text": "Deeper Connect, Deeper Network üzerinde kazanç sağlayan bir yönlendiricidir. Önce cihazı yaklaşık $200 ile $500 arasında bir fiyata satın alırsınız. CashPilotClub onu çalıştırmaz ve okumaz. Ödeme, fiyatı düşebilen bir token olan {token} ile yapılır. Ödüller ayrıca yavaş artan bir kredi puanına da bağlıdır. Cihaz kendini hiçbir zaman amorti etmeyebilir."
       },
       "devices": {
         "title": "Diğer ağlar için cihazlar",

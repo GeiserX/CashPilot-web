@@ -544,7 +544,7 @@
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect là một bộ định tuyến kiếm tiền trên Deeper Network. Bạn phải mua thiết bị trước, với giá khoảng $200 đến $500. CashPilotClub không chạy hay đọc dữ liệu từ nó. Danh mục CashPilotClub dự kiến nó kiếm được {low} đến {high} mỗi tháng, trả bằng {token}, một token có thể giảm giá. Phần thưởng còn phụ thuộc vào điểm tín dụng tăng chậm. Thiết bị có thể không bao giờ tự hoàn vốn."
+        "text": "Deeper Connect là một bộ định tuyến kiếm tiền trên Deeper Network. Bạn phải mua thiết bị trước, với giá khoảng $200 đến $500. CashPilotClub không chạy hay đọc dữ liệu từ nó. Thiết bị được trả bằng {token}, một token có thể giảm giá. Phần thưởng còn phụ thuộc vào điểm tín dụng tăng chậm. Thiết bị có thể không bao giờ tự hoàn vốn."
       },
       "devices": {
         "title": "Thiết bị cho các mạng khác",

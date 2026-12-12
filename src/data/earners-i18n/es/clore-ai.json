@@ -47,10 +47,6 @@
     "en": "Payouts are crypto only (CLORE, BTC, USDT or USDC), and Clore takes an extra 15% of a rental the renter pays in BTC, USDT or USDC, unless the host locks CLORE to cut it.",
     "text": "Los cobros son solo en cripto (CLORE, BTC, USDT o USDC), y Clore se queda un 15 % adicional del alquiler que el inquilino paga en BTC, USDT o USDC, salvo que el anfitrión bloquee CLORE para reducirlo."
   },
-  "7c9e0446e764": {
-    "en": "A host is paid only for rented minutes, and Clore's figure for an RTX 4090 is a ceiling (\"up to ~$490/month\") for a single card.",
-    "text": "Un anfitrión solo cobra los minutos alquilados, y la cifra de Clore para una RTX 4090 es un máximo («hasta ~$490/mes») para una sola tarjeta."
-  },
   "273c4f99bf2e": {
     "en": "Basic use needs no KYC, but Clore may ask for identity verification for large withdrawals or compliance cases.",
     "text": "El uso básico no requiere KYC, pero Clore puede pedir verificación de identidad para retiradas grandes o casos de cumplimiento normativo."

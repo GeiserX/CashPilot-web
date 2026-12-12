@@ -544,7 +544,7 @@
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect 是一款在 Deeper Network 上赚取收益的路由器。你需要先花大约 $200 到 $500 购买设备。CashPilotClub 不运行也不读取它。CashPilotClub 目录预计它每月收益为 {low} 到 {high}，以 {token} 支付，这种代币的价格可能下跌。奖励还取决于一个增长缓慢的信用分。它可能永远无法回本。"
+        "text": "Deeper Connect 是一款在 Deeper Network 上赚取收益的路由器。你需要先花大约 $200 到 $500 购买设备。CashPilotClub 不运行也不读取它。收益以 {token} 支付，这种代币的价格可能下跌。奖励还取决于一个增长缓慢的信用分。它可能永远无法回本。"
       },
       "devices": {
         "title": "用于其他网络的设备",

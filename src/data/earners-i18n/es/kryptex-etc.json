@@ -135,9 +135,9 @@
     "en": "Kryptex Pool offers direct support. It answered our message the same day.",
     "text": "Kryptex Pool ofrece soporte directo. Respondió a nuestro mensaje el mismo día."
   },
-  "500e2ec92dcd": {
-    "en": "Kryptex does not oversell GPU mining of ETC; its own ETC guide calls it useless. Our estimate from the network hashrate, block reward and price on 2026-12-09 is about $0.02 a day for a 60 MH/s card before electricity, so earnings are small for most.",
-    "text": "Kryptex no exagera la minería de ETC con GPU; su propia guía de ETC la llama inútil. Nuestra estimación a partir del hashrate de la red, la recompensa por bloque y el precio del 2026-12-09 es de unos $0.02 al día para una tarjeta de 60 MH/s antes de la electricidad, así que las ganancias son pequeñas para la mayoría."
+  "157d6130a67a": {
+    "en": "Kryptex does not oversell GPU mining of ETC; its own ETC guide calls it useless. At the network's high difficulty, earnings before electricity are small for most cards.",
+    "text": "Kryptex no exagera la rentabilidad de minar ETC con GPU. Su propia guía de ETC lo considera inútil. Con la alta dificultad de la red, la mayoría de las tarjetas generan pocos ingresos incluso antes de descontar la electricidad."
   },
   "7c04ade29cbd": {
     "en": "Kryptex Pool has operated under its current brand since opening direct access in 2022. Its terms name only Kryptex.com.",

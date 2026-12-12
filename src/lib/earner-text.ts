@@ -2,23 +2,40 @@
 // (scripts/earners-i18n.ts) and the pages share one list of strings.
 import type { Service } from "../data/fetch";
 
-/**
- * The site never states an earnings figure as typical (AGENTS.md). A catalog
- * sentence that does ("typical $4-8/month", "typically earns $0.20-0.40/hr",
- * "nodes averaged 11.14 xBZZ per month (under $1/month)") is left out of the
- * page until the catalog drops it.
- */
+// A provider can publish a fee or a price per unit. A typical payout for
+// a given day or month goes stale as demand and prices change.
+function statesTypicalEarnings(sentence: string): boolean {
+  const amount = /\$\s?\d[\d.,]*(?:\s?[-–]\s?\$?\d[\d.,]*)?/g;
+  for (const match of sentence.matchAll(amount)) {
+    const before = sentence.slice(0, match.index);
+    const after = sentence.slice(match.index + match[0].length);
+    if (/^\s*(?:\/|per\s+)(?:[kmgt]i?b|bytes?)\b/i.test(after)) continue;
+    const time = after.match(/^\s*(?:\/\s*|(?:per|a|an)\s+)(?:hrs?|hours?|days?|weeks?|mo|months?|years?)\b/i);
+    if (/^\s+(?:subscription\s+)?fees?\b/i.test(after.slice(time?.[0].length ?? 0))) continue;
+    if (/\b(?:fee|cost|price)\s+(?:(?:of|is)\s+)?$/i.test(before)) continue;
+    if (time || /\b(?:typical(?:ly)?|expected|estimated)\b/i.test(before)) return true;
+  }
+  return /\baverag\w*\b.*\b(per|a|each)\s+(hour|day|week|month|year)\b/i.test(sentence);
+}
+
+const sentences = (text: string) => text.split(/(?<=[.!?])\s+/);
+
 export function withoutTypicalEarnings(text: string): string {
-  return text
-    .split(/(?<=[.!?])\s+/)
-    .filter(
-      (sentence) =>
-        !/\btypical(ly)?\b[^.]*\$\s?\d/i.test(sentence) &&
-        !/\baverag\w*\b.*\b(per|a|each)\s+(hour|day|week|month|year)\b/i.test(sentence) &&
-        !/\$\s?\d[\d.,]*\s?\/\s?(hr|hour|day|week|mo|month|year)\b/i.test(sentence),
-    )
+  return sentences(text)
+    .filter((sentence) => !statesTypicalEarnings(sentence))
     .join(" ")
     .trim();
+}
+
+/**
+ * Catalog entries whose short_description states an earnings figure as typical.
+ * Lists and meta descriptions show that line whole, so the build fails on it
+ * (src/data/index.ts) and the fix goes in GeiserX/CashPilot services/.
+ */
+export function typicalEarningsInSummaries(services: Service[]): string[] {
+  return services
+    .filter((s) => s.shortDescription && sentences(s.shortDescription).some(statesTypicalEarnings))
+    .map((s) => `${s.slug}: "${s.shortDescription}"`);
 }
 
 /** The catalog description as a page shows it. */
@@ -26,7 +43,8 @@ export const pageDescription = (s: Service) => withoutTypicalEarnings(s.detail.d
 
 /** One line for meta descriptions and the list: the catalog's short_description, else the first sentence of the description. */
 export function oneLine(s: Service): string {
-  if (s.shortDescription) return s.shortDescription;
+  const short = withoutTypicalEarnings(s.shortDescription ?? "");
+  if (short) return short;
   const desc = pageDescription(s);
   const first = desc.match(/^.*?[.!?](\s|$)/)?.[0] ?? desc;
   return first.trim();

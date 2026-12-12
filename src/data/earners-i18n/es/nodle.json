@@ -11,9 +11,9 @@
     "en": "Continuous",
     "text": "Continuo"
   },
-  "70cce6bcf8bc": {
-    "en": "One reviewer reports about $3 earned over three to four years; others report daily earnings falling sharply.",
-    "text": "Un usuario cuenta que ganó unos $3 en tres o cuatro años; otros informan de que las ganancias diarias cayeron mucho."
+  "c8eb48c9ffdb": {
+    "en": "One reviewer reports very little earned over three to four years; others report daily earnings falling sharply.",
+    "text": "Una persona cuenta que ganó muy poco en tres o cuatro años. Otras señalan que sus ganancias diarias cayeron en picado."
   },
   "d8598fdc3244": {
     "en": "Rewards are NODL tokens only. Claiming pending rewards needs a little available NODL to pay the fee.",
@@ -71,9 +71,9 @@
     "en": "Nodle staff replies on the App Store point users to email support. We did not verify a pattern of ticket response times.",
     "text": "Las respuestas del personal de Nodle en la App Store remiten a los usuarios al soporte por correo electrónico. No verificamos un patrón en los tiempos de respuesta a los tickets."
   },
-  "8e11fe54df4c": {
-    "en": "One reviewer earned about $3 over three to four years",
-    "text": "Un usuario ganó unos $3 en tres o cuatro años"
+  "6e2c93672ba7": {
+    "en": "One reviewer earned very little over three to four years",
+    "text": "Una persona afirma que ganó muy poco en tres o cuatro años"
   },
   "d8ebd2f1916c": {
     "en": "Nodle International is named in the EULA. Its network relaunched on ZKsync after running on Polkadot.",

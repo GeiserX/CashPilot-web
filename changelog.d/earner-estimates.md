@@ -1,0 +1,1 @@
+- Remove stale earnings estimates from provider pages and the Deeper Connect hardware guide. Site builds now flag earnings estimates in catalog summaries.
