@@ -281,6 +281,7 @@ class SmoothCursor {
 
   async click(page: Page, locator: Locator, opts?: { moveMs?: number; offsetX?: number; offsetY?: number; afterMs?: number }) {
     await locator.waitFor({ state: "visible", timeout: 10_000 });
+    await locator.scrollIntoViewIfNeeded();
     const box = await locator.boundingBox();
     if (!box) throw new Error("Target element has no bounding box");
     const tx = box.x + box.width * (opts?.offsetX ?? 0.5);
@@ -411,12 +412,18 @@ async function main() {
 
     await cursor.click(page, page.locator("#submit-btn"), { moveMs: 460 });
 
-    // Step 3: Done
+    // Newer installs offer provider sign-up before the Done screen.
     await page.locator("#step-3.active").waitFor({ state: "visible", timeout: 10_000 });
+    const skipProviders = page.locator('#step-3 button.btn-ghost[data-action="goToStep"][data-a1="4"]');
+    if (await skipProviders.isVisible()) {
+      await sleep(1_800);
+      await cursor.click(page, skipProviders);
+      await page.locator("#step-4.active").waitFor({ state: "visible", timeout: 10_000 });
+    }
     await sleep(1_400);
-    await cursor.click(page, page.locator('#step-3 a[href="/setup"]'), { moveMs: 520 });
+    await cursor.click(page, page.locator('.step.active a[href="/setup"]'), { moveMs: 520 });
 
-    // Step 4: Add services -> Categories
+    // Add services -> Categories
     await page.waitForURL("**/setup", { timeout: 10_000 });
     await page.waitForLoadState("networkidle");
     await page.evaluate(() => document.fonts.ready);
@@ -429,6 +436,7 @@ async function main() {
 
     // Advance to Step 2 (Services) so the walkthrough ends on the populated catalog picker.
     await cursor.click(page, page.locator("#wizard-next"), { moveMs: 520, afterMs: 350 });
+    await page.locator("#wizard-services .service-card").first().waitFor({ state: "visible", timeout: 10_000 });
     await page.waitForLoadState("networkidle");
     await sleep(1_900);
     await cursor.hide(page);
