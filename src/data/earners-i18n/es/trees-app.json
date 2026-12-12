@@ -75,25 +75,17 @@
     "en": "The privacy policy lists government-ID details and sanctions screening where required.",
     "text": "La política de privacidad incluye datos del documento oficial de identidad y la comprobación de listas de sanciones cuando es obligatorio."
   },
-  "8aeacd01f0d0": {
-    "en": "The site's llms.txt claims $10-30 a month per device. At the help centre's $0.10/GB that needs 100-300 GB shared a month.",
-    "text": "El llms.txt del sitio asegura $10-30 al mes por dispositivo. A los $0.10/GB del centro de ayuda, eso requiere compartir 100-300 GB al mes."
+  "121e0c9eeac2": {
+    "en": "The site's llms.txt claims a monthly earnings figure per device that needs 100-300 GB shared a month at the help centre's $0.10/GB.",
+    "text": "Para alcanzar la cifra mensual por dispositivo que indica el archivo llms.txt del sitio, habría que compartir entre 100 y 300 GB al mes a la tarifa de 0,10 USD/GB que publica el centro de ayuda."
   },
-  "d6ad2f615282": {
-    "en": "Several Google Play reviewers say earnings slow down sharply after the first cash-out or near the $5 minimum.",
-    "text": "Varias reseñas de Google Play dicen que las ganancias bajan mucho después del primer cobro o cerca del mínimo de $5."
+  "b00e85daf867": {
+    "en": "The Trees App domain was registered in March 2025.",
+    "text": "El dominio de Trees App se registró en marzo de 2025."
   },
-  "f1510b733294": {
-    "en": "The trees.app domain was registered in March 2025.",
-    "text": "El dominio trees.app se registró en marzo de 2025."
-  },
-  "1ea300be239d": {
-    "en": "Several Google Play reviewers say they cashed out between July and December 2026, for example \"already cashed out 7 bucks in one month\" (2 November) and \"made $5 in three days and cashed out\" (18 July).",
-    "text": "Varias reseñas de Google Play dicen que sus autores cobraron entre julio y diciembre de 2026, por ejemplo \"ya he cobrado 7 dólares en un mes\" (2 de noviembre) y \"gané $5 en tres días y los cobré\" (18 de julio)."
-  },
-  "d61def561fa0": {
-    "en": "Cash-outs start at $5 and can go to PayPal, a bank account or gift cards.",
-    "text": "Los cobros empiezan en $5 y pueden ir a PayPal, a una cuenta bancaria o a tarjetas regalo."
+  "b6f4d11d7143": {
+    "en": "Cash-outs can go to PayPal, a bank account or gift cards, depending on the region.",
+    "text": "Según la región, puedes retirar el dinero por PayPal, transferencia bancaria o tarjetas regalo."
   },
   "d4b4cac00086": {
     "en": "The terms name the buyer, Proxidize Ltd, and its customers' uses, such as market research, price comparison and search-results monitoring.",
@@ -102,6 +94,10 @@
   "179bbd1d9e0f": {
     "en": "The terms name the operator, Trees Research Inc., a Delaware corporation with an address in New York.",
     "text": "Las condiciones nombran al operador, Trees Research Inc., una sociedad de Delaware con una dirección en Nueva York."
+  },
+  "a05ba8be0bae": {
+    "en": "Cash-outs start at $5.",
+    "text": "El importe mínimo de retirada es de 5 USD."
   },
   "ccac82830702": {
     "en": "We read the Google Play and App Store listings and searched Reddit, Trustpilot, AppBrain and review sites. More than ten Google Play reviewers between July and December 2026 say they cashed out. Three describe a problem with a cash-out (one cancelled, one held in review for over a week, one missing until support fixed it), which is rare next to the reports of payouts. We have no payout of our own. Reddit and Trustpilot did not load.",
@@ -135,9 +131,9 @@
     "en": "Trees App answers Google Play reviews, most recently on 7 December 2026. We have no ticket of our own and found no pattern of ticket outcomes.",
     "text": "Trees App responde a las reseñas de Google Play, la última el 7 de diciembre de 2026. No tenemos ningún ticket propio y no encontramos un patrón en cómo se resuelven los tickets."
   },
-  "0e55395e7fa7": {
-    "en": "The help centre gives $0.10/GB on desktop. The site's llms.txt claims $10-30 a month per device.",
-    "text": "El centro de ayuda da $0.10/GB en un ordenador. El llms.txt del sitio habla de $10-30 al mes por dispositivo."
+  "6a37ead0e51a": {
+    "en": "The help centre gives $0.10/GB on desktop. The site's llms.txt claims a monthly figure per device that needs 100-300 GB shared a month at that rate.",
+    "text": "El centro de ayuda indica una tarifa de 0,10 USD/GB en ordenadores. Con esa tarifa habría que compartir entre 100 y 300 GB al mes para alcanzar la cifra mensual por dispositivo que indica el archivo llms.txt del sitio."
   },
   "5587ed6338b2": {
     "en": "Trees Research Inc., a Delaware corporation. The domain dates from March 2025 and the iOS app from July 2026.",

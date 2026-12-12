@@ -544,7 +544,7 @@
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect는 Deeper Network에서 수익을 내는 라우터입니다. 먼저 약 $200~$500에 기기를 구매해야 합니다. CashPilotClub은 이 기기를 실행하거나 읽지 않습니다. CashPilotClub 카탈로그는 이 기기가 한 달에 {low}~{high}를 벌 것으로 예상하며, 지급은 가격이 하락할 수 있는 토큰인 {token}으로 이루어집니다. 보상은 천천히 올라가는 신용 점수에도 좌우됩니다. 구매 비용을 끝내 회수하지 못할 수도 있습니다."
+        "text": "Deeper Connect는 Deeper Network에서 수익을 내는 라우터입니다. 먼저 약 $200~$500에 기기를 구매해야 합니다. CashPilotClub은 이 기기를 실행하거나 읽지 않습니다. 지급은 가격이 하락할 수 있는 토큰인 {token}으로 이루어집니다. 보상은 천천히 올라가는 신용 점수에도 좌우됩니다. 구매 비용을 끝내 회수하지 못할 수도 있습니다."
       },
       "devices": {
         "title": "다른 네트워크용 기기",

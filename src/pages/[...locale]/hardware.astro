@@ -32,17 +32,8 @@ const devices: (ShopId | ShopLink)[] = ["crypship", "freshminers", "heliumdeploy
 // Deeper Connect is a catalog service, so its link and code come from the
 // catalog. A provider link always carries the code, so there is no plain one.
 const deeper = data.services.find((s) => s.slug === "deeper-network" && isLive(s) && isReferral(s));
-// Its expected earnings come from the catalog. A missing figure fails the
-// build rather than drop the caveat.
-const usd = (n: number | null | undefined) => {
-  if (n == null) throw new Error("hardware: the catalog has no deeper-network earnings figure");
-  return `$${t.num(n)}`;
-};
-const deeperVars = deeper && {
-  low: usd(deeper.earningsLow),
-  high: usd(deeper.earningsHigh),
-  token: deeper.payCurrency ?? "DPR",
-};
+// The site never states what a provider is expected to earn, only what it pays in.
+const deeperVars = deeper && { token: deeper.payCurrency ?? "DPR" };
 ---
 <Base t={t} route="/hardware/" title={t("hardware.metaTitle")} description={t("hardware.description")}>
   <section class="page-hero">

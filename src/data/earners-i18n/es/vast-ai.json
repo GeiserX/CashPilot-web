@@ -1,7 +1,7 @@
 {
-  "74bf0bdf465f": {
-    "en": "GPU marketplace - set your own prices, RTX 3090 ~$0.20-0.40/hr",
-    "text": "Mercado de GPU: fijas tus propios precios, RTX 3090 a ~$0.20-0.40/h"
+  "ed7c99e3703b": {
+    "en": "GPU marketplace - set your own prices",
+    "text": "Mercado de GPU donde tú fijas los precios"
   },
   "c1d571d048bb": {
     "en": "Vast.ai is a GPU cloud marketplace where you rent out your NVIDIA GPU to AI/ML researchers and developers. Docker-native platform where you set your own hourly prices. Requires an NVIDIA GPU with recent drivers and a stable internet connection. Revenue depends heavily on GPU model, pricing strategy, and market demand.",

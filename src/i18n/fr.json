@@ -544,7 +544,7 @@
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Un Deeper Connect est un routeur qui génère des gains sur le Deeper Network. Vous achetez d'abord l'appareil, pour environ 200 $ à 500 $. CashPilotClub ne le fait pas tourner et ne le lit pas. Le catalogue CashPilotClub prévoit qu'il gagne de {low} à {high} par mois, payés en {token}, un jeton dont le prix peut baisser. Les récompenses dépendent aussi d'un score de crédit qui augmente lentement. Il peut ne jamais se rentabiliser."
+        "text": "Un Deeper Connect est un routeur qui génère des gains sur le Deeper Network. Vous achetez d'abord l'appareil, pour environ 200 $ à 500 $. CashPilotClub ne le fait pas tourner et ne le lit pas. Il paie en {token}, un jeton dont le prix peut baisser. Les récompenses dépendent aussi d'un score de crédit qui augmente lentement. Il peut ne jamais se rentabiliser."
       },
       "devices": {
         "title": "Appareils pour d'autres réseaux",

@@ -544,7 +544,7 @@
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first, for about $200 to $500. CashPilotClub does not run or read it. The CashPilotClub catalog expects it to earn {low} to {high} a month, paid in {token}, a token whose price can fall. The rewards also depend on a credit score that grows slowly. It may never pay for itself."
+        "text": "A Deeper Connect is a router that earns on the Deeper Network. You buy the device first, for about $200 to $500. CashPilotClub does not run or read it. It pays in {token}, a token whose price can fall. The rewards also depend on a credit score that grows slowly. It may never pay for itself."
       },
       "devices": {
         "title": "Devices for other networks",
