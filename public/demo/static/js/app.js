@@ -8474,10 +8474,22 @@ const CP = (() => {
     const dropdown = document.getElementById('notify-dropdown');
     if (!toggle || !dropdown) return;
 
+    // On a phone the dropdown is pinned to the viewport (style.css). The
+    // topbar wraps there and the demo banner sits above it, so its height is
+    // not a constant: open the dropdown under the topbar's real bottom edge.
+    const placeDropdown = () => {
+      const bar = toggle.closest('.topbar');
+      if (bar && dropdown.classList.contains('open')) {
+        dropdown.style.setProperty('--notify-top', `${Math.round(bar.getBoundingClientRect().bottom) + 6}px`);
+      }
+    };
     toggle.addEventListener('click', (e) => {
       e.stopPropagation();
       dropdown.classList.toggle('open');
+      placeDropdown();
     });
+    window.addEventListener('scroll', placeDropdown, { passive: true });
+    window.addEventListener('resize', placeDropdown);
 
     document.addEventListener('click', (e) => {
       if (e.target.closest('#notify-list a') || (!dropdown.contains(e.target) && e.target !== toggle)) {
