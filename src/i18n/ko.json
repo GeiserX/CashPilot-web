@@ -1136,7 +1136,7 @@
         },
         "signing": {
           "label": "서명 / SBOM / 출처 증명",
-          "cp": "자체 이미지: 예 / 예 / 예(Sigstore); teneo-beacon은 아직",
+          "cp": "서명 시작 이후 게시된 자체 이미지: 예 / 예 / 예(Sigstore); 이전 태그와 teneo-beacon은 아직",
           "m4b": "아니요",
           "igm": "아니요(설치 프로그램이 동일 릴리스의 SHA256SUMS 파일로 확인)",
           "ii": "아니요",

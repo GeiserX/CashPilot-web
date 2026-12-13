@@ -1136,7 +1136,7 @@
         },
         "signing": {
           "label": "Chữ ký / SBOM / nguồn gốc",
-          "cp": "Có / Có / Có (Sigstore) cho image của chúng tôi; teneo-beacon thì chưa",
+          "cp": "Có / Có / Có (Sigstore) cho image của chúng tôi phát hành từ khi bắt đầu ký; các tag trước đó và teneo-beacon thì chưa",
           "m4b": "Không",
           "igm": "Không (trình cài đặt kiểm tra tệp SHA256SUMS từ cùng bản phát hành)",
           "ii": "Không",

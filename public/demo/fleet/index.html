@@ -1285,7 +1285,7 @@ CASHPILOT_WORKER_NAME=server-name</code>
         ${globalThis.CPSecureVM ? globalThis.CPSecureVM.row(w, sysInfo, workers) : ''}
         ${renderMiners(w, sysInfo.miners)}`;
     }
-    container.innerHTML = `
+    const html = `
       <table class="fleet-table">
         <thead><tr>
           <th scope="col">${t('fleet.col.box')}</th><th scope="col">${t('fleet.col.system')}</th><th scope="col">${t('fleet.col.version')}</th><th scope="col">${t('fleet.col.last_seen')}</th>
@@ -1293,6 +1293,25 @@ CASHPILOT_WORKER_NAME=server-name</code>
         </tr></thead>
         <tbody>${rows}</tbody>
       </table>`;
+    if (container._lastHtml !== html) {
+      const active = document.activeElement;
+      let focusSelector = null;
+      if (active && container.contains(active)) {
+        if (active.dataset && active.dataset.workerId && active.classList.length) {
+          focusSelector = `.${active.classList[0]}[data-worker-id="${CSS.escape(active.dataset.workerId)}"]`;
+        } else if (active.dataset && active.dataset.clientId && active.classList.length) {
+          focusSelector = `.${active.classList[0]}[data-client-id="${CSS.escape(active.dataset.clientId)}"]`;
+        } else if (active.id) {
+          focusSelector = `#${CSS.escape(active.id)}`;
+        }
+      }
+      container._lastHtml = html;
+      container.innerHTML = html;
+      if (focusSelector) {
+        const nextFocus = container.querySelector(focusSelector);
+        if (nextFocus) nextFocus.focus();
+      }
+    }
     for (const input of container.querySelectorAll('.power-unmetered')) {
       if (billingEdits.has(input.dataset.clientId)) input.checked = billingEdits.get(input.dataset.clientId);
     }

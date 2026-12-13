@@ -1136,7 +1136,7 @@
         },
         "signing": {
           "label": "İmzalı / SBOM / köken",
-          "cp": "Kendi imajlarımız için Evet / Evet / Evet (Sigstore); teneo-beacon henüz değil",
+          "cp": "İmzalamaya başlandıktan sonra yayımlanan kendi imajlarımız için Evet / Evet / Evet (Sigstore); önceki etiketler ve teneo-beacon henüz değil",
           "m4b": "Hayır",
           "igm": "Hayır (kurulum betiği aynı sürümdeki bir SHA256SUMS dosyasını denetler)",
           "ii": "Hayır",

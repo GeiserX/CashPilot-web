@@ -1136,7 +1136,7 @@
         },
         "signing": {
           "label": "Signature / SBOM / provenance",
-          "cp": "Oui / Oui / Oui (Sigstore) pour nos propres images ; teneo-beacon pas encore",
+          "cp": "Oui / Oui / Oui (Sigstore) pour nos propres images publiées depuis le début de la signature ; tags antérieurs et teneo-beacon pas encore",
           "m4b": "Non",
           "igm": "Non (l'installateur vérifie un fichier SHA256SUMS de la même release)",
           "ii": "Non",

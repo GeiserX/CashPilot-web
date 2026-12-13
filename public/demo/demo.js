@@ -10,12 +10,11 @@
   const pages = { '/': '', '/fleet': 'fleet/', '/catalog': 'catalog/' };
   const READ_ONLY = 'This is a read-only demo with sample data. Changes to the sample data are not saved.';
 
-  // The clock: the time of the export, moving on from there.
+  // The clock: frozen at the time of the export so sample data does not age.
   const RealDate = Date;
-  const offset = frozen - RealDate.now();
   class DemoDate extends RealDate {
-    constructor(...args) { if (args.length) super(...args); else super(RealDate.now() + offset); }
-    static now() { return RealDate.now() + offset; }
+    constructor(...args) { if (args.length) super(...args); else super(frozen); }
+    static now() { return frozen; }
   }
   window.Date = DemoDate;
 

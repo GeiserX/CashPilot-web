@@ -1136,7 +1136,7 @@
         },
         "signing": {
           "label": "Nilagdaan / SBOM / provenance",
-          "cp": "Oo / Oo / Oo (Sigstore) para sa sarili naming mga image; hindi pa ang teneo-beacon",
+          "cp": "Oo / Oo / Oo (Sigstore) para sa sarili naming mga image na nailathala mula nang magsimula ang paglagda; hindi pa ang mga naunang tag at teneo-beacon",
           "m4b": "Hindi",
           "igm": "Hindi (sinusuri ng installer ang isang SHA256SUMS file mula sa parehong release)",
           "ii": "Hindi",
