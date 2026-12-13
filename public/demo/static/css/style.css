@@ -328,6 +328,17 @@ img { max-width: 100%; }
 .notify-dropdown.open {
   display: block;
 }
+/* On a phone the bell sits left of the topbar's right edge, so a dropdown
+   anchored to it runs off the left side. Pin it to the viewport instead. */
+@media (max-width: 768px) {
+  .notify-dropdown {
+    position: fixed;
+    top: calc(var(--topbar-height) + 6px);
+    left: 12px;
+    right: 12px;
+    width: auto;
+  }
+}
 .notify-header {
   border-bottom: 1px solid var(--border-color);
   font-size: var(--fs-2);
