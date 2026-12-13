@@ -749,25 +749,26 @@ const CP = (() => {
   }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
   function setUsageDays(days) {
-    usageState.days = String(days);
-    document.querySelectorAll('.usage-period-btn').forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.days === usageState.days);
-    });
-    loadUsagePanel();
+    loadUsagePanel(String(days));
   }
 
-  async function loadUsagePanel() {
+  async function loadUsagePanel(requestedDays) {
     const section = document.getElementById('usage-charts');
     if (!section) return;
     const seq = ++usageLoadSeq;
+    const targetDays = requestedDays !== undefined ? String(requestedDays) : usageState.days;
     const meta = document.getElementById('usage-meta');
     try {
       await _waitForChart();
-      const q = new URLSearchParams({ days: usageState.days });
+      const q = new URLSearchParams({ days: targetDays });
       if (usageState.worker) q.set('worker_id', usageState.worker);
       if (usageState.container) q.set('container', usageState.container);
       const data = await api(`/api/usage?${q}`);
       if (seq !== usageLoadSeq) return;
+      usageState.days = targetDays;
+      document.querySelectorAll('.usage-period-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.days === usageState.days);
+      });
       usageState.worker = data.worker_id === null || data.worker_id === undefined ? null : String(data.worker_id);
       usageState.container = data.container || '';
       usageState.step = data.step || 3600;
@@ -1114,9 +1115,14 @@ const CP = (() => {
     let bar = '';
     const remaining = projection.remaining;
     if (typeof remaining === 'number') {
-      const threshold = balance + remaining;
+      const balanceCurrency = data.balance_currency || card.dataset.currency;
+      const reportedMin = typeof data.min_amount === 'number' && data.min_amount > 0
+        && (!data.min_amount_currency || data.min_amount_currency === balanceCurrency)
+        ? data.min_amount
+        : null;
+      const threshold = reportedMin !== null ? reportedMin : (balance + remaining);
       const pct = threshold > 0 ? Math.max(0, Math.min(100, (balance / threshold) * 100)) : 100;
-      const minimumLabel = (data.min_amount_exclusive ? '> ' : '') + formatAmount(threshold, data.balance_currency || card.dataset.currency);
+      const minimumLabel = (data.min_amount_exclusive ? '> ' : '') + formatAmount(threshold, balanceCurrency);
       bar = `
         <div class="payout-progress-track" role="img"
              aria-label="${escapeHtml(t('app.progress.bar_aria', { pct: pct.toFixed(0), min: minimumLabel }))}">
@@ -1822,7 +1828,8 @@ const CP = (() => {
           ? '<span class="sort-indicator active">&#9650;</span>'
           : '<span class="sort-indicator active">&#9660;</span>';
       };
-      const sortTh = (col, label, cls) => `<th class="sortable ${cls}" data-sort="${col}">${label}${sortIcon(col)}</th>`;
+      const sortAria = (col) => _sortCol !== col ? 'none' : (_sortAsc ? 'ascending' : 'descending');
+      const sortTh = (col, label, cls) => `<th class="sortable ${cls}" data-sort="${col}" tabindex="0" aria-sort="${sortAria(col)}">${label}${sortIcon(col)}</th>`;
 
       container.innerHTML = `
         <table class="breakdown-table">
@@ -1844,9 +1851,9 @@ const CP = (() => {
           <tbody>${rows}</tbody>
         </table>${unreachableNote(workers)}`;
 
-      // Bind sort click handlers
+      // Bind sort click and keyboard handlers
       container.querySelectorAll('th.sortable').forEach(th => {
-        th.addEventListener('click', () => {
+        const activateSort = () => {
           const col = th.dataset.sort;
           if (_sortCol === col) {
             _sortAsc = !_sortAsc;
@@ -1855,6 +1862,13 @@ const CP = (() => {
             _sortAsc = col === 'name' || col === 'status'; // text cols default A-Z, numeric cols default highest-first
           }
           loadServicesTable();
+        };
+        th.addEventListener('click', activateSort);
+        th.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            activateSort();
+          }
         });
       });
 
@@ -2992,10 +3006,19 @@ const CP = (() => {
     });
   }
 
+  let earningsChartLoadSeq = 0;
+
   async function loadEarningsChart(days) {
-    const ctx = document.getElementById('earnings-chart');
-    if (!ctx) return;
+    let ctx = document.getElementById('earnings-chart');
+    if (!ctx) {
+      const holder = document.querySelector('.chart-container');
+      if (!holder) return;
+      holder.innerHTML = '<canvas id="earnings-chart"></canvas>';
+      ctx = document.getElementById('earnings-chart');
+    }
+    const seq = ++earningsChartLoadSeq;
     await _waitForChart();
+    if (seq !== earningsChartLoadSeq) return;
     if (typeof Chart === 'undefined') return;
 
     // Highlight active tab
@@ -3008,9 +3031,11 @@ const CP = (() => {
 
     try {
       const data = await api(`/api/earnings/daily?days=${days}`);
+      if (seq !== earningsChartLoadSeq) return;
       labels = data.map(d => d.date);
       values = data.map(d => d.amount);
     } catch (err) {
+      if (seq !== earningsChartLoadSeq) return;
       // A failed fetch is NOT a month of zero earnings.
       //
       // This used to fabricate one bar per day at exactly 0.00, drawn with the
@@ -3026,15 +3051,26 @@ const CP = (() => {
       if (!earningsChart && ctx) {
         const holder = ctx.parentElement;
         if (holder) {
-          holder.innerHTML =
-            '<div class="empty-state">'
-            + `<div class="empty-state-text">${t('app.chart.load_failed')}</div>`
+          ctx.hidden = true;
+          let errBox = holder.querySelector('.empty-state');
+          if (!errBox) {
+            errBox = document.createElement('div');
+            errBox.className = 'empty-state';
+            holder.appendChild(errBox);
+          }
+          errBox.innerHTML =
+            `<div class="empty-state-text">${t('app.chart.load_failed')}</div>`
             + '<button class="btn btn-ghost btn-sm" data-action="loadEarningsChart" data-a1="'
-            + escapeHtml(String(days)) + `">${t('app.retry')}</button>`
-            + '</div>';
+            + escapeHtml(String(days)) + `">${t('app.retry')}</button>`;
         }
       }
       return;
+    }
+
+    if (ctx.parentElement) {
+      const errBox = ctx.parentElement.querySelector('.empty-state');
+      if (errBox) errBox.remove();
+      ctx.hidden = false;
     }
 
     if (earningsChart) {
@@ -3049,6 +3085,7 @@ const CP = (() => {
     if (document.fonts && document.fonts.ready) {
       try { await document.fonts.ready; } catch (err) { /* draw with whatever loaded */ }
     }
+    if (seq !== earningsChartLoadSeq) return;
     if (earningsChart) return;
     renderEarningsChart(ctx, labels, values);
   }
@@ -8876,16 +8913,21 @@ const CP = (() => {
       opt.value = code; opt.textContent = code;
       select.appendChild(opt);
     }
+    if (_exchangeRates.fiat[_displayCurrency] === undefined) {
+      _displayCurrency = _exchangeRates.fiat.USD !== undefined ? 'USD' : (fiatCodes[0] || 'USD');
+    }
     select.value = _displayCurrency;
     select.addEventListener('change', () => {
       _displayCurrency = select.value;
-      localStorage.setItem('cp-display-currency', select.value);
+      try { localStorage.setItem('cp-display-currency', select.value); } catch {}
       renderStaleRateNotice();
+      loadTopbarEarnings();
       // Re-render dashboard if on that page
       if (document.body.dataset.page === 'dashboard') {
         loadDashboardStats();
         loadServicesTable();
         loadUsagePanel();
+        loadMoneyWaiting();
         refreshPayoutQueueCurrency();
       }
       // The catalog's estimates are drawn in the display currency too.
@@ -8903,7 +8945,9 @@ const CP = (() => {
     initAvatarDropdown();
 
     // Detect or restore display currency preference
-    _displayCurrency = localStorage.getItem('cp-display-currency') || detectDefaultCurrency();
+    let savedCurrency = null;
+    try { savedCurrency = localStorage.getItem('cp-display-currency'); } catch {}
+    _displayCurrency = savedCurrency || detectDefaultCurrency();
     initTopbarCurrency();
 
     // Load topbar earnings on every page

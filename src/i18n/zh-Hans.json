@@ -1136,7 +1136,7 @@
         },
         "signing": {
           "label": "签名 / SBOM / 来源证明",
-          "cp": "自有镜像：是 / 是 / 是（Sigstore）；teneo-beacon 尚未",
+          "cp": "开始签名后发布的自有镜像：是 / 是 / 是（Sigstore）；更早的标签和 teneo-beacon 尚未",
           "m4b": "否",
           "igm": "否（安装程序校验同一次发布中的 SHA256SUMS 文件）",
           "ii": "否",

@@ -1,0 +1,1 @@
+- Fix demo dashboard currency persistence, chart retry and race handling, mobile dropdown/selector layout, table sort keyboard access, payout progress bar threshold, fleet focus preservation, frozen clock, local Chart.js bundling, security stamp wrapping, and signed-image comparison wording.

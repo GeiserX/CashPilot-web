@@ -1136,7 +1136,7 @@
         },
         "signing": {
           "label": "Bertanda tangan / SBOM / asal-usul",
-          "cp": "Ya / Ya / Ya (Sigstore) untuk citra kami sendiri; teneo-beacon belum",
+          "cp": "Ya / Ya / Ya (Sigstore) untuk citra kami sendiri yang dipublikasikan sejak penandatanganan dimulai; tag sebelumnya dan teneo-beacon belum",
           "m4b": "Tidak",
           "igm": "Tidak (pemasang memeriksa berkas SHA256SUMS dari rilis yang sama)",
           "ii": "Tidak",
