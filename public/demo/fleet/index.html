@@ -1297,7 +1297,12 @@ CASHPILOT_WORKER_NAME=server-name</code>
       const active = document.activeElement;
       let focusSelector = null;
       if (active && container.contains(active)) {
-        if (active.dataset && active.dataset.workerId && active.classList.length) {
+        const panel = active.tagName === 'SUMMARY' ? active.parentElement : null;
+        if (panel && panel.matches('details.cpvm[data-host-id]')) {
+          focusSelector = `details.cpvm[data-host-id="${CSS.escape(panel.dataset.hostId)}"] > summary`;
+        } else if (panel && panel.matches('details.layers[data-worker-id]')) {
+          focusSelector = `details.layers[data-worker-id="${CSS.escape(panel.dataset.workerId)}"] > summary`;
+        } else if (active.dataset && active.dataset.workerId && active.classList.length) {
           focusSelector = `.${active.classList[0]}[data-worker-id="${CSS.escape(active.dataset.workerId)}"]`;
         } else if (active.dataset && active.dataset.clientId && active.classList.length) {
           focusSelector = `.${active.classList[0]}[data-client-id="${CSS.escape(active.dataset.clientId)}"]`;

@@ -440,7 +440,7 @@ const CP = (() => {
   const USAGE_DASH = '—';
   // Where a worker that lost Docker finds the cause and the lasting fix (main.DOCKER_LOST_DOC).
   const DOCKER_LOST_DOC = 'https://geiserx.github.io/CashPilot/faq/#worker-lost-docker';
-  const usageState = { days: '7', worker: null, container: '', step: 3600 };
+  const usageState = { days: '7', pendingDays: null, worker: null, container: '', step: 3600 };
   const usageCharts = {};
 
   function usageRate(v) {
@@ -756,7 +756,10 @@ const CP = (() => {
     const section = document.getElementById('usage-charts');
     if (!section) return;
     const seq = ++usageLoadSeq;
-    const targetDays = requestedDays !== undefined ? String(requestedDays) : usageState.days;
+    // A period the user picked stays the target until its graphs arrive, so a
+    // worker or container change in the meantime does not fall back to the old one.
+    if (requestedDays !== undefined) usageState.pendingDays = String(requestedDays);
+    const targetDays = usageState.pendingDays ?? usageState.days;
     const meta = document.getElementById('usage-meta');
     try {
       await _waitForChart();
@@ -766,6 +769,7 @@ const CP = (() => {
       const data = await api(`/api/usage?${q}`);
       if (seq !== usageLoadSeq) return;
       usageState.days = targetDays;
+      usageState.pendingDays = null;
       document.querySelectorAll('.usage-period-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.days === usageState.days);
       });
@@ -776,6 +780,7 @@ const CP = (() => {
       if (meta) meta.textContent = '';
     } catch (err) {
       if (seq !== usageLoadSeq) return;
+      usageState.pendingDays = null;
       console.warn('Could not load resource use, keeping the previous graphs:', err);
       if (meta) meta.textContent = t('app.usage.refresh_failed');
       const empty = document.getElementById('usage-empty');
@@ -1831,6 +1836,10 @@ const CP = (() => {
       const sortAria = (col) => _sortCol !== col ? 'none' : (_sortAsc ? 'ascending' : 'descending');
       const sortTh = (col, label, cls) => `<th class="sortable ${cls}" data-sort="${col}" tabindex="0" aria-sort="${sortAria(col)}">${label}${sortIcon(col)}</th>`;
 
+      // A sort by Enter or Space rebuilds the header row; give focus back to
+      // the same column header so keyboard users keep their place.
+      const focusedSort = container.contains(document.activeElement) && document.activeElement.matches('th.sortable')
+        ? document.activeElement.dataset.sort : null;
       container.innerHTML = `
         <table class="breakdown-table">
           <thead>
@@ -1871,6 +1880,10 @@ const CP = (() => {
           }
         });
       });
+      if (focusedSort) {
+        const nextTh = container.querySelector(`th.sortable[data-sort="${CSS.escape(focusedSort)}"]`);
+        if (nextTh) nextTh.focus();
+      }
 
       // Restore expanded state
       expandedSlugs.forEach(slug => {
