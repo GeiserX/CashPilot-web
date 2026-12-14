@@ -29,7 +29,7 @@ The build reads live data from GitHub and Docker Hub: the service catalog, star 
 
 Provider Pulse reads `src/data/project-payouts.json` for firsthand payout confirmations. Add a provider’s catalog slug to this array only after the project verifies that it received a payout from that provider. Store only slugs here and keep receipts in the private records. Catalog ratings and community reports are separate from this list.
 
-Download buttons point at the release tags pinned in `src/data/pins.json`, so the version, sizes and checksums on the page always match the file. `.github/workflows/bump-pins.yml` checks every hour for new CashPilot, Desktop and Android releases. When one is out and every file the site links for it answers HTTP 200, it opens a PR that moves the pin. A release with a missing file is not pinned, and the run fails with the file named. `bun scripts/bump-pins.ts --dry-run` runs the same check locally.
+Download buttons point at the release tags pinned in `src/data/pins.json`, so the version, sizes and checksums on the page always match the file. `.github/workflows/bump-pins.yml` checks every hour for new CashPilot, Desktop and Android releases. When one is out and every file the site links for it answers HTTP 200, it opens a PR that moves the pin. A release with a missing file is not pinned, and the run fails with the file named. The `desktop` entry names its repo too, and a release of that repo with no `CashPilot-Desktop-*` file (a server-only release) is never the Desktop pin. `bun scripts/bump-pins.ts --dry-run` runs the same check locally.
 
 ### Checks
 

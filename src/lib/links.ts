@@ -1,4 +1,6 @@
 // Every outside URL the site links to, in one place.
+import pins from "../data/pins.json";
+
 export const GH = "https://github.com/GeiserX";
 export const DOCS = "https://geiserx.github.io/CashPilot";
 export const SITE = "https://cashpilot.club";
@@ -24,14 +26,42 @@ export const files = {
   apk: "app-release.apk",
 } as const;
 
+/** Where the Desktop downloads come from: a GitHub repo ("owner/name") and one of its release tags. */
+export interface DesktopPin {
+  repo: string;
+  tag: string;
+}
+
+/**
+ * Reads the `desktop` entry of pins.json. That one entry names both the repo
+ * that publishes the Desktop files and the tag, so moving every Desktop link to
+ * another repo is a one-line change there.
+ */
+export function desktopPin(p: unknown): DesktopPin {
+  const d = (p as { desktop?: { repo?: unknown; tag?: unknown } } | null)?.desktop;
+  if (!d || typeof d.repo !== "string" || !/^[\w.-]+\/[\w.-]+$/.test(d.repo) || typeof d.tag !== "string" || !d.tag)
+    throw new Error('src/data/pins.json: "desktop" must be { "repo": "owner/name", "tag": "<release tag>" }');
+  return { repo: d.repo, tag: d.tag };
+}
+
+/** The pinned Desktop release. */
+export const desktopRelease = desktopPin(pins);
+
+/** The file a release publishes, by its exact tag. */
+export const releaseFile = (repoSlug: string, tag: string, name: string) =>
+  `https://github.com/${repoSlug}/releases/download/${tag}/${name}`;
+
+/** The release list of the repo that publishes the Desktop downloads. */
+export const desktopReleases = (repoSlug: string = desktopRelease.repo) => `https://github.com/${repoSlug}/releases`;
+
 /**
  * Download links pinned to the release tags in src/data/pins.json, so the
  * version, sizes and checksums on the page always describe the file the button
  * gives. A `releases/latest/download/...` link would move to a new release the
  * moment it publishes, before anyone checked its files.
  */
-export function downloadsFor(desktopTag: string, androidTag: string) {
-  const desktop = (name: string) => `${repo.desktop}/releases/download/${desktopTag}/${name}`;
+export function downloadsFor(desktopTag: string, androidTag: string, desktopRepo: string = desktopRelease.repo) {
+  const desktop = (name: string) => releaseFile(desktopRepo, desktopTag, name);
   return {
     winInstaller: desktop(files.winInstaller),
     winPortable: desktop(files.winPortable),
