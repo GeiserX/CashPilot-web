@@ -6,6 +6,7 @@ import { parse as parseYaml } from "yaml";
 import pins from "./pins.json";
 import { LOCALES, DEFAULT_LOCALE } from "../i18n/locales";
 import { toEarnerDetail, type EarnerDetail } from "../lib/earner-detail";
+import { desktopRelease, files, releaseFile } from "../lib/links";
 
 export const OWNER = "GeiserX";
 export const REPOS = {
@@ -311,8 +312,8 @@ export async function fetchSecureVm(): Promise<Record<string, SecureVm>> {
  * (scripts/bump-pins.ts checks every linked file first). The web release
  * follows the latest release, see fetchWebRelease.
  */
-async function fetchRelease(repo: string, tag?: string): Promise<Release> {
-  const r = await gh(`repos/${OWNER}/${repo}/releases/${tag ? `tags/${tag}` : "latest"}`);
+async function fetchRelease(repoSlug: string, tag?: string): Promise<Release> {
+  const r = await gh(`repos/${repoSlug}/releases/${tag ? `tags/${tag}` : "latest"}`);
   return {
     tag: r.tag_name,
     publishedAt: r.published_at,
@@ -347,9 +348,9 @@ export const COMPOSE_ASSET = "docker-compose.yml";
  * asset and never the tree.
  */
 async function fetchWebRelease(): Promise<Release> {
-  const latest = await fetchRelease(REPOS.web);
+  const latest = await fetchRelease(`${OWNER}/${REPOS.web}`);
   if (latest.assets.some((a) => a.name === COMPOSE_ASSET)) return latest;
-  const pinned = await fetchRelease(REPOS.web, pins.web);
+  const pinned = await fetchRelease(`${OWNER}/${REPOS.web}`, pins.web);
   if (!pinned.assets.some((a) => a.name === COMPOSE_ASSET)) throw new Error(`${pins.web} has no ${COMPOSE_ASSET} asset`);
   return pinned;
 }
@@ -412,9 +413,9 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     attempt("pulls ui", () => fetchPulls("drumsergio/cashpilot")),
     attempt("pulls worker", () => fetchPulls("drumsergio/cashpilot-worker")),
     attempt("release web", fetchWebRelease),
-    attempt("release desktop", () => fetchRelease(REPOS.desktop, pins.desktop)),
-    attempt("release android", () => fetchRelease(REPOS.android, pins.android)),
-    attempt("release mcp", () => fetchRelease(REPOS.mcp)),
+    attempt("release desktop", () => fetchRelease(desktopRelease.repo, desktopRelease.tag)),
+    attempt("release android", () => fetchRelease(`${OWNER}/${REPOS.android}`, pins.android)),
+    attempt("release mcp", () => fetchRelease(`${OWNER}/${REPOS.mcp}`)),
     attempt("rating rules", fetchRatingRules),
     attempt("collectors", fetchCollectors),
     attempt("secure vm", fetchSecureVm),
@@ -423,7 +424,7 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
   const sums = desktop
     ? await attempt("desktop SHA256SUMS", async () =>
         parseSha256Sums(
-          await (await get(`https://github.com/${OWNER}/${REPOS.desktop}/releases/download/${desktop.tag}/SHA256SUMS`)).text(),
+          await (await get(releaseFile(desktopRelease.repo, desktop.tag, files.sums))).text(),
         ),
       )
     : undefined;
