@@ -6,52 +6,60 @@ import { formatPins, hasDesktopFiles, parsePins, pickDesktopRelease, type GhRele
 const PINS_TEXT = readFileSync(new URL("../src/data/pins.json", import.meta.url), "utf8");
 
 describe("desktop pin in pins.json", () => {
-  test("the committed pin still serves every Desktop file from GeiserX/CashPilot-Desktop", () => {
-    expect(desktopRelease.repo).toBe("GeiserX/CashPilot-Desktop");
-    const tag = desktopRelease.tag;
-    const base = `https://github.com/GeiserX/CashPilot-Desktop/releases/download/${tag}`;
-    // The URLs the page built before the pin named its repo.
-    expect(downloadsFor(tag, "v1.1.0")).toEqual({
+  const OLD = "GeiserX/CashPilot-Desktop";
+  const NEW = "GeiserX/CashPilot";
+  // The URLs the page builds for each repo the Desktop files may come from.
+  const expected = (repoSlug: string, tag: string) => {
+    const base = `https://github.com/${repoSlug}/releases/download/${tag}`;
+    return {
       winInstaller: `${base}/CashPilot-Desktop-windows-amd64-setup.exe`,
       winPortable: `${base}/CashPilot-Desktop-windows-amd64.exe`,
       mac: `${base}/CashPilot-Desktop-darwin-arm64.zip`,
       linux: `${base}/CashPilot-Desktop-linux-amd64.tar.gz`,
       sums: `${base}/SHA256SUMS`,
       apk: "https://github.com/GeiserX/CashPilot-android/releases/download/v1.1.0/app-release.apk",
-    });
-    expect(desktopReleases()).toBe("https://github.com/GeiserX/CashPilot-Desktop/releases");
+    };
+  };
+  // pins.json as it is committed, with its desktop line swapped for another.
+  const withDesktopLine = (repoSlug: string, tag: string) =>
+    PINS_TEXT.replace(/^ {2}"desktop": .*$/m, `  "desktop": { "repo": "${repoSlug}", "tag": "${tag}" },`);
+
+  test("the default links follow whatever pins.json commits", () => {
+    const committed = parsePins(PINS_TEXT).desktop;
+    expect(desktopRelease).toEqual(committed);
+    expect(downloadsFor(committed.tag, "v1.1.0")).toEqual(expected(committed.repo, committed.tag));
+    expect(desktopReleases()).toBe(`https://github.com/${committed.repo}/releases`);
+  });
+
+  test("a GeiserX/CashPilot-Desktop pin gives the URLs the site served before the pin named its repo", () => {
+    const pin = parsePins(withDesktopLine(OLD, "v2.3.0")).desktop;
+    expect(pin).toEqual({ repo: OLD, tag: "v2.3.0" });
+    expect(downloadsFor(pin.tag, "v1.1.0", pin.repo)).toEqual(expected(OLD, "v2.3.0"));
+    expect(desktopReleases(pin.repo)).toBe(`https://github.com/${OLD}/releases`);
   });
 
   test("changing the one desktop line moves every Desktop link to GeiserX/CashPilot", () => {
-    const lines = PINS_TEXT.split("\n");
-    const i = lines.findIndex((l) => l.trimStart().startsWith('"desktop"'));
-    lines[i] = '  "desktop": { "repo": "GeiserX/CashPilot", "tag": "v4.0.0" },';
-    const flipped = parsePins(lines.join("\n"));
-    expect(flipped.desktop).toEqual({ repo: "GeiserX/CashPilot", tag: "v4.0.0" });
+    const before = parsePins(withDesktopLine(OLD, "v2.3.0"));
+    const after = parsePins(withDesktopLine(NEW, "v4.0.0"));
+    expect(after.desktop).toEqual({ repo: NEW, tag: "v4.0.0" });
     // Android and web pins are untouched by the edit.
-    expect({ android: flipped.android, web: flipped.web }).toEqual({
-      android: parsePins(PINS_TEXT).android,
-      web: parsePins(PINS_TEXT).web,
-    });
+    expect({ android: after.android, web: after.web }).toEqual({ android: before.android, web: before.web });
 
-    const links = downloadsFor(flipped.desktop.tag, flipped.android, flipped.desktop.repo);
-    const base = "https://github.com/GeiserX/CashPilot/releases/download/v4.0.0";
-    expect(links.winInstaller).toBe(`${base}/CashPilot-Desktop-windows-amd64-setup.exe`);
-    expect(links.winPortable).toBe(`${base}/CashPilot-Desktop-windows-amd64.exe`);
-    expect(links.mac).toBe(`${base}/CashPilot-Desktop-darwin-arm64.zip`);
-    expect(links.linux).toBe(`${base}/CashPilot-Desktop-linux-amd64.tar.gz`);
-    expect(links.sums).toBe(`${base}/SHA256SUMS`);
-    for (const [k, url] of Object.entries(links))
-      if (k !== "apk") expect(url).not.toContain("CashPilot-Desktop/releases");
-    expect(links.apk).toContain("/GeiserX/CashPilot-android/releases/download/");
-    expect(desktopReleases(flipped.desktop.repo)).toBe("https://github.com/GeiserX/CashPilot/releases");
+    const links = downloadsFor(after.desktop.tag, "v1.1.0", after.desktop.repo);
+    expect(links).toEqual(expected(NEW, "v4.0.0"));
+    for (const [k, url] of Object.entries(links)) if (k !== "apk") expect(url).not.toContain(`${OLD}/releases`);
+    expect(desktopReleases(after.desktop.repo)).toBe(`https://github.com/${NEW}/releases`);
   });
 
   test("the committed file is in the format bump-pins writes, so a bump stays a one-line diff", () => {
-    expect(formatPins(parsePins(PINS_TEXT))).toBe(PINS_TEXT);
-    const bumped = formatPins({ ...parsePins(PINS_TEXT), desktop: { repo: "GeiserX/CashPilot", tag: "v4.0.1" } });
-    const changed = bumped.split("\n").filter((l, i) => l !== PINS_TEXT.split("\n")[i]);
-    expect(changed).toEqual(['  "desktop": { "repo": "GeiserX/CashPilot", "tag": "v4.0.1" },']);
+    const committed = parsePins(PINS_TEXT);
+    expect(formatPins(committed)).toBe(PINS_TEXT);
+    // A target that always differs from the committed pin, whatever it is.
+    const target = { repo: committed.desktop.repo === NEW ? OLD : NEW, tag: `${committed.desktop.tag}-next` };
+    const bumped = formatPins({ ...committed, desktop: target });
+    const old = PINS_TEXT.split("\n");
+    const changed = bumped.split("\n").filter((l, i) => l !== old[i]);
+    expect(changed).toEqual([`  "desktop": { "repo": "${target.repo}", "tag": "${target.tag}" },`]);
   });
 
   test("a malformed desktop entry fails instead of building broken links", () => {
