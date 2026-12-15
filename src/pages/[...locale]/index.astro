@@ -258,7 +258,7 @@ const faqVars = {
                 </span>
                 <div>
                   <h3>{t(`home.control.${k}.title`)}</h3>
-                  <p set:html={t(`home.control.${k}.text`, { securityUrl: docs.homeSecurity })} />
+                  <p set:html={t(`home.control.${k}.text`, { securityUrl: docs.homeSecurity, uninstallUrl: docs.uninstall })} />
                 </div>
               </li>
             ))

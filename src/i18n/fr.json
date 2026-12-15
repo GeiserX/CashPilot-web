@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "Arrêtez tout, à tout moment",
-        "text": "Un clic suffit pour arrêter ou supprimer un service. Un guide explique comment supprimer complètement CashPilotClub."
+        "text": "Un clic suffit pour arrêter ou supprimer un service. Un <a href=\"{uninstallUrl}\">guide</a> explique comment supprimer complètement CashPilotClub."
       },
       "ratings": "Chaque fournisseur reçoit une note de A à F sur les mêmes dix questions, et chaque réponse renvoie à sa source.",
       "ratingsLink": "Voir les notes des fournisseurs"

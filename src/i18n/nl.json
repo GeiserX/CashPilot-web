@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "Stop alles op elk moment",
-        "text": "Eén klik stopt of verwijdert een dienst. Een handleiding laat zien hoe je CashPilotClub volledig verwijdert."
+        "text": "Eén klik stopt of verwijdert een dienst. Een <a href=\"{uninstallUrl}\">handleiding</a> laat zien hoe je CashPilotClub volledig verwijdert."
       },
       "ratings": "Elke aanbieder krijgt een cijfer van A tot F op dezelfde tien vragen, en elk antwoord linkt naar de bron.",
       "ratingsLink": "Bekijk de cijfers van de aanbieders"

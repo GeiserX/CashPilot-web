@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "随时停止任何服务",
-        "text": "点一下就能停止或删除一个服务。还有一份指南教你如何彻底删除 CashPilotClub。"
+        "text": "点一下就能停止或删除一个服务。还有一份<a href=\"{uninstallUrl}\">指南</a>教你如何彻底删除 CashPilotClub。"
       },
       "ratings": "每个服务商都按同样的十个问题获得 A 到 F 的评级，每个回答都附有来源链接。",
       "ratingsLink": "查看服务商评级"

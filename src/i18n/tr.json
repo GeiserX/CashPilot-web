@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "İstediğiniz zaman durdurun",
-        "text": "Tek tıkla bir hizmeti durdurabilir veya kaldırabilirsiniz. Bir rehber, CashPilotClub'ı tamamen nasıl kaldıracağınızı gösterir."
+        "text": "Tek tıkla bir hizmeti durdurabilir veya kaldırabilirsiniz. Bir <a href=\"{uninstallUrl}\">rehber</a>, CashPilotClub'ı tamamen nasıl kaldıracağınızı gösterir."
       },
       "ratings": "Her sağlayıcı aynı on soruya göre A'dan F'ye bir not alır ve her yanıt kaynağına bağlantı verir.",
       "ratingsLink": "Sağlayıcı notlarını görün"

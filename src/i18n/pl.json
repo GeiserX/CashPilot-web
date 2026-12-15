@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "Zatrzymaj wszystko w każdej chwili",
-        "text": "Jedno kliknięcie zatrzymuje lub usuwa usługę. Poradnik pokazuje, jak całkowicie usunąć CashPilotClub."
+        "text": "Jedno kliknięcie zatrzymuje lub usuwa usługę. <a href=\"{uninstallUrl}\">Poradnik</a> pokazuje, jak całkowicie usunąć CashPilotClub."
       },
       "ratings": "Każdy dostawca dostaje ocenę od A do F na podstawie tych samych dziesięciu pytań, a każda odpowiedź ma link do źródła.",
       "ratingsLink": "Zobacz oceny dostawców"

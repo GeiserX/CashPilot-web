@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "Ihinto ang kahit ano anumang oras",
-        "text": "Isang click lang para ihinto o alisin ang isang service. May guide kung paano tuluyang alisin ang CashPilotClub."
+        "text": "Isang click lang para ihinto o alisin ang isang service. May <a href=\"{uninstallUrl}\">guide</a> kung paano tuluyang alisin ang CashPilotClub."
       },
       "ratings": "Bawat provider ay may grade mula A hanggang F batay sa parehong sampung tanong, at may link sa source ang bawat sagot.",
       "ratingsLink": "Tingnan ang mga grade ng provider"

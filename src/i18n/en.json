@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "Stop anything at any time",
-        "text": "One click stops or removes a service. A guide shows how to remove CashPilotClub completely."
+        "text": "One click stops or removes a service. A <a href=\"{uninstallUrl}\">guide</a> shows how to remove CashPilotClub completely."
       },
       "ratings": "Every provider gets a grade from A to F on the same ten questions, and each answer links to its source.",
       "ratingsLink": "See the provider grades"
