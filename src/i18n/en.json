@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} services in {groups} groups",
       "count": "{count} services",
+      "countOne": "{count} service",
       "bandwidth": {
         "name": "Bandwidth sharing",
         "text": "Share the internet bandwidth you do not use with data and proxy companies."

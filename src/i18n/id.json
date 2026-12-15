@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} layanan dalam {groups} kelompok",
       "count": "{count} layanan",
+      "countOne": "{count} layanan",
       "bandwidth": {
         "name": "Berbagi bandwidth",
         "text": "Bagikan bandwidth internet yang tidak Anda pakai kepada perusahaan data dan proxy."

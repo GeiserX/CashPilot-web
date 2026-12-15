@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} のサービスを{groups}つのグループに分類",
       "count": "{count} サービス",
+      "countOne": "{count} サービス",
       "bandwidth": {
         "name": "帯域共有",
         "text": "使っていないインターネット帯域を、データ企業やプロキシ企業と共有します。"

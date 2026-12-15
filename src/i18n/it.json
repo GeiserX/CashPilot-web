@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} servizi in {groups} gruppi",
       "count": "{count} servizi",
+      "countOne": "{count} servizio",
       "bandwidth": {
         "name": "Condivisione della banda",
         "text": "Condividi la banda internet che non usi con aziende di dati e di proxy."

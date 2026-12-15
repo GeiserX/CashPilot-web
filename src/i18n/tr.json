@@ -89,6 +89,7 @@
     "categories": {
       "title": "{groups} grupta {count} hizmet",
       "count": "{count} hizmet",
+      "countOne": "{count} hizmet",
       "bandwidth": {
         "name": "Bant genişliği paylaşımı",
         "text": "Kullanmadığınız internet bant genişliğini veri ve proxy şirketleriyle paylaşın."

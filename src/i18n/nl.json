@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} diensten in {groups} groepen",
       "count": "{count} diensten",
+      "countOne": "{count} dienst",
       "bandwidth": {
         "name": "Bandbreedte delen",
         "text": "Deel de internetbandbreedte die je niet gebruikt met data- en proxybedrijven."
