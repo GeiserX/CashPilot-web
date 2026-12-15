@@ -2,11 +2,12 @@
 import Base from "../../layouts/Base.astro";
 import PaidLinks from "../../components/PaidLinks.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
-import { docs } from "../../lib/links";
+import { docsFor } from "../../lib/links";
 import type { ShopId } from "../../lib/shops";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 
 // Alphabetical order is enforced by PaidLinks; a commission never changes it.
 const wallets: ShopId[] = ["bitbox", "ledger", "trezor"];

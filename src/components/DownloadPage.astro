@@ -11,7 +11,7 @@ import Checksums from "./Checksums.astro";
 import PaidLinks from "./PaidLinks.astro";
 import type { Translator } from "../i18n";
 import { getData } from "../data";
-import { downloadsFor, files, docs, repo, composeUrl, composeView } from "../lib/links";
+import { downloadsFor, files, docsFor, repo, composeUrl, composeView } from "../lib/links";
 import { formatSize, bareVersion, OSES, type Os } from "../lib/catalog";
 
 
@@ -20,6 +20,7 @@ interface Props {
   os?: Os;
 }
 const { t, os } = Astro.props;
+const docs = docsFor(t.locale.code);
 const data = await getData();
 const loc = t.locale.code;
 

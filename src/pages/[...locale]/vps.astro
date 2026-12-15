@@ -6,12 +6,13 @@ import TypedCode from "../../components/TypedCode.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isReferral, runsOnVps } from "../../data";
 import { catalogText } from "../../lib/catalog-text";
-import { docs } from "../../lib/links";
+import { docsFor } from "../../lib/links";
 import { checked, hosts } from "../../lib/hosts";
 import { shops } from "../../lib/shops";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 const data = await getData();
 // Read from the catalog at build time, so the list follows each service's
 // requirements without an edit here.

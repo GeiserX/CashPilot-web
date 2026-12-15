@@ -4,10 +4,11 @@ import CodeBlock from "../../components/CodeBlock.astro";
 import HostileEarnerDemo from "../../components/HostileEarnerDemo.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getVerifiedStamps } from "../../data/verified";
-import { CONTACT_EMAIL, SECURITY_PROOF_SHA, cashPilotBlob, docs, repo, securityLinks } from "../../lib/links";
+import { CONTACT_EMAIL, SECURITY_PROOF_SHA, cashPilotBlob, docsFor, repo, securityLinks } from "../../lib/links";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 const stamps = await getVerifiedStamps();
 
 const verifyCmd = `digest=$(docker buildx imagetools inspect drumsergio/cashpilot:3 --format '{{.Manifest.Digest}}')
@@ -189,7 +190,7 @@ function stampLabel(controlId: string): string {
         }
       </ul>
       <p class="sec-block__foot">
-        <a href={securityLinks.neverDo}>{t("security.never.link")}</a>
+        <a href={docs.neverDo}>{t("security.never.link")}</a>
       </p>
     </section>
 

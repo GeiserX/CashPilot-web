@@ -13,7 +13,7 @@ import HowItWorks from "../../components/HowItWorks.astro";
 import Tour from "../../components/Tour.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isLive, isReferral, type Service } from "../../data";
-import { docs, repo, rivals, feeds } from "../../lib/links";
+import { docsFor, repo, rivals, feeds } from "../../lib/links";
 import { CATEGORY_ORDER, FEATURED } from "../../lib/catalog";
 
 import heroImg from "../../assets/shots/hero.png";
@@ -33,6 +33,7 @@ import { catalogText } from "../../lib/catalog-text";
 export const getStaticPaths = () => localeParams();
 
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 const data = await getData();
 const live = data.services.filter(isLive);
 
