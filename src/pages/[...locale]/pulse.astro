@@ -3,13 +3,12 @@ import Base from "../../layouts/Base.astro";
 import Disclosure from "../../components/Disclosure.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isLive, isReferral, type Service } from "../../data";
-import projectPayouts from "../../data/project-payouts.json";
 import { docs, repo } from "../../lib/links";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
 const data = await getData();
-const paidProject = new Set<string>(projectPayouts);
+const paidProject = new Set<string>(data.projectPayouts);
 
 type StatusKey = "good" | "fair" | "poor" | "unknown";
 const statusOf = (s: Service): StatusKey => s.payoutRecord ?? "unknown";
