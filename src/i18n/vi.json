@@ -424,6 +424,7 @@
       "step1": "Tải tệp compose và khởi chạy CashPilotClub:",
       "step2": "Hiển thị mã thiết lập (token):",
       "step3": "Mở {url} và nhập mã. Trình hướng dẫn cài đặt sẽ lo phần còn lại.",
+      "headless": "Trên máy chủ hoặc Pi không có màn hình, bảng điều khiển chỉ lắng nghe trên chính máy đó. Trước tiên hãy chạy {cmd} trên máy tính của bạn, như <a href=\"{url}\">hướng dẫn</a> chỉ ra.",
       "viewSource": "Tải tệp compose về để đọc trước khi chạy",
       "images": "Tệp compose cố định các image {ui} và {worker}.",
       "guide": "Hướng dẫn đầy đủ: Bắt đầu"

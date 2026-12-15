@@ -75,6 +75,8 @@ export function downloadsFor(desktopTag: string, androidTag: string, desktopRepo
 export const docs = {
   home: `${DOCS}/`,
   gettingStarted: `${DOCS}/getting-started/`,
+  // "2. Open the dashboard": the SSH tunnel for a headless server, since the dashboard listens on loopback only.
+  headlessAccess: `${DOCS}/getting-started/#2-open-the-dashboard`,
   incomeExport: `${DOCS}/income-export/`,
   appStores: `${DOCS}/app-stores/`,
   unraid: `${DOCS}/app-stores/#unraid-community-applications`,
@@ -157,3 +159,8 @@ export const githubPrivacy = "https://docs.github.com/en/site-policy/privacy-pol
 export const composeUrl = (tag: string) => `${repo.web}/releases/download/${tag}/docker-compose.yml`;
 /** The same file, for the "read it first" link. */
 export const composeView = composeUrl;
+/**
+ * The tunnel the getting-started guide gives for a headless server: the compose
+ * file publishes the dashboard on 127.0.0.1 only (CASHPILOT_BIND_ADDR).
+ */
+export const sshTunnel = "ssh -L 8080:localhost:8080 <server-address>";

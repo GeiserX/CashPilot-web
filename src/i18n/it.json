@@ -424,6 +424,7 @@
       "step1": "Scarica il file compose e avvia CashPilotClub:",
       "step2": "Mostra il token di configurazione:",
       "step3": "Apri {url} e inserisci il token. La procedura guidata fa il resto.",
+      "headless": "Su un server o un Pi senza schermo, la dashboard è in ascolto solo su quella macchina. Esegui prima {cmd} sul tuo computer, come mostra la <a href=\"{url}\">guida</a>.",
       "viewSource": "Scarica il file compose per leggerlo prima di eseguirlo",
       "images": "Il file compose fissa le immagini {ui} e {worker}.",
       "guide": "Guida completa: per iniziare"

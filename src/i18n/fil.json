@@ -424,6 +424,7 @@
       "step1": "I-download ang compose file at simulan ang CashPilotClub:",
       "step2": "Ipakita ang setup token:",
       "step3": "Buksan ang {url} at ilagay ang token. Ang setup wizard na ang bahala sa iba.",
+      "headless": "Sa headless server o Pi, sa makinang iyon lang nakikinig ang dashboard. Patakbuhin muna ang {cmd} sa sarili mong computer, gaya ng ipinapakita ng <a href=\"{url}\">guide</a>.",
       "viewSource": "I-download ang compose file para basahin ito bago patakbuhin",
       "images": "Naka-pin sa compose file ang mga image na {ui} at {worker}.",
       "guide": "Buong guide: Getting started"
