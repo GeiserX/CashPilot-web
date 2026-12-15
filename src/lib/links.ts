@@ -75,6 +75,8 @@ export function downloadsFor(desktopTag: string, androidTag: string, desktopRepo
 export const docs = {
   home: `${DOCS}/`,
   gettingStarted: `${DOCS}/getting-started/`,
+  // Docker with the Compose plugin, its minimum version, and the RAM CashPilotClub needs.
+  prerequisites: `${DOCS}/getting-started/#prerequisites`,
   incomeExport: `${DOCS}/income-export/`,
   appStores: `${DOCS}/app-stores/`,
   unraid: `${DOCS}/app-stores/#unraid-community-applications`,

@@ -462,6 +462,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "64비트 Raspberry Pi OS에서 위의 Docker 명령어를 실행하세요.",
+          "prereq": "먼저 <a href=\"{url}\">사전 요구 사항</a>에 나온 대로 Docker와 Compose 플러그인을 설치하세요.",
           "skills": "기본적인 터미널 사용",
           "tools": "Docker가 설치된 Pi 3, 4 또는 5"
         },

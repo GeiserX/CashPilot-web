@@ -462,6 +462,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "ऊपर दिए गए Docker कमांड 64-बिट Raspberry Pi OS पर चलाएँ।",
+          "prereq": "पहले Compose प्लगइन के साथ Docker सेट करें, जैसा <a href=\"{url}\">ज़रूरी शर्तों</a> में बताया गया है।",
           "skills": "टर्मिनल का बुनियादी इस्तेमाल",
           "tools": "Docker के साथ Pi 3, 4 या 5"
         },

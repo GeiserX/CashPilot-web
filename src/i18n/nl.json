@@ -462,6 +462,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Voer de Docker-opdrachten hierboven uit op het 64-bit Raspberry Pi OS.",
+          "prereq": "Installeer eerst Docker met de Compose-plugin, zoals de <a href=\"{url}\">vereisten</a> beschrijven.",
           "skills": "Basiskennis van de terminal",
           "tools": "Een Pi 3, 4 of 5 met Docker"
         },

@@ -462,6 +462,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Виконайте наведені вище команди Docker у 64-бітній Raspberry Pi OS.",
+          "prereq": "Спершу встановіть Docker із плагіном Compose, як описано у <a href=\"{url}\">вимогах</a>.",
           "skills": "Базова робота в терміналі",
           "tools": "Pi 3, 4 або 5 із Docker"
         },

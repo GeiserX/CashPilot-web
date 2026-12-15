@@ -462,6 +462,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Trên Raspberry Pi OS 64-bit, hãy chạy các lệnh Docker ở trên.",
+          "prereq": "Trước tiên hãy cài Docker cùng plugin Compose, như phần <a href=\"{url}\">yêu cầu trước</a> mô tả.",
           "skills": "Biết dùng terminal cơ bản",
           "tools": "Một Pi 3, 4 hoặc 5 có Docker"
         },

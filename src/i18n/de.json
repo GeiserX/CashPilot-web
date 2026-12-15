@@ -462,6 +462,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Führe die Docker-Befehle oben auf dem 64-Bit-Raspberry-Pi-OS aus.",
+          "prereq": "Richte zuerst Docker mit dem Compose-Plugin ein, wie es die <a href=\"{url}\">Voraussetzungen</a> beschreiben.",
           "skills": "Grundkenntnisse im Terminal",
           "tools": "Ein Pi 3, 4 oder 5 mit Docker"
         },

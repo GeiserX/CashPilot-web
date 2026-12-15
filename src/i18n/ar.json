@@ -462,6 +462,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "شغّل أوامر Docker أعلاه على Raspberry Pi OS بإصدار 64 بت.",
+          "prereq": "ثبّت Docker مع إضافة Compose أولًا، كما توضح <a href=\"{url}\">المتطلبات</a>.",
           "skills": "استخدام أساسي للطرفية",
           "tools": "جهاز Pi 3 أو 4 أو 5 مع Docker"
         },

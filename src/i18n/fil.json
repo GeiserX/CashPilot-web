@@ -462,6 +462,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Patakbuhin ang mga Docker command sa itaas sa 64-bit na Raspberry Pi OS.",
+          "prereq": "I-set up muna ang Docker kasama ang Compose plugin, gaya ng inilalarawan sa <a href=\"{url}\">prerequisites</a>.",
           "skills": "Basic na paggamit ng terminal",
           "tools": "Isang Pi 3, 4 o 5 na may Docker"
         },

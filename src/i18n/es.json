@@ -462,6 +462,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Ejecuta los comandos de Docker de arriba en Raspberry Pi OS de 64 bits.",
+          "prereq": "Primero instala Docker con el plugin de Compose, como explican los <a href=\"{url}\">requisitos previos</a>.",
           "skills": "Uso básico de la terminal",
           "tools": "Una Pi 3, 4 o 5 con Docker"
         },
