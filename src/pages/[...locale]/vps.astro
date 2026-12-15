@@ -53,6 +53,7 @@ const vars = { runningCostsUrl: docs.runningCosts };
                       <ShopLink t={t} shop={shops[h.shop]} />
                     </th>
                     <td
+                      class="vps__price"
                       set:html={t(h.per === "year" ? "vps.hosts.perYear" : "vps.hosts.perMonth", {
                         price: `<span dir="ltr">${h.price}</span>`,
                       })}
@@ -127,6 +128,10 @@ const vars = { runningCostsUrl: docs.runningCosts };
   }
   .vps__hosts td {
     color: var(--muted);
+  }
+  /* "€4.40 a month" stays on one line; the table scrolls sideways when it is too wide. */
+  .vps__hosts .vps__price {
+    white-space: nowrap;
   }
   .vps__note {
     display: block;
