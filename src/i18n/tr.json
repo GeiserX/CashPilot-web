@@ -366,7 +366,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Sunucu"
+        "hint": "Sunucu veya Raspberry Pi"
       }
     },
     "runtime": "Hizmetler konteynerlerde çalışır. Uygulama Docker veya Podman ile çalışır. Docker yüklü değilse kurulum sihirbazı kurmanıza yardımcı olur.",

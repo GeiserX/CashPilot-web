@@ -366,7 +366,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Server"
+        "hint": "Server or Raspberry Pi"
       }
     },
     "runtime": "The services run in containers. The app works with Docker or Podman, and its setup wizard helps you install Docker if it is missing.",

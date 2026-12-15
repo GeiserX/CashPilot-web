@@ -366,7 +366,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "サーバー"
+        "hint": "サーバーまたは Raspberry Pi"
       }
     },
     "runtime": "サービスはコンテナで動きます。アプリは Docker と Podman のどちらでも動き、Docker が入っていない場合はセットアップウィザードがインストールを手伝います。",

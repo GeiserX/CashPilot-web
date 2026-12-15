@@ -366,7 +366,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Server"
+        "hint": "Server of Raspberry Pi"
       }
     },
     "runtime": "De diensten draaien in containers. De app werkt met Docker of Podman, en de installatiewizard helpt je Docker te installeren als het ontbreekt.",

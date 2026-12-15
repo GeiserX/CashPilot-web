@@ -366,7 +366,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Server"
+        "hint": "Server o Raspberry Pi"
       }
     },
     "runtime": "Tumatakbo ang mga service sa mga container. Gumagana ang app sa Docker o Podman, at tutulungan ka ng setup wizard nito na i-install ang Docker kung wala pa ito.",

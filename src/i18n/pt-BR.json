@@ -366,7 +366,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Servidor"
+        "hint": "Servidor ou Raspberry Pi"
       }
     },
     "runtime": "Os serviços rodam em contêineres. O app funciona com Docker ou Podman, e o assistente de configuração ajuda você a instalar o Docker se ele não estiver instalado.",

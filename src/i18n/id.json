@@ -366,7 +366,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Server"
+        "hint": "Server atau Raspberry Pi"
       }
     },
     "runtime": "Layanan berjalan di container. Aplikasi ini bekerja dengan Docker atau Podman, dan wizard penyiapannya membantu Anda memasang Docker jika belum ada.",
