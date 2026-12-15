@@ -157,3 +157,11 @@ export const githubPrivacy = "https://docs.github.com/en/site-policy/privacy-pol
 export const composeUrl = (tag: string) => `${repo.web}/releases/download/${tag}/docker-compose.yml`;
 /** The same file, for the "read it first" link. */
 export const composeView = composeUrl;
+/**
+ * The Docker card's install commands. They make and enter a `cashpilot` folder
+ * first, as the README's install command does: the getting-started guide the
+ * card links to says the install creates that folder, and that later Compose
+ * commands (the setup token, updates) run from it.
+ */
+export const composeInstall = (tag: string) =>
+  `mkdir -p cashpilot && cd cashpilot\ncurl -fsSLO ${composeUrl(tag)}\ndocker compose up -d`;
