@@ -1,23 +1,15 @@
-import { describe, expect, test } from "bun:test";
-import { readFileSync } from "node:fs";
+import { expect, test } from "bun:test";
 import { LOCALES } from "../src/i18n/locales";
-import * as links from "../src/lib/links";
+import { DOCS } from "../src/lib/links";
+import { renderPage, useT } from "./render-page";
 
-// "You stay in control" on the home page says a guide shows how to remove
-// CashPilotClub completely. The guide exists (docs /uninstall/), so the
-// sentence has to link it.
-const stop = (code: string) =>
-  JSON.parse(readFileSync(new URL(`../src/i18n/${code}.json`, import.meta.url), "utf8")).home.control.stop.text as string;
-const page = readFileSync(new URL("../src/pages/[...locale]/index.astro", import.meta.url), "utf8");
-
-describe("home page: removal guide", () => {
-  test("the docs removal guide has a link and the home page fills it in", () => {
-    expect((links.docs as Record<string, unknown>).uninstall).toBe(`${links.DOCS}/uninstall/`);
-    expect(page).toContain("uninstallUrl: docs.uninstall");
-  });
-
-  for (const { code } of LOCALES)
-    test(`${code} links the guide it mentions`, () => {
-      expect(stop(code)).toMatch(/<a href="\{uninstallUrl\}">[^<]+<\/a>/);
-    });
-});
+for (const locale of LOCALES) {
+  test(`${locale.code} links the uninstall guide inside the removal paragraph`, async () => {
+    const html = await renderPage("home", locale);
+    const heading = useT(locale)("home.control.stop.title");
+    const item = html.match(/<li\b[^>]*>.*?<\/li>/gs)?.find((li) => li.includes(`>${heading}</h3>`));
+    const paragraph = item?.match(/<p\b[^>]*>(.*?)<\/p>/s)?.[1];
+    const href = paragraph?.match(/<a href="([^"]+)">[^<]+<\/a>/)?.[1];
+    expect([`${DOCS}/uninstall/`, `${DOCS}/${locale.code}/uninstall/`]).toContain(href ?? "");
+  }, 300_000);
+}
