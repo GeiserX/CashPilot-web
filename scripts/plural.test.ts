@@ -1,33 +1,26 @@
-import { describe, expect, test } from "bun:test";
-import { readFileSync } from "node:fs";
+import { expect, test } from "bun:test";
 import { LOCALES } from "../src/i18n/locales";
+import { renderPage, useT } from "./render-page";
 
-// The home page's service groups printed "Sensors · 1 services": one string,
-// "{count} services", for every count. A count string now has a "One" sibling
-// that the locale's plural rules pick for counts like 1.
-// Loaded this way so each test below fails on its own when the helper is missing.
-const plural: any = await import("../src/i18n/plural").catch(() => ({}));
-const dict = (code: string) => JSON.parse(readFileSync(new URL(`../src/i18n/${code}.json`, import.meta.url), "utf8"));
-const at = (d: any, key: string) => key.split(".").reduce((o, k) => o?.[k], d) as string | undefined;
-const render = (code: string, key: string, n: number) =>
-  at(dict(code), plural.pluralKey(code, key, n))!.replace("{count}", String(n));
-
-describe("service counts on the home page", () => {
-  test("one service reads as singular, more as plural", () => {
-    expect(render("en", "home.categories.count", 1)).toBe("1 service");
-    expect(render("en", "home.categories.count", 19)).toBe("19 services");
-    expect(render("es", "home.categories.count", 1)).toBe("1 servicio");
-    expect(render("de", "home.categories.count", 1)).toBe("1 Dienst");
-    expect(render("fr", "home.categories.count", 1)).toBe("1 service");
-  });
-
-  test("the group list uses the plural-aware count", () => {
-    const src = readFileSync(new URL("../src/components/HowItWorks.astro", import.meta.url), "utf8");
-    expect(src.match(/t\.plural\("home\.categories\.count", c\.count\)/)?.[0]).toBe('t.plural("home.categories.count", c.count)');
-  });
-
-  for (const { code } of LOCALES)
-    test(`${code} has a singular count string`, () => {
-      expect(at(dict(code), "home.categories.countOne")).toContain("{count}");
-    });
-});
+for (const locale of LOCALES) {
+  test(`${locale.code} renders the Sensors and bandwidth service counts`, async () => {
+    const html = await renderPage("home", locale);
+    const t = useT(locale);
+    const rows = html.match(/<li class="index__row\b[^>]*>.*?<\/li>/gs) ?? [];
+    function countFor(key: string) {
+      const name = t(`home.categories.${key}.name`);
+      const row = rows.find((li) => li.includes(`>${name}</span>`));
+      return row?.match(/<span class="index__count\b[^>]*>([^<]+)<\/span>/)?.[1];
+    }
+    // The offline catalog has one sensor service and 19 bandwidth services.
+    const counts = [countFor("sensors"), countFor("bandwidth")];
+    const numbers = new Intl.NumberFormat(locale.code);
+    expect(counts).toEqual([
+      t("home.categories.countOne", { count: numbers.format(1) }),
+      t("home.categories.count", { count: numbers.format(19) }),
+    ]);
+    if (locale.code === "en") expect(counts).toEqual(["1 service", "19 services"]);
+    if (locale.code === "ar") expect(counts).toEqual([1, 19].map((n) => `عدد الخدمات: ${numbers.format(n)}`));
+    if (locale.code === "ja") expect(counts).toEqual(["1 サービス", "19 サービス"]);
+  }, 300_000);
+}
