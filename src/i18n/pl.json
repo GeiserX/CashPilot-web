@@ -368,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Serwer"
+        "hint": "Serwer lub Raspberry Pi"
       }
     },
     "runtime": "Usługi działają w kontenerach. Aplikacja działa z Dockerem lub Podmanem, a jej kreator konfiguracji pomaga zainstalować Dockera, jeśli go brakuje.",

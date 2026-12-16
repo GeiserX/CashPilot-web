@@ -368,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "서버"
+        "hint": "서버 또는 Raspberry Pi"
       }
     },
     "runtime": "서비스는 컨테이너에서 실행됩니다. 앱은 Docker나 Podman으로 작동하며, Docker가 없으면 설정 마법사가 설치를 도와줍니다.",

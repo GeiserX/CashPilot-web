@@ -368,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "服务器"
+        "hint": "服务器或 Raspberry Pi"
       }
     },
     "runtime": "各个服务运行在容器中。应用支持 Docker 或 Podman，如果没有安装 Docker，它的设置向导会帮你安装。",

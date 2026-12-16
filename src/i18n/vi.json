@@ -368,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Máy chủ"
+        "hint": "Máy chủ hoặc Raspberry Pi"
       }
     },
     "runtime": "Các dịch vụ chạy trong container. Ứng dụng dùng được với Docker hoặc Podman, và trình hướng dẫn cài đặt sẽ giúp bạn cài Docker nếu máy chưa có.",
