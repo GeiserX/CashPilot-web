@@ -23,6 +23,8 @@ describe("tour: whole screen on a phone", () => {
     expect(viewer).toMatch(/\.screen__scroll \{[^}]*overflow-x: auto/);
     // The site caps every image at max-width: 100%; the screen has to lift that cap to stay wide.
     expect(viewer).toMatch(/\.screen__scroll img \{[^}]*width: max\(100%, var\(--min\)\);[^}]*max-width: none/);
-    expect(viewer).toMatch(/<meta name="robots" content="noindex"|noindex/);
+    // Base writes the robots noindex tag only when the prop is true; a bare
+    // `noindex` or `noindex={true}` passes, `noindex={false}` does not.
+    expect(viewer).toMatch(/<Base\b[^>]*\snoindex(=\{true\})?[\s>]/);
   });
 });
