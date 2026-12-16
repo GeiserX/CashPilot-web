@@ -12,6 +12,11 @@ const botnet = read("../src/pages/[...locale]/is-this-a-botnet.astro");
 // Read every file before the tests run: reads on a busy disk can outlast a test's timeout.
 const dicts = Object.fromEntries(LOCALES.map(({ code }) => [code, JSON.parse(read(`../src/i18n/${code}.json`))]));
 const dict = (code: string) => dicts[code];
+// Source hash of each translated key; this marker means "not translated yet, shows English".
+const UNTRANSLATED = "e3b0c44298fc";
+const hashes = Object.fromEntries(
+  LOCALES.filter(({ code }) => code !== "en").map(({ code }) => [code, JSON.parse(read(`../i18n/source-hashes/${code}.json`))]),
+);
 
 describe("the slowdown answer is reachable from the botnet page", () => {
   test("each home question has a stable anchor, and the slowdown question is still there", () => {
@@ -34,8 +39,14 @@ describe("the slowdown answer is reachable from the botnet page", () => {
     expect(en.startsWith("Bandwidth apps can slow your connection")).toBe(true);
     expect(en).not.toMatch(/expect a slower/i);
     expect(dict("es").botnet.you.items.speed.startsWith("Las apps de ancho de banda pueden ralentizar tu conexión")).toBe(true);
-    // The other locales show this article in English until it is translated.
-    for (const { code } of LOCALES) if (code !== "es") expect(dict(code).botnet.you.items.speed).toBe(en);
+    // A locale still marked untranslated shows the English line; once its hash
+    // is stamped, it must carry its own translation, not stale English.
+    for (const { code } of LOCALES) {
+      if (code === "en" || code === "es") continue;
+      const text = dict(code).botnet.you.items.speed;
+      if (hashes[code]["botnet.you.items.speed"] === UNTRANSLATED) expect(text).toBe(en);
+      else expect(text).not.toBe(en);
+    }
   });
 
   test("the botnet page fills in the address of the home answer", () => {
