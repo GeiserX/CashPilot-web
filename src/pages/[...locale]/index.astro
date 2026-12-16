@@ -484,8 +484,15 @@ const faqVars = {
 
 <script>
   // A link to a question, such as /#faq-slow from "Is this a botnet?", opens its answer.
+  // A malformed fragment (/#bad%) cannot name a question: skip it, so the
+  // listener still registers and later fragments still open.
   const openFromHash = () => {
-    const id = decodeURIComponent(location.hash.slice(1));
+    let id: string;
+    try {
+      id = decodeURIComponent(location.hash.slice(1));
+    } catch {
+      return;
+    }
     const item = id ? document.getElementById(id)?.closest("details.faq__item") : null;
     if (item instanceof HTMLDetailsElement) item.open = true;
   };

@@ -22,6 +22,20 @@ describe("the slowdown answer is reachable from the botnet page", () => {
   test("a link to a home question opens its answer", () => {
     expect(home).toMatch(/closest\("details\.faq__item"\)/);
     expect(home).toContain('addEventListener("hashchange"');
+    // A malformed fragment such as /#bad% makes decodeURIComponent throw. The
+    // handler has to catch that, or the page script stops before the listener
+    // registers and no later fragment opens. scripts/slowdown-built.test.ts
+    // checks this in a browser.
+    expect(home).toMatch(/try \{\s*id = decodeURIComponent\(location\.hash\.slice\(1\)\);\s*\} catch \{\s*return;\s*\}/);
+  });
+
+  test("the botnet page says bandwidth apps can slow the connection, not that it will be slower", () => {
+    const en = dict("en").botnet.you.items.speed as string;
+    expect(en.startsWith("Bandwidth apps can slow your connection")).toBe(true);
+    expect(en).not.toMatch(/expect a slower/i);
+    expect(dict("es").botnet.you.items.speed.startsWith("Las apps de ancho de banda pueden ralentizar tu conexión")).toBe(true);
+    // The other locales show this article in English until it is translated.
+    for (const { code } of LOCALES) if (code !== "es") expect(dict(code).botnet.you.items.speed).toBe(en);
   });
 
   test("the botnet page fills in the address of the home answer", () => {
