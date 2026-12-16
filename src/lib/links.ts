@@ -158,10 +158,34 @@ export const composeUrl = (tag: string) => `${repo.web}/releases/download/${tag}
 /** The same file, for the "read it first" link. */
 export const composeView = composeUrl;
 /**
- * The Docker card's install commands. They make and enter a `cashpilot` folder
- * first, as the README's install command does: the getting-started guide the
- * card links to says the install creates that folder, and that later Compose
- * commands (the setup token, updates) run from it.
+ * Keep the shell in cashpilot for the token command. Verify the release asset
+ * in a private directory before linking it into place without overwriting a
+ * local file. An existing regular file must pass the same check.
  */
-export const composeInstall = (tag: string) =>
-  `mkdir -p cashpilot && cd cashpilot\ncurl -fsSLO ${composeUrl(tag)}\ndocker compose up -d`;
+export const composeInstall = (tag: string) => {
+  const url = composeUrl(tag);
+  const sums = `${repo.web}/releases/download/${tag}/SHA256SUMS`;
+  return `mkdir -p cashpilot &&
+cd cashpilot &&
+(
+  check_compose() {
+    if command -v sha256sum >/dev/null 2>&1; then
+      sha256sum -c -
+    else
+      shasum -a 256 -c -
+    fi
+  } &&
+  tmp=$(mktemp -d .install.XXXXXX) &&
+  trap 'rm -rf "$tmp"' EXIT &&
+  curl -fsSL --proto '=https' ${sums} -o "$tmp/SHA256SUMS" &&
+  grep -E '^[0-9a-f]{64}  docker-compose[.]yml$' "$tmp/SHA256SUMS" > "$tmp/check" &&
+  if [ ! -e docker-compose.yml ] && [ ! -L docker-compose.yml ]; then
+    curl -fsSL --proto '=https' ${url} -o "$tmp/docker-compose.yml" &&
+    (cd "$tmp" && check_compose < check) &&
+    ln "$tmp/docker-compose.yml" .
+  fi &&
+  [ -f docker-compose.yml ] && [ ! -L docker-compose.yml ] &&
+  check_compose < "$tmp/check" &&
+  docker compose -f docker-compose.yml up -d --pull missing
+)`;
+};
