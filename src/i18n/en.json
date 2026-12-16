@@ -131,6 +131,7 @@
       },
       "title": "A look inside",
       "lead": "Real screens from the apps, with demo data. Select a screen to see all of it.",
+      "screenHint": "Scroll sideways to see the whole screen. Select the image to open the full-size file.",
       "fleet": {
         "title": "Fleet",
         "text": "Every machine, its system, and when it last reported. A machine that stops reporting turns red.",

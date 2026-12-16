@@ -131,6 +131,7 @@
       },
       "title": "Uno sguardo all'interno",
       "lead": "Schermate reali delle app, con dati dimostrativi. Seleziona una schermata per vederla intera.",
+      "screenHint": "Scorri di lato per vedere tutta la schermata. Seleziona l’immagine per aprire il file a grandezza intera.",
       "fleet": {
         "title": "Flotta",
         "text": "Ogni macchina, il suo sistema e quando ha inviato l'ultimo segnale. Una macchina che smette di farsi sentire diventa rossa.",

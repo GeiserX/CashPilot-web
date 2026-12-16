@@ -131,6 +131,7 @@
       },
       "title": "Silipin ang loob",
       "lead": "Totoong mga screen mula sa mga app, gamit ang demo data. Pumili ng screen para makita ito nang buo.",
+      "screenHint": "Mag-scroll pagilid para makita ang buong screen. Piliin ang larawan para buksan ang file sa buong laki.",
       "fleet": {
         "title": "Fleet",
         "text": "Bawat makina, ang system nito, at kung kailan ito huling nag-report. Nagiging pula ang makinang tumigil sa pag-report.",

@@ -131,6 +131,7 @@
       },
       "title": "İçeriden bir bakış",
       "lead": "Uygulamalardan gerçek ekranlar, demo verilerle. Tamamını görmek için bir ekran seçin.",
+      "screenHint": "Ekranın tamamını görmek için yana kaydırın. Dosyayı tam boyutta açmak için görseli seçin.",
       "fleet": {
         "title": "Makineler",
         "text": "Her makine, sistemi ve en son ne zaman rapor verdiği. Rapor vermeyi bırakan makine kırmızıya döner.",
