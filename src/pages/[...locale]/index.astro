@@ -395,7 +395,7 @@ const faqVars = {
       <div class="faq">
         {
           t.keys("home.faq.items").map((k) => (
-            <details class="faq__item">
+            <details class="faq__item" id={`faq-${k}`}>
               <summary>
                 <span class="faq__q">{t(`home.faq.items.${k}.q`)}</span>
                 <Icon name="chevron" class="faq__chev" />
@@ -481,6 +481,17 @@ const faqVars = {
     </div>
   </section>
 </Base>
+
+<script>
+  // A link to a question, such as /#faq-slow from "Is this a botnet?", opens its answer.
+  const openFromHash = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const item = id ? document.getElementById(id)?.closest("details.faq__item") : null;
+    if (item instanceof HTMLDetailsElement) item.open = true;
+  };
+  openFromHash();
+  addEventListener("hashchange", openFromHash);
+</script>
 
 <style>
   /* Option 3: Fuller Hero Visual Redesign — subtle architectural grid + dual-tone
