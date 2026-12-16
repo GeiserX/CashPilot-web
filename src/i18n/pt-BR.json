@@ -130,6 +130,7 @@
       },
       "title": "Uma olhada por dentro",
       "lead": "Telas reais dos apps, com dados de demonstração. Selecione uma tela para vê-la inteira.",
+      "screenHint": "Role para o lado para ver a tela inteira. Selecione a imagem para abrir o arquivo em tamanho real.",
       "fleet": {
         "title": "Frota",
         "text": "Cada máquina, o sistema dela e quando ela se comunicou pela última vez. Uma máquina que para de se comunicar fica vermelha.",

@@ -130,6 +130,7 @@
       },
       "title": "Intip isinya",
       "lead": "Tampilan asli dari aplikasi, dengan data demo. Pilih salah satu tampilan untuk melihatnya secara penuh.",
+      "screenHint": "Gulir ke samping untuk melihat seluruh layar. Pilih gambar untuk membuka file dalam ukuran penuh.",
       "fleet": {
         "title": "Fleet",
         "text": "Setiap mesin, sistemnya, dan kapan terakhir kali melapor. Mesin yang berhenti melapor akan berubah merah.",

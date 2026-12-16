@@ -21,8 +21,10 @@ export default defineConfig({
   devToolbar: { enabled: false },
   integrations: [
     sitemap({
-      // /en/... and /zh-cn/... only redirect, and the 404 page is not a page to list.
-      filter: (page) => !/^\/(en|zh-cn)\//.test(new URL(page).pathname) && !/\/404\/?$/.test(page),
+      // /en/... and /zh-cn/... only redirect, the 404 page is not a page to list,
+      // and the /screens/<key>/ pages (noindex) only show a home page screenshot whole.
+      filter: (page) =>
+        !/^\/(en|zh-cn)\//.test(new URL(page).pathname) && !/\/404\/?$/.test(page) && !/\/screens\//.test(new URL(page).pathname),
       i18n: { defaultLocale: "en", locales: sitemapLocales },
     }),
   ],

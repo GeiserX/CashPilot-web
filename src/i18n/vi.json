@@ -130,6 +130,7 @@
       },
       "title": "Xem bên trong",
       "lead": "Màn hình thật từ các ứng dụng, với dữ liệu mẫu. Chọn một màn hình để xem đầy đủ.",
+      "screenHint": "Cuộn sang ngang để xem toàn bộ màn hình. Chọn hình ảnh để mở tệp ở kích thước đầy đủ.",
       "fleet": {
         "title": "Fleet",
         "text": "Mọi máy, hệ điều hành của nó, và lần báo cáo gần nhất. Máy nào ngừng báo cáo sẽ chuyển sang màu đỏ.",

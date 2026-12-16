@@ -130,6 +130,7 @@
       },
       "title": "Un coup d'œil à l'intérieur",
       "lead": "De vrais écrans des applications, avec des données de démonstration. Sélectionnez un écran pour le voir en entier.",
+      "screenHint": "Faites défiler sur le côté pour voir tout l’écran. Sélectionnez l’image pour ouvrir le fichier en taille réelle.",
       "fleet": {
         "title": "Parc",
         "text": "Chaque machine, son système et la date de son dernier signal. Une machine qui ne donne plus de nouvelles passe au rouge.",

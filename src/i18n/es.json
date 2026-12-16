@@ -130,6 +130,7 @@
       },
       "title": "Un vistazo por dentro",
       "lead": "Pantallas reales de las apps, con datos de demostración. Selecciona una pantalla para verla entera.",
+      "screenHint": "Desplázate hacia los lados para ver la pantalla entera. Elige la imagen para abrir el archivo a tamaño completo.",
       "fleet": {
         "title": "Flota",
         "text": "Cada máquina, su sistema y cuándo informó por última vez. Una máquina que deja de informar se pone en rojo.",

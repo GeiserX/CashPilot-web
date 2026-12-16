@@ -130,6 +130,7 @@
       },
       "title": "Ein Blick hinein",
       "lead": "Echte Ansichten aus den Apps, mit Demodaten. Wähle eine Ansicht, um sie ganz zu sehen.",
+      "screenHint": "Scrolle seitwärts, um den ganzen Bildschirm zu sehen. Wähle das Bild, um die Datei in voller Größe zu öffnen.",
       "fleet": {
         "title": "Geräte",
         "text": "Jedes Gerät, sein System und wann es sich zuletzt gemeldet hat. Ein Gerät, das sich nicht mehr meldet, wird rot.",

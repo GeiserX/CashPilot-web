@@ -1,7 +1,8 @@
 ---
 // "A look inside": a switcher over one large stage, one screen at a time with
 // its caption beside it. Radio buttons, so it works without JavaScript; the
-// first screen shows by default. Each screen links to the whole screen.
+// first screen shows by default. Each screen links to its page, /screens/<key>/,
+// which shows the whole screen at a readable size, also on a phone.
 import type { ImageMetadata } from "astro";
 import WindowFrame from "./WindowFrame.astro";
 import PhoneFrame from "./PhoneFrame.astro";
@@ -10,7 +11,6 @@ import type { Translator } from "../i18n";
 interface Shot {
   key: string;
   crop: ImageMetadata;
-  full: string;
   title?: string;
 }
 interface Props {
@@ -49,9 +49,9 @@ const sizes = "(min-width: 1160px) 760px, 100vw";
         <div class="sw__stage">
           <div class="sw__frame" style={`--r: ${ratio(s)}`}>
             {s.key === "android" ? (
-              <PhoneFrame src={s.crop} alt={t(`home.tour.${s.key}.alt`)} href={s.full} />
+              <PhoneFrame src={s.crop} alt={t(`home.tour.${s.key}.alt`)} href={t.href(`/screens/${s.key}/`)} />
             ) : (
-              <WindowFrame src={s.crop} alt={t(`home.tour.${s.key}.alt`)} title={s.title} bare={!s.title} href={s.full} sizes={sizes} />
+              <WindowFrame src={s.crop} alt={t(`home.tour.${s.key}.alt`)} title={s.title} bare={!s.title} href={t.href(`/screens/${s.key}/`)} sizes={sizes} />
             )}
           </div>
         </div>
