@@ -185,9 +185,8 @@ const sizes = "(min-width: 1160px) 760px, 100vw";
   }
 
   @media (max-width: 760px) {
+    /* The choices wrap onto more lines, so every one is on screen without swiping. */
     .sw__tabs {
-      flex-wrap: nowrap;
-      overflow-x: auto;
       border-radius: var(--radius-sm);
       width: 100%;
     }
