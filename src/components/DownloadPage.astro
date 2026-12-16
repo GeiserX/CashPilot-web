@@ -91,35 +91,39 @@ const checksumFiles: Record<string, string[]> = {
           <ul class="paths__grid">
             {(
               [
-                ["desktop", "/download/", true],
+                // The desktop downloads are on this page: its heading leads to the system picker.
+                ["desktop", "#systems", true],
                 ["server", "/download/docker/", false],
                 ["android", "/download/android/", false],
               ] as const
-            ).map(([k, href, rec]) => (
-              <li class:list={["path", { "path--rec": rec }]}>
-                <h3>
-                  {rec ? t(`download.paths.${k}.title`) : <a href={t.href(href)}>{t(`download.paths.${k}.title`)}</a>}
-                  {rec && <span class="path__badge">{t("download.paths.recommended")}</span>}
-                </h3>
-                <p>{t(`download.paths.${k}.text`)}</p>
-                <dl>
-                  <div>
-                    <dt>{t("download.paths.skills")}</dt>
-                    <dd>{t(`download.paths.${k}.skills`)}</dd>
-                  </div>
-                  <div>
-                    <dt>{t("download.paths.tools")}</dt>
-                    <dd>{t(`download.paths.${k}.tools`)}</dd>
-                  </div>
-                </dl>
-              </li>
-            ))}
+            ).map(([k, target, rec]) => {
+              const href = target.startsWith("#") ? target : t.href(target);
+              return (
+                <li class:list={["path", { "path--rec": rec }]}>
+                  <h3>
+                    <a href={href}>{t(`download.paths.${k}.title`)}</a>
+                    {rec && <span class="path__badge">{t("download.paths.recommended")}</span>}
+                  </h3>
+                  <p>{t(`download.paths.${k}.text`)}</p>
+                  <dl>
+                    <div>
+                      <dt>{t("download.paths.skills")}</dt>
+                      <dd>{t(`download.paths.${k}.skills`)}</dd>
+                    </div>
+                    <div>
+                      <dt>{t("download.paths.tools")}</dt>
+                      <dd>{t(`download.paths.${k}.tools`)}</dd>
+                    </div>
+                  </dl>
+                </li>
+              );
+            })}
           </ul>
         </section>
       )
     }
 
-    <nav class="picker" aria-label={t("download.pickerLabel")}>
+    <nav class="picker" id="systems" aria-label={t("download.pickerLabel")}>
       <p class="picker__label" aria-hidden="true">{t("download.otherSystems")}</p>
       <ul class="tiles">
         {
