@@ -18,4 +18,10 @@ describe("tour: screen choices on a phone", () => {
     expect(rule(phone, ".sw__tabs")).not.toMatch(/flex-wrap: nowrap/);
     expect(rule(phone, ".sw__tabs")).not.toMatch(/overflow-x: (auto|scroll)/);
   });
+  test("on a phone a long name wraps inside its choice", () => {
+    const label = rule(phone, ".sw__tabs label");
+    expect(label).toMatch(/white-space: normal/);
+    expect(label).toMatch(/max-inline-size: 100%/);
+    expect(label).toMatch(/overflow-wrap: anywhere/);
+  });
 });

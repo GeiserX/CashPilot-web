@@ -190,6 +190,13 @@ const sizes = "(min-width: 1160px) 760px, 100vw";
       border-radius: var(--radius-sm);
       width: 100%;
     }
+    /* A long name (Russian, Ukrainian) wraps inside its choice instead of
+       running past a 320 px screen. */
+    .sw__tabs label {
+      white-space: normal;
+      max-inline-size: 100%;
+      overflow-wrap: anywhere;
+    }
     .sw__panel {
       grid-template-columns: 1fr;
       gap: 1rem;
