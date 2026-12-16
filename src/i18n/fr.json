@@ -469,7 +469,7 @@
           "title": "Plusieurs machines",
           "text": "Lancez un tableau de bord, et un worker sur chaque machine. Chaque chiffre s'affiche par machine.",
           "skills": "Docker Compose et votre réseau domestique",
-          "tools": "Au moins deux machines avec Docker"
+          "tools": "Une machine avec Docker pour le tableau de bord, et Docker ou l’application de bureau sur chacune des autres"
         }
       }
     },

@@ -469,7 +469,7 @@
           "title": "Várias máquinas",
           "text": "Rode um painel e um worker em cada máquina. Todos os números aparecem por máquina.",
           "skills": "Docker Compose e a sua rede doméstica",
-          "tools": "Duas ou mais máquinas com Docker"
+          "tools": "Uma máquina com Docker para o painel, e Docker ou o app para desktop em cada uma das outras"
         }
       }
     },

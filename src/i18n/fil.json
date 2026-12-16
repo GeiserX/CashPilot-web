@@ -469,7 +469,7 @@
           "title": "Ilang makina",
           "text": "Magpatakbo ng isang dashboard at isang worker sa bawat makina. Ipinapakita ang bawat numero ayon sa makina.",
           "skills": "Docker Compose at ang home network mo",
-          "tools": "Dalawa o higit pang makina na may Docker"
+          "tools": "Isang makina na may Docker para sa dashboard, at Docker o ang desktop app sa bawat isa pa"
         }
       }
     },

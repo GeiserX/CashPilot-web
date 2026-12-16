@@ -469,7 +469,7 @@
           "title": "Kilka maszyn",
           "text": "Uruchom jeden panel, a na każdej maszynie workera. Każda liczba jest pokazywana osobno dla każdej maszyny.",
           "skills": "Docker Compose i twoja sieć domowa",
-          "tools": "Co najmniej dwie maszyny z Dockerem"
+          "tools": "Jedna maszyna z Dockerem na panel, a na każdej pozostałej Docker lub aplikacja na komputer"
         }
       }
     },

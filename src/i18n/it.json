@@ -469,7 +469,7 @@
           "title": "Più macchine",
           "text": "Esegui una dashboard e un worker su ogni macchina. Ogni dato è mostrato per macchina.",
           "skills": "Docker Compose e la tua rete di casa",
-          "tools": "Due o più macchine con Docker"
+          "tools": "Una macchina con Docker per la dashboard, e Docker o l’app desktop su ciascuna delle altre"
         }
       }
     },

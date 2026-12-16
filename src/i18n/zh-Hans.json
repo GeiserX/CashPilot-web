@@ -469,7 +469,7 @@
           "title": "多台设备",
           "text": "运行一个仪表盘，并在每台设备上运行一个 worker。每项数据都按设备分别显示。",
           "skills": "了解 Docker Compose 和你的家庭网络",
-          "tools": "两台或更多装有 Docker 的设备"
+          "tools": "一台装有 Docker 的设备运行仪表盘，其他每台设备装 Docker 或桌面应用"
         }
       }
     },

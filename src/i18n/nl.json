@@ -469,7 +469,7 @@
           "title": "Meerdere machines",
           "text": "Draai één dashboard en een worker op elke machine. Elk cijfer wordt per machine getoond.",
           "skills": "Docker Compose en je thuisnetwerk",
-          "tools": "Twee of meer machines met Docker"
+          "tools": "Eén machine met Docker voor het dashboard, en Docker of de desktop-app op elke andere"
         }
       }
     },

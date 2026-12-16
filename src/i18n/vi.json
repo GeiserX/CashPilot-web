@@ -469,7 +469,7 @@
           "title": "Nhiều máy",
           "text": "Chạy một bảng điều khiển và một worker trên mỗi máy. Mọi số liệu đều hiển thị theo từng máy.",
           "skills": "Docker Compose và mạng gia đình của bạn",
-          "tools": "Hai máy trở lên có Docker"
+          "tools": "Một máy có Docker cho bảng điều khiển, và Docker hoặc ứng dụng máy tính trên mỗi máy còn lại"
         }
       }
     },

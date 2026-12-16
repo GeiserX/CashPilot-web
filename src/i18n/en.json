@@ -469,7 +469,7 @@
           "title": "Several machines",
           "text": "Run one dashboard and a worker on each machine. Every figure shows per machine.",
           "skills": "Docker Compose and your home network",
-          "tools": "Two or more machines with Docker"
+          "tools": "One machine with Docker for the dashboard, and Docker or the desktop app on each of the others"
         }
       }
     },
