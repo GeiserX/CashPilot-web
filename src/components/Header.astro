@@ -117,14 +117,27 @@ const docs = docsFor(t.locale.code);
     width: 0.8rem;
     height: 0.8rem;
   }
-  @media (max-width: 760px) {
-    .site-nav__gh-label {
+  /* Up to 800 px GitHub, Docs and Download show only their icons, the stars
+     hide and Download keeps a compact padding. With their labels the brand
+     and four controls need more room than a phone or a small tablet leaves,
+     and Download would run past the screen's edge (in Ukrainian it still did
+     at 765 px). Each label stays for screen readers. */
+  @media (max-width: 800px) {
+    .site-nav__gh-label,
+    .site-nav__docs-label,
+    .site-nav__download-label {
       position: absolute;
       width: 1px;
       height: 1px;
       overflow: hidden;
       clip: rect(0 0 0 0);
       white-space: nowrap;
+    }
+    .site-nav__stars {
+      display: none;
+    }
+    .site-nav__download {
+      padding-inline: 0.7rem;
     }
   }
   @media (max-width: 900px) {
@@ -136,18 +149,6 @@ const docs = docsFor(t.locale.code);
     .site-header__inner {
       gap: 0.5rem;
     }
-    .site-nav__stars {
-      display: none;
-    }
-    /* A phone keeps the link to the manual as an icon; its name stays for screen readers. */
-    .site-nav__docs-label {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip: rect(0 0 0 0);
-      white-space: nowrap;
-    }
     .brand__name {
       font-size: 1.05rem;
     }
@@ -158,24 +159,8 @@ const docs = docsFor(t.locale.code);
       padding-inline: 0.55rem;
     }
   }
-  /* A phone: the Download button keeps only its icon, so a long translation
-     of "Download" cannot push the header wider than the screen. Its text stays
-     for screen readers. */
-  @media (max-width: 420px) {
-    .site-nav__download {
-      padding-inline: 0.7rem;
-    }
-    .site-nav__download-label {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip: rect(0 0 0 0);
-      white-space: nowrap;
-    }
-  }
   /* Room for the Docs icon beside GitHub, the language picker and Download on
-     360 px phones. */
+     narrow phones. */
   @media (max-width: 380px) {
     .site-nav__link {
       padding-inline: 0.4rem;
@@ -184,7 +169,8 @@ const docs = docsFor(t.locale.code);
       font-size: 0.95rem;
     }
   }
-  @media (max-width: 340px) {
+  /* The logo alone: the link keeps its name for screen readers. */
+  @media (max-width: 360px) {
     .brand__name {
       display: none;
     }
