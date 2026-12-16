@@ -828,10 +828,10 @@
   "pulse": {
     "title": "Anbieter-Puls",
     "metaTitle": "Anbieter-Puls: Zahlt er noch?",
-    "description": "Status der Auszahlungsprüfung, Auszahlungswerte und Prüfdaten für jeden aktiven Anbieter im CashPilotClub-Katalog.",
-    "lead": "Zahlt ein Anbieter noch? Diese Seite zeigt den Status der Auszahlungsprüfung, die Arten der Auszahlungswerte und die Prüfdaten aus dem CashPilotClub-Katalog. Private Einnahmen oder Dollarbeträge werden hier nicht veröffentlicht.",
+    "description": "Auszahlungsbewertungen, datierte Zahlungseingänge des Projekts, Auszahlungswerte und Prüfdaten für jeden aktiven Anbieter im CashPilotClub-Katalog.",
+    "lead": "Zahlt ein Anbieter noch? Diese Seite zeigt die Auszahlungsbewertung jedes Anbieters aus dem CashPilotClub-Katalog, ob das Projekt einen datierten Zahlungseingang von ihm hat, die Arten der Auszahlungswerte und die Prüfdaten. Private Einnahmen oder Dollarbeträge werden hier nicht veröffentlicht.",
     "scope": {
-      "projectPayout": "„Auszahlung an CashPilotClub“ ist eine eigene Spalte. „Erhalten“ bedeutet, dass das Projekt selbst mindestens eine Zahlung vom Anbieter bestätigt hat. „Kein Eintrag“ bedeutet, dass das Projekt noch keine verzeichnet hat. Die Auszahlungsbewertung kann auf Berichten von Nutzern beruhen. Ein Anbieter kann also „Auszahlungen kommen an“ zeigen, ohne dass eine Zahlung an das Projekt verzeichnet ist.",
+      "projectPayout": "„Auszahlung an CashPilotClub“ ist eine eigene Spalte. „Erhalten“ bedeutet, dass das Projekt ein bestätigtes Eingangsdatum veröffentlicht hat. „Kein datierter Eingang“ bedeutet, dass kein solches Datum verzeichnet ist, auch wenn das Projekt automatische Abrechnungen gemeldet hat. Die Auszahlungsbewertung kann auf Berichten von Nutzern beruhen. Ein Anbieter kann also „Auszahlungen kommen an“ zeigen, ohne dass ein datierter Eingang vorliegt.",
       "title": "Was diese Tabelle zeigt",
       "p1": "Jede Zeile zeigt die Auszahlungsbewertung aus dem Katalog, das Auszahlungsmedium oder die Methode und das letzte Prüfdatum. Einnahmen hängen stark vom Land und vom Anschluss ab. Typische Werte werden hier nicht genannt.",
       "p2": "Die Status-Einstufungen folgen der veröffentlichten <a href=\"{ratingsUrl}\">Bewertungsmethode</a>. Hast du eine aktuelle Auszahlungsbestätigung oder eine ausgebliebene Auszahlung zu melden? Teile sie in den <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -847,11 +847,11 @@
     },
     "projectPayout": {
       "verified": "Erhalten",
-      "unconfirmed": "Kein Eintrag"
+      "unconfirmed": "Kein datierter Eingang"
     },
     "table": {
       "projectPayout": "Auszahlung an CashPilotClub",
-      "caption": "Status der Auszahlungsprüfung für aktive CashPilotClub-Anbieter",
+      "caption": "Auszahlungsbewertungen und datierte Zahlungseingänge des Projekts für aktive CashPilotClub-Anbieter",
       "provider": "Anbieter",
       "status": "Auszahlungsbewertung",
       "asset": "Auszahlungswährung / -methode",

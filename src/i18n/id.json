@@ -828,10 +828,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: apakah masih membayar?",
-    "description": "Status verifikasi pembayaran, aset pembayaran, dan tanggal tinjauan untuk setiap penyedia aktif di katalog CashPilotClub.",
-    "lead": "Apakah suatu penyedia masih membayar? Halaman ini menampilkan status verifikasi pembayaran, jenis aset pembayaran, dan tanggal tinjauan dari katalog CashPilotClub. Tidak ada angka penghasilan pribadi atau jumlah dolar yang dipublikasikan di sini.",
+    "description": "Penilaian pembayaran, tanda terima bertanggal milik proyek, aset pembayaran, dan tanggal tinjauan untuk setiap penyedia aktif di katalog CashPilotClub.",
+    "lead": "Apakah suatu penyedia masih membayar? Halaman ini menampilkan penilaian pembayaran setiap penyedia dari katalog CashPilotClub, apakah proyek punya tanda terima bertanggal darinya, jenis aset pembayaran, dan tanggal tinjauan. Tidak ada angka penghasilan pribadi atau jumlah dolar yang dipublikasikan di sini.",
     "scope": {
-      "projectPayout": "“Pembayaran ke CashPilotClub” adalah kolom tersendiri. “Diterima” berarti proyek sendiri telah mengonfirmasi setidaknya satu pembayaran dari penyedia. “Tidak ada catatan” berarti proyek belum mencatat pembayaran apa pun. Penilaian pembayaran bisa didasarkan pada laporan pengguna, jadi penyedia bisa menampilkan “Pembayaran sampai” tanpa ada pembayaran ke proyek yang tercatat.",
+      "projectPayout": "“Pembayaran ke CashPilotClub” adalah kolom tersendiri. “Diterima” berarti proyek telah memublikasikan tanggal penerimaan yang terkonfirmasi. “Tidak ada tanda terima bertanggal” berarti tidak ada tanggal seperti itu yang tercantum, meskipun proyek telah melaporkan penyelesaian otomatis. Penilaian pembayaran bisa didasarkan pada laporan pengguna, jadi penyedia bisa menampilkan “Pembayaran sampai” tanpa tanda terima bertanggal.",
       "title": "Apa yang ditampilkan tabel ini",
       "p1": "Setiap baris menampilkan penilaian pembayaran dalam katalog, aset atau metode pembayaran, dan tanggal peninjauan terakhir. Penghasilan sangat bervariasi menurut negara dan koneksi, sehingga tidak pernah disebut sebagai hasil yang umum.",
       "p2": "Penilaian status mengikuti <a href=\"{ratingsUrl}\">metode peringkat</a> yang dipublikasikan. Punya konfirmasi pembayaran terbaru atau pembayaran yang tidak diterima untuk dilaporkan? Bagikan di <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -847,11 +847,11 @@
     },
     "projectPayout": {
       "verified": "Diterima",
-      "unconfirmed": "Tidak ada catatan"
+      "unconfirmed": "Tidak ada tanda terima bertanggal"
     },
     "table": {
       "projectPayout": "Pembayaran ke CashPilotClub",
-      "caption": "Status verifikasi pembayaran untuk penyedia CashPilotClub yang aktif",
+      "caption": "Penilaian pembayaran dan tanda terima bertanggal milik proyek untuk penyedia CashPilotClub yang aktif",
       "provider": "Penyedia",
       "status": "Penilaian pembayaran",
       "asset": "Aset / metode pembayaran",

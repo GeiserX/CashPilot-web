@@ -828,10 +828,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: betaalt het nog?",
-    "description": "Verificatiestatus van uitbetalingen, uitbetalingsmiddelen en beoordelingsdata voor elke actieve aanbieder in de catalogus van CashPilotClub.",
-    "lead": "Betaalt een aanbieder nog? Deze pagina toont de verificatiestatus van uitbetalingen, de soorten uitbetalingsmiddelen en de beoordelingsdata uit de catalogus van CashPilotClub. Er worden hier geen privé-inkomstencijfers of dollarbedragen gepubliceerd.",
+    "description": "Beoordelingen van uitbetalingen, gedateerde ontvangsten van het project, uitbetalingsmiddelen en beoordelingsdata voor elke actieve aanbieder in de catalogus van CashPilotClub.",
+    "lead": "Betaalt een aanbieder nog? Deze pagina toont de beoordeling van uitbetalingen van elke aanbieder uit de catalogus van CashPilotClub, of het project een gedateerde ontvangst van die aanbieder heeft, de soorten uitbetalingsmiddelen en de beoordelingsdata. Er worden hier geen privé-inkomstencijfers of dollarbedragen gepubliceerd.",
     "scope": {
-      "projectPayout": "‘Uitbetaling aan CashPilotClub’ is een aparte kolom. ‘Ontvangen’ betekent dat het project zelf ten minste één betaling van de aanbieder heeft bevestigd. ‘Geen vermelding’ betekent dat het project er nog geen heeft vastgelegd. De beoordeling van uitbetalingen kan op meldingen van gebruikers berusten, dus een aanbieder kan ‘Uitbetalingen komen aan’ tonen zonder dat er een betaling aan het project is vastgelegd.",
+      "projectPayout": "‘Uitbetaling aan CashPilotClub’ is een aparte kolom. ‘Ontvangen’ betekent dat het project een bevestigde ontvangstdatum heeft gepubliceerd. ‘Geen gedateerde ontvangst’ betekent dat er geen zulke datum vermeld staat, ook als het project automatische verrekeningen heeft gemeld. De beoordeling van uitbetalingen kan op meldingen van gebruikers berusten, dus een aanbieder kan ‘Uitbetalingen komen aan’ tonen zonder gedateerde ontvangst.",
       "title": "Wat deze tabel toont",
       "p1": "Elke rij toont de beoordeling van uitbetalingen in de catalogus, het uitbetaalmiddel of de methode, en de datum van de laatste controle. Inkomsten variëren sterk per land en verbinding en worden nooit als typisch opgegeven.",
       "p2": "De statusoordelen volgen de gepubliceerde <a href=\"{ratingsUrl}\">beoordelingsmethode</a>. Heb je een recente bevestiging van een uitbetaling of een gemiste uitbetaling te melden? Deel het in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -847,11 +847,11 @@
     },
     "projectPayout": {
       "verified": "Ontvangen",
-      "unconfirmed": "Geen vermelding"
+      "unconfirmed": "Geen gedateerde ontvangst"
     },
     "table": {
       "projectPayout": "Uitbetaling aan CashPilotClub",
-      "caption": "Verificatiestatus van uitbetalingen voor actieve aanbieders in CashPilotClub",
+      "caption": "Beoordelingen van uitbetalingen en gedateerde ontvangsten van het project voor actieve aanbieders in CashPilotClub",
       "provider": "Aanbieder",
       "status": "Beoordeling van uitbetalingen",
       "asset": "Uitbetalingsmiddel / -methode",
