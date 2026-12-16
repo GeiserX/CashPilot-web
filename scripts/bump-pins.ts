@@ -16,7 +16,7 @@
 // file can be the Desktop pin.
 import { readFileSync, writeFileSync, appendFileSync } from "node:fs";
 import { OWNER, REPOS, parseSha256Sums } from "../src/data/fetch";
-import { files, repo, composeUrl, composeView, desktopPin, releaseFile, type DesktopPin } from "../src/lib/links";
+import { files, repo, composeUrl, composeView, composeSumsUrl, COMPOSE_SUM_LINE, desktopPin, releaseFile, type DesktopPin } from "../src/lib/links";
 
 const PINS = "src/data/pins.json";
 type Pinned = "desktop" | "android" | "web";
@@ -123,7 +123,7 @@ async function text(url: string): Promise<string> {
 }
 
 /** Every URL the site links for this release, plus what the page reads from it. */
-async function linkedUrls(key: Pinned, tag: string, desktopRepo: string): Promise<{ urls: string[]; problems: string[] }> {
+export async function linkedUrls(key: Pinned, tag: string, desktopRepo: string): Promise<{ urls: string[]; problems: string[] }> {
   const problems: string[] = [];
   if (key === "desktop") {
     const names = [files.winInstaller, files.winPortable, files.mac, files.linux];
@@ -134,9 +134,12 @@ async function linkedUrls(key: Pinned, tag: string, desktopRepo: string): Promis
     return { urls, problems };
   }
   if (key === "android") return { urls: [`${repo.android}/releases/download/${tag}/${files.apk}`], problems };
-  // web: the compose file the install command downloads, its source view, and
-  // the two images it pulls.
-  const urls = [composeUrl(tag), composeView(tag)];
+  // web: the compose file the install command downloads, its source view, the
+  // SHA256SUMS the install command checks it against, and the two images it pulls.
+  const urls = [composeUrl(tag), composeView(tag), composeSumsUrl(tag)];
+  // The pasted install stops unless SHA256SUMS has the exact line its grep wants.
+  if (!new RegExp(COMPOSE_SUM_LINE, "m").test(await text(composeSumsUrl(tag))))
+    problems.push(`SHA256SUMS of ${tag} has no docker-compose.yml line in the form the install command checks`);
   const compose = await text(composeUrl(tag));
   for (const name of ["cashpilot", "cashpilot-worker"]) {
     const m = compose.match(new RegExp(`image:\\s*drumsergio/${name}:([^\\s"']+)`));

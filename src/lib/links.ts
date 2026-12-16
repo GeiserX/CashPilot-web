@@ -174,6 +174,13 @@ export const githubPrivacy = "https://docs.github.com/en/site-policy/privacy-pol
 export const composeUrl = (tag: string) => `${repo.web}/releases/download/${tag}/docker-compose.yml`;
 /** The same file, for the "read it first" link. */
 export const composeView = composeUrl;
+/** The checksum list a web release publishes beside its compose file. */
+export const composeSumsUrl = (tag: string) => `${repo.web}/releases/download/${tag}/SHA256SUMS`;
+/**
+ * The SHA256SUMS line the install command needs (an ERE for its grep, and a JS
+ * regex for bump-pins): lower-case hex, two spaces, no binary marker.
+ */
+export const COMPOSE_SUM_LINE = "^[0-9a-f]{64}  docker-compose[.]yml$";
 /**
  * Keep the shell in cashpilot for the token command. Verify the release asset
  * in a private directory before linking it into place without overwriting a
@@ -181,7 +188,7 @@ export const composeView = composeUrl;
  */
 export const composeInstall = (tag: string) => {
   const url = composeUrl(tag);
-  const sums = `${repo.web}/releases/download/${tag}/SHA256SUMS`;
+  const sums = composeSumsUrl(tag);
   return `mkdir -p cashpilot &&
 cd cashpilot &&
 (
@@ -195,7 +202,7 @@ cd cashpilot &&
   tmp=$(mktemp -d .install.XXXXXX) &&
   trap 'rm -rf "$tmp"' EXIT &&
   curl -fsSL --proto '=https' ${sums} -o "$tmp/SHA256SUMS" &&
-  grep -E '^[0-9a-f]{64}  docker-compose[.]yml$' "$tmp/SHA256SUMS" > "$tmp/check" &&
+  grep -E '${COMPOSE_SUM_LINE}' "$tmp/SHA256SUMS" > "$tmp/check" &&
   if [ ! -e docker-compose.yml ] && [ ! -L docker-compose.yml ]; then
     curl -fsSL --proto '=https' ${url} -o "$tmp/docker-compose.yml" &&
     (cd "$tmp" && check_compose < check) &&
