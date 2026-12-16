@@ -424,6 +424,7 @@
       "step1": "Lade die Compose-Datei herunter und starte CashPilotClub:",
       "step2": "Zeige das Setup-Token an:",
       "step3": "Öffne {url} und gib das Token ein. Der Einrichtungsassistent erledigt den Rest.",
+      "headless": "Auf einem Server oder Pi ohne Bildschirm lauscht das Dashboard nur auf diesem Gerät. Führe zuerst {cmd} auf deinem eigenen Computer aus, wie die <a href=\"{url}\">Anleitung</a> zeigt. Ersetze {host} durch deinen SSH-Benutzernamen und die Adresse deines Servers.",
       "viewSource": "Lade die Compose-Datei herunter, um sie vor dem Ausführen zu lesen",
       "images": "Die Compose-Datei legt die Images {ui} und {worker} fest.",
       "guide": "Vollständige Anleitung: Erste Schritte"

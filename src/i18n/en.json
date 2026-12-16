@@ -424,6 +424,7 @@
       "step1": "Download the compose file and start CashPilotClub:",
       "step2": "Show the setup token:",
       "step3": "Open {url} and enter the token. The setup wizard does the rest.",
+      "headless": "On a headless server or Pi, the dashboard listens only on that machine. Run {cmd} on your own computer first, as the <a href=\"{url}\">guide</a> shows. Replace {host} with your SSH username and server address.",
       "viewSource": "Download the compose file to read it before you run it",
       "images": "The compose file pins the images {ui} and {worker}.",
       "guide": "Full guide: Getting started"

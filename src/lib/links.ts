@@ -84,6 +84,8 @@ export function docsFor(locale: string) {
   return {
     home: `${base}/`,
     gettingStarted: `${base}/getting-started/`,
+    // "2. Open the dashboard": the SSH tunnel for a headless server, since the dashboard listens on loopback only.
+    headlessAccess: `${base}/getting-started/#2-open-the-dashboard`,
     incomeExport: `${base}/income-export/`,
     appStores: `${base}/app-stores/`,
     unraid: `${base}/app-stores/#unraid-community-applications`,
@@ -201,3 +203,9 @@ cd cashpilot &&
   docker compose -f docker-compose.yml up -d --pull missing
 )`;
 };
+/**
+ * The tunnel the getting-started guide gives for a headless server: the compose
+ * file publishes the dashboard on 127.0.0.1 only (CASHPILOT_BIND_ADDR).
+ */
+export const sshHost = "user@server.example";
+export const sshTunnel = `ssh -L 8080:localhost:8080 ${sshHost}`;

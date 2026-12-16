@@ -11,7 +11,7 @@ import Checksums from "./Checksums.astro";
 import PaidLinks from "./PaidLinks.astro";
 import type { Translator } from "../i18n";
 import { getData } from "../data";
-import { downloadsFor, files, docsFor, repo, composeInstall, composeView } from "../lib/links";
+import { downloadsFor, files, docsFor, repo, composeInstall, composeView, sshHost, sshTunnel } from "../lib/links";
 import { formatSize, bareVersion, OSES, type Os } from "../lib/catalog";
 
 
@@ -314,6 +314,14 @@ const checksumFiles: Record<string, string[]> = {
                 </li>
                 <li>
                   <p set:html={t("download.docker.step3", { url: "<code>http://localhost:8080</code>" })} />
+                  <p
+                    class="cmd-steps__src"
+                    set:html={t("download.docker.headless", {
+                      cmd: `<code dir="ltr">${sshTunnel}</code>`,
+                      host: `<code dir="ltr">${sshHost}</code>`,
+                      url: docs.headlessAccess,
+                    })}
+                  />
                 </li>
               </ol>
               <ul class="reqs">

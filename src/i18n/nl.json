@@ -424,6 +424,7 @@
       "step1": "Download het compose-bestand en start CashPilotClub:",
       "step2": "Toon het installatietoken:",
       "step3": "Open {url} en voer het token in. De installatiewizard doet de rest.",
+      "headless": "Op een server of Pi zonder scherm luistert het dashboard alleen op die machine. Voer eerst {cmd} uit op je eigen computer, zoals de <a href=\"{url}\">handleiding</a> laat zien. Vervang {host} door je SSH-gebruikersnaam en het adres van je server.",
       "viewSource": "Download het compose-bestand om het te lezen voordat je het uitvoert",
       "images": "Het compose-bestand legt de images {ui} en {worker} vast.",
       "guide": "Volledige handleiding: Aan de slag"

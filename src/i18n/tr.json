@@ -424,6 +424,7 @@
       "step1": "Compose dosyasını indirin ve CashPilotClub'ı başlatın:",
       "step2": "Kurulum token'ını görüntüleyin:",
       "step3": "{url} adresini açın ve token'ı girin. Gerisini kurulum sihirbazı halleder.",
+      "headless": "Ekransız bir sunucuda veya Pi'de panel yalnızca o makinede dinler. <a href=\"{url}\">Rehberde</a> gösterildiği gibi önce kendi bilgisayarınızda {cmd} komutunu çalıştırın. {host} yerine SSH kullanıcı adınızı ve sunucu adresinizi yazın.",
       "viewSource": "Çalıştırmadan önce okumak için compose dosyasını indirin",
       "images": "Compose dosyası imaj sürümlerini sabitler: {ui} ve {worker}.",
       "guide": "Tam rehber: Başlarken"
