@@ -473,7 +473,7 @@
           "title": "Birden çok makine",
           "text": "Tek bir panel ve her makinede bir worker çalıştırın. Her rakam makine bazında gösterilir.",
           "skills": "Docker Compose ve ev ağı bilgisi",
-          "tools": "Docker kurulu iki veya daha fazla makine"
+          "tools": "Panel için Docker kurulu bir makine, diğer her makinede Docker veya masaüstü uygulaması"
         }
       }
     },

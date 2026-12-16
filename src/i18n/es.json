@@ -473,7 +473,7 @@
           "title": "Varias máquinas",
           "text": "Ejecuta un panel y un worker en cada máquina. Todas las cifras se muestran por máquina.",
           "skills": "Docker Compose y tu red doméstica",
-          "tools": "Dos o más máquinas con Docker"
+          "tools": "Una máquina con Docker para el panel, y Docker o la app de escritorio en cada una de las demás"
         }
       }
     },

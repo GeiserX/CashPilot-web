@@ -473,7 +473,7 @@
           "title": "Beberapa mesin",
           "text": "Jalankan satu dasbor dan satu worker di setiap mesin. Setiap angka ditampilkan per mesin.",
           "skills": "Docker Compose dan jaringan rumah Anda",
-          "tools": "Dua mesin atau lebih dengan Docker"
+          "tools": "Satu mesin dengan Docker untuk dasbor, dan Docker atau aplikasi desktop di setiap mesin lainnya"
         }
       }
     },

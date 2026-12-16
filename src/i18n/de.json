@@ -473,7 +473,7 @@
           "title": "Mehrere Geräte",
           "text": "Betreibe ein Dashboard und auf jedem Gerät einen Worker. Jede Zahl wird pro Gerät angezeigt.",
           "skills": "Docker Compose und dein Heimnetz",
-          "tools": "Zwei oder mehr Geräte mit Docker"
+          "tools": "Ein Gerät mit Docker für das Dashboard und Docker oder die Desktop-App auf jedem weiteren"
         }
       }
     },
