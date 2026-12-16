@@ -824,10 +824,10 @@
   "pulse": {
     "title": "Sağlayıcı Nabzı",
     "metaTitle": "Sağlayıcı Nabzı: hâlâ ödüyor mu?",
-    "description": "CashPilotClub kataloğundaki her etkin sağlayıcı için ödeme doğrulama durumu, ödeme varlıkları ve inceleme tarihleri.",
-    "lead": "Bir sağlayıcı hâlâ ödüyor mu? Bu sayfa, CashPilotClub kataloğundaki ödeme doğrulama durumunu, ödeme varlık türlerini ve inceleme tarihlerini gösterir. Burada hiçbir özel kazanç rakamı veya dolar tutarı yayımlanmaz.",
+    "description": "CashPilotClub kataloğundaki her etkin sağlayıcı için ödeme değerlendirmeleri, projenin tarihli makbuzları, ödeme varlıkları ve inceleme tarihleri.",
+    "lead": "Bir sağlayıcı hâlâ ödüyor mu? Bu sayfa, CashPilotClub kataloğundaki her sağlayıcının ödeme değerlendirmesini, projenin o sağlayıcıdan tarihli bir makbuzu olup olmadığını, ödeme varlık türlerini ve inceleme tarihlerini gösterir. Burada hiçbir özel kazanç rakamı veya dolar tutarı yayımlanmaz.",
     "scope": {
-      "projectPayout": "“CashPilotClub’a ödeme” ayrı bir sütundur. “Alındı”, projenin kendisinin sağlayıcıdan en az bir ödemeyi teyit ettiği anlamına gelir. “Kayıt yok”, projenin henüz kayıtlı bir ödemesi olmadığı anlamına gelir. Ödeme değerlendirmesi kullanıcı bildirimlerine dayanabilir. Bu yüzden bir sağlayıcı, projeye kayıtlı bir ödeme olmadan da “Ödemeler geliyor” gösterebilir.",
+      "projectPayout": "“CashPilotClub’a ödeme” ayrı bir sütundur. “Alındı”, projenin onaylanmış bir alınma tarihi yayımladığı anlamına gelir. “Tarihli makbuz yok”, böyle bir tarihin listelenmediği anlamına gelir; proje otomatik ödemeler bildirmiş olsa bile. Ödeme değerlendirmesi kullanıcı bildirimlerine dayanabilir. Bu yüzden bir sağlayıcı, tarihli bir makbuz olmadan da “Ödemeler geliyor” gösterebilir.",
       "title": "Bu tablo neyi gösteriyor",
       "p1": "Her satır katalogdaki ödeme değerlendirmesini, ödeme varlığını veya yöntemini ve son inceleme tarihini gösterir. Kazanç ülkeye ve bağlantıya göre büyük farklılık gösterir ve tipik bir değer olarak sunulmaz.",
       "p2": "Durum kararları yayımlanmış <a href=\"{ratingsUrl}\">derecelendirme yöntemine</a> göre verilir. Bildirmek istediğiniz yakın tarihli bir ödeme onayı veya gecikmiş bir ödeme mi var? <a href=\"{discussionsUrl}\">GitHub Discussions</a> üzerinden paylaşın."
@@ -843,11 +843,11 @@
     },
     "projectPayout": {
       "verified": "Alındı",
-      "unconfirmed": "Kayıt yok"
+      "unconfirmed": "Tarihli makbuz yok"
     },
     "table": {
       "projectPayout": "CashPilotClub’a ödeme",
-      "caption": "Etkin CashPilotClub sağlayıcıları için ödeme doğrulama durumu",
+      "caption": "Etkin CashPilotClub sağlayıcıları için ödeme değerlendirmeleri ve projenin tarihli makbuzları",
       "provider": "Sağlayıcı",
       "status": "Ödeme değerlendirmesi",
       "asset": "Ödeme varlığı / yöntemi",

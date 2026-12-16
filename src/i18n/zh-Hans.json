@@ -824,10 +824,10 @@
   "pulse": {
     "title": "提供商动态",
     "metaTitle": "提供商动态：还在付款吗？",
-    "description": "CashPilotClub 目录中每个在线提供商的付款验证状态、付款资产和审核日期。",
-    "lead": "某个提供商还在付款吗？本页显示 CashPilotClub 目录中的付款验证状态、付款资产类型和审核日期。这里不公布任何私人收益数据或金额。",
+    "description": "CashPilotClub 目录中每个在线提供商的付款评级、项目注明日期的收款、付款资产和审核日期。",
+    "lead": "某个提供商还在付款吗？本页显示 CashPilotClub 目录中每个提供商的付款评级、项目是否有来自它的注明日期的收款、付款资产类型和审核日期。这里不公布任何私人收益数据或金额。",
     "scope": {
-      "projectPayout": "“向 CashPilotClub 付款”是单独的一列。“已收到”表示项目自己确认过至少收到该服务商的一笔付款。“暂无记录”表示项目还没有记录到付款。付款评级可能基于用户报告，因此即使没有向项目付款的记录，服务商也可能显示“付款能到账”。",
+      "projectPayout": "“向 CashPilotClub 付款”是单独的一列。“已收到”表示项目已公布经确认的收款日期。“无注明日期的收款”表示没有列出这样的日期，即使项目报告过自动结算。付款评级可能基于用户报告，因此即使没有注明日期的收款，服务商也可能显示“付款能到账”。",
       "title": "此表显示的内容",
       "p1": "每行显示目录中的付款评级、付款资产或方式，以及最近审核日期。收入因国家和网络连接而异，此处不会列出所谓的典型收入。",
       "p2": "状态结论遵循已公布的<a href=\"{ratingsUrl}\">评级方法</a>。有最近的付款确认或未收到的付款要报告？请在 <a href=\"{discussionsUrl}\">GitHub Discussions</a> 中分享。"
@@ -843,11 +843,11 @@
     },
     "projectPayout": {
       "verified": "已收到",
-      "unconfirmed": "暂无记录"
+      "unconfirmed": "无注明日期的收款"
     },
     "table": {
       "projectPayout": "向 CashPilotClub 付款",
-      "caption": "CashPilotClub 在线提供商的付款验证状态",
+      "caption": "CashPilotClub 在线提供商的付款评级和项目注明日期的收款",
       "provider": "提供商",
       "status": "付款评级",
       "asset": "付款资产 / 方式",

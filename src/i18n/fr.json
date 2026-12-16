@@ -824,10 +824,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse : paie-t-il toujours ?",
-    "description": "État de vérification des paiements, actifs de paiement et dates de révision pour chaque fournisseur actif du catalogue CashPilotClub.",
-    "lead": "Un fournisseur paie-t-il toujours ? Cette page indique l'état de vérification des paiements, les types d'actifs de paiement et les dates de révision issus du catalogue CashPilotClub. Aucun chiffre de gains privé ni aucun montant en dollars n'est publié ici.",
+    "description": "Notes des paiements, reçus datés du projet, actifs de paiement et dates de révision pour chaque fournisseur actif du catalogue CashPilotClub.",
+    "lead": "Un fournisseur paie-t-il toujours ? Cette page indique la note des paiements de chaque fournisseur dans le catalogue CashPilotClub, si le projet a un reçu daté de sa part, les types d'actifs de paiement et les dates de révision. Aucun chiffre de gains privé ni aucun montant en dollars n'est publié ici.",
     "scope": {
-      "projectPayout": "« Paiement à CashPilotClub » est une colonne distincte. « Reçu » signifie que le projet lui-même a confirmé au moins un paiement du fournisseur. « Aucune trace » signifie que le projet n’en a encore enregistré aucun. La note des paiements peut reposer sur des témoignages d’utilisateurs : un fournisseur peut donc afficher « Les paiements arrivent » sans aucun paiement au projet enregistré.",
+      "projectPayout": "« Paiement à CashPilotClub » est une colonne distincte. « Reçu » signifie que le projet a publié une date de réception confirmée. « Aucun reçu daté » signifie qu’aucune date de ce type n’est indiquée, même si le projet a signalé des règlements automatiques. La note des paiements peut reposer sur des témoignages d’utilisateurs : un fournisseur peut donc afficher « Les paiements arrivent » sans reçu daté.",
       "title": "Ce que montre ce tableau",
       "p1": "Chaque ligne affiche la note du catalogue sur les paiements, l’actif ou le mode de paiement et la date du dernier examen. Les revenus varient beaucoup selon le pays et la connexion. Aucun montant n’est présenté comme un revenu type.",
       "p2": "Les verdicts d'état suivent la <a href=\"{ratingsUrl}\">méthode de notation</a> publiée. Vous avez une confirmation de paiement récente ou un paiement manqué à signaler ? Partagez-le dans <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -843,11 +843,11 @@
     },
     "projectPayout": {
       "verified": "Reçu",
-      "unconfirmed": "Aucune trace"
+      "unconfirmed": "Aucun reçu daté"
     },
     "table": {
       "projectPayout": "Paiement à CashPilotClub",
-      "caption": "État de vérification des paiements des fournisseurs actifs de CashPilotClub",
+      "caption": "Notes des paiements et reçus datés du projet pour les fournisseurs actifs de CashPilotClub",
       "provider": "Fournisseur",
       "status": "Note des paiements",
       "asset": "Actif / méthode de paiement",

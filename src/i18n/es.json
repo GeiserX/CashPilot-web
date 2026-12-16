@@ -824,10 +824,10 @@
   "pulse": {
     "title": "Pulso de proveedores",
     "metaTitle": "Pulso de proveedores: ¿sigue pagando?",
-    "description": "Estado de verificación de pagos, activos de pago y fechas de revisión de cada proveedor activo del catálogo de CashPilotClub.",
-    "lead": "¿Sigue pagando un proveedor? Esta página muestra el estado de verificación de pagos, los tipos de activo de pago y las fechas de revisión del catálogo de CashPilotClub. Aquí no se publican cifras privadas de ganancias ni importes en dólares.",
+    "description": "Calificaciones de pagos, recibos fechados del proyecto, activos de pago y fechas de revisión de cada proveedor activo del catálogo de CashPilotClub.",
+    "lead": "¿Sigue pagando un proveedor? Esta página muestra la calificación de pagos de cada proveedor en el catálogo de CashPilotClub, si el proyecto tiene un recibo fechado suyo, los tipos de activo de pago y las fechas de revisión. Aquí no se publican cifras privadas de ganancias ni importes en dólares.",
     "scope": {
-      "projectPayout": "«Pago a CashPilotClub» es una columna aparte. «Recibido» significa que el propio proyecto ha confirmado al menos un pago del proveedor. «Sin registro» significa que el proyecto aún no tiene ninguno registrado. La calificación de pagos puede basarse en informes de usuarios, así que un proveedor puede mostrar «Los pagos llegan» sin ningún pago al proyecto registrado.",
+      "projectPayout": "«Pago a CashPilotClub» es una columna aparte. «Recibido» significa que el proyecto ha publicado una fecha de recepción confirmada. «Sin recibo fechado» significa que no figura ninguna fecha así, aunque el proyecto haya informado de liquidaciones automáticas. La calificación de pagos puede basarse en informes de usuarios, así que un proveedor puede mostrar «Los pagos llegan» sin un recibo fechado.",
       "title": "Qué muestra esta tabla",
       "p1": "Cada fila muestra la calificación de pagos del catálogo, el activo o método de pago y la fecha de la última revisión. Los ingresos varían mucho según el país y la conexión, y nunca se presentan como resultados típicos.",
       "p2": "Los veredictos de estado siguen el <a href=\"{ratingsUrl}\">método de calificación</a> publicado. ¿Tienes una confirmación de pago reciente o un pago no recibido que reportar? Compártelo en <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -843,11 +843,11 @@
     },
     "projectPayout": {
       "verified": "Recibido",
-      "unconfirmed": "Sin registro"
+      "unconfirmed": "Sin recibo fechado"
     },
     "table": {
       "projectPayout": "Pago a CashPilotClub",
-      "caption": "Estado de verificación de pagos de los proveedores activos de CashPilotClub",
+      "caption": "Calificaciones de pagos y recibos fechados del proyecto para los proveedores activos de CashPilotClub",
       "provider": "Proveedor",
       "status": "Calificación de pagos",
       "asset": "Activo / método de pago",

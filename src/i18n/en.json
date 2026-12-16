@@ -824,10 +824,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: does it still pay?",
-    "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilotClub catalog.",
-    "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilotClub catalog. No private earnings figures or dollar amounts are published here.",
+    "description": "Payout ratings, the project's dated receipts, payout assets and review dates for every live provider in the CashPilotClub catalog.",
+    "lead": "Does a provider still pay? This page shows each provider's payout rating from the CashPilotClub catalog, whether the project has a dated receipt from it, the payout asset types and the review dates. No private earnings figures or dollar amounts are published here.",
     "scope": {
-      "projectPayout": "\"Paid CashPilotClub\" is a separate column. \"Received\" means the project itself has confirmed at least one payment from the provider. \"No record\" means the project has none on record yet. The payout rating can rest on user reports, so a provider can show \"Payouts arrive\" with no payment to the project on record.",
+      "projectPayout": "\"Paid CashPilotClub\" is a separate column. \"Received\" means the project has published a confirmed receipt date. \"No dated receipt\" means no such date is listed, even if the project has reported automatic settlements. The payout rating can rest on user reports, so a provider can show \"Payouts arrive\" without a dated receipt.",
       "title": "What this table shows",
       "p1": "Each row shows the catalog payout rating, the payout asset or method, and the last review date. Earnings vary widely by country and connection and are never stated as typical.",
       "p2": "Status verdicts follow the published <a href=\"{ratingsUrl}\">rating method</a>. Have a recent payout confirmation or a missed payout to report? Share it in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -843,11 +843,11 @@
     },
     "projectPayout": {
       "verified": "Received",
-      "unconfirmed": "No record"
+      "unconfirmed": "No dated receipt"
     },
     "table": {
       "projectPayout": "Paid CashPilotClub",
-      "caption": "Payout verification status for live CashPilotClub providers",
+      "caption": "Payout ratings and the project's dated receipts for live CashPilotClub providers",
       "provider": "Provider",
       "status": "Payout rating",
       "asset": "Payout asset / method",
