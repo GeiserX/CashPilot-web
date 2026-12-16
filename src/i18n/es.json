@@ -960,7 +960,7 @@
         "fence": "Deja el aislamiento activado. En una instalación actualizada, actívalo desde la página de la flota.",
         "separate": "Ejecuta las apps en una máquina sin nada privado, y nunca en una red de trabajo.",
         "watch": "Vigila tu conexión. Si tu IP acaba en listas de bloqueo o tu proveedor se queja, para las apps de ancho de banda.",
-        "speed": "Cuenta con una conexión más lenta. Las apps de ancho de banda usan parte de tu subida y tu bajada. La respuesta a <a href=\"{slowUrl}\">¿Va a ralentizar mi conexión a internet?</a> explica cómo ver qué consume más y pararlo.",
+        "speed": "Las apps de ancho de banda pueden ralentizar tu conexión, porque usan parte de tu subida y tu bajada. La respuesta a <a href=\"{slowUrl}\">¿Va a ralentizar mi conexión a internet?</a> explica cómo ver qué consume más y pararlo.",
         "stop": "Para cada app desde el panel. <code>docker compose down</code> solo para CashPilotClub, y las apps que desplegó siguen funcionando."
       }
     },
