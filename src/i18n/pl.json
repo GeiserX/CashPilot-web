@@ -463,6 +463,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Uruchom powyższe polecenia Dockera na 64-bitowym Raspberry Pi OS.",
+          "prereq": "Najpierw zainstaluj Dockera z wtyczką Compose, jak opisują <a href=\"{url}\">wymagania</a>.",
           "skills": "Podstawy pracy w terminalu",
           "tools": "Pi 3, 4 lub 5 z Dockerem"
         },

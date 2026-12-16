@@ -55,7 +55,7 @@ const homelab = [
   { key: "unraid", url: docs.unraid, shop: "unraid" },
   { key: "truenas", url: docs.truenas },
   { key: "casaos", url: docs.casaos },
-  { key: "pi", url: docs.arm },
+  { key: "pi", url: docs.arm, prereq: docs.prerequisites },
   { key: "fleet", url: docs.fleet },
 ] as const;
 
@@ -351,6 +351,9 @@ const checksumFiles: Record<string, string[]> = {
                       <tr>
                         <th scope="row">
                           <a href={h.url}>{t(`download.homelab.items.${h.key}.title`)}</a>
+                          {"prereq" in h && (
+                            <span class="homelab__text" set:html={t(`download.homelab.items.${h.key}.prereq`, { url: h.prereq })} />
+                          )}
                           <span class="homelab__text">{t(`download.homelab.items.${h.key}.text`)}</span>
                           {"shop" in h && <PaidLinks t={t} shops={[h.shop]} lead="download.homelab.licence" />}
                         </th>

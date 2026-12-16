@@ -463,6 +463,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "รันคำสั่ง Docker ด้านบนบน Raspberry Pi OS แบบ 64 บิต",
+          "prereq": "ติดตั้ง Docker พร้อมปลั๊กอิน Compose ก่อน ตามที่<a href=\"{url}\">ข้อกำหนดเบื้องต้น</a>อธิบายไว้",
           "skills": "ใช้เทอร์มินัลขั้นพื้นฐาน",
           "tools": "Pi 3, 4 หรือ 5 ที่มี Docker"
         },

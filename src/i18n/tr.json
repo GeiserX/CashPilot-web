@@ -463,6 +463,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Yukarıdaki Docker komutlarını 64 bit Raspberry Pi OS üzerinde çalıştırın.",
+          "prereq": "Önce <a href=\"{url}\">ön koşullarda</a> anlatıldığı gibi Docker'ı Compose eklentisiyle kurun.",
           "skills": "Temel terminal kullanımı",
           "tools": "Docker kurulu bir Pi 3, 4 veya 5"
         },

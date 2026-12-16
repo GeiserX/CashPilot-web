@@ -463,6 +463,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "64ビット版 Raspberry Pi OS で、上の Docker コマンドを実行します。",
+          "prereq": "先に、<a href=\"{url}\">前提条件</a>のとおり Docker と Compose プラグインを用意してください。",
           "skills": "ターミナルの基本操作",
           "tools": "Docker を入れた Pi 3、4 または 5"
         },

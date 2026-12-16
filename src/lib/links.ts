@@ -86,6 +86,8 @@ export function docsFor(locale: string) {
     gettingStarted: `${base}/getting-started/`,
     // "2. Open the dashboard": the SSH tunnel for a headless server, since the dashboard listens on loopback only.
     headlessAccess: `${base}/getting-started/#2-open-the-dashboard`,
+    // Docker with the Compose plugin, its minimum version, and the RAM CashPilotClub needs.
+    prerequisites: `${base}/getting-started/#prerequisites`,
     incomeExport: `${base}/income-export/`,
     appStores: `${base}/app-stores/`,
     unraid: `${base}/app-stores/#unraid-community-applications`,

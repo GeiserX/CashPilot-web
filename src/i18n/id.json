@@ -463,6 +463,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Jalankan perintah Docker di atas di Raspberry Pi OS 64-bit.",
+          "prereq": "Siapkan dulu Docker dengan plugin Compose, seperti yang dijelaskan di <a href=\"{url}\">prasyarat</a>.",
           "skills": "Dasar-dasar memakai terminal",
           "tools": "Pi 3, 4, atau 5 dengan Docker"
         },
