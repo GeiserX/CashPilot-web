@@ -7,7 +7,7 @@ import JsonLd from "../../../components/JsonLd.astro";
 import { localeFromPath, localizedPath, useT } from "../../../i18n";
 import { getData } from "../../../data";
 import { CATEGORY_ORDER } from "../../../lib/catalog";
-import { SITE, docs, repo } from "../../../lib/links";
+import { SITE, docsFor, repo } from "../../../lib/links";
 import { EARNER_LOCALES, earnerCounts, earnerLocaleParams, grade, liveEarners, oneClick, referralFor, tracked, hasBonus } from "../../../lib/earners";
 import { earnerT, listOf } from "../../../lib/earners-copy";
 import { tr, trField } from "../../../lib/earners-i18n";
@@ -16,6 +16,7 @@ import overlap from "../../../data/rival-overlap.json";
 
 export const getStaticPaths = () => earnerLocaleParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 const e = earnerT(t.locale.code);
 const data = await getData();
 const live = liveEarners(data);

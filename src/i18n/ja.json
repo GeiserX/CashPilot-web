@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} のサービスを{groups}つのグループに分類",
       "count": "{count} サービス",
+      "countOne": "{count} サービス",
       "bandwidth": {
         "name": "帯域共有",
         "text": "使っていないインターネット帯域を、データ企業やプロキシ企業と共有します。"
@@ -130,6 +131,7 @@
       },
       "title": "アプリの画面",
       "lead": "デモデータを使った、アプリの実際の画面です。画面を選ぶと全体が表示されます。",
+      "screenHint": "横にスクロールすると画面全体を見られます。画像を選ぶと、フルサイズのファイルが開きます。",
       "fleet": {
         "title": "マシン一覧",
         "text": "すべてのマシン、そのシステム、最後に報告した時刻。報告が止まったマシンは赤く表示されます。",
@@ -194,7 +196,7 @@
       },
       "stop": {
         "title": "いつでも停止できる",
-        "text": "ワンクリックでサービスを停止または削除できます。CashPilotClub を完全に削除する方法もガイドで説明しています。"
+        "text": "ワンクリックでサービスを停止または削除できます。CashPilotClub を完全に削除する方法も<a href=\"{uninstallUrl}\">ガイド</a>で説明しています。"
       },
       "ratings": "すべてのプロバイダーに、同じ10の質問で A から F までの評価を付けています。各回答には出典へのリンクがあります。",
       "ratingsLink": "プロバイダーの評価を見る"
@@ -366,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "サーバー"
+        "hint": "サーバーまたは Raspberry Pi"
       }
     },
     "runtime": "サービスはコンテナで動きます。アプリは Docker と Podman のどちらでも動き、Docker が入っていない場合はセットアップウィザードがインストールを手伝います。",
@@ -424,6 +426,7 @@
       "step1": "compose ファイルをダウンロードして CashPilotClub を起動します：",
       "step2": "セットアップトークンを表示します：",
       "step3": "{url} を開いてトークンを入力します。残りはセットアップウィザードが行います。",
+      "headless": "画面のないサーバーや Pi では、ダッシュボードはそのマシン上でしか待ち受けません。先に自分のコンピューターで {cmd} を実行してください。手順は<a href=\"{url}\">ガイド</a>にあります。{host} は自分の SSH ユーザー名とサーバーのアドレスに置き換えてください。",
       "viewSource": "実行する前に compose ファイルをダウンロードして確認してください",
       "images": "compose ファイルではイメージ {ui} と {worker} を固定しています。",
       "guide": "詳しいガイド：はじめに"
@@ -462,6 +465,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "64ビット版 Raspberry Pi OS で、上の Docker コマンドを実行します。",
+          "prereq": "先に、<a href=\"{url}\">前提条件</a>のとおり Docker と Compose プラグインを用意してください。",
           "skills": "ターミナルの基本操作",
           "tools": "Docker を入れた Pi 3、4 または 5"
         },
@@ -469,7 +473,7 @@
           "title": "複数のマシン",
           "text": "ダッシュボードを1つ動かし、各マシンで worker を動かします。すべての数値がマシンごとに表示されます。",
           "skills": "Docker Compose とホームネットワークの知識",
-          "tools": "Docker を入れた2台以上のマシン"
+          "tools": "ダッシュボード用に Docker を入れたマシン1台と、ほかの各マシンに Docker またはデスクトップアプリ"
         }
       }
     },
@@ -824,10 +828,10 @@
   "pulse": {
     "title": "プロバイダーパルス",
     "metaTitle": "プロバイダーパルス：今も支払われているか？",
-    "description": "CashPilotClub のカタログに掲載中の全プロバイダーについて、支払いの検証状態、支払い資産、レビュー日を示します。",
-    "lead": "そのプロバイダーは今も支払っているでしょうか？このページでは、CashPilotClub のカタログに基づく支払いの検証状態、支払い資産の種類、レビュー日を示します。個人の収益額や金額は一切掲載していません。",
+    "description": "CashPilotClub のカタログに掲載中の全プロバイダーについて、支払い評価、プロジェクトの日付付き受領記録、支払い資産、レビュー日を示します。",
+    "lead": "そのプロバイダーは今も支払っているでしょうか？このページでは、CashPilotClub のカタログに基づく各プロバイダーの支払い評価、プロジェクトにそのプロバイダーからの日付付き受領記録があるかどうか、支払い資産の種類、レビュー日を示します。個人の収益額や金額は一切掲載していません。",
     "scope": {
-      "projectPayout": "CashPilotClub への支払いが確認済みの場合、プロジェクトはプロバイダーから少なくとも1回支払いを受け取ったことを確認しています。",
+      "projectPayout": "「CashPilotClub への支払い」は別の列です。「受領済み」は、プロジェクトが確認済みの受領日を公開していることを示します。「日付付きの受領記録なし」は、そのような日付が掲載されていないことを示します。プロジェクトが自動精算を報告している場合も同じです。支払い評価はユーザーの報告に基づく場合があるため、日付付きの受領記録がなくても「支払いが届く」と表示されることがあります。",
       "title": "この表に示す内容",
       "p1": "各行には、カタログの支払い評価、支払いの資産または方法、最終確認日が表示されます。収益は国や通信環境によって大きく異なるため、標準的な金額は示していません。",
       "p2": "状態の判定は、公開されている<a href=\"{ratingsUrl}\">評価方法</a>に従います。最近の支払いの確認や、支払いが届かなかった事例を報告したい場合は、<a href=\"{discussionsUrl}\">GitHub Discussions</a> で共有してください。"
@@ -836,20 +840,20 @@
       "label": "支払い状態の概要"
     },
     "status": {
-      "good": "支払いを確認済み",
+      "good": "支払いが届く",
       "fair": "遅延の報告あり",
       "poor": "問題の報告あり",
       "unknown": "未検証"
     },
     "projectPayout": {
       "verified": "受領済み",
-      "unconfirmed": "記録なし"
+      "unconfirmed": "日付付きの受領記録なし"
     },
     "table": {
       "projectPayout": "CashPilotClub への支払い",
-      "caption": "掲載中の CashPilotClub プロバイダーの支払い検証状態",
+      "caption": "掲載中の CashPilotClub プロバイダーの支払い評価とプロジェクトの日付付き受領記録",
       "provider": "プロバイダー",
-      "status": "支払い状態",
+      "status": "支払い評価",
       "asset": "支払い資産 / 方法",
       "checked": "最終確認日",
       "links": "リンク",
@@ -956,6 +960,7 @@
         "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
         "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
         "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
       }
     },

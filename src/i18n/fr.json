@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} services en {groups} groupes",
       "count": "{count} services",
+      "countOne": "{count} service",
       "bandwidth": {
         "name": "Partage de bande passante",
         "text": "Partagez la bande passante internet que vous n'utilisez pas avec des sociétés de données et de proxy."
@@ -130,6 +131,7 @@
       },
       "title": "Un coup d'œil à l'intérieur",
       "lead": "De vrais écrans des applications, avec des données de démonstration. Sélectionnez un écran pour le voir en entier.",
+      "screenHint": "Faites défiler sur le côté pour voir tout l’écran. Sélectionnez l’image pour ouvrir le fichier en taille réelle.",
       "fleet": {
         "title": "Parc",
         "text": "Chaque machine, son système et la date de son dernier signal. Une machine qui ne donne plus de nouvelles passe au rouge.",
@@ -194,7 +196,7 @@
       },
       "stop": {
         "title": "Arrêtez tout, à tout moment",
-        "text": "Un clic suffit pour arrêter ou supprimer un service. Un guide explique comment supprimer complètement CashPilotClub."
+        "text": "Un clic suffit pour arrêter ou supprimer un service. Un <a href=\"{uninstallUrl}\">guide</a> explique comment supprimer complètement CashPilotClub."
       },
       "ratings": "Chaque fournisseur reçoit une note de A à F sur les mêmes dix questions, et chaque réponse renvoie à sa source.",
       "ratingsLink": "Voir les notes des fournisseurs"
@@ -366,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Serveur"
+        "hint": "Serveur ou Raspberry Pi"
       }
     },
     "runtime": "Les services tournent dans des conteneurs. L'application fonctionne avec Docker ou Podman, et son assistant d'installation vous aide à installer Docker s'il manque.",
@@ -424,6 +426,7 @@
       "step1": "Téléchargez le fichier compose et démarrez CashPilotClub :",
       "step2": "Affichez le jeton de configuration :",
       "step3": "Ouvrez {url} et saisissez le jeton. L'assistant de configuration fait le reste.",
+      "headless": "Sur un serveur ou un Pi sans écran, le tableau de bord n'écoute que sur cette machine. Lancez d'abord {cmd} sur votre propre ordinateur, comme l'explique le <a href=\"{url}\">guide</a>. Remplacez {host} par votre nom d’utilisateur SSH et l’adresse de votre serveur.",
       "viewSource": "Téléchargez le fichier compose pour le lire avant de l'exécuter",
       "images": "Le fichier compose fixe les images {ui} et {worker}.",
       "guide": "Guide complet : bien démarrer"
@@ -462,6 +465,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Lancez les commandes Docker ci-dessus sur Raspberry Pi OS 64 bits.",
+          "prereq": "Installez d'abord Docker avec le plugin Compose, comme l'indiquent les <a href=\"{url}\">prérequis</a>.",
           "skills": "Bases du terminal",
           "tools": "Un Pi 3, 4 ou 5 avec Docker"
         },
@@ -469,7 +473,7 @@
           "title": "Plusieurs machines",
           "text": "Lancez un tableau de bord, et un worker sur chaque machine. Chaque chiffre s'affiche par machine.",
           "skills": "Docker Compose et votre réseau domestique",
-          "tools": "Au moins deux machines avec Docker"
+          "tools": "Une machine avec Docker pour le tableau de bord, et Docker ou l’application de bureau sur chacune des autres"
         }
       }
     },
@@ -824,10 +828,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse : paie-t-il toujours ?",
-    "description": "État de vérification des paiements, actifs de paiement et dates de révision pour chaque fournisseur actif du catalogue CashPilotClub.",
-    "lead": "Un fournisseur paie-t-il toujours ? Cette page indique l'état de vérification des paiements, les types d'actifs de paiement et les dates de révision issus du catalogue CashPilotClub. Aucun chiffre de gains privé ni aucun montant en dollars n'est publié ici.",
+    "description": "Notes des paiements, reçus datés du projet, actifs de paiement et dates de révision pour chaque fournisseur actif du catalogue CashPilotClub.",
+    "lead": "Un fournisseur paie-t-il toujours ? Cette page indique la note des paiements de chaque fournisseur dans le catalogue CashPilotClub, si le projet a un reçu daté de sa part, les types d'actifs de paiement et les dates de révision. Aucun chiffre de gains privé ni aucun montant en dollars n'est publié ici.",
     "scope": {
-      "projectPayout": "Un paiement vérifié à CashPilotClub signifie que le projet a confirmé avoir reçu au moins un paiement du fournisseur.",
+      "projectPayout": "« Paiement à CashPilotClub » est une colonne distincte. « Reçu » signifie que le projet a publié une date de réception confirmée. « Aucun reçu daté » signifie qu’aucune date de ce type n’est indiquée, même si le projet a signalé des règlements automatiques. La note des paiements peut reposer sur des témoignages d’utilisateurs : un fournisseur peut donc afficher « Les paiements arrivent » sans reçu daté.",
       "title": "Ce que montre ce tableau",
       "p1": "Chaque ligne affiche la note du catalogue sur les paiements, l’actif ou le mode de paiement et la date du dernier examen. Les revenus varient beaucoup selon le pays et la connexion. Aucun montant n’est présenté comme un revenu type.",
       "p2": "Les verdicts d'état suivent la <a href=\"{ratingsUrl}\">méthode de notation</a> publiée. Vous avez une confirmation de paiement récente ou un paiement manqué à signaler ? Partagez-le dans <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -836,20 +840,20 @@
       "label": "Résumé de l'état des paiements"
     },
     "status": {
-      "good": "Paiements vérifiés",
+      "good": "Les paiements arrivent",
       "fair": "Retards signalés",
       "poor": "Problèmes signalés",
       "unknown": "Non vérifié"
     },
     "projectPayout": {
       "verified": "Reçu",
-      "unconfirmed": "Aucune trace"
+      "unconfirmed": "Aucun reçu daté"
     },
     "table": {
       "projectPayout": "Paiement à CashPilotClub",
-      "caption": "État de vérification des paiements des fournisseurs actifs de CashPilotClub",
+      "caption": "Notes des paiements et reçus datés du projet pour les fournisseurs actifs de CashPilotClub",
       "provider": "Fournisseur",
-      "status": "État des paiements",
+      "status": "Note des paiements",
       "asset": "Actif / méthode de paiement",
       "checked": "Dernier examen",
       "links": "Liens",
@@ -956,6 +960,7 @@
         "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
         "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
         "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
       }
     },

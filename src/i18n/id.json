@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} layanan dalam {groups} kelompok",
       "count": "{count} layanan",
+      "countOne": "{count} layanan",
       "bandwidth": {
         "name": "Berbagi bandwidth",
         "text": "Bagikan bandwidth internet yang tidak Anda pakai kepada perusahaan data dan proxy."
@@ -130,6 +131,7 @@
       },
       "title": "Intip isinya",
       "lead": "Tampilan asli dari aplikasi, dengan data demo. Pilih salah satu tampilan untuk melihatnya secara penuh.",
+      "screenHint": "Gulir ke samping untuk melihat seluruh layar. Pilih gambar untuk membuka file dalam ukuran penuh.",
       "fleet": {
         "title": "Fleet",
         "text": "Setiap mesin, sistemnya, dan kapan terakhir kali melapor. Mesin yang berhenti melapor akan berubah merah.",
@@ -194,7 +196,7 @@
       },
       "stop": {
         "title": "Hentikan apa saja kapan saja",
-        "text": "Cukup satu klik untuk menghentikan atau menghapus layanan. Ada panduan cara menghapus CashPilotClub sepenuhnya."
+        "text": "Cukup satu klik untuk menghentikan atau menghapus layanan. Ada <a href=\"{uninstallUrl}\">panduan</a> cara menghapus CashPilotClub sepenuhnya."
       },
       "ratings": "Setiap penyedia mendapat nilai A sampai F berdasarkan sepuluh pertanyaan yang sama, dan setiap jawaban menautkan ke sumbernya.",
       "ratingsLink": "Lihat nilai penyedia"
@@ -366,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Server"
+        "hint": "Server atau Raspberry Pi"
       }
     },
     "runtime": "Layanan berjalan di container. Aplikasi ini bekerja dengan Docker atau Podman, dan wizard penyiapannya membantu Anda memasang Docker jika belum ada.",
@@ -424,6 +426,7 @@
       "step1": "Unduh file compose lalu jalankan CashPilotClub:",
       "step2": "Tampilkan token penyiapan:",
       "step3": "Buka {url} lalu masukkan token. Wizard penyiapan akan mengurus sisanya.",
+      "headless": "Di server atau Pi tanpa layar, dasbor hanya mendengarkan di mesin itu. Jalankan dulu {cmd} di komputer Anda sendiri, seperti yang ditunjukkan <a href=\"{url}\">panduan</a>. Ganti {host} dengan nama pengguna SSH dan alamat server Anda.",
       "viewSource": "Unduh file compose untuk membacanya sebelum Anda menjalankannya",
       "images": "File compose memakai versi tetap image {ui} dan {worker}.",
       "guide": "Panduan lengkap: Memulai"
@@ -462,6 +465,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Jalankan perintah Docker di atas di Raspberry Pi OS 64-bit.",
+          "prereq": "Siapkan dulu Docker dengan plugin Compose, seperti yang dijelaskan di <a href=\"{url}\">prasyarat</a>.",
           "skills": "Dasar-dasar memakai terminal",
           "tools": "Pi 3, 4, atau 5 dengan Docker"
         },
@@ -469,7 +473,7 @@
           "title": "Beberapa mesin",
           "text": "Jalankan satu dasbor dan satu worker di setiap mesin. Setiap angka ditampilkan per mesin.",
           "skills": "Docker Compose dan jaringan rumah Anda",
-          "tools": "Dua mesin atau lebih dengan Docker"
+          "tools": "Satu mesin dengan Docker untuk dasbor, dan Docker atau aplikasi desktop di setiap mesin lainnya"
         }
       }
     },
@@ -824,10 +828,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: apakah masih membayar?",
-    "description": "Status verifikasi pembayaran, aset pembayaran, dan tanggal tinjauan untuk setiap penyedia aktif di katalog CashPilotClub.",
-    "lead": "Apakah suatu penyedia masih membayar? Halaman ini menampilkan status verifikasi pembayaran, jenis aset pembayaran, dan tanggal tinjauan dari katalog CashPilotClub. Tidak ada angka penghasilan pribadi atau jumlah dolar yang dipublikasikan di sini.",
+    "description": "Penilaian pembayaran, tanda terima bertanggal milik proyek, aset pembayaran, dan tanggal tinjauan untuk setiap penyedia aktif di katalog CashPilotClub.",
+    "lead": "Apakah suatu penyedia masih membayar? Halaman ini menampilkan penilaian pembayaran setiap penyedia dari katalog CashPilotClub, apakah proyek punya tanda terima bertanggal darinya, jenis aset pembayaran, dan tanggal tinjauan. Tidak ada angka penghasilan pribadi atau jumlah dolar yang dipublikasikan di sini.",
     "scope": {
-      "projectPayout": "Pembayaran terverifikasi ke CashPilotClub berarti proyek telah mengonfirmasi penerimaan setidaknya satu pembayaran dari penyedia.",
+      "projectPayout": "“Pembayaran ke CashPilotClub” adalah kolom tersendiri. “Diterima” berarti proyek telah memublikasikan tanggal penerimaan yang terkonfirmasi. “Tidak ada tanda terima bertanggal” berarti tidak ada tanggal seperti itu yang tercantum, meskipun proyek telah melaporkan penyelesaian otomatis. Penilaian pembayaran bisa didasarkan pada laporan pengguna, jadi penyedia bisa menampilkan “Pembayaran sampai” tanpa tanda terima bertanggal.",
       "title": "Apa yang ditampilkan tabel ini",
       "p1": "Setiap baris menampilkan penilaian pembayaran dalam katalog, aset atau metode pembayaran, dan tanggal peninjauan terakhir. Penghasilan sangat bervariasi menurut negara dan koneksi, sehingga tidak pernah disebut sebagai hasil yang umum.",
       "p2": "Penilaian status mengikuti <a href=\"{ratingsUrl}\">metode peringkat</a> yang dipublikasikan. Punya konfirmasi pembayaran terbaru atau pembayaran yang tidak diterima untuk dilaporkan? Bagikan di <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -836,20 +840,20 @@
       "label": "Ringkasan status pembayaran"
     },
     "status": {
-      "good": "Terverifikasi membayar",
+      "good": "Pembayaran sampai",
       "fair": "Keterlambatan dilaporkan",
       "poor": "Masalah dilaporkan",
       "unknown": "Belum terverifikasi"
     },
     "projectPayout": {
       "verified": "Diterima",
-      "unconfirmed": "Tidak ada catatan"
+      "unconfirmed": "Tidak ada tanda terima bertanggal"
     },
     "table": {
       "projectPayout": "Pembayaran ke CashPilotClub",
-      "caption": "Status verifikasi pembayaran untuk penyedia CashPilotClub yang aktif",
+      "caption": "Penilaian pembayaran dan tanda terima bertanggal milik proyek untuk penyedia CashPilotClub yang aktif",
       "provider": "Penyedia",
-      "status": "Status pembayaran",
+      "status": "Penilaian pembayaran",
       "asset": "Aset / metode pembayaran",
       "checked": "Terakhir ditinjau",
       "links": "Tautan",
@@ -956,6 +960,7 @@
         "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
         "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
         "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
       }
     },

@@ -6,7 +6,7 @@ import Disclosure from "../../components/Disclosure.astro";
 import TypedCode from "../../components/TypedCode.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isLive, isReferral } from "../../data";
-import { docs } from "../../lib/links";
+import { docsFor } from "../../lib/links";
 import { CATEGORY_ORDER, categoryIcon } from "../../lib/catalog";
 import { catalogText } from "../../lib/catalog-text";
 import { allLinked, notices } from "../../lib/shops";
@@ -14,6 +14,7 @@ import { hasBonus } from "../../lib/earners";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 const data = await getData();
 const referrals = data.services.filter((s) => isLive(s) && isReferral(s));
 // A catalog "Nothing extra" is no bonus: the cell stays empty rather than say so.

@@ -11,7 +11,7 @@ import Checksums from "./Checksums.astro";
 import PaidLinks from "./PaidLinks.astro";
 import type { Translator } from "../i18n";
 import { getData } from "../data";
-import { downloadsFor, files, docs, repo, composeUrl, composeView } from "../lib/links";
+import { downloadsFor, files, docsFor, repo, composeInstall, composeView, sshHost, sshTunnel } from "../lib/links";
 import { formatSize, bareVersion, OSES, type Os } from "../lib/catalog";
 
 
@@ -20,6 +20,7 @@ interface Props {
   os?: Os;
 }
 const { t, os } = Astro.props;
+const docs = docsFor(t.locale.code);
 const data = await getData();
 const loc = t.locale.code;
 
@@ -47,14 +48,14 @@ const shown: readonly Os[] = os ? [os] : OSES;
 const route = os ? `/download/${os}/` : "/download/";
 const title = os ? t(`download.${os}.metaTitle`) : t("download.metaTitle");
 const tag = web.tag;
-const composeCmd = `curl -fsSLO ${composeUrl(tag)}\ndocker compose up -d`;
+const composeCmd = composeInstall(tag);
 const tokenCmd = `docker compose logs cashpilot-ui | grep -i "setup token"`;
 
 const homelab = [
   { key: "unraid", url: docs.unraid, shop: "unraid" },
   { key: "truenas", url: docs.truenas },
   { key: "casaos", url: docs.casaos },
-  { key: "pi", url: docs.arm },
+  { key: "pi", url: docs.arm, prereq: docs.prerequisites },
   { key: "fleet", url: docs.fleet },
 ] as const;
 
@@ -90,35 +91,39 @@ const checksumFiles: Record<string, string[]> = {
           <ul class="paths__grid">
             {(
               [
-                ["desktop", "/download/", true],
+                // The desktop downloads are on this page: its heading leads to the system picker.
+                ["desktop", "#systems", true],
                 ["server", "/download/docker/", false],
                 ["android", "/download/android/", false],
               ] as const
-            ).map(([k, href, rec]) => (
-              <li class:list={["path", { "path--rec": rec }]}>
-                <h3>
-                  {rec ? t(`download.paths.${k}.title`) : <a href={t.href(href)}>{t(`download.paths.${k}.title`)}</a>}
-                  {rec && <span class="path__badge">{t("download.paths.recommended")}</span>}
-                </h3>
-                <p>{t(`download.paths.${k}.text`)}</p>
-                <dl>
-                  <div>
-                    <dt>{t("download.paths.skills")}</dt>
-                    <dd>{t(`download.paths.${k}.skills`)}</dd>
-                  </div>
-                  <div>
-                    <dt>{t("download.paths.tools")}</dt>
-                    <dd>{t(`download.paths.${k}.tools`)}</dd>
-                  </div>
-                </dl>
-              </li>
-            ))}
+            ).map(([k, target, rec]) => {
+              const href = target.startsWith("#") ? target : t.href(target);
+              return (
+                <li class:list={["path", { "path--rec": rec }]}>
+                  <h3>
+                    <a href={href}>{t(`download.paths.${k}.title`)}</a>
+                    {rec && <span class="path__badge">{t("download.paths.recommended")}</span>}
+                  </h3>
+                  <p>{t(`download.paths.${k}.text`)}</p>
+                  <dl>
+                    <div>
+                      <dt>{t("download.paths.skills")}</dt>
+                      <dd>{t(`download.paths.${k}.skills`)}</dd>
+                    </div>
+                    <div>
+                      <dt>{t("download.paths.tools")}</dt>
+                      <dd>{t(`download.paths.${k}.tools`)}</dd>
+                    </div>
+                  </dl>
+                </li>
+              );
+            })}
           </ul>
         </section>
       )
     }
 
-    <nav class="picker" aria-label={t("download.pickerLabel")}>
+    <nav class="picker" id="systems" aria-label={t("download.pickerLabel")}>
       <p class="picker__label" aria-hidden="true">{t("download.otherSystems")}</p>
       <ul class="tiles">
         {
@@ -313,6 +318,14 @@ const checksumFiles: Record<string, string[]> = {
                 </li>
                 <li>
                   <p set:html={t("download.docker.step3", { url: "<code>http://localhost:8080</code>" })} />
+                  <p
+                    class="cmd-steps__src"
+                    set:html={t("download.docker.headless", {
+                      cmd: `<code dir="ltr">${sshTunnel}</code>`,
+                      host: `<code dir="ltr">${sshHost}</code>`,
+                      url: docs.headlessAccess,
+                    })}
+                  />
                 </li>
               </ol>
               <ul class="reqs">
@@ -342,6 +355,9 @@ const checksumFiles: Record<string, string[]> = {
                       <tr>
                         <th scope="row">
                           <a href={h.url}>{t(`download.homelab.items.${h.key}.title`)}</a>
+                          {"prereq" in h && (
+                            <span class="homelab__text" set:html={t(`download.homelab.items.${h.key}.prereq`, { url: h.prereq })} />
+                          )}
                           <span class="homelab__text">{t(`download.homelab.items.${h.key}.text`)}</span>
                           {"shop" in h && <PaidLinks t={t} shops={[h.shop]} lead="download.homelab.licence" />}
                         </th>

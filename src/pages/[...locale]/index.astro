@@ -1,6 +1,4 @@
 ---
-import { getImage } from "astro:assets";
-import type { ImageMetadata } from "astro";
 import Base from "../../layouts/Base.astro";
 import Icon from "../../components/Icon.astro";
 import PlatformIcon from "../../components/PlatformIcon.astro";
@@ -13,26 +11,22 @@ import HowItWorks from "../../components/HowItWorks.astro";
 import Tour from "../../components/Tour.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isLive, isReferral, type Service } from "../../data";
-import { docs, repo, rivals, feeds } from "../../lib/links";
+import { docsFor, repo, rivals, feeds } from "../../lib/links";
 import { CATEGORY_ORDER, FEATURED } from "../../lib/catalog";
 
 import heroImg from "../../assets/shots/hero.png";
 import heroMobileImg from "../../assets/shots/hero-mobile.png";
-import fleetImg from "../../assets/shots/fleet.png";
 import fleetCrop from "../../assets/shots/fleet-crop.png";
-import catalogImg from "../../assets/shots/catalog.png";
 import catalogCrop from "../../assets/shots/catalog-crop.png";
-import payoutsImg from "../../assets/shots/payouts.png";
 import payoutsCrop from "../../assets/shots/payouts-crop.png";
-import desktopImg from "../../assets/shots/desktop-dashboard.png";
 import desktopCrop from "../../assets/shots/desktop-crop.png";
-import androidImg from "../../assets/shots/android-home.png";
 import androidCrop from "../../assets/shots/android-crop.png";
 import { catalogText } from "../../lib/catalog-text";
 
 export const getStaticPaths = () => localeParams();
 
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 const data = await getData();
 const live = data.services.filter(isLive);
 
@@ -60,15 +54,12 @@ const platforms = [
   { key: "pi", href: "/download/docker/" },
 ] as const;
 
-// Each tour crop links to the whole screen as a webp, so no lightbox script is needed.
-const fullUrl = async (img: ImageMetadata) => (await getImage({ src: img, format: "webp" })).src;
+// Each tour crop links to its screen's page (/screens/<key>/), which shows the whole screen.
 const tour = [
-  { key: "fleet", crop: fleetCrop, full: await fullUrl(fleetImg), title: "localhost:8080/fleet" },
-  { key: "catalog", crop: catalogCrop, full: await fullUrl(catalogImg), title: "localhost:8080/catalog" },
-  { key: "payouts", crop: payoutsCrop, full: await fullUrl(payoutsImg), title: "localhost:8080/payouts" },
+  { key: "fleet", crop: fleetCrop, title: "localhost:8080/fleet" },
+  { key: "catalog", crop: catalogCrop, title: "localhost:8080/catalog" },
+  { key: "payouts", crop: payoutsCrop, title: "localhost:8080/payouts" },
 ] as const;
-const desktopFull = await fullUrl(desktopImg);
-const androidFull = await fullUrl(androidImg);
 
 // Comparison facts, checked on 2026-12-09 against each project's repository.
 // Sources for every cell: docs/comparison.md and docs/security.md in the
@@ -208,8 +199,8 @@ const faqVars = {
     <Tour
       t={t}
       web={tour}
-      desktop={{ key: "desktop", crop: desktopCrop, full: desktopFull }}
-      android={{ key: "android", crop: androidCrop, full: androidFull }}
+      desktop={{ key: "desktop", crop: desktopCrop }}
+      android={{ key: "android", crop: androidCrop }}
     />
   </section>
 
@@ -258,7 +249,7 @@ const faqVars = {
                 </span>
                 <div>
                   <h3>{t(`home.control.${k}.title`)}</h3>
-                  <p set:html={t(`home.control.${k}.text`, { securityUrl: docs.homeSecurity })} />
+                  <p set:html={t(`home.control.${k}.text`, { securityUrl: docs.homeSecurity, uninstallUrl: docs.uninstall })} />
                 </div>
               </li>
             ))
@@ -395,7 +386,7 @@ const faqVars = {
       <div class="faq">
         {
           t.keys("home.faq.items").map((k) => (
-            <details class="faq__item">
+            <details class="faq__item" id={`faq-${k}`}>
               <summary>
                 <span class="faq__q">{t(`home.faq.items.${k}.q`)}</span>
                 <Icon name="chevron" class="faq__chev" />
@@ -481,6 +472,24 @@ const faqVars = {
     </div>
   </section>
 </Base>
+
+<script>
+  // A link to a question, such as /#faq-slow from "Is this a botnet?", opens its answer.
+  // A malformed fragment (/#bad%) cannot name a question: skip it, so the
+  // listener still registers and later fragments still open.
+  const openFromHash = () => {
+    let id: string;
+    try {
+      id = decodeURIComponent(location.hash.slice(1));
+    } catch {
+      return;
+    }
+    const item = id ? document.getElementById(id)?.closest("details.faq__item") : null;
+    if (item instanceof HTMLDetailsElement) item.open = true;
+  };
+  openFromHash();
+  addEventListener("hashchange", openFromHash);
+</script>
 
 <style>
   /* Option 3: Fuller Hero Visual Redesign — subtle architectural grid + dual-tone

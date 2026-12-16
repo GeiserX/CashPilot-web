@@ -7,6 +7,7 @@ import pins from "./pins.json";
 import { LOCALES, DEFAULT_LOCALE } from "../i18n/locales";
 import { toEarnerDetail, type EarnerDetail } from "../lib/earner-detail";
 import { desktopRelease, files, releaseFile } from "../lib/links";
+import { PAYOUTS_DOC, projectPayoutSlugs } from "../lib/project-payouts";
 
 export const OWNER = "GeiserX";
 export const REPOS = {
@@ -114,6 +115,8 @@ export interface SiteData {
   collectors: string[];
   /** Secure VM placement per slug, from CashPilot Desktop. A slug not listed is never offered there. */
   secureVm: Record<string, SecureVm>;
+  /** Slugs of the providers that paid the project: the confirmed receipts in CashPilot's docs/research/our-payouts.md. */
+  projectPayouts: string[];
 }
 
 const TIMEOUT_MS = 20_000;
@@ -429,6 +432,9 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
       )
     : undefined;
   const images = web ? await attempt("compose images", () => fetchImages(web.tag)) : undefined;
+  // A network failure can use the local snapshot. An invalid published record must stop the build.
+  const record = catalog ? await attempt("project payouts", () => raw(REPOS.web, "main", PAYOUTS_DOC)) : undefined;
+  const projectPayouts = catalog && record !== undefined ? projectPayoutSlugs(record, catalog.services) : undefined;
   // A 404 means "not published yet", which is an answer, not a failure.
   const agentsDoc = await attempt("docs for-ai-agents", async () => {
     const res = await fetch(AGENTS_DOC_URL, { method: "HEAD", signal: AbortSignal.timeout(TIMEOUT_MS) });
@@ -454,5 +460,6 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
   if (ratingRules) out.ratingRules = ratingRules;
   if (collectors) out.collectors = collectors;
   if (secureVm) out.secureVm = secureVm;
+  if (projectPayouts) out.projectPayouts = projectPayouts;
   return out;
 }

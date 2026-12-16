@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} services in {groups} groups",
       "count": "{count} services",
+      "countOne": "{count} service",
       "bandwidth": {
         "name": "Bandwidth sharing",
         "text": "Share the internet bandwidth you do not use with data and proxy companies."
@@ -130,6 +131,7 @@
       },
       "title": "A look inside",
       "lead": "Real screens from the apps, with demo data. Select a screen to see all of it.",
+      "screenHint": "Scroll sideways to see the whole screen. Select the image to open the full-size file.",
       "fleet": {
         "title": "Fleet",
         "text": "Every machine, its system, and when it last reported. A machine that stops reporting turns red.",
@@ -194,7 +196,7 @@
       },
       "stop": {
         "title": "Stop anything at any time",
-        "text": "One click stops or removes a service. A guide shows how to remove CashPilotClub completely."
+        "text": "One click stops or removes a service. A <a href=\"{uninstallUrl}\">guide</a> shows how to remove CashPilotClub completely."
       },
       "ratings": "Every provider gets a grade from A to F on the same ten questions, and each answer links to its source.",
       "ratingsLink": "See the provider grades"
@@ -366,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Server"
+        "hint": "Server or Raspberry Pi"
       }
     },
     "runtime": "The services run in containers. The app works with Docker or Podman, and its setup wizard helps you install Docker if it is missing.",
@@ -424,6 +426,7 @@
       "step1": "Download the compose file and start CashPilotClub:",
       "step2": "Show the setup token:",
       "step3": "Open {url} and enter the token. The setup wizard does the rest.",
+      "headless": "On a headless server or Pi, the dashboard listens only on that machine. Run {cmd} on your own computer first, as the <a href=\"{url}\">guide</a> shows. Replace {host} with your SSH username and server address.",
       "viewSource": "Download the compose file to read it before you run it",
       "images": "The compose file pins the images {ui} and {worker}.",
       "guide": "Full guide: Getting started"
@@ -462,6 +465,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Run the Docker commands above on the 64-bit Raspberry Pi OS.",
+          "prereq": "First set up Docker with the Compose plugin, as the <a href=\"{url}\">prerequisites</a> describe.",
           "skills": "Basic terminal use",
           "tools": "A Pi 3, 4 or 5 with Docker"
         },
@@ -469,7 +473,7 @@
           "title": "Several machines",
           "text": "Run one dashboard and a worker on each machine. Every figure shows per machine.",
           "skills": "Docker Compose and your home network",
-          "tools": "Two or more machines with Docker"
+          "tools": "One machine with Docker for the dashboard, and Docker or the desktop app on each of the others"
         }
       }
     },
@@ -824,10 +828,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: does it still pay?",
-    "description": "Payout verification status, payout assets and review dates for every live provider in the CashPilotClub catalog.",
-    "lead": "Does a provider still pay? This page shows payout verification status, payout asset types and review dates from the CashPilotClub catalog. No private earnings figures or dollar amounts are published here.",
+    "description": "Payout ratings, the project's dated receipts, payout assets and review dates for every live provider in the CashPilotClub catalog.",
+    "lead": "Does a provider still pay? This page shows each provider's payout rating from the CashPilotClub catalog, whether the project has a dated receipt from it, the payout asset types and the review dates. No private earnings figures or dollar amounts are published here.",
     "scope": {
-      "projectPayout": "A verified CashPilotClub payout means the project has confirmed receiving at least one payment from the provider.",
+      "projectPayout": "\"Paid CashPilotClub\" is a separate column. \"Received\" means the project has published a confirmed receipt date. \"No dated receipt\" means no such date is listed, even if the project has reported automatic settlements. The payout rating can rest on user reports, so a provider can show \"Payouts arrive\" without a dated receipt.",
       "title": "What this table shows",
       "p1": "Each row shows the catalog payout rating, the payout asset or method, and the last review date. Earnings vary widely by country and connection and are never stated as typical.",
       "p2": "Status verdicts follow the published <a href=\"{ratingsUrl}\">rating method</a>. Have a recent payout confirmation or a missed payout to report? Share it in <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -836,20 +840,20 @@
       "label": "Payout status summary"
     },
     "status": {
-      "good": "Verified paying",
+      "good": "Payouts arrive",
       "fair": "Delays reported",
       "poor": "Issues reported",
       "unknown": "Unverified"
     },
     "projectPayout": {
       "verified": "Received",
-      "unconfirmed": "No record"
+      "unconfirmed": "No dated receipt"
     },
     "table": {
       "projectPayout": "Paid CashPilotClub",
-      "caption": "Payout verification status for live CashPilotClub providers",
+      "caption": "Payout ratings and the project's dated receipts for live CashPilotClub providers",
       "provider": "Provider",
-      "status": "Payout status",
+      "status": "Payout rating",
       "asset": "Payout asset / method",
       "checked": "Last reviewed",
       "links": "Links",
@@ -956,6 +960,7 @@
         "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
         "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
         "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
       }
     },
