@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "Para lo que quieras, cuando quieras",
-        "text": "Con un clic paras o eliminas un servicio. Una guía explica cómo desinstalar CashPilotClub por completo."
+        "text": "Con un clic paras o eliminas un servicio. Una <a href=\"{uninstallUrl}\">guía</a> explica cómo desinstalar CashPilotClub por completo."
       },
       "ratings": "Cada proveedor recibe una nota de la A a la F con las mismas diez preguntas, y cada respuesta enlaza a su fuente.",
       "ratingsLink": "Ver las notas de los proveedores"

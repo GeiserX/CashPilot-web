@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "Dừng bất cứ thứ gì, bất cứ lúc nào",
-        "text": "Chỉ một cú nhấp là dừng hoặc gỡ được một dịch vụ. Có hướng dẫn cách gỡ CashPilotClub hoàn toàn."
+        "text": "Chỉ một cú nhấp là dừng hoặc gỡ được một dịch vụ. Có <a href=\"{uninstallUrl}\">hướng dẫn</a> cách gỡ CashPilotClub hoàn toàn."
       },
       "ratings": "Mỗi nhà cung cấp được chấm điểm từ A đến F theo cùng mười câu hỏi, và mỗi câu trả lời đều dẫn tới nguồn của nó.",
       "ratingsLink": "Xem điểm của các nhà cung cấp"

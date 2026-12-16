@@ -88,6 +88,7 @@ export function docsFor(locale: string) {
     headlessAccess: `${base}/getting-started/#2-open-the-dashboard`,
     // Docker with the Compose plugin, its minimum version, and the RAM CashPilotClub needs.
     prerequisites: `${base}/getting-started/#prerequisites`,
+    uninstall: `${base}/uninstall/`,
     incomeExport: `${base}/income-export/`,
     appStores: `${base}/app-stores/`,
     unraid: `${base}/app-stores/#unraid-community-applications`,

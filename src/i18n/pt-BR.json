@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "Pare qualquer coisa a qualquer momento",
-        "text": "Com um clique, você para ou remove um serviço. Um guia mostra como remover o CashPilotClub por completo."
+        "text": "Com um clique, você para ou remove um serviço. Um <a href=\"{uninstallUrl}\">guia</a> mostra como remover o CashPilotClub por completo."
       },
       "ratings": "Cada provedor recebe uma nota de A a F com as mesmas dez perguntas, e cada resposta tem um link para a fonte.",
       "ratingsLink": "Ver as notas dos provedores"

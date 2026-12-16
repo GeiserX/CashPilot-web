@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "Hentikan apa saja kapan saja",
-        "text": "Cukup satu klik untuk menghentikan atau menghapus layanan. Ada panduan cara menghapus CashPilotClub sepenuhnya."
+        "text": "Cukup satu klik untuk menghentikan atau menghapus layanan. Ada <a href=\"{uninstallUrl}\">panduan</a> cara menghapus CashPilotClub sepenuhnya."
       },
       "ratings": "Setiap penyedia mendapat nilai A sampai F berdasarkan sepuluh pertanyaan yang sama, dan setiap jawaban menautkan ke sumbernya.",
       "ratingsLink": "Lihat nilai penyedia"

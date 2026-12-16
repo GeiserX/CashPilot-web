@@ -194,7 +194,7 @@
       },
       "stop": {
         "title": "Ferma tutto quando vuoi",
-        "text": "Con un clic fermi o rimuovi un servizio. Una guida spiega come rimuovere completamente CashPilotClub."
+        "text": "Con un clic fermi o rimuovi un servizio. Una <a href=\"{uninstallUrl}\">guida</a> spiega come rimuovere completamente CashPilotClub."
       },
       "ratings": "Ogni fornitore riceve un voto da A a F sulle stesse dieci domande, e ogni risposta rimanda alla sua fonte.",
       "ratingsLink": "Vedi i voti dei fornitori"
