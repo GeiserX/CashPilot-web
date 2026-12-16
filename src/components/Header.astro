@@ -23,7 +23,10 @@ const { t, route, stars, locales } = Astro.props;
     </a>
     <nav class="site-nav" aria-label={t("nav.main")}>
       <a class="site-nav__link site-nav__security" href={t.href("/security/")}>{t("nav.security")}</a>
-      <a class="site-nav__link site-nav__docs" href={docs.home}>{t("nav.docs")}</a>
+      <a class="site-nav__link site-nav__docs" href={docs.home}>
+        <Icon name="book" />
+        <span class="site-nav__docs-label">{t("nav.docs")}</span>
+      </a>
       <a class="site-nav__link site-nav__gh" href={repo.web}>
         <PlatformIcon name="github" />
         <span class="site-nav__gh-label">{t("nav.github")}</span>
@@ -94,7 +97,8 @@ const { t, route, stars, locales } = Astro.props;
     color: var(--text);
     background: var(--surface-2);
   }
-  .site-nav__link :global(.platform-icon) {
+  .site-nav__link :global(.platform-icon),
+  .site-nav__docs :global(.icon) {
     width: 1.1rem;
     height: 1.1rem;
   }
@@ -131,9 +135,17 @@ const { t, route, stars, locales } = Astro.props;
     .site-header__inner {
       gap: 0.5rem;
     }
-    .site-nav__docs,
     .site-nav__stars {
       display: none;
+    }
+    /* A phone keeps the link to the manual as an icon; its name stays for screen readers. */
+    .site-nav__docs-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
     }
     .brand__name {
       font-size: 1.05rem;
@@ -159,6 +171,16 @@ const { t, route, stars, locales } = Astro.props;
       overflow: hidden;
       clip: rect(0 0 0 0);
       white-space: nowrap;
+    }
+  }
+  /* Room for the Docs icon beside GitHub, the language picker and Download on
+     360 px phones. */
+  @media (max-width: 380px) {
+    .site-nav__link {
+      padding-inline: 0.4rem;
+    }
+    .brand__name {
+      font-size: 0.95rem;
     }
   }
   @media (max-width: 340px) {
