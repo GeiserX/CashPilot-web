@@ -14949,5 +14949,14 @@
       "windows": false,
       "refused": null
     }
-  }
+  },
+  "projectPayouts": [
+    "bytelixir",
+    "earnapp",
+    "honeygain",
+    "iproyal",
+    "packetstream",
+    "repocket",
+    "traffmonetizer"
+  ]
 }
