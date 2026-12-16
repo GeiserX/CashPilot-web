@@ -827,7 +827,7 @@
     "description": "Stato di verifica dei pagamenti, asset di pagamento e date di revisione per ogni fornitore attivo nel catalogo di CashPilotClub.",
     "lead": "Un fornitore paga ancora? Questa pagina mostra lo stato di verifica dei pagamenti, i tipi di asset di pagamento e le date di revisione dal catalogo di CashPilotClub. Qui non vengono pubblicati dati privati sui guadagni né importi in dollari.",
     "scope": {
-      "projectPayout": "Un pagamento verificato a CashPilotClub significa che il progetto ha confermato di aver ricevuto almeno un pagamento dal fornitore.",
+      "projectPayout": "«Pagamento a CashPilotClub» è una colonna a parte. «Ricevuto» significa che il progetto stesso ha confermato almeno un pagamento dal fornitore. «Nessun dato» significa che il progetto non ne ha ancora registrato nessuno. La valutazione dei pagamenti può basarsi sulle segnalazioni degli utenti, quindi un fornitore può mostrare «I pagamenti arrivano» senza alcun pagamento al progetto registrato.",
       "title": "Cosa mostra questa tabella",
       "p1": "Ogni riga mostra la valutazione dei pagamenti del catalogo, l’asset o il metodo di pagamento e la data dell’ultima verifica. I guadagni variano molto in base al paese e alla connessione e non sono mai presentati come tipici.",
       "p2": "I giudizi sullo stato seguono il <a href=\"{ratingsUrl}\">metodo di valutazione</a> pubblicato. Hai una conferma di pagamento recente o un pagamento mancato da segnalare? Condividilo nelle <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -836,7 +836,7 @@
       "label": "Riepilogo dello stato dei pagamenti"
     },
     "status": {
-      "good": "Pagamenti verificati",
+      "good": "I pagamenti arrivano",
       "fair": "Ritardi segnalati",
       "poor": "Problemi segnalati",
       "unknown": "Non verificato"
@@ -849,7 +849,7 @@
       "projectPayout": "Pagamento a CashPilotClub",
       "caption": "Stato di verifica dei pagamenti per i fornitori CashPilotClub attivi",
       "provider": "Fornitore",
-      "status": "Stato del pagamento",
+      "status": "Valutazione dei pagamenti",
       "asset": "Asset / metodo di pagamento",
       "checked": "Ultima revisione",
       "links": "Link",
