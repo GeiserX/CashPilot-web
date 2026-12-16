@@ -6,53 +6,58 @@
 /** The published page, relative to the root of GeiserX/CashPilot. */
 export const PAYOUTS_DOC = "docs/research/our-payouts.md";
 
-const RECEIPT_COLUMN = "Confirmed receipt";
-const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+const headers = ["Provider", "Method", "Requested", "Confirmed receipt", "Time or outcome"];
 
-const cells = (line: string) =>
-  line
-    .trim()
-    .replace(/^\|/, "")
-    .replace(/\|$/, "")
-    .split("|")
-    .map((c) => c.trim());
-
-/** Provider names, as the page writes them, that have at least one confirmed receipt. */
-export function confirmedReceipts(markdown: string): string[] {
-  const lines = markdown.split("\n");
-  const head = lines.findIndex((l) => l.trim().startsWith("|") && cells(l).includes(RECEIPT_COLUMN));
-  if (head < 0) throw new Error(`${PAYOUTS_DOC} has no table with a "${RECEIPT_COLUMN}" column`);
-  const columns = cells(lines[head]!);
-  const provider = columns.indexOf("Provider");
-  const receipt = columns.indexOf(RECEIPT_COLUMN);
-  if (provider < 0) throw new Error(`${PAYOUTS_DOC}: the "${RECEIPT_COLUMN}" table has no "Provider" column`);
-  const names: string[] = [];
-  // Skip the header and its |---| line; the table ends at the first line that is not a row.
-  for (const line of lines.slice(head + 2)) {
-    if (!line.trim().startsWith("|")) break;
-    const row = cells(line);
-    if (ISO_DATE.test(row[receipt] ?? "") && row[provider]) names.push(row[provider]!);
-  }
-  return [...new Set(names)];
+function cells(line: string, number: number): string[] {
+  const row = line.slice(1, -1).split("|").map((s) => s.trim());
+  if (!line.startsWith("|") || !line.endsWith("|") || row.length !== headers.length || row.some((s) => !s))
+    throw new Error(`${PAYOUTS_DOC}:${number}: expected five nonempty cells (${headers.join(", ")})`);
+  return row;
 }
 
-const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+function isDate(value: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || value.startsWith("0000")) return false;
+  const date = new Date(value);
+  // Date normalizes e.g. February 31 into March. Require an exact round trip.
+  return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value;
+}
 
-/**
- * The catalog slugs of the providers with a confirmed receipt. The page names a
- * provider by its display name, sometimes with its company in brackets
- * ("Pawns.app (IPRoyal)"), so either part may match a catalog slug or name. A
- * receipt that matches no catalog service throws, so a renamed provider fails
- * the build instead of quietly showing "No record".
- */
+// The record includes company names for these two providers. Match the whole
+// label so an unrelated provider in parentheses cannot claim a receipt.
+const aliases = new Map([
+  ["Pawns.app (IPRoyal)", "iproyal"],
+  ["MystNodes (Mysterium)", "mysterium"],
+]);
+
+/** Only the first table is a receipt record. Support tickets are in a later section. */
 export function projectPayoutSlugs(markdown: string, services: { slug: string; name: string }[]): string[] {
-  const keys = services.map((s) => ({ slug: s.slug, keys: new Set([norm(s.slug), norm(s.name)]) }));
+  const lines = markdown.split("\n").map((line) => line.trim());
+  const head = lines.findIndex((line) => line.startsWith("|"));
+  if (head < 0 || cells(lines[head]!, head + 1).some((cell, i) => cell !== headers[i]))
+    throw new Error(`${PAYOUTS_DOC}: expected headers ${headers.join(", ")}`);
+  if (cells(lines[head + 1] ?? "", head + 2).some((cell) => !/^:?-{3,}:?$/.test(cell)))
+    throw new Error(`${PAYOUTS_DOC}:${head + 2}: invalid table separator`);
+
   const slugs = new Set<string>();
-  for (const name of confirmedReceipts(markdown)) {
-    const parts = [name.replace(/\([^)]*\)/g, ""), ...[...name.matchAll(/\(([^)]*)\)/g)].map((m) => m[1]!)].map(norm).filter(Boolean);
-    const hit = keys.find((k) => parts.some((p) => k.keys.has(p)));
-    if (!hit) throw new Error(`${PAYOUTS_DOC} confirms a payout from "${name}", which matches no catalog service`);
-    slugs.add(hit.slug);
+  let i = head + 2;
+  for (; i < lines.length && lines[i]; i++) {
+    const row = cells(lines[i]!, i + 1);
+    const provider = row[0]!;
+    const label = aliases.get(provider) ?? provider;
+    const matches = services.filter((s) => s.slug === label || s.name === label);
+    if (matches.length !== 1)
+      throw new Error(`${PAYOUTS_DOC}:${i + 1}: expected one catalog match for "${provider}"`);
+    for (const column of [2, 3]) {
+      const value = row[column]!;
+      if (value !== "—" && !isDate(value))
+        throw new Error(`${PAYOUTS_DOC}:${i + 1}: invalid ${headers[column]} for ${provider}: "${value}"`);
+    }
+    if (row[3] !== "—") slugs.add(matches[0]!.slug);
   }
+  if (i === head + 2) throw new Error(`${PAYOUTS_DOC}: empty receipts table`);
+  // A stray blank line must not silently discard the rest of the table.
+  while (i < lines.length && !lines[i]) i++;
+  if (i < lines.length && !lines[i]!.startsWith("## "))
+    throw new Error(`${PAYOUTS_DOC}:${i + 1}: unexpected content after receipts`);
   return [...slugs].sort();
 }

@@ -60,7 +60,35 @@ describe("Provider Pulse: providers that paid the project", () => {
     expect(() => projectPayoutSlugs("# Our own payouts\n\nNothing here.\n", services)).toThrow(/Confirmed receipt/);
   });
 
-  test("the offline snapshot carries the published receipts, so an offline build shows Honeygain as paid", () => {
-    expect((snapshot as { projectPayouts?: string[] }).projectPayouts).toContain("honeygain");
+  test.each([
+    ["wrong header", PUBLISHED.replace("Time or outcome", "Amount")],
+    ["reordered headers", PUBLISHED.replace("Requested | Confirmed receipt", "Confirmed receipt | Requested")],
+    ["broken separator", PUBLISHED.replace("|---|", "|oops|")],
+    ["missing separator", PUBLISHED.replace("|---|---|---|---|---|\n", "")],
+    ["empty table", PUBLISHED.split("| EarnApp")[0]!],
+    ["short row", PUBLISHED.replace("| PayPal |", "|")],
+    ["extra cell", PUBLISHED.replace("| PayPal |", "| PayPal | extra |")],
+    ["interrupted table", PUBLISHED.replace("| Honeygain", "\n| Honeygain")],
+    ["missing leading pipe", PUBLISHED.replace("| Honeygain", "Honeygain")],
+    ["empty provider", PUBLISHED.replace("| Honeygain |", "| |")],
+    ["unknown unconfirmed provider", PUBLISHED.replace("ProxyBase", "Unknown")],
+    ["conflicting names", PUBLISHED.replace("Honeygain", "Honeygain (EarnApp)")],
+    ["formatted dates", PUBLISHED.replace(/(2026-10-30|2026-12-02) \| About 1 day/g, "**$1** | About 1 day")],
+    ["empty receipt", PUBLISHED.replace("| — |", "|  |")],
+    ["unknown marker", PUBLISHED.replace("| — |", "| pending |")],
+    ["impossible receipt", PUBLISHED.replace("| — | The dashboard", "| 2026-02-31 | The dashboard")],
+    ["invalid leap day", PUBLISHED.replace("2026-12-02", "2026-02-29")],
+    ["invalid request", PUBLISHED.replace("2026-12-01", "2026-13-01")],
+  ])("rejects %s instead of publishing partial or invented receipts", (_, markdown) => {
+    expect(() => projectPayoutSlugs(markdown, services)).toThrow(/our-payouts.md/);
+  });
+
+  test("accepts a real leap day", () => {
+    const md = PUBLISHED.replace("| — | The dashboard", "| 2028-02-29 | The dashboard");
+    expect(projectPayoutSlugs(md, services)).toContain("proxybase");
+  });
+
+  test("the offline snapshot matches all published receipts", () => {
+    expect(snapshot.projectPayouts).toEqual(projectPayoutSlugs(PUBLISHED, services));
   });
 });

@@ -432,10 +432,9 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
       )
     : undefined;
   const images = web ? await attempt("compose images", () => fetchImages(web.tag)) : undefined;
-  // The receipts name providers, so they are matched against the catalog they came with.
-  const projectPayouts = catalog
-    ? await attempt("project payouts", async () => projectPayoutSlugs(await raw(REPOS.web, "main", PAYOUTS_DOC), catalog.services))
-    : undefined;
+  // A network failure can use the local snapshot. An invalid published record must stop the build.
+  const record = catalog ? await attempt("project payouts", () => raw(REPOS.web, "main", PAYOUTS_DOC)) : undefined;
+  const projectPayouts = catalog && record !== undefined ? projectPayoutSlugs(record, catalog.services) : undefined;
   // A 404 means "not published yet", which is an answer, not a failure.
   const agentsDoc = await attempt("docs for-ai-agents", async () => {
     const res = await fetch(AGENTS_DOC_URL, { method: "HEAD", signal: AbortSignal.timeout(TIMEOUT_MS) });
