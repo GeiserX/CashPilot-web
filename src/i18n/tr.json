@@ -89,6 +89,7 @@
     "categories": {
       "title": "{groups} grupta {count} hizmet",
       "count": "{count} hizmet",
+      "countOne": "{count} hizmet",
       "bandwidth": {
         "name": "Bant genişliği paylaşımı",
         "text": "Kullanmadığınız internet bant genişliğini veri ve proxy şirketleriyle paylaşın."
@@ -130,6 +131,7 @@
       },
       "title": "İçeriden bir bakış",
       "lead": "Uygulamalardan gerçek ekranlar, demo verilerle. Tamamını görmek için bir ekran seçin.",
+      "screenHint": "Ekranın tamamını görmek için yana kaydırın. Dosyayı tam boyutta açmak için görseli seçin.",
       "fleet": {
         "title": "Makineler",
         "text": "Her makine, sistemi ve en son ne zaman rapor verdiği. Rapor vermeyi bırakan makine kırmızıya döner.",
@@ -194,7 +196,7 @@
       },
       "stop": {
         "title": "İstediğiniz zaman durdurun",
-        "text": "Tek tıkla bir hizmeti durdurabilir veya kaldırabilirsiniz. Bir rehber, CashPilotClub'ı tamamen nasıl kaldıracağınızı gösterir."
+        "text": "Tek tıkla bir hizmeti durdurabilir veya kaldırabilirsiniz. Bir <a href=\"{uninstallUrl}\">rehber</a>, CashPilotClub'ı tamamen nasıl kaldıracağınızı gösterir."
       },
       "ratings": "Her sağlayıcı aynı on soruya göre A'dan F'ye bir not alır ve her yanıt kaynağına bağlantı verir.",
       "ratingsLink": "Sağlayıcı notlarını görün"
@@ -366,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Sunucu"
+        "hint": "Sunucu veya Raspberry Pi"
       }
     },
     "runtime": "Hizmetler konteynerlerde çalışır. Uygulama Docker veya Podman ile çalışır. Docker yüklü değilse kurulum sihirbazı kurmanıza yardımcı olur.",
@@ -424,6 +426,7 @@
       "step1": "Compose dosyasını indirin ve CashPilotClub'ı başlatın:",
       "step2": "Kurulum token'ını görüntüleyin:",
       "step3": "{url} adresini açın ve token'ı girin. Gerisini kurulum sihirbazı halleder.",
+      "headless": "Ekransız bir sunucuda veya Pi'de panel yalnızca o makinede dinler. <a href=\"{url}\">Rehberde</a> gösterildiği gibi önce kendi bilgisayarınızda {cmd} komutunu çalıştırın. {host} yerine SSH kullanıcı adınızı ve sunucu adresinizi yazın.",
       "viewSource": "Çalıştırmadan önce okumak için compose dosyasını indirin",
       "images": "Compose dosyası imaj sürümlerini sabitler: {ui} ve {worker}.",
       "guide": "Tam rehber: Başlarken"
@@ -462,6 +465,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Yukarıdaki Docker komutlarını 64 bit Raspberry Pi OS üzerinde çalıştırın.",
+          "prereq": "Önce <a href=\"{url}\">ön koşullarda</a> anlatıldığı gibi Docker'ı Compose eklentisiyle kurun.",
           "skills": "Temel terminal kullanımı",
           "tools": "Docker kurulu bir Pi 3, 4 veya 5"
         },
@@ -469,7 +473,7 @@
           "title": "Birden çok makine",
           "text": "Tek bir panel ve her makinede bir worker çalıştırın. Her rakam makine bazında gösterilir.",
           "skills": "Docker Compose ve ev ağı bilgisi",
-          "tools": "Docker kurulu iki veya daha fazla makine"
+          "tools": "Panel için Docker kurulu bir makine, diğer her makinede Docker veya masaüstü uygulaması"
         }
       }
     },
@@ -824,10 +828,10 @@
   "pulse": {
     "title": "Sağlayıcı Nabzı",
     "metaTitle": "Sağlayıcı Nabzı: hâlâ ödüyor mu?",
-    "description": "CashPilotClub kataloğundaki her etkin sağlayıcı için ödeme doğrulama durumu, ödeme varlıkları ve inceleme tarihleri.",
-    "lead": "Bir sağlayıcı hâlâ ödüyor mu? Bu sayfa, CashPilotClub kataloğundaki ödeme doğrulama durumunu, ödeme varlık türlerini ve inceleme tarihlerini gösterir. Burada hiçbir özel kazanç rakamı veya dolar tutarı yayımlanmaz.",
+    "description": "CashPilotClub kataloğundaki her etkin sağlayıcı için ödeme değerlendirmeleri, projenin tarihli makbuzları, ödeme varlıkları ve inceleme tarihleri.",
+    "lead": "Bir sağlayıcı hâlâ ödüyor mu? Bu sayfa, CashPilotClub kataloğundaki her sağlayıcının ödeme değerlendirmesini, projenin o sağlayıcıdan tarihli bir makbuzu olup olmadığını, ödeme varlık türlerini ve inceleme tarihlerini gösterir. Burada hiçbir özel kazanç rakamı veya dolar tutarı yayımlanmaz.",
     "scope": {
-      "projectPayout": "CashPilotClub’a yapılan bir ödemenin doğrulanması, projenin sağlayıcıdan en az bir ödeme aldığını teyit ettiği anlamına gelir.",
+      "projectPayout": "“CashPilotClub’a ödeme” ayrı bir sütundur. “Alındı”, projenin onaylanmış bir alınma tarihi yayımladığı anlamına gelir. “Tarihli makbuz yok”, böyle bir tarihin listelenmediği anlamına gelir; proje otomatik ödemeler bildirmiş olsa bile. Ödeme değerlendirmesi kullanıcı bildirimlerine dayanabilir. Bu yüzden bir sağlayıcı, tarihli bir makbuz olmadan da “Ödemeler geliyor” gösterebilir.",
       "title": "Bu tablo neyi gösteriyor",
       "p1": "Her satır katalogdaki ödeme değerlendirmesini, ödeme varlığını veya yöntemini ve son inceleme tarihini gösterir. Kazanç ülkeye ve bağlantıya göre büyük farklılık gösterir ve tipik bir değer olarak sunulmaz.",
       "p2": "Durum kararları yayımlanmış <a href=\"{ratingsUrl}\">derecelendirme yöntemine</a> göre verilir. Bildirmek istediğiniz yakın tarihli bir ödeme onayı veya gecikmiş bir ödeme mi var? <a href=\"{discussionsUrl}\">GitHub Discussions</a> üzerinden paylaşın."
@@ -836,20 +840,20 @@
       "label": "Ödeme durumu özeti"
     },
     "status": {
-      "good": "Ödediği doğrulandı",
+      "good": "Ödemeler geliyor",
       "fair": "Gecikme bildirildi",
       "poor": "Sorun bildirildi",
       "unknown": "Doğrulanmadı"
     },
     "projectPayout": {
       "verified": "Alındı",
-      "unconfirmed": "Kayıt yok"
+      "unconfirmed": "Tarihli makbuz yok"
     },
     "table": {
       "projectPayout": "CashPilotClub’a ödeme",
-      "caption": "Etkin CashPilotClub sağlayıcıları için ödeme doğrulama durumu",
+      "caption": "Etkin CashPilotClub sağlayıcıları için ödeme değerlendirmeleri ve projenin tarihli makbuzları",
       "provider": "Sağlayıcı",
-      "status": "Ödeme durumu",
+      "status": "Ödeme değerlendirmesi",
       "asset": "Ödeme varlığı / yöntemi",
       "checked": "Son inceleme",
       "links": "Bağlantılar",
@@ -956,6 +960,7 @@
         "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
         "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
         "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
       }
     },

@@ -15,8 +15,8 @@
 // server releases), those are skipped: only a release with a CashPilot-Desktop-*
 // file can be the Desktop pin.
 import { readFileSync, writeFileSync, appendFileSync } from "node:fs";
-import { OWNER, REPOS, parseSha256Sums } from "../src/data/fetch";
-import { files, repo, composeUrl, composeView, desktopPin, releaseFile, type DesktopPin } from "../src/lib/links";
+import { OWNER, REPOS, composeSumProblems, parseSha256Sums } from "../src/data/fetch";
+import { files, repo, composeUrl, composeView, composeSumsUrl, desktopPin, releaseFile, type DesktopPin } from "../src/lib/links";
 
 const PINS = "src/data/pins.json";
 type Pinned = "desktop" | "android" | "web";
@@ -123,7 +123,7 @@ async function text(url: string): Promise<string> {
 }
 
 /** Every URL the site links for this release, plus what the page reads from it. */
-async function linkedUrls(key: Pinned, tag: string, desktopRepo: string): Promise<{ urls: string[]; problems: string[] }> {
+export async function linkedUrls(key: Pinned, tag: string, desktopRepo: string): Promise<{ urls: string[]; problems: string[] }> {
   const problems: string[] = [];
   if (key === "desktop") {
     const names = [files.winInstaller, files.winPortable, files.mac, files.linux];
@@ -134,10 +134,13 @@ async function linkedUrls(key: Pinned, tag: string, desktopRepo: string): Promis
     return { urls, problems };
   }
   if (key === "android") return { urls: [`${repo.android}/releases/download/${tag}/${files.apk}`], problems };
-  // web: the compose file the install command downloads, its source view, and
-  // the two images it pulls.
-  const urls = [composeUrl(tag), composeView(tag)];
-  const compose = await text(composeUrl(tag));
+  // web: the compose file the install command downloads, its source view, the
+  // SHA256SUMS the install command checks it against, and the two images it pulls.
+  const urls = [composeUrl(tag), composeView(tag), composeSumsUrl(tag)];
+  // The pasted install stops unless SHA256SUMS has the exact line its grep
+  // wants and that line holds the hash of these exact bytes.
+  const [sums, compose] = [await text(composeSumsUrl(tag)), await text(composeUrl(tag))];
+  problems.push(...composeSumProblems(tag, compose, sums));
   for (const name of ["cashpilot", "cashpilot-worker"]) {
     const m = compose.match(new RegExp(`image:\\s*drumsergio/${name}:([^\\s"']+)`));
     if (!m) problems.push(`docker-compose.yml of ${tag} names no drumsergio/${name} image`);

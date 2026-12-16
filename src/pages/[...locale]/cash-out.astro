@@ -5,10 +5,11 @@ import ShopLink from "../../components/ShopLink.astro";
 import PaidLinks from "../../components/PaidLinks.astro";
 import { checked, registerDate, registerUrl, tokens } from "../../lib/cash-out";
 import { forPage } from "../../lib/shops";
-import { docs } from "../../lib/links";
+import { docsFor } from "../../lib/links";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 const noVenue = tokens.filter((tk) => tk.authorised.length === 0 && tk.other.length > 0);
 const covered = tokens.map((tk) => tk.symbol).join(", ");
 const day = (d: string) => t.date(`${d}T00:00:00Z`);

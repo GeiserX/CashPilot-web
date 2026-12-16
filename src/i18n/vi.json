@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} dịch vụ trong {groups} nhóm",
       "count": "{count} dịch vụ",
+      "countOne": "{count} dịch vụ",
       "bandwidth": {
         "name": "Chia sẻ băng thông",
         "text": "Chia sẻ băng thông internet bạn không dùng đến cho các công ty dữ liệu và proxy."
@@ -130,6 +131,7 @@
       },
       "title": "Xem bên trong",
       "lead": "Màn hình thật từ các ứng dụng, với dữ liệu mẫu. Chọn một màn hình để xem đầy đủ.",
+      "screenHint": "Cuộn sang ngang để xem toàn bộ màn hình. Chọn hình ảnh để mở tệp ở kích thước đầy đủ.",
       "fleet": {
         "title": "Fleet",
         "text": "Mọi máy, hệ điều hành của nó, và lần báo cáo gần nhất. Máy nào ngừng báo cáo sẽ chuyển sang màu đỏ.",
@@ -194,7 +196,7 @@
       },
       "stop": {
         "title": "Dừng bất cứ thứ gì, bất cứ lúc nào",
-        "text": "Chỉ một cú nhấp là dừng hoặc gỡ được một dịch vụ. Có hướng dẫn cách gỡ CashPilotClub hoàn toàn."
+        "text": "Chỉ một cú nhấp là dừng hoặc gỡ được một dịch vụ. Có <a href=\"{uninstallUrl}\">hướng dẫn</a> cách gỡ CashPilotClub hoàn toàn."
       },
       "ratings": "Mỗi nhà cung cấp được chấm điểm từ A đến F theo cùng mười câu hỏi, và mỗi câu trả lời đều dẫn tới nguồn của nó.",
       "ratingsLink": "Xem điểm của các nhà cung cấp"
@@ -366,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Máy chủ"
+        "hint": "Máy chủ hoặc Raspberry Pi"
       }
     },
     "runtime": "Các dịch vụ chạy trong container. Ứng dụng dùng được với Docker hoặc Podman, và trình hướng dẫn cài đặt sẽ giúp bạn cài Docker nếu máy chưa có.",
@@ -424,6 +426,7 @@
       "step1": "Tải tệp compose và khởi chạy CashPilotClub:",
       "step2": "Hiển thị mã thiết lập (token):",
       "step3": "Mở {url} và nhập mã. Trình hướng dẫn cài đặt sẽ lo phần còn lại.",
+      "headless": "Trên máy chủ hoặc Pi không có màn hình, bảng điều khiển chỉ lắng nghe trên chính máy đó. Trước tiên hãy chạy {cmd} trên máy tính của bạn, như <a href=\"{url}\">hướng dẫn</a> chỉ ra. Thay {host} bằng tên người dùng SSH và địa chỉ máy chủ của bạn.",
       "viewSource": "Tải tệp compose về để đọc trước khi chạy",
       "images": "Tệp compose cố định các image {ui} và {worker}.",
       "guide": "Hướng dẫn đầy đủ: Bắt đầu"
@@ -462,6 +465,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Trên Raspberry Pi OS 64-bit, hãy chạy các lệnh Docker ở trên.",
+          "prereq": "Trước tiên hãy cài Docker cùng plugin Compose, như phần <a href=\"{url}\">yêu cầu trước</a> mô tả.",
           "skills": "Biết dùng terminal cơ bản",
           "tools": "Một Pi 3, 4 hoặc 5 có Docker"
         },
@@ -469,7 +473,7 @@
           "title": "Nhiều máy",
           "text": "Chạy một bảng điều khiển và một worker trên mỗi máy. Mọi số liệu đều hiển thị theo từng máy.",
           "skills": "Docker Compose và mạng gia đình của bạn",
-          "tools": "Hai máy trở lên có Docker"
+          "tools": "Một máy có Docker cho bảng điều khiển, và Docker hoặc ứng dụng máy tính trên mỗi máy còn lại"
         }
       }
     },
@@ -824,10 +828,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: còn trả tiền không?",
-    "description": "Trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá của mọi nhà cung cấp đang hoạt động trong danh mục CashPilotClub.",
-    "lead": "Nhà cung cấp còn trả tiền không? Trang này hiển thị trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá từ danh mục CashPilotClub. Không công bố số liệu thu nhập riêng tư hay số tiền đô la nào ở đây.",
+    "description": "Đánh giá thanh toán, biên nhận ghi ngày của dự án, loại tài sản thanh toán và ngày đánh giá của mọi nhà cung cấp đang hoạt động trong danh mục CashPilotClub.",
+    "lead": "Nhà cung cấp còn trả tiền không? Trang này hiển thị đánh giá thanh toán của từng nhà cung cấp trong danh mục CashPilotClub, việc dự án có biên nhận ghi ngày từ nhà cung cấp đó hay không, loại tài sản thanh toán và ngày đánh giá. Không công bố số liệu thu nhập riêng tư hay số tiền đô la nào ở đây.",
     "scope": {
-      "projectPayout": "Khoản thanh toán đã xác minh cho CashPilotClub nghĩa là dự án đã xác nhận nhận được ít nhất một khoản thanh toán từ nhà cung cấp.",
+      "projectPayout": "“Khoản thanh toán cho CashPilotClub” là một cột riêng. “Đã nhận” nghĩa là dự án đã công bố ngày nhận tiền được xác nhận. “Chưa có biên nhận ghi ngày” nghĩa là không có ngày như vậy được liệt kê, kể cả khi dự án đã báo cáo các khoản quyết toán tự động. Đánh giá thanh toán có thể dựa trên báo cáo của người dùng, nên một nhà cung cấp có thể hiển thị “Có nhận được tiền” dù chưa có biên nhận ghi ngày.",
       "title": "Bảng này hiển thị gì",
       "p1": "Mỗi hàng hiển thị đánh giá thanh toán trong danh mục, tài sản hoặc phương thức thanh toán và ngày xem xét gần nhất. Thu nhập thay đổi đáng kể theo quốc gia và kết nối, nên không được nêu như mức điển hình.",
       "p2": "Kết luận trạng thái tuân theo <a href=\"{ratingsUrl}\">phương pháp xếp hạng</a> đã công bố. Bạn có xác nhận thanh toán gần đây hoặc một khoản thanh toán bị lỡ cần báo cáo? Hãy chia sẻ trong <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -836,20 +840,20 @@
       "label": "Tóm tắt trạng thái thanh toán"
     },
     "status": {
-      "good": "Đã xác minh có trả tiền",
+      "good": "Có nhận được tiền",
       "fair": "Có báo cáo chậm trễ",
       "poor": "Có báo cáo sự cố",
       "unknown": "Chưa xác minh"
     },
     "projectPayout": {
       "verified": "Đã nhận",
-      "unconfirmed": "Chưa có ghi nhận"
+      "unconfirmed": "Chưa có biên nhận ghi ngày"
     },
     "table": {
       "projectPayout": "Khoản thanh toán cho CashPilotClub",
-      "caption": "Trạng thái xác minh thanh toán của các nhà cung cấp CashPilotClub đang hoạt động",
+      "caption": "Đánh giá thanh toán và biên nhận ghi ngày của dự án cho các nhà cung cấp CashPilotClub đang hoạt động",
       "provider": "Nhà cung cấp",
-      "status": "Trạng thái thanh toán",
+      "status": "Đánh giá thanh toán",
       "asset": "Tài sản / phương thức thanh toán",
       "checked": "Lần xem xét gần nhất",
       "links": "Liên kết",
@@ -956,6 +960,7 @@
         "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
         "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
         "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
       }
     },

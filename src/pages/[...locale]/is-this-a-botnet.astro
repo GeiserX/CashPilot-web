@@ -4,11 +4,12 @@
 // this page must link to a source or to the code; add no claim without one.
 import Base from "../../layouts/Base.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
-import { docs, repo } from "../../lib/links";
+import { docsFor, repo } from "../../lib/links";
 import en from "../../i18n/en.json";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 
 const vars = {
   discontinuedUrl: docs.discontinued,
@@ -18,6 +19,8 @@ const vars = {
   honeygainUrl: "https://www.honeygain.com/terms-of-use/",
   advisoryUrl: `${repo.web}/security/advisories/new`,
   discussionsUrl: repo.discussions,
+  // The home page answers "Will it slow down my internet?"; its question has this anchor.
+  slowUrl: `${t.href("/")}#faq-slow`,
 };
 
 // Dates are the publication dates of each source, read on 2026-12-09.

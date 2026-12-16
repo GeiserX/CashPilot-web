@@ -6,7 +6,8 @@ import { parse as parseYaml } from "yaml";
 import pins from "./pins.json";
 import { LOCALES, DEFAULT_LOCALE } from "../i18n/locales";
 import { toEarnerDetail, type EarnerDetail } from "../lib/earner-detail";
-import { desktopRelease, files, releaseFile } from "../lib/links";
+import { COMPOSE_SUM_LINE, composeSumsUrl, desktopRelease, files, releaseFile } from "../lib/links";
+import { PAYOUTS_DOC, projectPayoutSlugs } from "../lib/project-payouts";
 
 export const OWNER = "GeiserX";
 export const REPOS = {
@@ -114,6 +115,8 @@ export interface SiteData {
   collectors: string[];
   /** Secure VM placement per slug, from CashPilot Desktop. A slug not listed is never offered there. */
   secureVm: Record<string, SecureVm>;
+  /** Slugs of the providers that paid the project: the confirmed receipts in CashPilot's docs/research/our-payouts.md. */
+  projectPayouts: string[];
 }
 
 const TIMEOUT_MS = 20_000;
@@ -340,19 +343,48 @@ export function parseSha256Sums(text: string): Record<string, string> {
 export const COMPOSE_ASSET = "docker-compose.yml";
 
 /**
- * The web release the Docker install uses: the latest CashPilot release when
- * it publishes the compose file as an asset, else the tag pinned in pins.json.
- * Each Pages build reads it again, so the page follows new releases by itself.
- * The release workflow pins the images in the asset, not in the tag's tree
- * (the tree at a tag still names the previous series), so the page reads the
- * asset and never the tree.
+ * Why the Docker card's install command would refuse this compose file, or an
+ * empty list when it starts. The command keeps every SHA256SUMS line that
+ * matches COMPOSE_SUM_LINE and checks the file against each one, so each such
+ * line must exist and hold the file's own hash.
  */
-async function fetchWebRelease(): Promise<Release> {
+export function composeSumProblems(tag: string, compose: string, sums: string): string[] {
+  const want = new RegExp(COMPOSE_SUM_LINE);
+  const lines = sums.split("\n").filter((l) => want.test(l));
+  if (!lines.length) return [`SHA256SUMS of ${tag} has no docker-compose.yml line in the form the install command checks`];
+  const hash = createHash("sha256").update(compose).digest("hex");
+  return lines.some((l) => l.slice(0, 64) !== hash) ? [`docker-compose.yml of ${tag} does not match its SHA256SUMS line (file hash ${hash})`] : [];
+}
+
+/** The compose asset of a web release, read only when SHA256SUMS approves its bytes. */
+async function verifiedCompose(tag: string): Promise<string> {
+  const [compose, sums] = await Promise.all([get(composeAssetUrl(tag)).then((r) => r.text()), get(composeSumsUrl(tag)).then((r) => r.text())]);
+  const problems = composeSumProblems(tag, compose, sums);
+  if (problems.length) throw new Error(problems.join("; "));
+  return compose;
+}
+
+/**
+ * The web release the Docker install uses, with its verified compose file: the
+ * latest CashPilot release when it publishes the compose file and SHA256SUMS
+ * approves it, else the tag pinned in pins.json (scripts/bump-pins.ts ran the
+ * same check before pinning it). Each Pages build reads it again, so the page
+ * follows new releases by itself. The release workflow pins the images in the
+ * asset, not in the tag's tree (the tree at a tag still names the previous
+ * series), so the page reads the asset and never the tree.
+ */
+export async function fetchWebRelease(log: (m: string) => void = console.warn): Promise<{ release: Release; compose: string }> {
   const latest = await fetchRelease(`${OWNER}/${REPOS.web}`);
-  if (latest.assets.some((a) => a.name === COMPOSE_ASSET)) return latest;
+  if (latest.assets.some((a) => a.name === COMPOSE_ASSET)) {
+    try {
+      return { release: latest, compose: await verifiedCompose(latest.tag) };
+    } catch (e) {
+      log(`[data] release web ${latest.tag}: ${(e as Error).message}; using the pinned ${pins.web}`);
+    }
+  }
   const pinned = await fetchRelease(`${OWNER}/${REPOS.web}`, pins.web);
   if (!pinned.assets.some((a) => a.name === COMPOSE_ASSET)) throw new Error(`${pins.web} has no ${COMPOSE_ASSET} asset`);
-  return pinned;
+  return { release: pinned, compose: await verifiedCompose(pinned.tag) };
 }
 
 /**
@@ -361,8 +393,7 @@ async function fetchWebRelease(): Promise<Release> {
  * series (v3.6.0 must pull :3.6 or :3.6.x), so the page can never label one
  * version and install another.
  */
-async function fetchImages(tag: string): Promise<{ ui: string; worker: string }> {
-  const compose = await (await get(composeAssetUrl(tag))).text();
+export function composeImages(tag: string, compose: string): { ui: string; worker: string } {
   const ui = compose.match(/image:\s*(drumsergio\/cashpilot:[^\s"']+)/)?.[1];
   const worker = compose.match(/image:\s*(drumsergio\/cashpilot-worker:[^\s"']+)/)?.[1];
   if (!ui || !worker) throw new Error(`image tags not found in the ${COMPOSE_ASSET} of ${tag}`);
@@ -401,7 +432,7 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     }
   };
 
-  const [catalog, starsList, pullsUi, pullsWorker, web, desktop, android, mcp, ratingRules, collectors, secureVm] = await Promise.all([
+  const [catalog, starsList, pullsUi, pullsWorker, webRelease, desktop, android, mcp, ratingRules, collectors, secureVm] = await Promise.all([
     attempt("catalog", fetchCatalog),
     attempt("stars", async () =>
       Object.fromEntries(
@@ -412,7 +443,7 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     ),
     attempt("pulls ui", () => fetchPulls("drumsergio/cashpilot")),
     attempt("pulls worker", () => fetchPulls("drumsergio/cashpilot-worker")),
-    attempt("release web", fetchWebRelease),
+    attempt("release web", () => fetchWebRelease(log)),
     attempt("release desktop", () => fetchRelease(desktopRelease.repo, desktopRelease.tag)),
     attempt("release android", () => fetchRelease(`${OWNER}/${REPOS.android}`, pins.android)),
     attempt("release mcp", () => fetchRelease(`${OWNER}/${REPOS.mcp}`)),
@@ -420,6 +451,7 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     attempt("collectors", fetchCollectors),
     attempt("secure vm", fetchSecureVm),
   ]);
+  const web = webRelease?.release;
   // The checksums of the exact release whose sizes we show, not of "latest".
   const sums = desktop
     ? await attempt("desktop SHA256SUMS", async () =>
@@ -428,7 +460,10 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
         ),
       )
     : undefined;
-  const images = web ? await attempt("compose images", () => fetchImages(web.tag)) : undefined;
+  const images = webRelease ? await attempt("compose images", async () => composeImages(webRelease.release.tag, webRelease.compose)) : undefined;
+  // A network failure can use the local snapshot. An invalid published record must stop the build.
+  const record = catalog ? await attempt("project payouts", () => raw(REPOS.web, "main", PAYOUTS_DOC)) : undefined;
+  const projectPayouts = catalog && record !== undefined ? projectPayoutSlugs(record, catalog.services) : undefined;
   // A 404 means "not published yet", which is an answer, not a failure.
   const agentsDoc = await attempt("docs for-ai-agents", async () => {
     const res = await fetch(AGENTS_DOC_URL, { method: "HEAD", signal: AbortSignal.timeout(TIMEOUT_MS) });
@@ -454,5 +489,6 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
   if (ratingRules) out.ratingRules = ratingRules;
   if (collectors) out.collectors = collectors;
   if (secureVm) out.secureVm = secureVm;
+  if (projectPayouts) out.projectPayouts = projectPayouts;
   return out;
 }

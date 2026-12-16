@@ -4,7 +4,7 @@ import Icon from "./Icon.astro";
 import PlatformIcon from "./PlatformIcon.astro";
 import LanguagePicker from "./LanguagePicker.astro";
 import type { Locale, Translator } from "../i18n";
-import { docs, repo } from "../lib/links";
+import { docsFor, repo } from "../lib/links";
 
 interface Props {
   t: Translator;
@@ -14,6 +14,7 @@ interface Props {
   locales?: Locale[];
 }
 const { t, route, stars, locales } = Astro.props;
+const docs = docsFor(t.locale.code);
 ---
 <header class="site-header">
   <div class="container site-header__inner">
@@ -23,7 +24,10 @@ const { t, route, stars, locales } = Astro.props;
     </a>
     <nav class="site-nav" aria-label={t("nav.main")}>
       <a class="site-nav__link site-nav__security" href={t.href("/security/")}>{t("nav.security")}</a>
-      <a class="site-nav__link site-nav__docs" href={docs.home}>{t("nav.docs")}</a>
+      <a class="site-nav__link site-nav__docs" href={docs.home}>
+        <Icon name="book" />
+        <span class="site-nav__docs-label">{t("nav.docs")}</span>
+      </a>
       <a class="site-nav__link site-nav__gh" href={repo.web}>
         <PlatformIcon name="github" />
         <span class="site-nav__gh-label">{t("nav.github")}</span>
@@ -94,7 +98,8 @@ const { t, route, stars, locales } = Astro.props;
     color: var(--text);
     background: var(--surface-2);
   }
-  .site-nav__link :global(.platform-icon) {
+  .site-nav__link :global(.platform-icon),
+  .site-nav__docs :global(.icon) {
     width: 1.1rem;
     height: 1.1rem;
   }
@@ -112,14 +117,27 @@ const { t, route, stars, locales } = Astro.props;
     width: 0.8rem;
     height: 0.8rem;
   }
-  @media (max-width: 760px) {
-    .site-nav__gh-label {
+  /* Up to 800 px GitHub, Docs and Download show only their icons, the stars
+     hide and Download keeps a compact padding. With their labels the brand
+     and four controls need more room than a phone or a small tablet leaves,
+     and Download would run past the screen's edge (in Ukrainian it still did
+     at 765 px). Each label stays for screen readers. */
+  @media (max-width: 800px) {
+    .site-nav__gh-label,
+    .site-nav__docs-label,
+    .site-nav__download-label {
       position: absolute;
       width: 1px;
       height: 1px;
       overflow: hidden;
       clip: rect(0 0 0 0);
       white-space: nowrap;
+    }
+    .site-nav__stars {
+      display: none;
+    }
+    .site-nav__download {
+      padding-inline: 0.7rem;
     }
   }
   @media (max-width: 900px) {
@@ -131,10 +149,6 @@ const { t, route, stars, locales } = Astro.props;
     .site-header__inner {
       gap: 0.5rem;
     }
-    .site-nav__docs,
-    .site-nav__stars {
-      display: none;
-    }
     .brand__name {
       font-size: 1.05rem;
     }
@@ -145,23 +159,18 @@ const { t, route, stars, locales } = Astro.props;
       padding-inline: 0.55rem;
     }
   }
-  /* A phone: the Download button keeps only its icon, so a long translation
-     of "Download" cannot push the header wider than the screen. Its text stays
-     for screen readers. */
-  @media (max-width: 420px) {
-    .site-nav__download {
-      padding-inline: 0.7rem;
+  /* Room for the Docs icon beside GitHub, the language picker and Download on
+     narrow phones. */
+  @media (max-width: 380px) {
+    .site-nav__link {
+      padding-inline: 0.4rem;
     }
-    .site-nav__download-label {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-      clip: rect(0 0 0 0);
-      white-space: nowrap;
+    .brand__name {
+      font-size: 0.95rem;
     }
   }
-  @media (max-width: 340px) {
+  /* The logo alone: the link keeps its name for screen readers. */
+  @media (max-width: 360px) {
     .brand__name {
       display: none;
     }

@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} 个服务，分为 {groups} 类",
       "count": "{count} 个服务",
+      "countOne": "{count} 个服务",
       "bandwidth": {
         "name": "带宽共享",
         "text": "把你用不完的网络带宽分享给数据和代理公司。"
@@ -130,6 +131,7 @@
       },
       "title": "界面一览",
       "lead": "应用的真实界面，使用演示数据。选择一个界面即可查看完整内容。",
+      "screenHint": "横向滚动可查看整个屏幕。选择图片可打开原尺寸文件。",
       "fleet": {
         "title": "设备总览",
         "text": "每台设备、它的系统，以及最后一次上报的时间。停止上报的设备会变成红色。",
@@ -194,7 +196,7 @@
       },
       "stop": {
         "title": "随时停止任何服务",
-        "text": "点一下就能停止或删除一个服务。还有一份指南教你如何彻底删除 CashPilotClub。"
+        "text": "点一下就能停止或删除一个服务。还有一份<a href=\"{uninstallUrl}\">指南</a>教你如何彻底删除 CashPilotClub。"
       },
       "ratings": "每个服务商都按同样的十个问题获得 A 到 F 的评级，每个回答都附有来源链接。",
       "ratingsLink": "查看服务商评级"
@@ -366,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "服务器"
+        "hint": "服务器或 Raspberry Pi"
       }
     },
     "runtime": "各个服务运行在容器中。应用支持 Docker 或 Podman，如果没有安装 Docker，它的设置向导会帮你安装。",
@@ -424,6 +426,7 @@
       "step1": "下载 compose 文件并启动 CashPilotClub：",
       "step2": "显示设置令牌：",
       "step3": "打开 {url} 并输入令牌。设置向导会完成剩下的步骤。",
+      "headless": "在没有屏幕的服务器或 Pi 上，仪表盘只在那台机器本机上监听。请先在你自己的电脑上运行 {cmd}，具体见<a href=\"{url}\">指南</a>。请将 {host} 替换为你的 SSH 用户名和服务器地址。",
       "viewSource": "下载 compose 文件，运行前先读一遍",
       "images": "compose 文件固定使用镜像 {ui} 和 {worker}。",
       "guide": "完整指南：快速入门"
@@ -462,6 +465,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "在 64 位 Raspberry Pi OS 上运行上面的 Docker 命令。",
+          "prereq": "请先按照<a href=\"{url}\">前提条件</a>安装 Docker 及其 Compose 插件。",
           "skills": "会基本的终端操作",
           "tools": "一台装有 Docker 的 Pi 3、4 或 5"
         },
@@ -469,7 +473,7 @@
           "title": "多台设备",
           "text": "运行一个仪表盘，并在每台设备上运行一个 worker。每项数据都按设备分别显示。",
           "skills": "了解 Docker Compose 和你的家庭网络",
-          "tools": "两台或更多装有 Docker 的设备"
+          "tools": "一台装有 Docker 的设备运行仪表盘，其他每台设备装 Docker 或桌面应用"
         }
       }
     },
@@ -824,10 +828,10 @@
   "pulse": {
     "title": "提供商动态",
     "metaTitle": "提供商动态：还在付款吗？",
-    "description": "CashPilotClub 目录中每个在线提供商的付款验证状态、付款资产和审核日期。",
-    "lead": "某个提供商还在付款吗？本页显示 CashPilotClub 目录中的付款验证状态、付款资产类型和审核日期。这里不公布任何私人收益数据或金额。",
+    "description": "CashPilotClub 目录中每个在线提供商的付款评级、项目注明日期的收款、付款资产和审核日期。",
+    "lead": "某个提供商还在付款吗？本页显示 CashPilotClub 目录中每个提供商的付款评级、项目是否有来自它的注明日期的收款、付款资产类型和审核日期。这里不公布任何私人收益数据或金额。",
     "scope": {
-      "projectPayout": "向 CashPilotClub 付款已验证，表示项目已确认至少收到过该服务商的一笔付款。",
+      "projectPayout": "“向 CashPilotClub 付款”是单独的一列。“已收到”表示项目已公布经确认的收款日期。“无注明日期的收款”表示没有列出这样的日期，即使项目报告过自动结算。付款评级可能基于用户报告，因此即使没有注明日期的收款，服务商也可能显示“付款能到账”。",
       "title": "此表显示的内容",
       "p1": "每行显示目录中的付款评级、付款资产或方式，以及最近审核日期。收入因国家和网络连接而异，此处不会列出所谓的典型收入。",
       "p2": "状态结论遵循已公布的<a href=\"{ratingsUrl}\">评级方法</a>。有最近的付款确认或未收到的付款要报告？请在 <a href=\"{discussionsUrl}\">GitHub Discussions</a> 中分享。"
@@ -836,20 +840,20 @@
       "label": "付款状态摘要"
     },
     "status": {
-      "good": "已验证付款",
+      "good": "付款能到账",
       "fair": "有延迟报告",
       "poor": "有问题报告",
       "unknown": "未验证"
     },
     "projectPayout": {
       "verified": "已收到",
-      "unconfirmed": "暂无记录"
+      "unconfirmed": "无注明日期的收款"
     },
     "table": {
       "projectPayout": "向 CashPilotClub 付款",
-      "caption": "CashPilotClub 在线提供商的付款验证状态",
+      "caption": "CashPilotClub 在线提供商的付款评级和项目注明日期的收款",
       "provider": "提供商",
-      "status": "付款状态",
+      "status": "付款评级",
       "asset": "付款资产 / 方式",
       "checked": "最近审核",
       "links": "链接",
@@ -956,6 +960,7 @@
         "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
         "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
         "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
       }
     },

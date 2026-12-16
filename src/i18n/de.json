@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} Dienste in {groups} Gruppen",
       "count": "{count} Dienste",
+      "countOne": "{count} Dienst",
       "bandwidth": {
         "name": "Bandbreiten-Sharing",
         "text": "Teile die Internet-Bandbreite, die du nicht nutzt, mit Daten- und Proxy-Firmen."
@@ -130,6 +131,7 @@
       },
       "title": "Ein Blick hinein",
       "lead": "Echte Ansichten aus den Apps, mit Demodaten. Wähle eine Ansicht, um sie ganz zu sehen.",
+      "screenHint": "Scrolle seitwärts, um den ganzen Bildschirm zu sehen. Wähle das Bild, um die Datei in voller Größe zu öffnen.",
       "fleet": {
         "title": "Geräte",
         "text": "Jedes Gerät, sein System und wann es sich zuletzt gemeldet hat. Ein Gerät, das sich nicht mehr meldet, wird rot.",
@@ -194,7 +196,7 @@
       },
       "stop": {
         "title": "Alles jederzeit stoppen",
-        "text": "Ein Klick stoppt oder entfernt einen Dienst. Eine Anleitung zeigt, wie du CashPilotClub vollständig entfernst."
+        "text": "Ein Klick stoppt oder entfernt einen Dienst. Eine <a href=\"{uninstallUrl}\">Anleitung</a> zeigt, wie du CashPilotClub vollständig entfernst."
       },
       "ratings": "Jeder Anbieter bekommt eine Note von A bis F, anhand derselben zehn Fragen, und jede Antwort verweist auf ihre Quelle.",
       "ratingsLink": "Zu den Anbieter-Noten"
@@ -366,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Server"
+        "hint": "Server oder Raspberry Pi"
       }
     },
     "runtime": "Die Dienste laufen in Containern. Die App funktioniert mit Docker oder Podman, und ihr Einrichtungsassistent hilft dir, Docker zu installieren, falls es fehlt.",
@@ -424,6 +426,7 @@
       "step1": "Lade die Compose-Datei herunter und starte CashPilotClub:",
       "step2": "Zeige das Setup-Token an:",
       "step3": "Öffne {url} und gib das Token ein. Der Einrichtungsassistent erledigt den Rest.",
+      "headless": "Auf einem Server oder Pi ohne Bildschirm lauscht das Dashboard nur auf diesem Gerät. Führe zuerst {cmd} auf deinem eigenen Computer aus, wie die <a href=\"{url}\">Anleitung</a> zeigt. Ersetze {host} durch deinen SSH-Benutzernamen und die Adresse deines Servers.",
       "viewSource": "Lade die Compose-Datei herunter, um sie vor dem Ausführen zu lesen",
       "images": "Die Compose-Datei legt die Images {ui} und {worker} fest.",
       "guide": "Vollständige Anleitung: Erste Schritte"
@@ -462,6 +465,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Führe die Docker-Befehle oben auf dem 64-Bit-Raspberry-Pi-OS aus.",
+          "prereq": "Richte zuerst Docker mit dem Compose-Plugin ein, wie es die <a href=\"{url}\">Voraussetzungen</a> beschreiben.",
           "skills": "Grundkenntnisse im Terminal",
           "tools": "Ein Pi 3, 4 oder 5 mit Docker"
         },
@@ -469,7 +473,7 @@
           "title": "Mehrere Geräte",
           "text": "Betreibe ein Dashboard und auf jedem Gerät einen Worker. Jede Zahl wird pro Gerät angezeigt.",
           "skills": "Docker Compose und dein Heimnetz",
-          "tools": "Zwei oder mehr Geräte mit Docker"
+          "tools": "Ein Gerät mit Docker für das Dashboard und Docker oder die Desktop-App auf jedem weiteren"
         }
       }
     },
@@ -824,10 +828,10 @@
   "pulse": {
     "title": "Anbieter-Puls",
     "metaTitle": "Anbieter-Puls: Zahlt er noch?",
-    "description": "Status der Auszahlungsprüfung, Auszahlungswerte und Prüfdaten für jeden aktiven Anbieter im CashPilotClub-Katalog.",
-    "lead": "Zahlt ein Anbieter noch? Diese Seite zeigt den Status der Auszahlungsprüfung, die Arten der Auszahlungswerte und die Prüfdaten aus dem CashPilotClub-Katalog. Private Einnahmen oder Dollarbeträge werden hier nicht veröffentlicht.",
+    "description": "Auszahlungsbewertungen, datierte Zahlungseingänge des Projekts, Auszahlungswerte und Prüfdaten für jeden aktiven Anbieter im CashPilotClub-Katalog.",
+    "lead": "Zahlt ein Anbieter noch? Diese Seite zeigt die Auszahlungsbewertung jedes Anbieters aus dem CashPilotClub-Katalog, ob das Projekt einen datierten Zahlungseingang von ihm hat, die Arten der Auszahlungswerte und die Prüfdaten. Private Einnahmen oder Dollarbeträge werden hier nicht veröffentlicht.",
     "scope": {
-      "projectPayout": "Eine bestätigte Auszahlung an CashPilotClub bedeutet, dass das Projekt mindestens eine Zahlung vom Anbieter erhalten und den Eingang bestätigt hat.",
+      "projectPayout": "„Auszahlung an CashPilotClub“ ist eine eigene Spalte. „Erhalten“ bedeutet, dass das Projekt ein bestätigtes Eingangsdatum veröffentlicht hat. „Kein datierter Eingang“ bedeutet, dass kein solches Datum verzeichnet ist, auch wenn das Projekt automatische Abrechnungen gemeldet hat. Die Auszahlungsbewertung kann auf Berichten von Nutzern beruhen. Ein Anbieter kann also „Auszahlungen kommen an“ zeigen, ohne dass ein datierter Eingang vorliegt.",
       "title": "Was diese Tabelle zeigt",
       "p1": "Jede Zeile zeigt die Auszahlungsbewertung aus dem Katalog, das Auszahlungsmedium oder die Methode und das letzte Prüfdatum. Einnahmen hängen stark vom Land und vom Anschluss ab. Typische Werte werden hier nicht genannt.",
       "p2": "Die Status-Einstufungen folgen der veröffentlichten <a href=\"{ratingsUrl}\">Bewertungsmethode</a>. Hast du eine aktuelle Auszahlungsbestätigung oder eine ausgebliebene Auszahlung zu melden? Teile sie in den <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -836,20 +840,20 @@
       "label": "Übersicht zum Auszahlungsstatus"
     },
     "status": {
-      "good": "Zahlt nachweislich",
+      "good": "Auszahlungen kommen an",
       "fair": "Verzögerungen gemeldet",
       "poor": "Probleme gemeldet",
       "unknown": "Nicht bestätigt"
     },
     "projectPayout": {
       "verified": "Erhalten",
-      "unconfirmed": "Kein Eintrag"
+      "unconfirmed": "Kein datierter Eingang"
     },
     "table": {
       "projectPayout": "Auszahlung an CashPilotClub",
-      "caption": "Status der Auszahlungsprüfung für aktive CashPilotClub-Anbieter",
+      "caption": "Auszahlungsbewertungen und datierte Zahlungseingänge des Projekts für aktive CashPilotClub-Anbieter",
       "provider": "Anbieter",
-      "status": "Auszahlungsstatus",
+      "status": "Auszahlungsbewertung",
       "asset": "Auszahlungswährung / -methode",
       "checked": "Zuletzt geprüft",
       "links": "Links",
@@ -956,6 +960,7 @@
         "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
         "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
         "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
       }
     },

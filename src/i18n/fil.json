@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} service sa {groups} grupo",
       "count": "{count} service",
+      "countOne": "{count} service",
       "bandwidth": {
         "name": "Bandwidth sharing",
         "text": "Ibahagi ang internet bandwidth na hindi mo ginagamit sa mga kumpanya ng data at proxy."
@@ -130,6 +131,7 @@
       },
       "title": "Silipin ang loob",
       "lead": "Totoong mga screen mula sa mga app, gamit ang demo data. Pumili ng screen para makita ito nang buo.",
+      "screenHint": "Mag-scroll pagilid para makita ang buong screen. Piliin ang larawan para buksan ang file sa buong laki.",
       "fleet": {
         "title": "Fleet",
         "text": "Bawat makina, ang system nito, at kung kailan ito huling nag-report. Nagiging pula ang makinang tumigil sa pag-report.",
@@ -194,7 +196,7 @@
       },
       "stop": {
         "title": "Ihinto ang kahit ano anumang oras",
-        "text": "Isang click lang para ihinto o alisin ang isang service. May guide kung paano tuluyang alisin ang CashPilotClub."
+        "text": "Isang click lang para ihinto o alisin ang isang service. May <a href=\"{uninstallUrl}\">guide</a> kung paano tuluyang alisin ang CashPilotClub."
       },
       "ratings": "Bawat provider ay may grade mula A hanggang F batay sa parehong sampung tanong, at may link sa source ang bawat sagot.",
       "ratingsLink": "Tingnan ang mga grade ng provider"
@@ -366,7 +368,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Server"
+        "hint": "Server o Raspberry Pi"
       }
     },
     "runtime": "Tumatakbo ang mga service sa mga container. Gumagana ang app sa Docker o Podman, at tutulungan ka ng setup wizard nito na i-install ang Docker kung wala pa ito.",
@@ -424,6 +426,7 @@
       "step1": "I-download ang compose file at simulan ang CashPilotClub:",
       "step2": "Ipakita ang setup token:",
       "step3": "Buksan ang {url} at ilagay ang token. Ang setup wizard na ang bahala sa iba.",
+      "headless": "Sa headless server o Pi, sa makinang iyon lang nakikinig ang dashboard. Patakbuhin muna ang {cmd} sa sarili mong computer, gaya ng ipinapakita ng <a href=\"{url}\">guide</a>. Palitan ang {host} ng iyong SSH username at address ng server.",
       "viewSource": "I-download ang compose file para basahin ito bago patakbuhin",
       "images": "Naka-pin sa compose file ang mga image na {ui} at {worker}.",
       "guide": "Buong guide: Getting started"
@@ -462,6 +465,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Patakbuhin ang mga Docker command sa itaas sa 64-bit na Raspberry Pi OS.",
+          "prereq": "I-set up muna ang Docker kasama ang Compose plugin, gaya ng inilalarawan sa <a href=\"{url}\">prerequisites</a>.",
           "skills": "Basic na paggamit ng terminal",
           "tools": "Isang Pi 3, 4 o 5 na may Docker"
         },
@@ -469,7 +473,7 @@
           "title": "Ilang makina",
           "text": "Magpatakbo ng isang dashboard at isang worker sa bawat makina. Ipinapakita ang bawat numero ayon sa makina.",
           "skills": "Docker Compose at ang home network mo",
-          "tools": "Dalawa o higit pang makina na may Docker"
+          "tools": "Isang makina na may Docker para sa dashboard, at Docker o ang desktop app sa bawat isa pa"
         }
       }
     },
@@ -824,10 +828,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: nagbabayad pa ba?",
-    "description": "Status ng beripikasyon ng payout, mga payout asset, at mga petsa ng review para sa bawat live na provider sa katalogo ng CashPilotClub.",
-    "lead": "Nagbabayad pa ba ang isang provider? Ipinapakita ng pahinang ito ang status ng beripikasyon ng payout, mga uri ng payout asset, at mga petsa ng review mula sa katalogo ng CashPilotClub. Walang pribadong numero ng kita o halaga sa dolyar na inilalathala rito.",
+    "description": "Mga rating ng bayad, mga resibong may petsa ng proyekto, mga payout asset, at mga petsa ng review para sa bawat live na provider sa katalogo ng CashPilotClub.",
+    "lead": "Nagbabayad pa ba ang isang provider? Ipinapakita ng pahinang ito ang rating ng bayad ng bawat provider mula sa katalogo ng CashPilotClub, kung may resibong may petsa ang proyekto mula rito, mga uri ng payout asset, at mga petsa ng review. Walang pribadong numero ng kita o halaga sa dolyar na inilalathala rito.",
     "scope": {
-      "projectPayout": "Ang beripikadong bayad sa CashPilotClub ay nangangahulugang nakumpirma ng proyekto na nakatanggap ito ng kahit isang bayad mula sa provider.",
+      "projectPayout": "Hiwalay na hanay ang \"Bayad sa CashPilotClub\". Ang \"Natanggap\" ay nangangahulugang naglathala ang proyekto ng kumpirmadong petsa ng pagtanggap. Ang \"Walang resibong may petsa\" ay nangangahulugang walang ganoong petsang nakalista, kahit nag-ulat ang proyekto ng mga awtomatikong settlement. Maaaring nakabatay sa mga ulat ng user ang rating ng bayad, kaya puwedeng ipakita ng isang provider ang \"Dumarating ang bayad\" kahit walang resibong may petsa.",
       "title": "Ano ang ipinapakita ng table na ito",
       "p1": "Ipinapakita ng bawat hilera ang rating ng bayad sa catalog, ang asset o paraan ng pagbabayad, at ang petsa ng huling pagsusuri. Malaki ang pagkakaiba ng kita ayon sa bansa at koneksyon at walang inilalahad bilang karaniwang kita.",
       "p2": "Sinusunod ng mga hatol sa status ang nakalathalang <a href=\"{ratingsUrl}\">paraan ng rating</a>. May bagong kumpirmasyon ng payout o hindi natanggap na payout na gusto mong i-report? Ibahagi ito sa <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -836,20 +840,20 @@
       "label": "Buod ng status ng payout"
     },
     "status": {
-      "good": "Beripikadong nagbabayad",
+      "good": "Dumarating ang bayad",
       "fair": "May naiulat na pagkaantala",
       "poor": "May naiulat na problema",
       "unknown": "Hindi pa beripikado"
     },
     "projectPayout": {
       "verified": "Natanggap",
-      "unconfirmed": "Walang tala"
+      "unconfirmed": "Walang resibong may petsa"
     },
     "table": {
       "projectPayout": "Bayad sa CashPilotClub",
-      "caption": "Status ng beripikasyon ng payout para sa mga live na provider ng CashPilotClub",
+      "caption": "Mga rating ng bayad at mga resibong may petsa ng proyekto para sa mga live na provider ng CashPilotClub",
       "provider": "Provider",
-      "status": "Status ng payout",
+      "status": "Rating ng bayad",
       "asset": "Asset / paraan ng payout",
       "checked": "Huling sinuri",
       "links": "Mga link",
@@ -956,6 +960,7 @@
         "fence": "Keep the fence on. On an upgraded install, turn it on from the fleet page.",
         "separate": "Run the apps on a machine with nothing private on it, never on a work network.",
         "watch": "Watch your connection. If your IP lands on blocklists or your provider complains, stop the bandwidth apps.",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "Stop each app from the dashboard. <code>docker compose down</code> stops only CashPilotClub itself, and the apps it deployed keep running."
       }
     },

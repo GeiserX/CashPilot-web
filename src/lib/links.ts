@@ -72,37 +72,55 @@ export function downloadsFor(desktopTag: string, androidTag: string, desktopRepo
   };
 }
 
-export const docs = {
-  home: `${DOCS}/`,
-  gettingStarted: `${DOCS}/getting-started/`,
-  incomeExport: `${DOCS}/income-export/`,
-  appStores: `${DOCS}/app-stores/`,
-  unraid: `${DOCS}/app-stores/#unraid-community-applications`,
-  truenas: `${DOCS}/app-stores/#truenas-scale`,
-  casaos: `${DOCS}/app-stores/#casaos`,
-  arm: `${DOCS}/arm/`,
-  runningCosts: `${DOCS}/fleet/#running-costs`,
-  miningDevices: `${DOCS}/mining-devices/`,
-  fleet: `${DOCS}/fleet/`,
-  proxies: `${DOCS}/proxies/`,
-  guides: `${DOCS}/guides/`,
-  guide: (slug: string) => `${DOCS}/guides/${slug}/`,
-  ratings: `${DOCS}/ratings/`,
-  homeSecurity: `${DOCS}/home-network-security/`,
-  isolation: `${DOCS}/isolation/`,
-  threatModel: `${DOCS}/threat-model/`,
-  // The Desktop README's "Code signing policy" section: what is signed, and how.
-  signingPolicy: `${repo.desktop}#code-signing-policy`,
-  securityDefaults: `${DOCS}/security-defaults/`,
-  securityLayers: `${DOCS}/security-layers/`,
-  secureVm: `${DOCS}/secure-vm/`,
-  isolationCheck: `${DOCS}/isolation-check/`,
-  threatModelLimits: `${DOCS}/threat-model/#limits`,
-  comparison: `${DOCS}/comparison/`,
-  discontinued: `${DOCS}/discontinued-services/`,
-  comparisonOutbound: `${DOCS}/comparison/#side-by-side`,
-  forAgents: `${DOCS}/for-ai-agents/`,
-};
+/**
+ * Docs links in one site locale. The docs build every page in each of the
+ * site's locales at /<locale>/ (a page not translated yet is the English page
+ * with a note in that language), and translated pages keep the English heading
+ * ids, so a link only changes its base. Pages take theirs from
+ * docsFor(t.locale.code); `docs` is the English set.
+ */
+export function docsFor(locale: string) {
+  const base = locale === "en" ? DOCS : `${DOCS}/${locale}`;
+  return {
+    home: `${base}/`,
+    gettingStarted: `${base}/getting-started/`,
+    // "2. Open the dashboard": the SSH tunnel for a headless server, since the dashboard listens on loopback only.
+    headlessAccess: `${base}/getting-started/#2-open-the-dashboard`,
+    // Docker with the Compose plugin, its minimum version, and the RAM CashPilotClub needs.
+    prerequisites: `${base}/getting-started/#prerequisites`,
+    uninstall: `${base}/uninstall/`,
+    incomeExport: `${base}/income-export/`,
+    appStores: `${base}/app-stores/`,
+    unraid: `${base}/app-stores/#unraid-community-applications`,
+    truenas: `${base}/app-stores/#truenas-scale`,
+    casaos: `${base}/app-stores/#casaos`,
+    arm: `${base}/arm/`,
+    runningCosts: `${base}/fleet/#running-costs`,
+    miningDevices: `${base}/mining-devices/`,
+    fleet: `${base}/fleet/`,
+    proxies: `${base}/proxies/`,
+    guides: `${base}/guides/`,
+    guide: (slug: string) => `${base}/guides/${slug}/`,
+    ratings: `${base}/ratings/`,
+    homeSecurity: `${base}/home-network-security/`,
+    isolation: `${base}/isolation/`,
+    threatModel: `${base}/threat-model/`,
+    // The Desktop README's "Code signing policy" section: what is signed, and how.
+    signingPolicy: `${repo.desktop}#code-signing-policy`,
+    securityDefaults: `${base}/security-defaults/`,
+    securityLayers: `${base}/security-layers/`,
+    secureVm: `${base}/secure-vm/`,
+    isolationCheck: `${base}/isolation-check/`,
+    threatModelLimits: `${base}/threat-model/#limits`,
+    comparison: `${base}/comparison/`,
+    discontinued: `${base}/discontinued-services/`,
+    comparisonOutbound: `${base}/comparison/#side-by-side`,
+    forAgents: `${base}/for-ai-agents/`,
+    // The security page's "banned by design" list.
+    neverDo: `${base}/security/#banned-by-design`,
+  };
+}
+export const docs = docsFor("en");
 
 /** Fixed commit SHA on GeiserX/CashPilot main for security code & test permalinks. */
 export const SECURITY_PROOF_SHA = "b9ea4df631f0aa270acd1640784cc184e7370254";
@@ -112,7 +130,6 @@ export const cashPilotBlob = (pathAndLines: string) =>
 export const securityLinks = {
   policy: `${repo.web}/blob/main/SECURITY.md`,
   verifyImage: `${repo.web}/blob/main/SECURITY.md#verify-an-image`,
-  neverDo: `${DOCS}/security/#banned-by-design`,
   advisoryWeb: `${repo.web}/security/advisories/new`,
   advisorySite: `${GH}/CashPilot-web/security/advisories/new`,
   securityTxt: "/.well-known/security.txt",
@@ -157,3 +174,54 @@ export const githubPrivacy = "https://docs.github.com/en/site-policy/privacy-pol
 export const composeUrl = (tag: string) => `${repo.web}/releases/download/${tag}/docker-compose.yml`;
 /** The same file, for the "read it first" link. */
 export const composeView = composeUrl;
+/** The checksum list a web release publishes beside its compose file. */
+export const composeSumsUrl = (tag: string) => `${repo.web}/releases/download/${tag}/SHA256SUMS`;
+/**
+ * The SHA256SUMS line the install command needs (an ERE for its grep, and a JS
+ * regex for bump-pins): lower-case hex, two spaces, no binary marker.
+ */
+export const COMPOSE_SUM_LINE = "^[0-9a-f]{64}  docker-compose[.]yml$";
+/**
+ * Keep the shell in cashpilot for the token command. Verify the release asset
+ * in a private directory before linking it into place without overwriting a
+ * local file. An existing regular file must pass the same check.
+ */
+export const composeInstall = (tag: string) => {
+  const url = composeUrl(tag);
+  const sums = composeSumsUrl(tag);
+  return `mkdir -p cashpilot &&
+cd cashpilot &&
+(
+  check_compose() {
+    if command -v sha256sum >/dev/null 2>&1; then
+      sha256sum -c -
+    else
+      shasum -a 256 -c -
+    fi
+  } &&
+  tmp=$(mktemp -d .install.XXXXXX) &&
+  trap 'rm -rf "$tmp"' EXIT &&
+  curl -fsSL --proto '=https' ${sums} -o "$tmp/SHA256SUMS" &&
+  grep -E '${COMPOSE_SUM_LINE}' "$tmp/SHA256SUMS" > "$tmp/check" &&
+  if [ ! -e docker-compose.yml ] && [ ! -L docker-compose.yml ]; then
+    curl -fsSL --proto '=https' ${url} -o "$tmp/docker-compose.yml" &&
+    (cd "$tmp" && check_compose < check) &&
+    ln "$tmp/docker-compose.yml" .
+  fi &&
+  [ -f docker-compose.yml ] && [ ! -L docker-compose.yml ] &&
+  check_compose < "$tmp/check" &&
+  docker compose -f docker-compose.yml up -d --pull missing
+)`;
+};
+/**
+ * Shows the one-time setup token. It names the same compose file the install
+ * command launched, so a COMPOSE_FILE in the environment cannot point it at
+ * another project. Run it in the cashpilot folder the install left the shell in.
+ */
+export const composeTokenCmd = `docker compose -f docker-compose.yml logs cashpilot-ui | grep -i "setup token"`;
+/**
+ * The tunnel the getting-started guide gives for a headless server: the compose
+ * file publishes the dashboard on 127.0.0.1 only (CASHPILOT_BIND_ADDR).
+ */
+export const sshHost = "user@server.example";
+export const sshTunnel = `ssh -L 8080:localhost:8080 ${sshHost}`;

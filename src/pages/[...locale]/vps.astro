@@ -6,12 +6,13 @@ import TypedCode from "../../components/TypedCode.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isReferral, runsOnVps } from "../../data";
 import { catalogText } from "../../lib/catalog-text";
-import { docs } from "../../lib/links";
+import { docsFor } from "../../lib/links";
 import { checked, hosts } from "../../lib/hosts";
 import { shops } from "../../lib/shops";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 const data = await getData();
 // Read from the catalog at build time, so the list follows each service's
 // requirements without an edit here.
@@ -53,6 +54,7 @@ const vars = { runningCostsUrl: docs.runningCosts };
                       <ShopLink t={t} shop={shops[h.shop]} />
                     </th>
                     <td
+                      class="vps__price"
                       set:html={t(h.per === "year" ? "vps.hosts.perYear" : "vps.hosts.perMonth", {
                         price: `<span dir="ltr">${h.price}</span>`,
                       })}
@@ -64,6 +66,10 @@ const vars = { runningCostsUrl: docs.runningCosts };
             </tbody>
           </table>
         </div>
+      </section>
+      <section aria-labelledby="h-terms">
+        <h2 id="h-terms">{t("vps.terms.title")}</h2>
+        <p>{t("vps.terms.p1")}</p>
       </section>
       <section aria-labelledby="h-services">
         <h2 id="h-services">{t("vps.services.title")}</h2>
@@ -87,10 +93,6 @@ const vars = { runningCostsUrl: docs.runningCosts };
           }
         </ul>
         <Disclosure t={t} />
-      </section>
-      <section aria-labelledby="h-terms">
-        <h2 id="h-terms">{t("vps.terms.title")}</h2>
-        <p>{t("vps.terms.p1")}</p>
       </section>
       <section aria-labelledby="h-how">
         <h2 id="h-how">{t("vps.how.title")}</h2>
@@ -127,6 +129,10 @@ const vars = { runningCostsUrl: docs.runningCosts };
   }
   .vps__hosts td {
     color: var(--muted);
+  }
+  /* "€4.40 a month" stays on one line; the table scrolls sideways when it is too wide. */
+  .vps__hosts .vps__price {
+    white-space: nowrap;
   }
   .vps__note {
     display: block;
