@@ -89,6 +89,7 @@
     "categories": {
       "title": "{groups}개 그룹, {count}개 서비스",
       "count": "{count}개 서비스",
+      "countOne": "{count}개 서비스",
       "bandwidth": {
         "name": "대역폭 공유",
         "text": "쓰지 않는 인터넷 대역폭을 데이터 및 프록시 회사와 공유합니다."

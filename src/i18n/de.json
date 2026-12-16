@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} Dienste in {groups} Gruppen",
       "count": "{count} Dienste",
+      "countOne": "{count} Dienst",
       "bandwidth": {
         "name": "Bandbreiten-Sharing",
         "text": "Teile die Internet-Bandbreite, die du nicht nutzt, mit Daten- und Proxy-Firmen."

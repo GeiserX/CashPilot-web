@@ -4,6 +4,7 @@
 // missing from English fails the build. `bun run i18n:check` lists the gaps.
 import en from "./en.json";
 import { DEFAULT_LOCALE, LOCALES, type Locale } from "./locales";
+import { pluralKey } from "./plural";
 
 export { LOCALES, DEFAULT_LOCALE, type Locale };
 
@@ -47,6 +48,8 @@ export interface Translator {
   /** Absolute path for a site route in this locale, e.g. "/download/" -> "/es/download/". */
   href(route: string): string;
   num(n: number): string;
+  /** A count string: key + "One" where the locale's plural rules call n "one", else key; {count} is n, formatted. */
+  plural(key: string, n: number, vars?: Vars): string;
   date(iso: string): string;
 }
 
@@ -70,6 +73,7 @@ export function useT(locale: Locale): Translator {
   };
   t.href = (route) => localizedPath(locale, route);
   t.num = (n) => new Intl.NumberFormat(locale.code).format(n);
+  t.plural = (key, n, vars) => t(pluralKey(locale.code, key, n), { ...vars, count: t.num(n) });
   t.date = (iso) => new Intl.DateTimeFormat(locale.code, { dateStyle: "long", timeZone: "UTC" }).format(new Date(iso));
   return t;
 }

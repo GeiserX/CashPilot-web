@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} dịch vụ trong {groups} nhóm",
       "count": "{count} dịch vụ",
+      "countOne": "{count} dịch vụ",
       "bandwidth": {
         "name": "Chia sẻ băng thông",
         "text": "Chia sẻ băng thông internet bạn không dùng đến cho các công ty dữ liệu và proxy."

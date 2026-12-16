@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} service sa {groups} grupo",
       "count": "{count} service",
+      "countOne": "{count} service",
       "bandwidth": {
         "name": "Bandwidth sharing",
         "text": "Ibahagi ang internet bandwidth na hindi mo ginagamit sa mga kumpanya ng data at proxy."

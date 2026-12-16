@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} services en {groups} groupes",
       "count": "{count} services",
+      "countOne": "{count} service",
       "bandwidth": {
         "name": "Partage de bande passante",
         "text": "Partagez la bande passante internet que vous n'utilisez pas avec des sociétés de données et de proxy."

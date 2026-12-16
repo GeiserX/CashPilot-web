@@ -89,6 +89,7 @@
     "categories": {
       "title": "{count} servicios en {groups} grupos",
       "count": "{count} servicios",
+      "countOne": "{count} servicio",
       "bandwidth": {
         "name": "Compartir ancho de banda",
         "text": "Comparte el ancho de banda de internet que no usas con empresas de datos y de proxies."

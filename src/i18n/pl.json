@@ -89,6 +89,7 @@
     "categories": {
       "title": "Usługi: {count}, grupy: {groups}",
       "count": "Usługi: {count}",
+      "countOne": "Usługi: {count}",
       "bandwidth": {
         "name": "Udostępnianie łącza",
         "text": "Udostępniaj niewykorzystaną przepustowość internetu firmom zajmującym się danymi i proxy."
