@@ -4,7 +4,7 @@ import { linkedUrls } from "./bump-pins";
 
 const tag = "v9.9.9";
 const compose = "services:\n  ui:\n    image: drumsergio/cashpilot:9.9.9\n  worker:\n    image: drumsergio/cashpilot-worker:9.9.9\n";
-const sum = "a".repeat(64);
+const sum = new Bun.CryptoHasher("sha256").update(compose).digest("hex");
 const realFetch = globalThis.fetch;
 
 // Serve the release files bump-pins reads; any other URL is a 404.
@@ -37,6 +37,18 @@ describe("bump-pins checks the SHA256SUMS the Docker card downloads", () => {
     serve({ [composeUrl(tag)]: compose, [composeSumsUrl(tag)]: `${sum} *docker-compose.yml\n` });
     const { problems } = await linkedUrls("web", tag, "GeiserX/CashPilot");
     expect(problems.join("\n")).toContain("has no docker-compose.yml line");
+  });
+
+  test("a well-formed line whose hash does not match the compose bytes is not pinned", async () => {
+    serve({ [composeUrl(tag)]: compose, [composeSumsUrl(tag)]: `${"a".repeat(64)}  docker-compose.yml\n` });
+    const { problems } = await linkedUrls("web", tag, "GeiserX/CashPilot");
+    expect(problems.join("\n")).toContain("docker-compose.yml of v9.9.9 does not match its SHA256SUMS line");
+  });
+
+  test("one bad line among matching ones fails, as sha256sum -c would", async () => {
+    serve({ [composeUrl(tag)]: compose, [composeSumsUrl(tag)]: `${sum}  docker-compose.yml\n${"b".repeat(64)}  docker-compose.yml\n` });
+    const { problems } = await linkedUrls("web", tag, "GeiserX/CashPilot");
+    expect(problems.join("\n")).toContain("does not match its SHA256SUMS line");
   });
 
   test("a release with no SHA256SUMS at all is not pinned", async () => {

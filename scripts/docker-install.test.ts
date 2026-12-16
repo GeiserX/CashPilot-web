@@ -2,7 +2,7 @@ import { describe, expect, test } from "bun:test";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { composeInstall, composeUrl } from "../src/lib/links";
+import { composeInstall, composeTokenCmd, composeUrl } from "../src/lib/links";
 
 const tag = "v3.7.0";
 const asset = "test compose file\n";
@@ -93,4 +93,9 @@ describe("Docker card install commands", () => {
     expect(result.status).not.toBe(0);
     expect(result.calls).toEqual([manifest]);
   }, shellTimeout);
+
+  test("the setup-token command reads the same compose file the install launched", () => {
+    expect(launch).toContain("docker compose -f docker-compose.yml ");
+    expect(composeTokenCmd.startsWith("docker compose -f docker-compose.yml logs cashpilot-ui ")).toBe(true);
+  });
 });

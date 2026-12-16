@@ -214,6 +214,12 @@ cd cashpilot &&
 )`;
 };
 /**
+ * Shows the one-time setup token. It names the same compose file the install
+ * command launched, so a COMPOSE_FILE in the environment cannot point it at
+ * another project. Run it in the cashpilot folder the install left the shell in.
+ */
+export const composeTokenCmd = `docker compose -f docker-compose.yml logs cashpilot-ui | grep -i "setup token"`;
+/**
  * The tunnel the getting-started guide gives for a headless server: the compose
  * file publishes the dashboard on 127.0.0.1 only (CASHPILOT_BIND_ADDR).
  */

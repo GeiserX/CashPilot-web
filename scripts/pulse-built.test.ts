@@ -2,20 +2,23 @@ import { describe, expect, test } from "bun:test";
 import { existsSync, readFileSync } from "node:fs";
 import { LOCALES } from "../src/i18n/locales";
 
-// Checks the built Provider Pulse pages, so it runs only after `bun run build`
-// (the CI test step runs before the build and skips it). The expected values
-// come from the data the build read: the committed snapshot, which an offline
-// build (CASHPILOT_OFFLINE=1) uses as it is.
+// Checks the built Provider Pulse pages, so it runs only after an offline
+// build (`CASHPILOT_OFFLINE=1 bun run build`, then `CASHPILOT_OFFLINE=1 bun
+// test`). A live build merges live receipts and ratings over the snapshot, so
+// the suite skips unless both runs are offline. An offline build uses the
+// committed snapshot as it is (src/data/index.ts), so the expected values are
+// read from that same file. The CI test step runs before the build and skips it.
 const dist = new URL("../dist/", import.meta.url);
+const offline = process.env.CASHPILOT_OFFLINE === "1";
 const built = existsSync(new URL("pulse/index.html", dist));
-if (!built) console.warn("pulse-built.test.ts: no dist/; run `bun run build` first. Skipped.");
+if (!built) console.warn("pulse-built.test.ts: no dist/; run `CASHPILOT_OFFLINE=1 bun run build` first. Skipped.");
+else if (!offline) console.warn("pulse-built.test.ts: set CASHPILOT_OFFLINE=1 for the build and the test, so both read the snapshot. Skipped.");
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf8");
-const snapshot = JSON.parse(read("../src/data/snapshot.json"));
-// The project's dated receipts: in the snapshot once the build reads the
-// published payout record, else in the older committed list.
-const receipts: string[] = snapshot.projectPayouts ?? (existsSync(new URL("../src/data/project-payouts.json", import.meta.url)) ? JSON.parse(read("../src/data/project-payouts.json")) : []);
-const rating = (slug: string): string => snapshot.services.find((s: { slug: string }) => s.slug === slug)?.payoutRecord ?? "unknown";
+const data = JSON.parse(read("../src/data/snapshot.json"));
+// The project's dated receipts and each provider's rating, as the build read them.
+const receipts: string[] = data.projectPayouts;
+const rating = (slug: string): string => data.services.find((s: { slug: string }) => s.slug === slug)?.payoutRecord ?? "unknown";
 
 const text = (html: string) =>
   html.replace(/<[^>]+>/g, "").replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/✓/g, "").replace(/\s+/g, " ").trim();
@@ -34,14 +37,10 @@ const cases = [
   { slug: "earnfm", why: "a good rating from reports only", receipt: false },
 ];
 
-describe.skipIf(!built)("Provider Pulse in the build: rating and dated receipt per row", () => {
+describe.skipIf(!built || !offline)("Provider Pulse in the build: rating and dated receipt per row", () => {
   test("the data behind the three cases is what they describe", () => {
-    for (const c of cases) expect({ slug: c.slug, rating: rating(c.slug) }).toEqual({ slug: c.slug, rating: "good" });
-    expect(receipts).not.toContain("mysterium");
-    expect(receipts).not.toContain("earnfm");
-    // The standalone branch predates the published payout record and has no
-    // receipts at all; once the record is read, Honeygain is in it.
-    if (receipts.length) expect(receipts).toContain("honeygain");
+    for (const c of cases)
+      expect({ slug: c.slug, rating: rating(c.slug), receipt: receipts.includes(c.slug) }).toEqual({ slug: c.slug, rating: "good", receipt: c.receipt });
   });
 
   for (const { code, path } of LOCALES)
@@ -51,14 +50,9 @@ describe.skipIf(!built)("Provider Pulse in the build: rating and dated receipt p
       expect(text(page)).toContain(text(p.scope.projectPayout));
       for (const c of cases) {
         const [ratingCell, projectCell] = row(page, c.slug);
-        expect({ slug: c.slug, rating: ratingCell }).toEqual({ slug: c.slug, rating: p.status.good });
+        expect({ slug: c.slug, rating: ratingCell }).toEqual({ slug: c.slug, rating: p.status[rating(c.slug)] });
         const has = receipts.includes(c.slug);
         expect({ slug: c.slug, project: projectCell }).toEqual({ slug: c.slug, project: has ? p.projectPayout.verified : p.projectPayout.unconfirmed });
-      }
-      if (code === "en") {
-        expect(row(page, "mysterium").slice(0, 2)).toEqual(["Payouts arrive", "No dated receipt"]);
-        expect(row(page, "earnfm").slice(0, 2)).toEqual(["Payouts arrive", "No dated receipt"]);
-        if (receipts.length) expect(row(page, "honeygain").slice(0, 2)).toEqual(["Payouts arrive", "Received"]);
       }
     });
 });

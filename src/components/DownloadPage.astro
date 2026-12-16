@@ -11,7 +11,7 @@ import Checksums from "./Checksums.astro";
 import PaidLinks from "./PaidLinks.astro";
 import type { Translator } from "../i18n";
 import { getData } from "../data";
-import { downloadsFor, files, docsFor, repo, composeInstall, composeView, sshHost, sshTunnel } from "../lib/links";
+import { downloadsFor, files, docsFor, repo, composeInstall, composeTokenCmd, composeView, sshHost, sshTunnel } from "../lib/links";
 import { formatSize, bareVersion, OSES, type Os } from "../lib/catalog";
 
 
@@ -49,7 +49,7 @@ const route = os ? `/download/${os}/` : "/download/";
 const title = os ? t(`download.${os}.metaTitle`) : t("download.metaTitle");
 const tag = web.tag;
 const composeCmd = composeInstall(tag);
-const tokenCmd = `docker compose logs cashpilot-ui | grep -i "setup token"`;
+const tokenCmd = composeTokenCmd;
 
 const homelab = [
   { key: "unraid", url: docs.unraid, shop: "unraid" },
