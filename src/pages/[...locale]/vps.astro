@@ -67,6 +67,10 @@ const vars = { runningCostsUrl: docs.runningCosts };
           </table>
         </div>
       </section>
+      <section aria-labelledby="h-terms">
+        <h2 id="h-terms">{t("vps.terms.title")}</h2>
+        <p>{t("vps.terms.p1")}</p>
+      </section>
       <section aria-labelledby="h-services">
         <h2 id="h-services">{t("vps.services.title")}</h2>
         <p>{t("vps.services.lead", { count: t.num(services.length), date: t.date(data.fetchedAt) })}</p>
@@ -89,10 +93,6 @@ const vars = { runningCostsUrl: docs.runningCosts };
           }
         </ul>
         <Disclosure t={t} />
-      </section>
-      <section aria-labelledby="h-terms">
-        <h2 id="h-terms">{t("vps.terms.title")}</h2>
-        <p>{t("vps.terms.p1")}</p>
       </section>
       <section aria-labelledby="h-how">
         <h2 id="h-how">{t("vps.how.title")}</h2>
