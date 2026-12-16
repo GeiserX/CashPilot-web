@@ -1,48 +1,54 @@
-import { describe, expect, test } from "bun:test";
-import { readdirSync, readFileSync } from "node:fs";
+import { expect, test } from "bun:test";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { LOCALES } from "../src/i18n/locales";
-import * as links from "../src/lib/links";
+import { DOCS, docs, docsFor } from "../src/lib/links";
+import snapshot from "../src/data/snapshot.json";
+import { renderPage } from "./render-page";
 
-// The docs build every page in every one of the site's locales at /<locale>/
-// (a page not translated yet is the English page with a note in that
-// language) and keep the English heading ids, so a docs link for a locale only
-// changes its base. The Spanish site linked /CashPilot/getting-started/ though
-// /CashPilot/es/getting-started/ exists.
-const docsFor = (links as any).docsFor as ((locale: string) => typeof links.docs) | undefined;
+// Set CASHPILOT_DOCS_DIR to CashPilot's generated site/ directory to check
+// paths against the case-sensitive sitemaps and anchors against the HTML.
+const site = process.env.CASHPILOT_DOCS_DIR;
+const live = snapshot.services.filter((s) => s.status === "active" || s.status === "beta");
 
-describe("docs links follow the page's language", () => {
-  test("a Spanish page links the Spanish docs, anchors included", () => {
-    const es = docsFor?.("es");
-    expect(es?.gettingStarted).toBe(`${links.DOCS}/es/getting-started/`);
-    expect(es?.arm).toBe(`${links.DOCS}/es/arm/`);
-    expect(es?.home).toBe(`${links.DOCS}/es/`);
-    expect(es?.unraid).toBe(`${links.DOCS}/es/app-stores/#unraid-community-applications`);
-    expect(es?.guide("honeygain")).toBe(`${links.DOCS}/es/guides/honeygain/`);
-  });
+for (const locale of LOCALES) {
+  const { code } = locale;
+  const base = code === "en" ? DOCS : `${DOCS}/${code}`;
+  const links = docsFor(code);
 
-  test("English keeps the docs root, and links outside the docs stay as they are", () => {
-    expect(JSON.stringify(docsFor?.("en"))).toBe(JSON.stringify(links.docs));
-    expect(docsFor?.("en").guide("honeygain")).toBe(`${links.DOCS}/guides/honeygain/`);
-    expect(docsFor?.("es").signingPolicy).toBe(links.docs.signingPolicy);
-  });
+  test(`${code} renders localized Docker and home links`, async () => {
+    expect(links.home).toBe(`${base}/`);
+    expect(links.signingPolicy).toBe(docs.signingPolicy);
+    expect(links.guide("honeygain")).toBe(`${base}/guides/honeygain/`);
+    const docker = await renderPage("docker", locale);
+    for (const target of ["getting-started/", "arm/", "app-stores/#unraid-community-applications",
+      "app-stores/#truenas-scale", "app-stores/#casaos", "fleet/"]) {
+      expect(docker).toContain(`href="${base}/${target}"`);
+    }
+    const home = await renderPage("home", locale);
+    for (const html of [docker, home]) {
+      const hrefs = [...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map((m) => m[1]!).filter((u) => u.startsWith(DOCS + "/"));
+      expect(hrefs.length).toBeGreaterThan(0);
+      for (const href of hrefs) expect(href.startsWith(base + "/")).toBe(true);
+    }
+  }, 300_000);
 
-  for (const { code } of LOCALES.filter((l) => l.code !== "en"))
-    test(`${code} pages link the ${code} docs`, () => {
-      expect(docsFor?.(code).home).toBe(`${links.DOCS}/${code}/`);
-    });
-
-  test("no page or component links the English docs regardless of its language", () => {
-    const files: string[] = [];
-    const walk = (dir: string) => {
-      for (const e of readdirSync(dir, { withFileTypes: true })) {
-        const p = join(dir, e.name);
-        if (e.isDirectory()) walk(p);
-        else if (p.endsWith(".astro")) files.push(p);
+  if (site) test(`${code} docs targets exist in the generated site`, () => {
+    const dir = code === "en" ? site : join(site, code);
+    const sitemap = readFileSync(join(dir, "sitemap.xml"), "utf8");
+    const urls = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]));
+    const targets = Object.values(links).filter((u): u is string => typeof u === "string" && u !== links.signingPolicy);
+    targets.push(...live.map(({ slug }) => links.guide(slug)));
+    const pages = new Map<string, string>();
+    for (const target of targets) {
+      const [url, id] = target.split("#");
+      expect(url!.startsWith(base + "/")).toBe(true);
+      expect(urls.has(url!), target).toBe(true);
+      if (id) {
+        const path = join(dir, url!.slice(base.length), "index.html");
+        if (!pages.has(path)) pages.set(path, readFileSync(path, "utf8"));
+        expect(pages.get(path), target).toContain(`id="${id}"`);
       }
-    };
-    for (const dir of ["components", "layouts", "pages"]) walk(new URL(`../src/${dir}`, import.meta.url).pathname);
-    const english = files.filter((f) => /import\s*\{[^}]*\bdocs\b[^}]*\}\s*from\s*"[./]+lib\/links"/.test(readFileSync(f, "utf8")));
-    expect(english.map((f) => f.split("/src/")[1])).toEqual([]);
-  });
-});
+    }
+  }, 240_000);
+}
