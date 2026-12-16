@@ -831,7 +831,7 @@
     "description": "Trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá của mọi nhà cung cấp đang hoạt động trong danh mục CashPilotClub.",
     "lead": "Nhà cung cấp còn trả tiền không? Trang này hiển thị trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá từ danh mục CashPilotClub. Không công bố số liệu thu nhập riêng tư hay số tiền đô la nào ở đây.",
     "scope": {
-      "projectPayout": "Khoản thanh toán đã xác minh cho CashPilotClub nghĩa là dự án đã xác nhận nhận được ít nhất một khoản thanh toán từ nhà cung cấp.",
+      "projectPayout": "“Khoản thanh toán cho CashPilotClub” là một cột riêng. “Đã nhận” nghĩa là chính dự án đã xác nhận ít nhất một khoản thanh toán từ nhà cung cấp. “Chưa có ghi nhận” nghĩa là dự án chưa ghi nhận khoản nào. Đánh giá thanh toán có thể dựa trên báo cáo của người dùng, nên một nhà cung cấp có thể hiển thị “Có nhận được tiền” dù chưa ghi nhận khoản thanh toán nào cho dự án.",
       "title": "Bảng này hiển thị gì",
       "p1": "Mỗi hàng hiển thị đánh giá thanh toán trong danh mục, tài sản hoặc phương thức thanh toán và ngày xem xét gần nhất. Thu nhập thay đổi đáng kể theo quốc gia và kết nối, nên không được nêu như mức điển hình.",
       "p2": "Kết luận trạng thái tuân theo <a href=\"{ratingsUrl}\">phương pháp xếp hạng</a> đã công bố. Bạn có xác nhận thanh toán gần đây hoặc một khoản thanh toán bị lỡ cần báo cáo? Hãy chia sẻ trong <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -840,7 +840,7 @@
       "label": "Tóm tắt trạng thái thanh toán"
     },
     "status": {
-      "good": "Đã xác minh có trả tiền",
+      "good": "Có nhận được tiền",
       "fair": "Có báo cáo chậm trễ",
       "poor": "Có báo cáo sự cố",
       "unknown": "Chưa xác minh"
@@ -853,7 +853,7 @@
       "projectPayout": "Khoản thanh toán cho CashPilotClub",
       "caption": "Trạng thái xác minh thanh toán của các nhà cung cấp CashPilotClub đang hoạt động",
       "provider": "Nhà cung cấp",
-      "status": "Trạng thái thanh toán",
+      "status": "Đánh giá thanh toán",
       "asset": "Tài sản / phương thức thanh toán",
       "checked": "Lần xem xét gần nhất",
       "links": "Liên kết",

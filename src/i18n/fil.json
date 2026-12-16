@@ -831,7 +831,7 @@
     "description": "Status ng beripikasyon ng payout, mga payout asset, at mga petsa ng review para sa bawat live na provider sa katalogo ng CashPilotClub.",
     "lead": "Nagbabayad pa ba ang isang provider? Ipinapakita ng pahinang ito ang status ng beripikasyon ng payout, mga uri ng payout asset, at mga petsa ng review mula sa katalogo ng CashPilotClub. Walang pribadong numero ng kita o halaga sa dolyar na inilalathala rito.",
     "scope": {
-      "projectPayout": "Ang beripikadong bayad sa CashPilotClub ay nangangahulugang nakumpirma ng proyekto na nakatanggap ito ng kahit isang bayad mula sa provider.",
+      "projectPayout": "Hiwalay na hanay ang \"Bayad sa CashPilotClub\". Ang \"Natanggap\" ay nangangahulugang ang proyekto mismo ang nakakumpirma ng kahit isang bayad mula sa provider. Ang \"Walang tala\" ay nangangahulugang wala pang naitatalang bayad ang proyekto. Maaaring nakabatay sa mga ulat ng user ang rating ng bayad, kaya puwedeng ipakita ng isang provider ang \"Dumarating ang bayad\" kahit walang naitalang bayad sa proyekto.",
       "title": "Ano ang ipinapakita ng table na ito",
       "p1": "Ipinapakita ng bawat hilera ang rating ng bayad sa catalog, ang asset o paraan ng pagbabayad, at ang petsa ng huling pagsusuri. Malaki ang pagkakaiba ng kita ayon sa bansa at koneksyon at walang inilalahad bilang karaniwang kita.",
       "p2": "Sinusunod ng mga hatol sa status ang nakalathalang <a href=\"{ratingsUrl}\">paraan ng rating</a>. May bagong kumpirmasyon ng payout o hindi natanggap na payout na gusto mong i-report? Ibahagi ito sa <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -840,7 +840,7 @@
       "label": "Buod ng status ng payout"
     },
     "status": {
-      "good": "Beripikadong nagbabayad",
+      "good": "Dumarating ang bayad",
       "fair": "May naiulat na pagkaantala",
       "poor": "May naiulat na problema",
       "unknown": "Hindi pa beripikado"
@@ -853,7 +853,7 @@
       "projectPayout": "Bayad sa CashPilotClub",
       "caption": "Status ng beripikasyon ng payout para sa mga live na provider ng CashPilotClub",
       "provider": "Provider",
-      "status": "Status ng payout",
+      "status": "Rating ng bayad",
       "asset": "Asset / paraan ng payout",
       "checked": "Huling sinuri",
       "links": "Mga link",

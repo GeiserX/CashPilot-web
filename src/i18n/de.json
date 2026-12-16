@@ -831,7 +831,7 @@
     "description": "Status der Auszahlungsprüfung, Auszahlungswerte und Prüfdaten für jeden aktiven Anbieter im CashPilotClub-Katalog.",
     "lead": "Zahlt ein Anbieter noch? Diese Seite zeigt den Status der Auszahlungsprüfung, die Arten der Auszahlungswerte und die Prüfdaten aus dem CashPilotClub-Katalog. Private Einnahmen oder Dollarbeträge werden hier nicht veröffentlicht.",
     "scope": {
-      "projectPayout": "Eine bestätigte Auszahlung an CashPilotClub bedeutet, dass das Projekt mindestens eine Zahlung vom Anbieter erhalten und den Eingang bestätigt hat.",
+      "projectPayout": "„Auszahlung an CashPilotClub“ ist eine eigene Spalte. „Erhalten“ bedeutet, dass das Projekt selbst mindestens eine Zahlung vom Anbieter bestätigt hat. „Kein Eintrag“ bedeutet, dass das Projekt noch keine verzeichnet hat. Die Auszahlungsbewertung kann auf Berichten von Nutzern beruhen. Ein Anbieter kann also „Auszahlungen kommen an“ zeigen, ohne dass eine Zahlung an das Projekt verzeichnet ist.",
       "title": "Was diese Tabelle zeigt",
       "p1": "Jede Zeile zeigt die Auszahlungsbewertung aus dem Katalog, das Auszahlungsmedium oder die Methode und das letzte Prüfdatum. Einnahmen hängen stark vom Land und vom Anschluss ab. Typische Werte werden hier nicht genannt.",
       "p2": "Die Status-Einstufungen folgen der veröffentlichten <a href=\"{ratingsUrl}\">Bewertungsmethode</a>. Hast du eine aktuelle Auszahlungsbestätigung oder eine ausgebliebene Auszahlung zu melden? Teile sie in den <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -840,7 +840,7 @@
       "label": "Übersicht zum Auszahlungsstatus"
     },
     "status": {
-      "good": "Zahlt nachweislich",
+      "good": "Auszahlungen kommen an",
       "fair": "Verzögerungen gemeldet",
       "poor": "Probleme gemeldet",
       "unknown": "Nicht bestätigt"
@@ -853,7 +853,7 @@
       "projectPayout": "Auszahlung an CashPilotClub",
       "caption": "Status der Auszahlungsprüfung für aktive CashPilotClub-Anbieter",
       "provider": "Anbieter",
-      "status": "Auszahlungsstatus",
+      "status": "Auszahlungsbewertung",
       "asset": "Auszahlungswährung / -methode",
       "checked": "Zuletzt geprüft",
       "links": "Links",

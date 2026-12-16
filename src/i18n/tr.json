@@ -831,7 +831,7 @@
     "description": "CashPilotClub kataloğundaki her etkin sağlayıcı için ödeme doğrulama durumu, ödeme varlıkları ve inceleme tarihleri.",
     "lead": "Bir sağlayıcı hâlâ ödüyor mu? Bu sayfa, CashPilotClub kataloğundaki ödeme doğrulama durumunu, ödeme varlık türlerini ve inceleme tarihlerini gösterir. Burada hiçbir özel kazanç rakamı veya dolar tutarı yayımlanmaz.",
     "scope": {
-      "projectPayout": "CashPilotClub’a yapılan bir ödemenin doğrulanması, projenin sağlayıcıdan en az bir ödeme aldığını teyit ettiği anlamına gelir.",
+      "projectPayout": "“CashPilotClub’a ödeme” ayrı bir sütundur. “Alındı”, projenin kendisinin sağlayıcıdan en az bir ödemeyi teyit ettiği anlamına gelir. “Kayıt yok”, projenin henüz kayıtlı bir ödemesi olmadığı anlamına gelir. Ödeme değerlendirmesi kullanıcı bildirimlerine dayanabilir. Bu yüzden bir sağlayıcı, projeye kayıtlı bir ödeme olmadan da “Ödemeler geliyor” gösterebilir.",
       "title": "Bu tablo neyi gösteriyor",
       "p1": "Her satır katalogdaki ödeme değerlendirmesini, ödeme varlığını veya yöntemini ve son inceleme tarihini gösterir. Kazanç ülkeye ve bağlantıya göre büyük farklılık gösterir ve tipik bir değer olarak sunulmaz.",
       "p2": "Durum kararları yayımlanmış <a href=\"{ratingsUrl}\">derecelendirme yöntemine</a> göre verilir. Bildirmek istediğiniz yakın tarihli bir ödeme onayı veya gecikmiş bir ödeme mi var? <a href=\"{discussionsUrl}\">GitHub Discussions</a> üzerinden paylaşın."
@@ -840,7 +840,7 @@
       "label": "Ödeme durumu özeti"
     },
     "status": {
-      "good": "Ödediği doğrulandı",
+      "good": "Ödemeler geliyor",
       "fair": "Gecikme bildirildi",
       "poor": "Sorun bildirildi",
       "unknown": "Doğrulanmadı"
@@ -853,7 +853,7 @@
       "projectPayout": "CashPilotClub’a ödeme",
       "caption": "Etkin CashPilotClub sağlayıcıları için ödeme doğrulama durumu",
       "provider": "Sağlayıcı",
-      "status": "Ödeme durumu",
+      "status": "Ödeme değerlendirmesi",
       "asset": "Ödeme varlığı / yöntemi",
       "checked": "Son inceleme",
       "links": "Bağlantılar",

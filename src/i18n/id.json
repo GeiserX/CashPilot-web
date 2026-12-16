@@ -831,7 +831,7 @@
     "description": "Status verifikasi pembayaran, aset pembayaran, dan tanggal tinjauan untuk setiap penyedia aktif di katalog CashPilotClub.",
     "lead": "Apakah suatu penyedia masih membayar? Halaman ini menampilkan status verifikasi pembayaran, jenis aset pembayaran, dan tanggal tinjauan dari katalog CashPilotClub. Tidak ada angka penghasilan pribadi atau jumlah dolar yang dipublikasikan di sini.",
     "scope": {
-      "projectPayout": "Pembayaran terverifikasi ke CashPilotClub berarti proyek telah mengonfirmasi penerimaan setidaknya satu pembayaran dari penyedia.",
+      "projectPayout": "“Pembayaran ke CashPilotClub” adalah kolom tersendiri. “Diterima” berarti proyek sendiri telah mengonfirmasi setidaknya satu pembayaran dari penyedia. “Tidak ada catatan” berarti proyek belum mencatat pembayaran apa pun. Penilaian pembayaran bisa didasarkan pada laporan pengguna, jadi penyedia bisa menampilkan “Pembayaran sampai” tanpa ada pembayaran ke proyek yang tercatat.",
       "title": "Apa yang ditampilkan tabel ini",
       "p1": "Setiap baris menampilkan penilaian pembayaran dalam katalog, aset atau metode pembayaran, dan tanggal peninjauan terakhir. Penghasilan sangat bervariasi menurut negara dan koneksi, sehingga tidak pernah disebut sebagai hasil yang umum.",
       "p2": "Penilaian status mengikuti <a href=\"{ratingsUrl}\">metode peringkat</a> yang dipublikasikan. Punya konfirmasi pembayaran terbaru atau pembayaran yang tidak diterima untuk dilaporkan? Bagikan di <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -840,7 +840,7 @@
       "label": "Ringkasan status pembayaran"
     },
     "status": {
-      "good": "Terverifikasi membayar",
+      "good": "Pembayaran sampai",
       "fair": "Keterlambatan dilaporkan",
       "poor": "Masalah dilaporkan",
       "unknown": "Belum terverifikasi"
@@ -853,7 +853,7 @@
       "projectPayout": "Pembayaran ke CashPilotClub",
       "caption": "Status verifikasi pembayaran untuk penyedia CashPilotClub yang aktif",
       "provider": "Penyedia",
-      "status": "Status pembayaran",
+      "status": "Penilaian pembayaran",
       "asset": "Aset / metode pembayaran",
       "checked": "Terakhir ditinjau",
       "links": "Tautan",
