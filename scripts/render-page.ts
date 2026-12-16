@@ -38,9 +38,9 @@ export async function renderPage(page: "docker" | "home", locale: (typeof LOCALE
   const previous = process.env.CASHPILOT_OFFLINE;
   process.env.CASHPILOT_OFFLINE = "1";
   try {
-    const { default: component } = page === "docker"
-      ? await import("../src/components/DownloadPage.astro")
-      : await import("../src/pages/[...locale]/index.astro");
+    // Bun loads the compiler's factory here, while Astro's editor types describe component props.
+    const file = page === "docker" ? "../src/components/DownloadPage.astro" : "../src/pages/[...locale]/index.astro";
+    const { default: component }: { default: Parameters<typeof renderer.renderToString>[0] } = await import(file);
     return await renderer.renderToString(component, {
       props: { t: useT(locale), os: "docker" }, params: { locale: locale.path },
     });

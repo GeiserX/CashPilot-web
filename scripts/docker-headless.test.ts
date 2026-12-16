@@ -13,7 +13,7 @@ for (const locale of LOCALES) {
     expect(step).toContain('<code dir="ltr">user@server.example</code>');
     const guide = step?.match(/<a href="([^"]+)">[^<]+<\/a>/)?.[1];
     const path = "/getting-started/#2-open-the-dashboard";
-    expect([DOCS + path, `${DOCS}/${locale.code}${path}`]).toContain(guide);
+    expect([DOCS + path, `${DOCS}/${locale.code}${path}`]).toContain(guide ?? "");
     expect(step).not.toContain("{cmd}");
   }, 300_000);
 }
