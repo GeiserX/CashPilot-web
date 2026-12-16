@@ -424,7 +424,7 @@
       "step1": "Téléchargez le fichier compose et démarrez CashPilotClub :",
       "step2": "Affichez le jeton de configuration :",
       "step3": "Ouvrez {url} et saisissez le jeton. L'assistant de configuration fait le reste.",
-      "headless": "Sur un serveur ou un Pi sans écran, le tableau de bord n'écoute que sur cette machine. Lancez d'abord {cmd} sur votre propre ordinateur, comme l'explique le <a href=\"{url}\">guide</a>.",
+      "headless": "Sur un serveur ou un Pi sans écran, le tableau de bord n'écoute que sur cette machine. Lancez d'abord {cmd} sur votre propre ordinateur, comme l'explique le <a href=\"{url}\">guide</a>. Remplacez {host} par votre nom d’utilisateur SSH et l’adresse de votre serveur.",
       "viewSource": "Téléchargez le fichier compose pour le lire avant de l'exécuter",
       "images": "Le fichier compose fixe les images {ui} et {worker}.",
       "guide": "Guide complet : bien démarrer"

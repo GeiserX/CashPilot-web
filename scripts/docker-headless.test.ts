@@ -1,26 +1,19 @@
-import { describe, expect, test } from "bun:test";
-import { readFileSync } from "node:fs";
+import { expect, test } from "bun:test";
 import { LOCALES } from "../src/i18n/locales";
-import * as links from "../src/lib/links";
+import { DOCS } from "../src/lib/links";
+import { renderPage } from "./render-page";
 
-// The compose file publishes the dashboard on 127.0.0.1 only
-// (CASHPILOT_BIND_ADDR), so on a headless server or Pi "Open
-// http://localhost:8080" works only through the SSH tunnel the
-// getting-started guide gives. The Docker card must say so itself.
-const docker = (code: string) =>
-  JSON.parse(readFileSync(new URL(`../src/i18n/${code}.json`, import.meta.url), "utf8")).download.docker as Record<string, string>;
-
-describe("Docker card on a headless server or Pi", () => {
-  test("gives the guide's tunnel command and links the guide's section on it", () => {
-    expect((links as Record<string, unknown>).sshTunnel).toBe("ssh -L 8080:localhost:8080 <server-address>");
-    expect((links.docs as Record<string, unknown>).headlessAccess).toBe(`${links.DOCS}/getting-started/#2-open-the-dashboard`);
-  });
-
-  for (const { code } of LOCALES)
-    test(`${code} says how to reach the dashboard from another computer`, () => {
-      const line = docker(code).headless;
-      expect(line).toBeString();
-      expect(line).toContain("{cmd}");
-      expect(line).toContain('href="{url}"');
-    });
-});
+for (const locale of LOCALES) {
+  test(`${locale.code} shows the tunnel and guide under Docker step 3`, async () => {
+    const html = await renderPage("docker", locale);
+    const steps = html.match(/<ol class="cmd-steps\b[^>]*>(.*?)<\/ol>/s)?.[1];
+    const step = steps?.split("</li>")[2];
+    expect(step).toContain("<code>http://localhost:8080</code>");
+    expect(step).toContain('<code dir="ltr">ssh -L 8080:localhost:8080 user@server.example</code>');
+    expect(step).toContain('<code dir="ltr">user@server.example</code>');
+    const guide = step?.match(/<a href="([^"]+)">[^<]+<\/a>/)?.[1];
+    const path = "/getting-started/#2-open-the-dashboard";
+    expect([DOCS + path, `${DOCS}/${locale.code}${path}`]).toContain(guide);
+    expect(step).not.toContain("{cmd}");
+  }, 300_000);
+}

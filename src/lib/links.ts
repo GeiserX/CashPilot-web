@@ -163,4 +163,5 @@ export const composeView = composeUrl;
  * The tunnel the getting-started guide gives for a headless server: the compose
  * file publishes the dashboard on 127.0.0.1 only (CASHPILOT_BIND_ADDR).
  */
-export const sshTunnel = "ssh -L 8080:localhost:8080 <server-address>";
+export const sshHost = "user@server.example";
+export const sshTunnel = `ssh -L 8080:localhost:8080 ${sshHost}`;

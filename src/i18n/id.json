@@ -424,7 +424,7 @@
       "step1": "Unduh file compose lalu jalankan CashPilotClub:",
       "step2": "Tampilkan token penyiapan:",
       "step3": "Buka {url} lalu masukkan token. Wizard penyiapan akan mengurus sisanya.",
-      "headless": "Di server atau Pi tanpa layar, dasbor hanya mendengarkan di mesin itu. Jalankan dulu {cmd} di komputer Anda sendiri, seperti yang ditunjukkan <a href=\"{url}\">panduan</a>.",
+      "headless": "Di server atau Pi tanpa layar, dasbor hanya mendengarkan di mesin itu. Jalankan dulu {cmd} di komputer Anda sendiri, seperti yang ditunjukkan <a href=\"{url}\">panduan</a>. Ganti {host} dengan nama pengguna SSH dan alamat server Anda.",
       "viewSource": "Unduh file compose untuk membacanya sebelum Anda menjalankannya",
       "images": "File compose memakai versi tetap image {ui} dan {worker}.",
       "guide": "Panduan lengkap: Memulai"

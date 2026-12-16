@@ -424,7 +424,7 @@
       "step1": "Pobierz plik compose i uruchom CashPilotClub:",
       "step2": "Wyświetl token konfiguracji:",
       "step3": "Otwórz {url} i wpisz token. Kreator konfiguracji zrobi resztę.",
-      "headless": "Na serwerze lub Pi bez ekranu panel nasłuchuje tylko na tej maszynie. Najpierw uruchom {cmd} na własnym komputerze, jak pokazuje <a href=\"{url}\">poradnik</a>.",
+      "headless": "Na serwerze lub Pi bez ekranu panel nasłuchuje tylko na tej maszynie. Najpierw uruchom {cmd} na własnym komputerze, jak pokazuje <a href=\"{url}\">poradnik</a>. Zastąp {host} swoją nazwą użytkownika SSH i adresem serwera.",
       "viewSource": "Pobierz plik compose, aby go przeczytać przed uruchomieniem",
       "images": "Plik compose wskazuje konkretne wersje obrazów: {ui} i {worker}.",
       "guide": "Pełny poradnik: Pierwsze kroki"

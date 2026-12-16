@@ -424,7 +424,7 @@
       "step1": "下载 compose 文件并启动 CashPilotClub：",
       "step2": "显示设置令牌：",
       "step3": "打开 {url} 并输入令牌。设置向导会完成剩下的步骤。",
-      "headless": "在没有屏幕的服务器或 Pi 上，仪表盘只在那台机器本机上监听。请先在你自己的电脑上运行 {cmd}，具体见<a href=\"{url}\">指南</a>。",
+      "headless": "在没有屏幕的服务器或 Pi 上，仪表盘只在那台机器本机上监听。请先在你自己的电脑上运行 {cmd}，具体见<a href=\"{url}\">指南</a>。请将 {host} 替换为你的 SSH 用户名和服务器地址。",
       "viewSource": "下载 compose 文件，运行前先读一遍",
       "images": "compose 文件固定使用镜像 {ui} 和 {worker}。",
       "guide": "完整指南：快速入门"
