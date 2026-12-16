@@ -72,37 +72,50 @@ export function downloadsFor(desktopTag: string, androidTag: string, desktopRepo
   };
 }
 
-export const docs = {
-  home: `${DOCS}/`,
-  gettingStarted: `${DOCS}/getting-started/`,
-  incomeExport: `${DOCS}/income-export/`,
-  appStores: `${DOCS}/app-stores/`,
-  unraid: `${DOCS}/app-stores/#unraid-community-applications`,
-  truenas: `${DOCS}/app-stores/#truenas-scale`,
-  casaos: `${DOCS}/app-stores/#casaos`,
-  arm: `${DOCS}/arm/`,
-  runningCosts: `${DOCS}/fleet/#running-costs`,
-  miningDevices: `${DOCS}/mining-devices/`,
-  fleet: `${DOCS}/fleet/`,
-  proxies: `${DOCS}/proxies/`,
-  guides: `${DOCS}/guides/`,
-  guide: (slug: string) => `${DOCS}/guides/${slug}/`,
-  ratings: `${DOCS}/ratings/`,
-  homeSecurity: `${DOCS}/home-network-security/`,
-  isolation: `${DOCS}/isolation/`,
-  threatModel: `${DOCS}/threat-model/`,
-  // The Desktop README's "Code signing policy" section: what is signed, and how.
-  signingPolicy: `${repo.desktop}#code-signing-policy`,
-  securityDefaults: `${DOCS}/security-defaults/`,
-  securityLayers: `${DOCS}/security-layers/`,
-  secureVm: `${DOCS}/secure-vm/`,
-  isolationCheck: `${DOCS}/isolation-check/`,
-  threatModelLimits: `${DOCS}/threat-model/#limits`,
-  comparison: `${DOCS}/comparison/`,
-  discontinued: `${DOCS}/discontinued-services/`,
-  comparisonOutbound: `${DOCS}/comparison/#side-by-side`,
-  forAgents: `${DOCS}/for-ai-agents/`,
-};
+/**
+ * Docs links in one site locale. The docs build every page in each of the
+ * site's locales at /<locale>/ (a page not translated yet is the English page
+ * with a note in that language), and translated pages keep the English heading
+ * ids, so a link only changes its base. Pages take theirs from
+ * docsFor(t.locale.code); `docs` is the English set.
+ */
+export function docsFor(locale: string) {
+  const base = locale === "en" ? DOCS : `${DOCS}/${locale}`;
+  return {
+    home: `${base}/`,
+    gettingStarted: `${base}/getting-started/`,
+    incomeExport: `${base}/income-export/`,
+    appStores: `${base}/app-stores/`,
+    unraid: `${base}/app-stores/#unraid-community-applications`,
+    truenas: `${base}/app-stores/#truenas-scale`,
+    casaos: `${base}/app-stores/#casaos`,
+    arm: `${base}/arm/`,
+    runningCosts: `${base}/fleet/#running-costs`,
+    miningDevices: `${base}/mining-devices/`,
+    fleet: `${base}/fleet/`,
+    proxies: `${base}/proxies/`,
+    guides: `${base}/guides/`,
+    guide: (slug: string) => `${base}/guides/${slug}/`,
+    ratings: `${base}/ratings/`,
+    homeSecurity: `${base}/home-network-security/`,
+    isolation: `${base}/isolation/`,
+    threatModel: `${base}/threat-model/`,
+    // The Desktop README's "Code signing policy" section: what is signed, and how.
+    signingPolicy: `${repo.desktop}#code-signing-policy`,
+    securityDefaults: `${base}/security-defaults/`,
+    securityLayers: `${base}/security-layers/`,
+    secureVm: `${base}/secure-vm/`,
+    isolationCheck: `${base}/isolation-check/`,
+    threatModelLimits: `${base}/threat-model/#limits`,
+    comparison: `${base}/comparison/`,
+    discontinued: `${base}/discontinued-services/`,
+    comparisonOutbound: `${base}/comparison/#side-by-side`,
+    forAgents: `${base}/for-ai-agents/`,
+    // The security page's "banned by design" list.
+    neverDo: `${base}/security/#banned-by-design`,
+  };
+}
+export const docs = docsFor("en");
 
 /** Fixed commit SHA on GeiserX/CashPilot main for security code & test permalinks. */
 export const SECURITY_PROOF_SHA = "b9ea4df631f0aa270acd1640784cc184e7370254";
@@ -112,7 +125,6 @@ export const cashPilotBlob = (pathAndLines: string) =>
 export const securityLinks = {
   policy: `${repo.web}/blob/main/SECURITY.md`,
   verifyImage: `${repo.web}/blob/main/SECURITY.md#verify-an-image`,
-  neverDo: `${DOCS}/security/#banned-by-design`,
   advisoryWeb: `${repo.web}/security/advisories/new`,
   advisorySite: `${GH}/CashPilot-web/security/advisories/new`,
   securityTxt: "/.well-known/security.txt",

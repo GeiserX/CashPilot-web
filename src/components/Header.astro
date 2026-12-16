@@ -4,7 +4,7 @@ import Icon from "./Icon.astro";
 import PlatformIcon from "./PlatformIcon.astro";
 import LanguagePicker from "./LanguagePicker.astro";
 import type { Locale, Translator } from "../i18n";
-import { docs, repo } from "../lib/links";
+import { docsFor, repo } from "../lib/links";
 
 interface Props {
   t: Translator;
@@ -14,6 +14,7 @@ interface Props {
   locales?: Locale[];
 }
 const { t, route, stars, locales } = Astro.props;
+const docs = docsFor(t.locale.code);
 ---
 <header class="site-header">
   <div class="container site-header__inner">

@@ -4,11 +4,12 @@
 // this page must link to a source or to the code; add no claim without one.
 import Base from "../../layouts/Base.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
-import { docs, repo } from "../../lib/links";
+import { docsFor, repo } from "../../lib/links";
 import en from "../../i18n/en.json";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 
 const vars = {
   discontinuedUrl: docs.discontinued,

@@ -1,10 +1,11 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
-import { docs, githubPrivacy, cloudflarePrivacy, CONTACT_EMAIL } from "../../lib/links";
+import { docsFor, githubPrivacy, cloudflarePrivacy, CONTACT_EMAIL } from "../../lib/links";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 const vars = {
   githubPrivacyUrl: githubPrivacy,
   cloudflarePrivacyUrl: cloudflarePrivacy,
