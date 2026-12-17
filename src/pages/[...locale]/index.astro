@@ -100,7 +100,7 @@ const compareRows: { key: string; cells: Cell[] }[] = [
   { key: "fleet", cells: ["yes", "no", "values.claimed", "no", "no"] },
   { key: "desktop", cells: ["yes", "no", "no", "no", "no"] },
   { key: "android", cells: ["yes", "no", "no", "no", "no"] },
-  { key: "gpu", cells: ["values.betaMining", "no", "no", "no", "no"] },
+  { key: "gpu", cells: ["yes", "no", "no", "no", "no"] },
 ];
 const cellText = (c: Cell) => (c === "yes" ? t("common.yes") : c === "no" ? t("common.no") : t(`home.compare.${c}`));
 

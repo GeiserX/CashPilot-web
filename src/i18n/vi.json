@@ -108,7 +108,7 @@
       },
       "mining": {
         "name": "Đào coin",
-        "text": "Đào bằng CPU hoặc GPU của bạn, và xem các máy đào ASIC trong mạng của bạn. Đang ở giai đoạn beta."
+        "text": "Đào bằng CPU hoặc GPU của bạn, và xem các máy đào ASIC trong mạng của bạn."
       },
       "sensors": {
         "name": "Cảm biến",
@@ -273,7 +273,6 @@
         "gplReadme": "Có tệp GPL-3.0, README cấm bản sao có sửa đổi",
         "estimates": "Không, chỉ ước tính",
         "claimed": "Có (theo tuyên bố), mã nguồn đóng",
-        "betaMining": "Có, đào coin đang beta",
         "lanReachable": "Không, vẫn truy cập được mạng của bạn",
         "partly": "Một phần",
         "igmGuard": "Có, trên bản cài mới từ 3.0.0-beta.10",

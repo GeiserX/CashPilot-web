@@ -108,7 +108,7 @@
       },
       "mining": {
         "name": "채굴",
-        "text": "CPU나 GPU로 채굴하고, 네트워크에 있는 ASIC 채굴기도 확인합니다. 베타 기능입니다."
+        "text": "CPU나 GPU로 채굴하고, 네트워크에 있는 ASIC 채굴기도 확인합니다."
       },
       "sensors": {
         "name": "센서",
@@ -273,7 +273,6 @@
         "gplReadme": "GPL-3.0 파일이 있지만 README에서 수정본을 금지",
         "estimates": "아니요, 추정치만",
         "claimed": "지원한다고 주장하지만 코드 비공개",
-        "betaMining": "예, 채굴은 베타",
         "lanReachable": "아니요, 네트워크에 계속 접근 가능",
         "partly": "일부",
         "igmGuard": "예, 3.0.0-beta.10부터 새 설치에서",

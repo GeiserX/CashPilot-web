@@ -108,7 +108,7 @@
       },
       "mining": {
         "name": "Mining",
-        "text": "Mag-mine gamit ang CPU o GPU mo, at makita ang mga ASIC miner sa network mo. Nasa beta pa."
+        "text": "Mag-mine gamit ang CPU o GPU mo, at makita ang mga ASIC miner sa network mo."
       },
       "sensors": {
         "name": "Mga Sensor",
@@ -273,7 +273,6 @@
         "gplReadme": "May GPL-3.0 file, pero ipinagbabawal ng README ang binagong kopya",
         "estimates": "Hindi, tantiya lang",
         "claimed": "Sinasabing mayroon, sa closed code",
-        "betaMining": "Oo, nasa beta ang mining",
         "lanReachable": "Hindi, naaabot pa rin ang network mo",
         "partly": "Bahagya",
         "igmGuard": "Oo, sa mga bagong install mula 3.0.0-beta.10",
