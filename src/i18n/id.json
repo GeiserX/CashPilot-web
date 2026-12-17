@@ -108,7 +108,7 @@
       },
       "mining": {
         "name": "Mining",
-        "text": "Lakukan mining dengan CPU atau GPU Anda, dan lihat miner ASIC di jaringan Anda. Masih beta."
+        "text": "Lakukan mining dengan CPU atau GPU Anda, dan lihat miner ASIC di jaringan Anda."
       },
       "sensors": {
         "name": "Sensor",
@@ -273,7 +273,6 @@
         "gplReadme": "Ada file GPL-3.0, README melarang salinan yang diubah",
         "estimates": "Tidak, hanya perkiraan",
         "claimed": "Diklaim, dalam kode tertutup",
-        "betaMining": "Ya, mining masih beta",
         "lanReachable": "Tidak, jaringan Anda tetap bisa dijangkau",
         "partly": "Sebagian",
         "igmGuard": "Ya, pada instalasi baru sejak 3.0.0-beta.10",

@@ -108,7 +108,7 @@
       },
       "mining": {
         "name": "Mining",
-        "text": "Mine with your CPU or GPU, and see ASIC miners on your network. In beta."
+        "text": "Mine with your CPU or GPU, and see ASIC miners on your network."
       },
       "sensors": {
         "name": "Sensors",
@@ -273,7 +273,6 @@
         "gplReadme": "GPL-3.0 file, README forbids changed copies",
         "estimates": "No, estimates only",
         "claimed": "Claimed, in closed code",
-        "betaMining": "Yes, mining in beta",
         "lanReachable": "No, your network stays reachable",
         "partly": "Partly",
         "igmGuard": "Yes, on new installs since 3.0.0-beta.10",

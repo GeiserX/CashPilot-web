@@ -108,7 +108,7 @@
       },
       "mining": {
         "name": "Kopanie",
-        "text": "Kop kryptowaluty na CPU lub GPU i monitoruj koparki ASIC w swojej sieci. W wersji beta."
+        "text": "Kop kryptowaluty na CPU lub GPU i monitoruj koparki ASIC w swojej sieci."
       },
       "sensors": {
         "name": "Czujniki",
@@ -273,7 +273,6 @@
         "gplReadme": "Plik GPL-3.0, README zabrania zmienionych kopii",
         "estimates": "Nie, tylko szacunki",
         "claimed": "Deklarowane, w zamkniętym kodzie",
-        "betaMining": "Tak, kopanie w wersji beta",
         "lanReachable": "Nie, twoja sieć domowa pozostaje dostępna",
         "partly": "Częściowo",
         "igmGuard": "Tak, w nowych instalacjach od 3.0.0-beta.10",

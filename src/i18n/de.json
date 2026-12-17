@@ -108,7 +108,7 @@
       },
       "mining": {
         "name": "Mining",
-        "text": "Mine mit deiner CPU oder GPU und behalte ASIC-Miner in deinem Netzwerk im Blick. Noch in der Beta."
+        "text": "Mine mit deiner CPU oder GPU und behalte ASIC-Miner in deinem Netzwerk im Blick."
       },
       "sensors": {
         "name": "Sensoren",
@@ -273,7 +273,6 @@
         "gplReadme": "GPL-3.0-Datei, README verbietet veränderte Kopien",
         "estimates": "Nein, nur Schätzungen",
         "claimed": "Behauptet, in geschlossenem Code",
-        "betaMining": "Ja, Mining in der Beta",
         "lanReachable": "Nein, dein Heimnetz bleibt erreichbar",
         "partly": "Teilweise",
         "igmGuard": "Ja, bei neuen Installationen seit 3.0.0-beta.10",

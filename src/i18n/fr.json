@@ -108,7 +108,7 @@
       },
       "mining": {
         "name": "Minage",
-        "text": "Minez avec votre CPU ou votre GPU, et surveillez les mineurs ASIC de votre réseau. En bêta."
+        "text": "Minez avec votre CPU ou votre GPU, et surveillez les mineurs ASIC de votre réseau."
       },
       "sensors": {
         "name": "Capteurs",
@@ -273,7 +273,6 @@
         "gplReadme": "Fichier GPL-3.0, mais le README interdit les copies modifiées",
         "estimates": "Non, des estimations seulement",
         "claimed": "Annoncé, en code fermé",
-        "betaMining": "Oui, minage en bêta",
         "lanReachable": "Non, votre réseau reste accessible",
         "partly": "En partie",
         "igmGuard": "Oui, sur les nouvelles installations depuis 3.0.0-beta.10",

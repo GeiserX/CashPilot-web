@@ -108,7 +108,7 @@
       },
       "mining": {
         "name": "Minería",
-        "text": "Mina con tu CPU o tu GPU, y consulta los mineros ASIC de tu red. En beta."
+        "text": "Mina con tu CPU o tu GPU, y consulta los mineros ASIC de tu red."
       },
       "sensors": {
         "name": "Sensores",
@@ -273,7 +273,6 @@
         "gplReadme": "Archivo GPL-3.0, pero el README prohíbe copias modificadas",
         "estimates": "No, solo estimaciones",
         "claimed": "Lo afirma, en código cerrado",
-        "betaMining": "Sí, minería en beta",
         "lanReachable": "No, tu red sigue accesible",
         "partly": "En parte",
         "igmGuard": "Sí, en instalaciones nuevas desde 3.0.0-beta.10",
