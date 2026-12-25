@@ -415,7 +415,16 @@
       "what": "Android 앱은 휴대폰의 수익 앱을 지켜보고, 그 상태를 CashPilotClub 서버나 데스크톱 앱에 보고합니다. 보고할 곳으로 둘 중 하나가 필요합니다.",
       "qr": "휴대폰으로 스캔해서 APK를 다운로드하세요.",
       "qrAlt": "Android APK 다운로드 링크 QR 코드",
-      "stores": "Google Play에는 없습니다. F-Droid: 준비 중."
+      "stores": "F-Droid: 준비 중.",
+      "test": {
+        "title": "Google Play 테스트를 도와주세요",
+        "lead": "여러분의 도움이 필요합니다. 12명이 14일 연속으로 테스트에 참여해야 Google Play에 앱을 출시할 수 있습니다. 세 단계 모두 Play 스토어에서 쓰는 것과 같은 Google 계정을 사용하세요.",
+        "step1": "<a href=\"{group}\">테스터 그룹</a>에 가입하세요.",
+        "step2": "<a href=\"{test}\">테스트 페이지</a>를 열고 테스터로 등록하세요.",
+        "step3": "<a href=\"{store}\">Google Play</a>에서 앱을 설치하세요. 이 링크는 1단계와 2단계를 마친 뒤에만 열립니다.",
+        "stay": "최소 14일 동안 테스트에 계속 참여하고 앱을 삭제하지 말아 주세요. 문제는 <a href=\"{issues}\">GitHub 이슈</a>에 알려 주세요.",
+        "differs": "Google Play 버전은 GitHub 버전과 별개의 앱으로 나란히 설치됩니다. Google Play 버전은 수익 앱 10개를, GitHub 버전은 19개를 지켜봅니다."
+      }
     },
     "docker": {
       "metaTitle": "Docker로 CashPilotClub 직접 호스팅하기",

@@ -415,7 +415,16 @@
       "what": "Android uygulaması telefonunuzdaki kazanç uygulamalarını izler ve durumlarını CashPilotClub sunucunuza veya masaüstü uygulamanıza bildirir. Rapor verebilmesi için bunlardan birine ihtiyaç duyar.",
       "qr": "APK'yı indirmek için telefonunuzla tarayın.",
       "qrAlt": "Android APK indirme bağlantısının QR kodu",
-      "stores": "Google Play'de yok. F-Droid: yakında."
+      "stores": "F-Droid: yakında.",
+      "test": {
+        "title": "Google Play'deki teste yardım edin",
+        "lead": "Yardımınıza ihtiyacımız var. Google, uygulamayı ancak 12 kişi art arda 14 gün testte kaldıktan sonra yayınlamamıza izin veriyor. Üç adımda da aynı Google hesabını, Play Store'da kullandığınız hesabı kullanın.",
+        "step1": "<a href=\"{group}\">Test grubuna</a> katılın.",
+        "step2": "<a href=\"{test}\">Test sayfasını</a> açın ve test kullanıcısı olun.",
+        "step3": "Uygulamayı <a href=\"{store}\">Google Play</a> üzerinden yükleyin. Bu bağlantı yalnızca 1. ve 2. adımlardan sonra çalışır.",
+        "stay": "Lütfen en az 14 gün testte kalın ve uygulamayı kaldırmayın. Sorunları <a href=\"{issues}\">GitHub Issues</a> üzerinden bildirin.",
+        "differs": "Google Play sürümü, GitHub sürümünün yanına ayrı bir uygulama olarak yüklenir. 10 kazanç uygulamasını izler; GitHub sürümü 19 uygulamayı izler."
+      }
     },
     "docker": {
       "metaTitle": "CashPilotClub'ı Docker ile kendiniz barındırın",

@@ -17,6 +17,15 @@ export const repo = {
   trademark: `${GH}/CashPilot-web/blob/main/TRADEMARK.md`,
 };
 
+// The closed test on Google Play. The store page answers 404 to anyone who has
+// not joined the group and the test first.
+export const androidTest = {
+  group: "https://groups.google.com/g/geiserx-android-testers",
+  test: "https://play.google.com/apps/testing/club.cashpilot.android",
+  store: "https://play.google.com/store/apps/details?id=club.cashpilot.android",
+  issues: `${repo.android}/issues`,
+};
+
 export const files = {
   winInstaller: "CashPilot-Desktop-windows-amd64-setup.exe",
   winPortable: "CashPilot-Desktop-windows-amd64.exe",

@@ -415,7 +415,16 @@
       "what": "Binabantayan ng Android app ang mga earning app sa phone mo at nire-report ang status nila sa iyong CashPilotClub server o desktop app. Kailangan nito ang isa sa dalawa para may mapag-reportan.",
       "qr": "I-scan gamit ang phone mo para i-download ang APK.",
       "qrAlt": "QR code para sa download link ng Android APK",
-      "stores": "Wala sa Google Play. F-Droid: malapit na."
+      "stores": "F-Droid: malapit na.",
+      "test": {
+        "title": "Tumulong sa pag-test sa Google Play",
+        "lead": "Kailangan namin ang tulong mo. Papayagan lang kami ng Google na i-publish ang app kapag 12 tao na ang nasa test nang 14 na magkakasunod na araw. Gamitin ang iisang Google account sa tatlong hakbang, ang ginagamit mo sa Play Store.",
+        "step1": "Sumali sa <a href=\"{group}\">grupo ng mga tester</a>.",
+        "step2": "Buksan ang <a href=\"{test}\">page ng test</a> at maging tester.",
+        "step3": "I-install ang app mula sa <a href=\"{store}\">Google Play</a>. Gagana lang ang link na ito pagkatapos ng hakbang 1 at 2.",
+        "stay": "Manatili sana sa test at huwag i-uninstall ang app nang hindi bababa sa 14 na araw. I-report ang mga problema sa <a href=\"{issues}\">GitHub issues</a>.",
+        "differs": "Nai-install ang bersyon sa Google Play katabi ng bersyon sa GitHub bilang hiwalay na app. 10 earning app ang binabantayan nito; 19 ang sa bersyon sa GitHub."
+      }
     },
     "docker": {
       "metaTitle": "I-self-host ang CashPilotClub gamit ang Docker",

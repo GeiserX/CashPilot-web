@@ -415,7 +415,16 @@
       "what": "The Android app watches the earning apps on your phone and reports their status to your CashPilotClub server or desktop app. It needs one of them to report to.",
       "qr": "Scan with your phone to download the APK.",
       "qrAlt": "QR code for the Android APK download link",
-      "stores": "Not on Google Play. F-Droid: coming."
+      "stores": "F-Droid: coming.",
+      "test": {
+        "title": "Help test on Google Play",
+        "lead": "We need your help. Google only lets us publish the app after 12 people have been in the test for 14 days in a row. Use the same Google account for all three steps, the one you use in the Play Store.",
+        "step1": "Join the <a href=\"{group}\">testers group</a>.",
+        "step2": "Open the <a href=\"{test}\">test page</a> and tap “Become a tester”.",
+        "step3": "Install the app from <a href=\"{store}\">Google Play</a>. This link works only after steps 1 and 2.",
+        "stay": "Please stay in the test and keep the app installed for at least 14 days. Report problems in <a href=\"{issues}\">GitHub issues</a>.",
+        "differs": "The Google Play version installs next to the GitHub version as a separate app. It watches 10 earning apps; the GitHub version watches 19."
+      }
     },
     "docker": {
       "metaTitle": "Self-host CashPilotClub with Docker",

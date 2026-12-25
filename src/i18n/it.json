@@ -415,7 +415,16 @@
       "what": "L'app Android controlla le app di guadagno sul tuo telefono e ne invia lo stato al tuo server CashPilotClub o alla tua app desktop. Ha bisogno di uno dei due a cui inviare i dati.",
       "qr": "Inquadra il codice con il telefono per scaricare l'APK.",
       "qrAlt": "Codice QR del link per scaricare l'APK Android",
-      "stores": "Non è su Google Play. F-Droid: in arrivo."
+      "stores": "F-Droid: in arrivo.",
+      "test": {
+        "title": "Aiutaci a provare l'app su Google Play",
+        "lead": "Ci serve il tuo aiuto. Google ci permette di pubblicare l'app solo dopo che 12 persone hanno partecipato al test per 14 giorni di fila. Usa lo stesso account Google per tutti e tre i passaggi: quello che usi nel Play Store.",
+        "step1": "Unisciti al <a href=\"{group}\">gruppo dei tester</a>.",
+        "step2": "Apri la <a href=\"{test}\">pagina del test</a> e diventa tester.",
+        "step3": "Installa l'app da <a href=\"{store}\">Google Play</a>. Questo link funziona solo dopo i passaggi 1 e 2.",
+        "stay": "Resta nel test e tieni l'app installata per almeno 14 giorni. Segnala i problemi nelle <a href=\"{issues}\">issue di GitHub</a>.",
+        "differs": "La versione di Google Play si installa accanto a quella di GitHub come app separata. Controlla 10 app di guadagno; la versione di GitHub ne controlla 19."
+      }
     },
     "docker": {
       "metaTitle": "CashPilotClub in self-hosting con Docker",

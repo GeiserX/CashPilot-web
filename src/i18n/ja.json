@@ -415,7 +415,16 @@
       "what": "Android アプリはスマートフォンの収益アプリを監視し、その状態を CashPilotClub サーバーまたはデスクトップアプリに報告します。報告先として、そのどちらかが必要です。",
       "qr": "スマートフォンでスキャンして APK をダウンロードできます。",
       "qrAlt": "Android APK のダウンロードリンクの QR コード",
-      "stores": "Google Play にはありません。F-Droid：近日公開予定。"
+      "stores": "F-Droid：近日公開予定。",
+      "test": {
+        "title": "Google Play でのテストにご協力ください",
+        "lead": "皆さんの協力が必要です。Google Play で公開するには、12 人が 14 日間続けてテストに参加する必要があります。3 つの手順すべてで、Play ストアで使っているものと同じ Google アカウントを使ってください。",
+        "step1": "<a href=\"{group}\">テスターのグループ</a>に参加します。",
+        "step2": "<a href=\"{test}\">テストのページ</a>を開き、テスターになります。",
+        "step3": "<a href=\"{store}\">Google Play</a> からアプリをインストールします。このリンクは手順 1 と 2 を終えるまで使えません。",
+        "stay": "14 日以上はテストへの参加を続け、アプリをインストールしたままにしてください。問題は <a href=\"{issues}\">GitHub の Issues</a> で報告してください。",
+        "differs": "Google Play 版は、GitHub 版とは別のアプリとして並べてインストールできます。監視する収益アプリは Google Play 版が 10 個、GitHub 版が 19 個です。"
+      }
     },
     "docker": {
       "metaTitle": "Docker で CashPilotClub をセルフホスト",

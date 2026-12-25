@@ -415,7 +415,16 @@
       "what": "Aplikacja na Androida śledzi aplikacje zarobkowe na twoim telefonie i zgłasza ich stan do twojego serwera CashPilotClub lub aplikacji na komputer. Potrzebuje jednego z nich, aby mieć dokąd wysyłać dane.",
       "qr": "Zeskanuj telefonem, aby pobrać APK.",
       "qrAlt": "Kod QR z linkiem do pobrania APK na Androida",
-      "stores": "Nie ma jej w Google Play. F-Droid: w przygotowaniu."
+      "stores": "F-Droid: w przygotowaniu.",
+      "test": {
+        "title": "Pomóż nam w testach w Google Play",
+        "lead": "Potrzebujemy twojej pomocy. Google pozwoli nam opublikować aplikację dopiero wtedy, gdy 12 osób będzie brać udział w teście przez 14 dni z rzędu. Użyj we wszystkich trzech krokach tego samego konta Google, z którego korzystasz w Sklepie Play.",
+        "step1": "Dołącz do <a href=\"{group}\">grupy testerów</a>.",
+        "step2": "Otwórz <a href=\"{test}\">stronę testu</a> i zapisz się do testów.",
+        "step3": "Zainstaluj aplikację z <a href=\"{store}\">Google Play</a>. Ten link działa dopiero po krokach 1 i 2.",
+        "stay": "Zostań w teście i nie odinstalowuj aplikacji przez co najmniej 14 dni. Problemy zgłaszaj w <a href=\"{issues}\">zgłoszeniach na GitHubie</a>.",
+        "differs": "Wersja z Google Play instaluje się obok wersji z GitHuba jako osobna aplikacja. Śledzi 10 aplikacji zarobkowych, a wersja z GitHuba 19."
+      }
     },
     "docker": {
       "metaTitle": "Własny serwer CashPilotClub z Dockerem",

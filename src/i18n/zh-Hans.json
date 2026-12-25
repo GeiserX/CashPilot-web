@@ -415,7 +415,16 @@
       "what": "Android 应用会监控你手机上的赚钱应用，并把它们的状态上报给你的 CashPilotClub 服务器或桌面应用。它需要其中之一来接收上报。",
       "qr": "用手机扫码下载 APK。",
       "qrAlt": "Android APK 下载链接的二维码",
-      "stores": "未上架 Google Play。F-Droid：即将上架。"
+      "stores": "F-Droid：即将上架。",
+      "test": {
+        "title": "帮我们在 Google Play 上测试",
+        "lead": "我们需要你的帮助。只有 12 人连续 14 天参与测试后，Google 才允许我们发布这款应用。三个步骤请使用同一个 Google 账号，也就是你在 Play 商店使用的账号。",
+        "step1": "加入<a href=\"{group}\">测试者群组</a>。",
+        "step2": "打开<a href=\"{test}\">测试页面</a>，成为测试者。",
+        "step3": "从 <a href=\"{store}\">Google Play</a> 安装应用。完成第 1 步和第 2 步后，此链接才能打开。",
+        "stay": "请至少参与测试 14 天，期间不要卸载应用。遇到问题请在 <a href=\"{issues}\">GitHub Issues</a> 中反馈。",
+        "differs": "Google Play 版会作为独立应用安装，可与 GitHub 版并存。它监控 10 款赚钱应用，GitHub 版监控 19 款。"
+      }
     },
     "docker": {
       "metaTitle": "用 Docker 自行部署 CashPilotClub",
