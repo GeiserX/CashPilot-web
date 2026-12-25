@@ -415,7 +415,16 @@
       "what": "O app para Android acompanha os apps de renda no seu celular e envia o status deles para o seu servidor CashPilotClub ou app para desktop. Ele precisa de um dos dois para enviar os dados.",
       "qr": "Escaneie com o celular para baixar o APK.",
       "qrAlt": "QR code com o link de download do APK para Android",
-      "stores": "Não está no Google Play. F-Droid: em breve."
+      "stores": "F-Droid: em breve.",
+      "test": {
+        "title": "Ajude a testar no Google Play",
+        "lead": "Precisamos da sua ajuda. O Google só nos deixa publicar o app depois que 12 pessoas participam do teste por 14 dias seguidos. Use a mesma conta do Google nas três etapas: a que você usa na Play Store.",
+        "step1": "Entre no <a href=\"{group}\">grupo de testadores</a>.",
+        "step2": "Abra a <a href=\"{test}\">página do teste</a> e torne-se testador.",
+        "step3": "Instale o app pelo <a href=\"{store}\">Google Play</a>. Este link só funciona depois das etapas 1 e 2.",
+        "stay": "Continue no teste e mantenha o app instalado por pelo menos 14 dias. Relate problemas nas <a href=\"{issues}\">issues do GitHub</a>.",
+        "differs": "A versão do Google Play é instalada ao lado da versão do GitHub, como um app separado. Ela acompanha 10 apps de renda; a versão do GitHub acompanha 19."
+      }
     },
     "docker": {
       "metaTitle": "Hospede o CashPilotClub no seu servidor com Docker",

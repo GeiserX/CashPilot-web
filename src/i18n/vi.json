@@ -415,7 +415,16 @@
       "what": "Ứng dụng Android theo dõi các ứng dụng kiếm tiền trên điện thoại và báo trạng thái của chúng về máy chủ CashPilotClub hoặc ứng dụng máy tính của bạn. Ứng dụng cần có một trong hai để gửi báo cáo về.",
       "qr": "Quét bằng điện thoại để tải APK.",
       "qrAlt": "Mã QR cho liên kết tải APK Android",
-      "stores": "Không có trên Google Play. F-Droid: sắp có."
+      "stores": "F-Droid: sắp có.",
+      "test": {
+        "title": "Giúp thử nghiệm trên Google Play",
+        "lead": "Chúng tôi cần bạn giúp. Google chỉ cho phép phát hành ứng dụng sau khi có 12 người tham gia thử nghiệm trong 14 ngày liên tiếp. Hãy dùng cùng một tài khoản Google cho cả ba bước, là tài khoản bạn dùng trong Play Store.",
+        "step1": "Tham gia <a href=\"{group}\">nhóm người thử nghiệm</a>.",
+        "step2": "Mở <a href=\"{test}\">trang thử nghiệm</a> và đăng ký làm người thử nghiệm.",
+        "step3": "Cài ứng dụng từ <a href=\"{store}\">Google Play</a>. Liên kết này chỉ hoạt động sau bước 1 và 2.",
+        "stay": "Vui lòng tiếp tục tham gia và giữ ứng dụng trên máy ít nhất 14 ngày. Báo lỗi tại <a href=\"{issues}\">GitHub Issues</a>.",
+        "differs": "Phiên bản Google Play được cài song song với phiên bản GitHub như một ứng dụng riêng. Phiên bản này theo dõi 10 ứng dụng kiếm tiền; phiên bản GitHub theo dõi 19."
+      }
     },
     "docker": {
       "metaTitle": "Tự triển khai CashPilotClub với Docker",

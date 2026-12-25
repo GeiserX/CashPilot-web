@@ -415,7 +415,16 @@
       "what": "Die Android-App überwacht die Verdienst-Apps auf deinem Smartphone und meldet ihren Status an deinen CashPilotClub-Server oder deine Desktop-App. Sie braucht eines von beiden, um sich dort zu melden.",
       "qr": "Scanne den Code mit deinem Smartphone, um die APK herunterzuladen.",
       "qrAlt": "QR-Code für den Download-Link der Android-APK",
-      "stores": "Nicht bei Google Play. F-Droid: kommt bald."
+      "stores": "F-Droid: kommt bald.",
+      "test": {
+        "title": "Hilf uns beim Test auf Google Play",
+        "lead": "Wir brauchen deine Hilfe. Google lässt uns die App erst veröffentlichen, wenn 12 Personen 14 Tage am Stück am Test teilgenommen haben. Nutze für alle drei Schritte dasselbe Google-Konto, und zwar das aus deinem Play Store.",
+        "step1": "Tritt der <a href=\"{group}\">Testergruppe</a> bei.",
+        "step2": "Öffne die <a href=\"{test}\">Testseite</a> und werde Tester.",
+        "step3": "Installiere die App über <a href=\"{store}\">Google Play</a>. Dieser Link funktioniert erst nach Schritt 1 und 2.",
+        "stay": "Bitte bleib mindestens 14 Tage im Test und lass die App so lange installiert. Melde Probleme in den <a href=\"{issues}\">GitHub-Issues</a>.",
+        "differs": "Die Google-Play-Version wird als eigene App neben der GitHub-Version installiert. Sie überwacht 10 Verdienst-Apps, die GitHub-Version 19."
+      }
     },
     "docker": {
       "metaTitle": "CashPilotClub mit Docker selbst hosten",

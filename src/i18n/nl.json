@@ -415,7 +415,16 @@
       "what": "De Android-app houdt de verdien-apps op je telefoon in de gaten en meldt hun status aan je CashPilotClub-server of desktop-app. De app heeft een van die twee nodig om zich bij te melden.",
       "qr": "Scan met je telefoon om de APK te downloaden.",
       "qrAlt": "QR-code voor de downloadlink van de Android-APK",
-      "stores": "Niet in Google Play. F-Droid: binnenkort."
+      "stores": "F-Droid: binnenkort.",
+      "test": {
+        "title": "Help mee testen op Google Play",
+        "lead": "We hebben je hulp nodig. We mogen de app van Google pas publiceren als 12 mensen 14 dagen achter elkaar aan de test hebben meegedaan. Gebruik voor alle drie de stappen hetzelfde Google-account: het account dat je in de Play Store gebruikt.",
+        "step1": "Word lid van de <a href=\"{group}\">testersgroep</a>.",
+        "step2": "Open de <a href=\"{test}\">testpagina</a> en word tester.",
+        "step3": "Installeer de app via <a href=\"{store}\">Google Play</a>. Deze link werkt pas na stap 1 en 2.",
+        "stay": "Blijf minstens 14 dagen in de test en houd de app zo lang geïnstalleerd. Meld problemen in de <a href=\"{issues}\">GitHub-issues</a>.",
+        "differs": "De Google Play-versie wordt als aparte app naast de GitHub-versie geïnstalleerd. Die versie houdt 10 verdien-apps in de gaten, de GitHub-versie 19."
+      }
     },
     "docker": {
       "metaTitle": "CashPilotClub zelf hosten met Docker",

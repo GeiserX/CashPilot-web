@@ -415,7 +415,16 @@
       "what": "Aplikasi Android memantau aplikasi penghasil uang di ponsel Anda dan melaporkan statusnya ke server CashPilotClub atau aplikasi desktop Anda. Aplikasi ini butuh salah satunya sebagai tujuan laporan.",
       "qr": "Pindai dengan ponsel Anda untuk mengunduh APK.",
       "qrAlt": "Kode QR untuk tautan unduhan APK Android",
-      "stores": "Tidak ada di Google Play. F-Droid: segera hadir."
+      "stores": "F-Droid: segera hadir.",
+      "test": {
+        "title": "Bantu uji coba di Google Play",
+        "lead": "Kami butuh bantuan Anda. Google baru mengizinkan kami menerbitkan aplikasi ini setelah 12 orang mengikuti uji coba selama 14 hari berturut-turut. Gunakan akun Google yang sama untuk ketiga langkah, yaitu akun yang Anda pakai di Play Store.",
+        "step1": "Bergabunglah dengan <a href=\"{group}\">grup penguji</a>.",
+        "step2": "Buka <a href=\"{test}\">halaman uji coba</a> dan jadilah penguji.",
+        "step3": "Pasang aplikasi dari <a href=\"{store}\">Google Play</a>. Tautan ini hanya berfungsi setelah langkah 1 dan 2.",
+        "stay": "Tetaplah ikut uji coba dan jangan hapus aplikasinya selama minimal 14 hari. Laporkan masalah di <a href=\"{issues}\">GitHub Issues</a>.",
+        "differs": "Versi Google Play terpasang berdampingan dengan versi GitHub sebagai aplikasi terpisah. Versi ini memantau 10 aplikasi penghasil uang; versi GitHub memantau 19."
+      }
     },
     "docker": {
       "metaTitle": "Self-host CashPilotClub dengan Docker",

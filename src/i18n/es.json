@@ -415,7 +415,16 @@
       "what": "La app de Android vigila las apps que generan ingresos en tu móvil e informa de su estado a tu servidor de CashPilotClub o a tu app de escritorio. Necesita uno de los dos para informar.",
       "qr": "Escanéalo con el móvil para descargar el APK.",
       "qrAlt": "Código QR con el enlace de descarga del APK de Android",
-      "stores": "No está en Google Play. F-Droid: próximamente."
+      "stores": "F-Droid: próximamente.",
+      "test": {
+        "title": "Ayúdanos a probar la app en Google Play",
+        "lead": "Necesitamos tu ayuda. Google solo nos deja publicar la app cuando 12 personas llevan 14 días seguidos en la prueba. Usa la misma cuenta de Google en los tres pasos: la que usas en Play Store.",
+        "step1": "Únete al <a href=\"{group}\">grupo de testers</a>.",
+        "step2": "Abre la <a href=\"{test}\">página de la prueba</a> y hazte tester.",
+        "step3": "Instala la app desde <a href=\"{store}\">Google Play</a>. Este enlace solo funciona después de los pasos 1 y 2.",
+        "stay": "Quédate en la prueba y mantén la app instalada al menos 14 días. Si algo falla, cuéntanoslo en los <a href=\"{issues}\">issues de GitHub</a>.",
+        "differs": "La versión de Google Play se instala junto a la de GitHub como una app independiente. Vigila 10 apps que generan ingresos; la de GitHub vigila 19."
+      }
     },
     "docker": {
       "metaTitle": "Instala CashPilotClub en tu servidor con Docker",

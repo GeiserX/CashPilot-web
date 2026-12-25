@@ -415,7 +415,16 @@
       "what": "L'application Android surveille les applications rémunératrices de votre téléphone et transmet leur état à votre serveur CashPilotClub ou à votre application de bureau. Elle a besoin de l'un des deux pour transmettre ses données.",
       "qr": "Scannez avec votre téléphone pour télécharger l'APK.",
       "qrAlt": "QR code du lien de téléchargement de l'APK Android",
-      "stores": "Pas sur Google Play. F-Droid : bientôt."
+      "stores": "F-Droid : bientôt.",
+      "test": {
+        "title": "Aidez-nous à tester sur Google Play",
+        "lead": "Nous avons besoin de votre aide. Google ne nous laisse publier l'application que lorsque 12 personnes ont participé au test pendant 14 jours d'affilée. Utilisez le même compte Google pour les trois étapes, celui de votre Play Store.",
+        "step1": "Rejoignez le <a href=\"{group}\">groupe de testeurs</a>.",
+        "step2": "Ouvrez la <a href=\"{test}\">page du test</a> et devenez testeur.",
+        "step3": "Installez l'application depuis <a href=\"{store}\">Google Play</a>. Ce lien ne fonctionne qu'après les étapes 1 et 2.",
+        "stay": "Merci de rester dans le test et de garder l'application installée pendant au moins 14 jours. Signalez les problèmes dans les <a href=\"{issues}\">issues GitHub</a>.",
+        "differs": "La version Google Play s'installe à côté de la version GitHub, comme une application distincte. Elle surveille 10 applications rémunératrices ; la version GitHub en surveille 19."
+      }
     },
     "docker": {
       "metaTitle": "Auto-héberger CashPilotClub avec Docker",
