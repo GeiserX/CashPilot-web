@@ -997,7 +997,7 @@
       "lastVerified": "最終検証 {date}",
       "socket_proxy": {
         "title": "ソケットプロキシと特権モード禁止",
-        "body": "Docker Compose 導入では、ワーカーが生の Docker ソケットに触れることはありません。ダイジェスト固定の sockguard プロキシがすべての API 呼び出しをフィルタします。特権コンテナ、ホストの PID・IPC・ユーザー・cgroup 名前空間、厳密なリストにないホストフォルダーは拒否されます。",
+        "body": "Docker Compose 導入では、ワーカーが生の Docker ソケットに触れることはありません。3.7.x では、ダイジェスト固定の sockguard プロキシがすべての API 呼び出しをフィルタします。特権コンテナ、ホストの PID・IPC・ユーザー・cgroup 名前空間、厳密なリストにないホストフォルダーは拒否されます。",
         "scope": "対象: Docker Compose（およびプロキシテンプレートを使った新規 Unraid 導入）。TrueNAS、Cosmos、CasaOS PR、プロキシテンプレート以前の Unraid 導入は対象外です。",
         "test": "CI はすべての compose ファイルのプロキシ方針をカタログと照合し、各方針チェックが実際に失敗し得ることも示します。ワーカー API のテストは、特権デプロイ仕様に 403 が返ることを確認します。",
         "extra": "ワーカー API は特権コンテナを拒否",
@@ -1028,7 +1028,7 @@
       "encrypted_logins": {
         "title": "ディスク上のログイン情報を暗号化",
         "body": "プロバイダの認証情報は UI データベース内で Fernet により保存時暗号化されます。CASHPILOT_ENCRYPTION_KEY_FILE で鍵をデータフォルダ外へ移せます。",
-        "scope": "対象：ディスクに保存された認証情報。アプリのパスワードを docker inspect から外すのは CASHPILOT_EARNER_SECRETS=file による任意設定で、カスタムサービスは常にコンテナの環境変数に保持します。",
+        "scope": "対象：ディスクに保存された認証情報。アプリのパスワードを docker inspect から外すのは CASHPILOT_EARNER_SECRETS=file による任意設定（対応するカタログサービスのみ）で、カスタムサービスは常にコンテナの環境変数に保持します。",
         "test": "テストにより鍵の永続化、限定ファイル権限、外部鍵の優先、鍵不一致時の起動拒否を検証します。",
         "applies": "保存されるすべてのログイン情報"
       },
@@ -1051,9 +1051,9 @@
       },
       "vm": {
         "title": "Secure VM（1 台の PC に 1 つの VM）",
-        "body": "同じコンピューター上の仮想マシン内に 2 台目のワーカーを追加します。そこにデプロイした収益アプリは別のゲストカーネル上で動き、LAN、ホスト、tailnet からフェンス隔離された状態を保ちます。Linux では導入、確認、削除をそれぞれ 1 コマンドで行えます。",
-        "cost": "収益アプリ 1 つで RAM 580〜810 MB（最大 2 GB）、ディスク約 1.7 GB",
-        "scope": "対象: KVM 対応の x86_64 Linux、または CashPilotClub Desktop 上の Hyper-V 搭載 Windows 11 Pro。",
+        "body": "収益アプリを同じコンピューター上の仮想マシン内で実行します。収益アプリは別のゲストカーネル上で動き、LAN、ホスト、tailnet からフェンス隔離された状態を保ちます。Linux では導入、確認、削除をそれぞれ 1 コマンドで行えます。",
+        "cost": "Linux の場合: 収益アプリ 1 つで RAM 580〜810 MB（最大 2 GB）、ディスク約 1.7 GB",
+        "scope": "対象: KVM 対応の x86_64 Linux、または CashPilotClub Desktop を使う Apple シリコン搭載 Mac（macOS 26 以降）。Mac の VM はデスクトップ版しかない収益アプリ用で、RAM 6 GB と最大 80 GB のディスクが必要です。",
         "link": "Secure VM ガイドを読む",
         "closes": "カーネル脆弱性の悪用がホストに到達すること",
         "effort": "Linux でコマンド 1 つ"
@@ -1106,16 +1106,16 @@
         "body": "選んだ住宅用プロキシまたは VPN 経由で収益アプリをルーティングし、プロキシごとに通信量上限を設定できます。デプロイ時に経路を選べば、収益アプリが自宅 IP から起動することはありません。トンネルが止まれば通信も止まります。",
         "effort": "収益アプリごとの経路設定",
         "cost": "プロキシプランの料金",
-        "scope": "プロキシ経由で動かせない収益アプリや、プロバイダが禁止しているものもあります。理由はデプロイ画面に表示されます。その他のアプリの DNS 問い合わせを監視またはフィルタするには、ルーターで収益マシンのポート 53 を Pi-hole や AdGuard Home へ転送してください。フェンス隔離された収益アプリ自身は LAN 内のリゾルバに到達できません。暗号化 DNS を使うアプリはこのフィルタをすり抜けます。",
+        "scope": "プロキシ経由で動かせない収益アプリや、プロバイダが禁止しているものもあります。理由はデプロイ画面に表示されます。プロキシ経由の収益アプリはプロキシまたは VPN を通して名前を解決するため、自宅の DNS フィルタからは見えません。直接接続の収益アプリの DNS 問い合わせを監視またはフィルタするには、ルーターで収益マシンのポート 53 を Pi-hole や AdGuard Home へ転送してください。フェンス隔離された収益アプリ自身は LAN 内のリゾルバに到達できません。暗号化 DNS を使うアプリはこのフィルタをすり抜けます。",
         "link": "収益アプリをプロキシ経由でルーティングする"
       },
       "access": {
         "title": "非公開ダッシュボードとシークレット",
         "closes": "コピーされたバックアップや docker inspect の出力からログイン情報が漏れること",
-        "body": "ダッシュボードは loopback のみ、または Tailscale や WireGuard などの VPN の背後に置き、ポート転送は決してしないでください。CASHPILOT_ENCRYPTION_KEY_FILE で暗号鍵をデータフォルダ外へ移し、CASHPILOT_EARNER_SECRETS=file を設定して収益アプリのパスワードを docker inspect から外します。",
+        "body": "ダッシュボードは loopback のみ、または Tailscale や WireGuard などの VPN の背後に置き、ポート転送は決してしないでください。CASHPILOT_ENCRYPTION_KEY_FILE で暗号鍵をデータフォルダ外へ移し、CASHPILOT_EARNER_SECRETS=file を設定して対応する収益アプリのパスワードを docker inspect から外します。",
         "effort": "設定 2 つと再デプロイ",
         "cost": "無料",
-        "scope": "移した鍵は必ず自分でバックアップしてください。誰も代わりに復旧できません。シークレット設定の対象はカタログサービスです。カスタムサービスはコンテナ環境変数に保持されたままです。",
+        "scope": "移した鍵は必ず自分でバックアップしてください。誰も代わりに復旧できません。シークレット設定の対象は、対応するカタログサービスです。この方法で起動できない収益アプリのパスワードは平文のまま残り、カスタムサービスでは常に平文です。再デプロイ後に docker inspect で確認してください。",
         "link": "ダッシュボードを非公開に保つ",
         "linkKey": "暗号鍵を移動する",
         "linkSecrets": "パスワードを Docker から外す"
@@ -1179,7 +1179,7 @@
         "fix": "既定のまま CASHPILOT_PROXY_BIND_MOUNTS と CASHPILOT_COMPOSE_DIR を未設定にしてください。そうすればプロキシはどのホストフォルダーのバインドも許可しません。"
       },
       "rawSocket": {
-        "text": "1 回だけ実行されて終了する cashpilot-migrate コンテナは、docker compose up を実行するたびに、ネットワークなしの root として生の Docker ソケットを保持します。プロキシのない導入（TrueNAS、Cosmos、プロキシテンプレート以前に設定された Unraid ワーカー）では、ワーカーに生のソケットが渡されます。",
+        "text": "3.7.x では、1 回だけ実行されて終了する cashpilot-migrate コンテナは、docker compose up を実行するたびに、ネットワークなしの root として生の Docker ソケットを保持します。プロキシのない導入（TrueNAS、Cosmos、プロキシテンプレート以前に設定された Unraid ワーカー）では、ワーカーに生のソケットが渡されます。",
         "title": "生の Docker ソケット",
         "fix": "Docker Compose 導入または現行の Unraid テンプレートを使ってください。どちらもプロキシを含みます。TrueNAS や Cosmos では、専用 VLAN 上の VM 内で Compose 導入を実行してください。"
       },
@@ -1214,7 +1214,7 @@
       "fullLink": "ファイルリンク付きの完全な並列比較を読む",
       "rows": {
         "socket": {
-          "cp": "ダイジェスト固定の sockguard がワーカーのすべての呼び出しをフィルタ",
+          "cp": "3.7.x ではダイジェスト固定の sockguard がワーカーのすべての呼び出しをフィルタ",
           "m4b": "Watchtower が生ソケットを保持",
           "igm": "Guard 有効時（新規導入の既定）: 内部ネットワーク上で平文 TCP 2375 経由の sockguard 2.4.6（タグのみ、ダイジェストなし）。Guard 無効時: Watchtower が生ソケットを保持",
           "ii": "最大 4 つの docker:cli 再起動補助（ブラウザアプリ、Proxylite）と Watchtower :nightly（既定で無効）が生ソケットを保持",
@@ -1248,14 +1248,14 @@
         },
         "reporting": {
           "label": "非公開の脆弱性報告",
-          "cp": "8 リポジトリ + security.txt",
+          "cp": "稼働中の 7 リポジトリ + security.txt",
           "m4b": "SECURITY.md で開発者への連絡を求めている"
         }
       },
       "partial": "一部",
       "notesTitle": "当プロジェクト列の注記",
       "notes": {
-        "socket": "Docker Compose および新規 Unraid 導入。1 回だけ実行される cashpilot-migrate コンテナは compose up のたびに root として生ソケットを保持します。プロキシテンプレート以前の TrueNAS や Unraid のワーカーは今も生ソケットを受け取ります。",
+        "socket": "Docker Compose および新規 Unraid 導入。3.7.x では、1 回だけ実行される cashpilot-migrate コンテナは compose up のたびに root として生ソケットを保持します。プロキシテンプレート以前の TrueNAS や Unraid のワーカーは今も生ソケットを受け取ります。",
         "lan": "アップグレード済みの導入は、フリートページからフェンスを有効にできます。",
         "signing": "署名開始後に公開された自前イメージのみ。以前のタグと teneo-beacon は署名されていません。"
       }

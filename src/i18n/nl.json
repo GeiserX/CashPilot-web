@@ -997,7 +997,7 @@
       "lastVerified": "Laatst geverifieerd op {date}",
       "socket_proxy": {
         "title": "Socket-proxy en geen privileged-modus",
-        "body": "In de Docker Compose-installatie raakt de worker de ruwe Docker-socket nooit aan. Een per digest vastgezette sockguard-proxy filtert elke API-aanroep. Hij weigert privileged containers, de PID-, IPC-, user- en cgroup-namespaces van de host, en hostmappen buiten een exacte lijst.",
+        "body": "In de Docker Compose-installatie raakt de worker de ruwe Docker-socket nooit aan. In 3.7.x filtert een per digest vastgezette sockguard-proxy elke API-aanroep. Hij weigert privileged containers, de PID-, IPC-, user- en cgroup-namespaces van de host, en hostmappen buiten een exacte lijst.",
         "scope": "Bereik: Docker Compose (en nieuwe Unraid-installaties met het proxysjabloon). Niet TrueNAS, niet Cosmos, niet de CasaOS-PR en niet Unraid-installaties van vóór het proxysjabloon.",
         "test": "CI controleert het proxybeleid van elk compose-bestand tegen de catalogus en laat zien dat elke beleidscontrole kan falen. Tests van de worker-API controleren dat een privileged deploy-specificatie een 403 krijgt.",
         "extra": "Worker-API weigert privileged containers",
@@ -1028,7 +1028,7 @@
       "encrypted_logins": {
         "title": "Inloggegevens versleuteld op schijf",
         "body": "Providergegevens worden in rust versleuteld met Fernet in de UI-database. Je kunt de sleutel buiten de datamap plaatsen met CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Bereik: opgeslagen inloggegevens op schijf. Wachtwoorden van earners buiten docker inspect houden is optioneel via CASHPILOT_EARNER_SECRETS=file, en eigen diensten houden die van hen altijd in de containeromgeving.",
+        "scope": "Bereik: opgeslagen inloggegevens op schijf. Wachtwoorden van earners buiten docker inspect houden is optioneel via CASHPILOT_EARNER_SECRETS=file voor ondersteunde catalogusdiensten, en eigen diensten houden die van hen altijd in de containeromgeving.",
         "test": "Tests verifiëren sleutelopslag, privé-rechten, voorrang van externe sleutels en weigering bij opstarten met een verkeerde sleutel.",
         "applies": "Elke opgeslagen login"
       },
@@ -1051,9 +1051,9 @@
       },
       "vm": {
         "title": "Secure VM (één VM per computer)",
-        "body": "Voegt een tweede worker toe in een virtuele machine op dezelfde computer. Earners die je daarop uitrolt, krijgen een aparte gastkernel en blijven afgeschermd van je LAN, de host en je tailnet. Op Linux installeer, controleer en verwijder je het met telkens één commando.",
-        "cost": "580 tot 810 MB RAM met één earner (maximaal 2 GB) en ongeveer 1,7 GB schijfruimte",
-        "scope": "Bereik: x86_64 Linux met KVM, of Windows 11 Pro met Hyper-V in CashPilotClub Desktop.",
+        "body": "Draait earners in een virtuele machine op dezelfde computer. Ze krijgen een aparte gastkernel en blijven afgeschermd van je LAN, de host en je tailnet. Op Linux installeer, controleer en verwijder je het met telkens één commando.",
+        "cost": "Op Linux: 580 tot 810 MB RAM met één earner (maximaal 2 GB) en ongeveer 1,7 GB schijfruimte",
+        "scope": "Bereik: x86_64 Linux met KVM, of macOS 26 of nieuwer op een Mac met Apple-chip in CashPilotClub Desktop. De Mac-VM is voor earners die alleen als desktopapp bestaan en heeft 6 GB RAM en tot 80 GB schijfruimte nodig.",
         "link": "Lees de Secure VM-gids",
         "closes": "Een kernelexploit die de host bereikt",
         "effort": "Eén commando op Linux"
@@ -1106,16 +1106,16 @@
         "body": "Stuur earners via een residentiële proxy of VPN naar keuze, met een datalimiet per proxy. Kies de route bij het uitrollen, zodat de earner nooit vanaf je eigen IP start. Stopt de tunnel, dan stopt ook het verkeer.",
         "effort": "Een route per earner",
         "cost": "Je proxy-abonnement",
-        "scope": "Sommige earners kunnen niet via een proxy draaien en sommige aanbieders verbieden het: het uitrolformulier legt uit waarom. Om de opzoekingen van de overige te bekijken of te filteren, laat je je router poort 53 vanaf de earner-machine doorsturen naar Pi-hole of AdGuard Home, omdat afgeschermde earners zelf geen resolver op je LAN kunnen bereiken. Een app die versleutelde DNS gebruikt, omzeilt dit filter.",
+        "scope": "Sommige earners kunnen niet via een proxy draaien en sommige aanbieders verbieden het: het uitrolformulier legt uit waarom. Earners met een proxy zoeken namen op via de proxy of VPN, dus een DNS-filter bij je thuis ziet ze nooit. Om de opzoekingen van earners met een directe verbinding te bekijken of te filteren, laat je je router poort 53 vanaf de earner-machine doorsturen naar Pi-hole of AdGuard Home, omdat afgeschermde earners zelf geen resolver op je LAN kunnen bereiken. Een app die versleutelde DNS gebruikt, omzeilt dit filter.",
         "link": "Earners via een proxy routeren"
       },
       "access": {
         "title": "Privé-dashboard en geheimen",
         "closes": "Een gekopieerde back-up of uitvoer van docker inspect die je inloggegevens blootlegt",
-        "body": "Houd het dashboard op loopback of achter een VPN zoals Tailscale of WireGuard, en zet de poort nooit open. Verplaats de encryptiesleutel uit de datamap met CASHPILOT_ENCRYPTION_KEY_FILE en stel CASHPILOT_EARNER_SECRETS=file in om earner-wachtwoorden uit docker inspect te houden.",
+        "body": "Houd het dashboard op loopback of achter een VPN zoals Tailscale of WireGuard, en zet de poort nooit open. Verplaats de encryptiesleutel uit de datamap met CASHPILOT_ENCRYPTION_KEY_FILE en stel CASHPILOT_EARNER_SECRETS=file in om wachtwoorden van ondersteunde earners uit docker inspect te houden.",
         "effort": "Twee instellingen en opnieuw uitrollen",
         "cost": "Gratis",
-        "scope": "Maak zelf een back-up van de verplaatste sleutel, want niemand kan die voor je herstellen. De instelling voor geheimen geldt voor catalogusdiensten. Eigen diensten houden die van hen in de containeromgeving.",
+        "scope": "Maak zelf een back-up van de verplaatste sleutel, want niemand kan die voor je herstellen. De instelling voor geheimen geldt voor ondersteunde catalogusdiensten. Een earner die zo niet kan starten, houdt zijn wachtwoorden in leesbare tekst, en eigen diensten doen dat altijd. Controleer het na het opnieuw uitrollen met docker inspect.",
         "link": "Het dashboard privé houden",
         "linkKey": "De encryptiesleutel verplaatsen",
         "linkSecrets": "Wachtwoorden uit Docker houden"
@@ -1179,7 +1179,7 @@
         "fix": "Laat CASHPILOT_PROXY_BIND_MOUNTS en CASHPILOT_COMPOSE_DIR oningevuld, zoals ze standaard zijn. Dan staat de proxy geen enkele hostmap als bind-mount toe."
       },
       "rawSocket": {
-        "text": "De eenmalige container cashpilot-migrate krijgt de ruwe Docker-socket, als root en zonder netwerk, telkens wanneer docker compose up draait. Installaties zonder de proxy (TrueNAS, Cosmos en Unraid-workers van vóór het proxysjabloon) geven de worker de ruwe socket.",
+        "text": "In 3.7.x krijgt de eenmalige container cashpilot-migrate de ruwe Docker-socket, als root en zonder netwerk, telkens wanneer docker compose up draait. Installaties zonder de proxy (TrueNAS, Cosmos en Unraid-workers van vóór het proxysjabloon) geven de worker de ruwe socket.",
         "title": "Ruwe Docker-socket",
         "fix": "Gebruik de Docker Compose-installatie of het huidige Unraid-sjabloon: beide leveren de proxy mee. Draai op TrueNAS of Cosmos de Compose-installatie in een VM op een eigen VLAN."
       },
@@ -1214,7 +1214,7 @@
       "fullLink": "Lees de volledige vergelijking met bestandslinks",
       "rows": {
         "socket": {
-          "cp": "sockguard, per digest vastgezet, filtert elke aanroep van de worker",
+          "cp": "sockguard, in 3.7.x per digest vastgezet, filtert elke aanroep van de worker",
           "m4b": "Watchtower houdt ruwe socket vast",
           "igm": "Guard aan (standaard voor nieuwe installaties): sockguard 2.4.6 (tag, geen digest) op een intern netwerk via gewone TCP 2375. Guard uit: Watchtower houdt de ruwe socket vast",
           "ii": "Tot 4 docker:cli-herstarthelpers (browser-apps, Proxylite) en Watchtower :nightly (standaard uit) houden de ruwe socket vast",
@@ -1248,14 +1248,14 @@
         },
         "reporting": {
           "label": "Privé kwetsbaarheden melden",
-          "cp": "8 repo's, plus security.txt",
+          "cp": "7 actieve repo's, plus security.txt",
           "m4b": "Een SECURITY.md vraagt je contact op te nemen met de ontwikkelaars"
         }
       },
       "partial": "Gedeeltelijk",
       "notesTitle": "Opmerkingen bij onze kolom",
       "notes": {
-        "socket": "Docker Compose en nieuwe Unraid-installaties. De eenmalige container cashpilot-migrate heeft bij elke compose up de ruwe socket als root. TrueNAS- en Unraid-workers van vóór het proxysjabloon krijgen nog de ruwe socket.",
+        "socket": "Docker Compose en nieuwe Unraid-installaties. In 3.7.x heeft de eenmalige container cashpilot-migrate bij elke compose up de ruwe socket als root. TrueNAS- en Unraid-workers van vóór het proxysjabloon krijgen nog de ruwe socket.",
         "lan": "Een bijgewerkte installatie zet het hek aan op de pagina Vloot.",
         "signing": "Onze eigen images die zijn gepubliceerd sinds het ondertekenen begon. Eerdere tags en teneo-beacon zijn niet ondertekend."
       }

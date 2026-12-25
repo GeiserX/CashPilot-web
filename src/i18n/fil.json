@@ -997,7 +997,7 @@
       "lastVerified": "Huling naberipika {date}",
       "socket_proxy": {
         "title": "Socket proxy at walang privileged mode",
-        "body": "Sa install ng Docker Compose, hindi kailanman hinahawakan ng worker ang raw Docker socket. Sinasala ng digest-pinned na sockguard proxy ang bawat tawag sa API. Tinatanggihan nito ang mga privileged container, ang PID, IPC, user at cgroup namespace ng host, at mga host folder na wala sa isang eksaktong listahan.",
+        "body": "Sa install ng Docker Compose, hindi kailanman hinahawakan ng worker ang raw Docker socket. Sa 3.7.x, sinasala ng digest-pinned na sockguard proxy ang bawat tawag sa API. Tinatanggihan nito ang mga privileged container, ang PID, IPC, user at cgroup namespace ng host, at mga host folder na wala sa isang eksaktong listahan.",
         "scope": "Saklaw: Docker Compose (at mga bagong Unraid install na may proxy template). Hindi kasama ang TrueNAS, Cosmos, ang CasaOS PR, o mga Unraid install mula bago ang proxy template.",
         "test": "Sinusuri ng CI ang patakaran ng proxy ng bawat compose file laban sa katalogo at ipinapakitang kayang bumagsak ng bawat policy check. Tinitiyak ng mga test ng worker API na 403 ang natatanggap ng isang privileged deploy spec.",
         "extra": "Tinatanggihan ng worker API ang mga privileged container",
@@ -1028,7 +1028,7 @@
       "encrypted_logins": {
         "title": "Naka-encrypt na login sa iyong disk",
         "body": "Naka-encrypt ang mga kredensyal ng provider habang nakaimbak gamit ang Fernet sa UI database. Maaari mong ilipat ang susi sa labas ng data folder gamit ang CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Saklaw: mga credential na naka-save sa disk. Opsyonal ang pag-iwas ng mga password ng earner sa docker inspect gamit ang CASHPILOT_EARNER_SECRETS=file, at laging nasa environment ng container ang sa mga custom service.",
+        "scope": "Saklaw: mga credential na naka-save sa disk. Opsyonal ang pag-iwas ng mga password ng earner sa docker inspect gamit ang CASHPILOT_EARNER_SECRETS=file para sa mga suportadong catalog service, at laging nasa environment ng container ang sa mga custom service.",
         "test": "Bineberipika ng mga test ang pananatili ng susi, pribadong permiso, prayoridad ng panlabas na susi, at pagtanggi sa startup kapag hindi tugma ang susi.",
         "applies": "Bawat nakaimbak na login"
       },
@@ -1051,9 +1051,9 @@
       },
       "vm": {
         "title": "Secure VM (isang VM bawat computer)",
-        "body": "Nagdaragdag ng pangalawang worker sa loob ng isang virtual machine sa parehong computer. Ang mga earner na ide-deploy mo rito ay nakakakuha ng hiwalay na guest kernel at nananatiling nakabakod mula sa iyong LAN, sa host at sa iyong tailnet. Sa Linux, tig-isang utos ang pag-install, pagsuri at pag-alis nito.",
-        "cost": "580 hanggang 810 MB na RAM sa isang earner (2 GB sa pinakamataas), at mga 1.7 GB na disk",
-        "scope": "Saklaw: x86_64 Linux na may KVM, o Windows 11 Pro na may Hyper-V sa CashPilotClub Desktop.",
+        "body": "Pinapatakbo ang mga earner sa loob ng isang virtual machine sa parehong computer. Nakakakuha ang mga ito ng hiwalay na guest kernel at nananatiling nakabakod mula sa iyong LAN, sa host at sa iyong tailnet. Sa Linux, tig-isang utos ang pag-install, pagsuri at pag-alis nito.",
+        "cost": "Sa Linux: 580 hanggang 810 MB na RAM sa isang earner (2 GB sa pinakamataas), at mga 1.7 GB na disk",
+        "scope": "Saklaw: x86_64 Linux na may KVM, o macOS 26 o mas bago sa Mac na may Apple chip, sa CashPilotClub Desktop. Ang VM sa Mac ay para sa mga earner na desktop app lang, at kailangan nito ng 6 GB na RAM at hanggang 80 GB na disk.",
         "link": "Basahin ang gabay sa Secure VM",
         "closes": "kernel exploit na aabot sa host",
         "effort": "Isang utos sa Linux"
@@ -1106,16 +1106,16 @@
         "body": "Idaan ang mga earner sa isang residential proxy o VPN na pipiliin mo, na may data cap bawat proxy. Piliin ang ruta kapag nag-deploy ka, at hindi kailanman magsisimula ang earner mula sa sarili mong IP. Kung huminto ang tunnel, hihinto rin ang trapiko nito.",
         "effort": "Isang ruta kada earner",
         "cost": "Ang iyong proxy plan",
-        "scope": "Hindi maaaring patakbuhin sa proxy ang ilang earner, at ipinagbabawal ito ng ilang provider: sinasabi ng deploy form kung bakit. Para bantayan o salain ang mga lookup ng iba pa, ipadala ng iyong router ang port 53 mula sa makinang nagpapatakbo ng earner patungo sa Pi-hole o AdGuard Home, dahil hindi mismo maabot ng mga nakabakod na earner ang resolver sa iyong LAN. Nalulusutan ng app na gumagamit ng naka-encrypt na DNS ang filter na ito.",
+        "scope": "Hindi maaaring patakbuhin sa proxy ang ilang earner, at ipinagbabawal ito ng ilang provider: sinasabi ng deploy form kung bakit. Sa proxy o VPN dumaraan ang mga lookup ng mga earner na naka-proxy, kaya hindi kailanman nakikita ng DNS filter sa bahay mo ang mga ito. Para bantayan o salain ang mga lookup ng mga earner na direktang nakakonekta, ipadala ng iyong router ang port 53 mula sa makinang nagpapatakbo ng earner patungo sa Pi-hole o AdGuard Home, dahil hindi mismo maabot ng mga nakabakod na earner ang resolver sa iyong LAN. Nalulusutan ng app na gumagamit ng naka-encrypt na DNS ang filter na ito.",
         "link": "Idaan ang mga earner sa proxy"
       },
       "access": {
         "title": "Pribadong dashboard at mga lihim",
         "closes": "kinopyang backup o output ng docker inspect na naglalantad ng iyong mga login",
-        "body": "Panatilihin ang dashboard sa loopback o sa likod ng VPN gaya ng Tailscale o WireGuard, at huwag kailanman i-forward ang port nito. Ilipat ang encryption key sa labas ng data folder gamit ang CASHPILOT_ENCRYPTION_KEY_FILE, at itakda ang CASHPILOT_EARNER_SECRETS=file upang mailayo ang mga password ng earner sa docker inspect.",
+        "body": "Panatilihin ang dashboard sa loopback o sa likod ng VPN gaya ng Tailscale o WireGuard, at huwag kailanman i-forward ang port nito. Ilipat ang encryption key sa labas ng data folder gamit ang CASHPILOT_ENCRYPTION_KEY_FILE, at itakda ang CASHPILOT_EARNER_SECRETS=file upang mailayo ang mga password ng mga suportadong earner sa docker inspect.",
         "effort": "Dalawang setting at isang redeploy",
         "cost": "Libre",
-        "scope": "I-back up mo mismo ang inilipat na susi, dahil walang makababawi nito para sa iyo. Saklaw ng setting ng mga lihim ang mga catalog service. Nananatili sa environment ng container ang sa mga custom service.",
+        "scope": "I-back up mo mismo ang inilipat na susi, dahil walang makababawi nito para sa iyo. Saklaw ng setting ng mga lihim ang mga suportadong catalog service. Nananatiling plain text ang mga password ng earner na hindi makapagsimula sa ganitong paraan, at ganoon palagi ang mga custom service. Pagkatapos mag-redeploy, suriin gamit ang docker inspect.",
         "link": "Panatilihing pribado ang dashboard",
         "linkKey": "Ilipat ang encryption key",
         "linkSecrets": "Ilayo ang mga password sa Docker"
@@ -1179,7 +1179,7 @@
         "fix": "Hayaang hindi nakatakda ang CASHPILOT_PROXY_BIND_MOUNTS at CASHPILOT_COMPOSE_DIR, gaya ng default. Sa gayon, walang host folder na papayagang i-bind ng proxy."
       },
       "rawSocket": {
-        "text": "Hawak ng one-shot na cashpilot-migrate container (tumatakbo nang isang beses at humihinto) ang raw Docker socket, bilang root at walang network, sa bawat pagtakbo ng docker compose up. Sa mga install na walang proxy (TrueNAS, Cosmos, at mga Unraid worker na na-set up bago ang proxy template), raw socket ang ibinibigay sa worker.",
+        "text": "Sa 3.7.x, hawak ng one-shot na cashpilot-migrate container (tumatakbo nang isang beses at humihinto) ang raw Docker socket, bilang root at walang network, sa bawat pagtakbo ng docker compose up. Sa mga install na walang proxy (TrueNAS, Cosmos, at mga Unraid worker na na-set up bago ang proxy template), raw socket ang ibinibigay sa worker.",
         "title": "Raw Docker socket",
         "fix": "Gamitin ang Docker Compose install o ang kasalukuyang Unraid template: parehong may kasamang proxy. Sa TrueNAS o Cosmos, patakbuhin ang Compose install sa loob ng VM sa sarili nitong VLAN."
       },
@@ -1214,7 +1214,7 @@
       "fullLink": "Basahin ang buong paghahambing na may mga link sa file",
       "rows": {
         "socket": {
-          "cp": "Sinasala ng sockguard, na naka-pin sa digest, ang bawat tawag ng worker",
+          "cp": "Sinasala ng sockguard, na naka-pin sa digest sa 3.7.x, ang bawat tawag ng worker",
           "m4b": "Hawak ng Watchtower ang raw socket",
           "igm": "Naka-on ang Guard (default sa mga bagong install): sockguard 2.4.6 (tag, walang digest) sa internal network gamit ang plain TCP 2375. Naka-off ang Guard: hawak ng Watchtower ang raw socket",
           "ii": "Hanggang 4 na docker:cli restart helper (mga browser app, Proxylite) at Watchtower :nightly (naka-off bilang default) ang may hawak ng raw socket",
@@ -1248,14 +1248,14 @@
         },
         "reporting": {
           "label": "Pribadong pag-uulat ng kahinaan",
-          "cp": "8 repo, dagdag ang security.txt",
+          "cp": "7 aktibong repo, dagdag ang security.txt",
           "m4b": "Hinihiling ng isang SECURITY.md na kontakin mo ang mga developer"
         }
       },
       "partial": "Bahagya",
       "notesTitle": "Mga tala sa aming kolum",
       "notes": {
-        "socket": "Docker Compose at mga bagong Unraid install. Hawak ng one-shot na cashpilot-migrate container ang raw socket bilang root sa bawat compose up. Raw socket pa rin ang nakukuha ng mga worker sa TrueNAS at Unraid mula bago ang proxy template.",
+        "socket": "Docker Compose at mga bagong Unraid install. Sa 3.7.x, hawak ng one-shot na cashpilot-migrate container ang raw socket bilang root sa bawat compose up. Raw socket pa rin ang nakukuha ng mga worker sa TrueNAS at Unraid mula bago ang proxy template.",
         "lan": "Binubuksan ng na-upgrade na install ang bakod mula sa pahina ng Fleet.",
         "signing": "Sarili naming mga image na nailathala mula nang magsimula ang paglagda. Hindi nilagdaan ang mga naunang tag at ang teneo-beacon."
       }

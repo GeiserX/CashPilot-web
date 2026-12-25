@@ -997,7 +997,7 @@
       "lastVerified": "Terakhir diverifikasi {date}",
       "socket_proxy": {
         "title": "Proksi soket dan tanpa mode istimewa",
-        "body": "Pada pemasangan Docker Compose, worker tidak pernah menyentuh soket Docker mentah. Proksi sockguard yang dipatok digest menyaring setiap panggilan API. Proksi ini menolak kontainer privileged, namespace PID, IPC, user, dan cgroup milik host, serta folder host di luar daftar yang ditetapkan persis.",
+        "body": "Pada pemasangan Docker Compose, worker tidak pernah menyentuh soket Docker mentah. Di 3.7.x, proksi sockguard yang dipatok digest menyaring setiap panggilan API. Proksi ini menolak kontainer privileged, namespace PID, IPC, user, dan cgroup milik host, serta folder host di luar daftar yang ditetapkan persis.",
         "scope": "Cakupan: Docker Compose (dan pemasangan Unraid baru dengan templat proksi). Tidak mencakup TrueNAS, Cosmos, PR CasaOS, atau pemasangan Unraid yang dibuat sebelum ada templat proksi.",
         "test": "CI memeriksa kebijakan proksi setiap berkas compose terhadap katalog dan menunjukkan bahwa setiap pemeriksaan kebijakan bisa gagal. Pengujian API worker memastikan spesifikasi deploy privileged mendapat 403.",
         "extra": "API worker menolak kontainer privileged",
@@ -1028,7 +1028,7 @@
       "encrypted_logins": {
         "title": "Login terenkripsi di disk Anda",
         "body": "Kredensial penyedia dienkripsi saat tersimpan dengan Fernet di basis data UI. Anda dapat memindahkan kunci ke luar folder data dengan CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Cakupan: kredensial tersimpan di disk. Menjauhkan kata sandi aplikasi dari docker inspect bersifat opsional lewat CASHPILOT_EARNER_SECRETS=file, dan layanan kustom selalu menyimpan miliknya di lingkungan kontainer.",
+        "scope": "Cakupan: kredensial tersimpan di disk. Menjauhkan kata sandi aplikasi dari docker inspect bersifat opsional lewat CASHPILOT_EARNER_SECRETS=file untuk layanan katalog yang didukung, dan layanan kustom selalu menyimpan miliknya di lingkungan kontainer.",
         "test": "Pengujian memverifikasi ketahanan kunci, izin berkas privat, prioritas kunci eksternal, dan penolakan startup jika kunci tidak cocok.",
         "applies": "Setiap login yang tersimpan"
       },
@@ -1051,9 +1051,9 @@
       },
       "vm": {
         "title": "Secure VM (satu VM per komputer)",
-        "body": "Menambahkan worker kedua di dalam mesin virtual pada komputer yang sama. Aplikasi penghasil yang Anda terapkan ke sana mendapat kernel tamu terpisah dan tetap terpagar dari LAN, host, dan tailnet Anda. Di Linux, masing-masing satu perintah untuk memasang, memeriksa, dan menghapusnya.",
-        "cost": "580 hingga 810 MB RAM dengan satu aplikasi penghasil (paling banyak 2 GB), dan sekitar 1,7 GB disk",
-        "scope": "Cakupan: Linux x86_64 dengan KVM, atau Windows 11 Pro dengan Hyper-V di CashPilotClub Desktop.",
+        "body": "Menjalankan aplikasi penghasil di dalam mesin virtual pada komputer yang sama. Aplikasi itu mendapat kernel tamu terpisah dan tetap terpagar dari LAN, host, dan tailnet Anda. Di Linux, masing-masing satu perintah untuk memasang, memeriksa, dan menghapusnya.",
+        "cost": "Di Linux: 580 hingga 810 MB RAM dengan satu aplikasi penghasil (paling banyak 2 GB), dan sekitar 1,7 GB disk",
+        "scope": "Cakupan: Linux x86_64 dengan KVM, atau macOS 26 atau lebih baru di Mac dengan chip Apple di CashPilotClub Desktop. VM di Mac ditujukan untuk aplikasi penghasil yang hanya tersedia sebagai aplikasi desktop dan memerlukan RAM 6 GB serta disk hingga 80 GB.",
         "link": "Baca panduan Secure VM",
         "closes": "eksploitasi kernel yang menjangkau host",
         "effort": "Satu perintah di Linux"
@@ -1106,16 +1106,16 @@
         "body": "Rutekan aplikasi penghasil melalui proksi residensial atau VPN pilihan Anda, dengan batas data per proksi. Pilih rutenya saat Anda menerapkan, sehingga aplikasi penghasil tidak pernah mulai dari IP Anda sendiri. Jika terowongan berhenti, lalu lintasnya ikut berhenti.",
         "effort": "Satu rute per aplikasi penghasil",
         "cost": "Paket proksi Anda",
-        "scope": "Sebagian aplikasi penghasil tidak dapat berjalan melalui proksi, dan sebagian penyedia melarangnya: formulir penerapan menjelaskan alasannya. Untuk memantau atau menyaring pencarian DNS dari yang lain, atur router Anda agar mengirim port 53 dari mesin penghasil ke Pi-hole atau AdGuard Home, karena aplikasi penghasil yang dipagari tidak dapat menjangkau resolver di LAN Anda sendiri. Aplikasi yang memakai DNS terenkripsi melewati penyaring ini.",
+        "scope": "Sebagian aplikasi penghasil tidak dapat berjalan melalui proksi, dan sebagian penyedia melarangnya: formulir penerapan menjelaskan alasannya. Aplikasi penghasil yang memakai proksi mencari nama lewat proksi atau VPN, jadi penyaring DNS di rumah Anda tidak pernah melihatnya. Untuk memantau atau menyaring pencarian DNS dari aplikasi dengan koneksi langsung, atur router Anda agar mengirim port 53 dari mesin penghasil ke Pi-hole atau AdGuard Home, karena aplikasi penghasil yang dipagari tidak dapat menjangkau resolver di LAN Anda sendiri. Aplikasi yang memakai DNS terenkripsi melewati penyaring ini.",
         "link": "Rutekan aplikasi penghasil melalui proksi"
       },
       "access": {
         "title": "Dasbor privat dan rahasia",
         "closes": "salinan cadangan atau keluaran docker inspect yang memaparkan login Anda",
-        "body": "Simpan dasbor di loopback atau di balik VPN seperti Tailscale atau WireGuard, dan jangan pernah meneruskan port-nya. Pindahkan kunci enkripsi keluar dari folder data dengan CASHPILOT_ENCRYPTION_KEY_FILE, dan atur CASHPILOT_EARNER_SECRETS=file agar kata sandi aplikasi penghasil tidak muncul di docker inspect.",
+        "body": "Simpan dasbor di loopback atau di balik VPN seperti Tailscale atau WireGuard, dan jangan pernah meneruskan port-nya. Pindahkan kunci enkripsi keluar dari folder data dengan CASHPILOT_ENCRYPTION_KEY_FILE, dan atur CASHPILOT_EARNER_SECRETS=file agar kata sandi aplikasi penghasil yang didukung tidak muncul di docker inspect.",
         "effort": "Dua pengaturan dan penerapan ulang",
         "cost": "Gratis",
-        "scope": "Cadangkan sendiri kunci yang dipindahkan, karena tidak ada yang dapat memulihkannya untuk Anda. Pengaturan rahasia mencakup layanan katalog. Layanan kustom tetap menyimpan rahasianya di lingkungan kontainer.",
+        "scope": "Cadangkan sendiri kunci yang dipindahkan, karena tidak ada yang dapat memulihkannya untuk Anda. Pengaturan rahasia mencakup layanan katalog yang didukung. Aplikasi yang tidak dapat dijalankan dengan cara itu tetap menyimpan kata sandinya sebagai teks biasa, dan layanan kustom selalu begitu. Setelah menerapkan ulang, periksa dengan docker inspect.",
         "link": "Jaga dasbor tetap privat",
         "linkKey": "Pindahkan kunci enkripsi",
         "linkSecrets": "Jauhkan kata sandi dari Docker"
@@ -1179,7 +1179,7 @@
         "fix": "Biarkan CASHPILOT_PROXY_BIND_MOUNTS dan CASHPILOT_COMPOSE_DIR tidak diatur, sebagaimana bawaannya. Dengan begitu proksi tidak mengizinkan folder host mana pun di-bind."
       },
       "rawSocket": {
-        "text": "Kontainer cashpilot-migrate yang sekali jalan lalu berhenti memegang soket Docker mentah, sebagai root tanpa jaringan, setiap kali docker compose up dijalankan. Pemasangan tanpa proksi (TrueNAS, Cosmos, dan worker Unraid yang disiapkan sebelum ada templat proksi) memberikan soket mentah kepada worker.",
+        "text": "Di 3.7.x, kontainer cashpilot-migrate yang sekali jalan lalu berhenti memegang soket Docker mentah, sebagai root tanpa jaringan, setiap kali docker compose up dijalankan. Pemasangan tanpa proksi (TrueNAS, Cosmos, dan worker Unraid yang disiapkan sebelum ada templat proksi) memberikan soket mentah kepada worker.",
         "title": "Soket Docker mentah",
         "fix": "Gunakan pemasangan Docker Compose atau templat Unraid terbaru: keduanya menyertakan proksi. Di TrueNAS atau Cosmos, jalankan pemasangan Compose di dalam VM pada VLAN sendiri."
       },
@@ -1214,7 +1214,7 @@
       "fullLink": "Baca perbandingan lengkap berdampingan dengan tautan berkas",
       "rows": {
         "socket": {
-          "cp": "sockguard, dipatok dengan digest, menyaring setiap panggilan yang dibuat worker",
+          "cp": "sockguard, dipatok dengan digest di 3.7.x, menyaring setiap panggilan yang dibuat worker",
           "m4b": "Watchtower memegang soket mentah",
           "igm": "Guard aktif (bawaan untuk pemasangan baru): sockguard 2.4.6 (tag, tanpa digest) di jaringan internal lewat TCP 2375 biasa tanpa enkripsi. Guard mati: Watchtower memegang soket mentah",
           "ii": "Hingga 4 pembantu restart docker:cli (aplikasi peramban, Proxylite) dan Watchtower :nightly (mati secara bawaan) memegang soket mentah",
@@ -1248,14 +1248,14 @@
         },
         "reporting": {
           "label": "Pelaporan kerentanan privat",
-          "cp": "8 repo, ditambah security.txt",
+          "cp": "7 repo aktif, ditambah security.txt",
           "m4b": "Sebuah SECURITY.md meminta Anda menghubungi pengembang"
         }
       },
       "partial": "Sebagian",
       "notesTitle": "Catatan untuk kolom kami",
       "notes": {
-        "socket": "Pemasangan Docker Compose dan Unraid baru. Kontainer cashpilot-migrate sekali jalan memegang soket mentah sebagai root di setiap compose up. Worker TrueNAS dan worker Unraid sebelum templat proksi masih mendapat soket mentah.",
+        "socket": "Pemasangan Docker Compose dan Unraid baru. Di 3.7.x, kontainer cashpilot-migrate sekali jalan memegang soket mentah sebagai root di setiap compose up. Worker TrueNAS dan worker Unraid sebelum templat proksi masih mendapat soket mentah.",
         "lan": "Pemasangan yang ditingkatkan mengaktifkan pagar dari halaman Armada.",
         "signing": "Citra kami sendiri yang dipublikasikan sejak penandatanganan dimulai. Tag sebelumnya dan teneo-beacon tidak ditandatangani."
       }

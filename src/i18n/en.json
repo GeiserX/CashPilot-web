@@ -997,7 +997,7 @@
       "lastVerified": "Last verified {date}",
       "socket_proxy": {
         "title": "Socket proxy and no privileged mode",
-        "body": "In the Docker Compose install, the worker never touches the raw Docker socket. A digest-pinned sockguard proxy filters every API call. It refuses privileged containers, the host's PID, IPC, user and cgroup namespaces, and host folders outside an exact list.",
+        "body": "In the Docker Compose install, the worker never touches the raw Docker socket. In 3.7.x, a digest-pinned sockguard proxy filters every API call. It refuses privileged containers, the host's PID, IPC, user and cgroup namespaces, and host folders outside an exact list.",
         "scope": "Scope: Docker Compose (and new Unraid installs with the proxy template). Not TrueNAS, not Cosmos, not the CasaOS PR, and not Unraid installs from before the proxy template.",
         "test": "CI checks every compose file's proxy policy against the catalog and shows that each policy check can fail. Worker API tests check that a privileged deploy spec gets a 403.",
         "extra": "Worker API refuses privileged containers",
@@ -1028,7 +1028,7 @@
       "encrypted_logins": {
         "title": "Logins encrypted on your disk",
         "body": "Provider credentials are encrypted at rest with Fernet in the UI database. You can move the key outside the data folder with CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Scope: stored credentials on disk. Keeping earner passwords out of docker inspect is opt-in via CASHPILOT_EARNER_SECRETS=file, and custom services always keep theirs in the container environment.",
+        "scope": "Scope: stored credentials on disk. Keeping earner passwords out of docker inspect is opt-in via CASHPILOT_EARNER_SECRETS=file for supported catalog services, and custom services always keep theirs in the container environment.",
         "test": "Tests verify key persistence, private permissions, external key precedence, and startup refusal on a mismatched key.",
         "applies": "Every stored login"
       },
@@ -1051,9 +1051,9 @@
       },
       "vm": {
         "title": "Secure VM (one VM per computer)",
-        "body": "Adds a second worker inside a virtual machine on the same computer. Earners you deploy to it get a separate guest kernel and stay fenced off your LAN, the host and your tailnet. On Linux, one command each installs, checks and removes it.",
-        "cost": "580 to 810 MB of RAM with one earner (2 GB at most), and about 1.7 GB of disk",
-        "scope": "Scope: x86_64 Linux with KVM, or Windows 11 Pro with Hyper-V in CashPilotClub Desktop.",
+        "body": "Runs earners inside a virtual machine on the same computer. They get a separate guest kernel and stay fenced off your LAN, the host and your tailnet. On Linux, one command each installs, checks and removes it.",
+        "cost": "On Linux: 580 to 810 MB of RAM with one earner (2 GB at most), and about 1.7 GB of disk",
+        "scope": "Scope: x86_64 Linux with KVM, or macOS 26 or newer on Apple silicon in CashPilotClub Desktop. The Mac VM is for desktop-only earners and needs 6 GB of RAM and up to 80 GB of disk.",
         "link": "Read the Secure VM guide",
         "closes": "A kernel exploit reaching the host",
         "effort": "One command on Linux"
@@ -1106,16 +1106,16 @@
         "body": "Route earners through a residential proxy or VPN you choose, with a data cap per proxy. Pick the route when you deploy, and the earner never starts from your own IP. If the tunnel stops, its traffic stops too.",
         "effort": "A route per earner",
         "cost": "Your proxy plan",
-        "scope": "Some earners cannot run through a proxy, and some providers forbid it: the deploy form says why. To watch or filter the lookups of the others, have your router send port 53 from the earning machine to Pi-hole or AdGuard Home, because fenced earners cannot reach a resolver on your LAN themselves. An app that uses encrypted DNS gets around this filter.",
+        "scope": "Some earners cannot run through a proxy, and some providers forbid it: the deploy form says why. Proxied earners look names up through the proxy or VPN, so a DNS filter at home never sees them. To watch or filter the lookups of direct earners, have your router send port 53 from the earning machine to Pi-hole or AdGuard Home, because fenced earners cannot reach a resolver on your LAN themselves. An app that uses encrypted DNS gets around this filter.",
         "link": "Route earners through a proxy"
       },
       "access": {
         "title": "Private dashboard and secrets",
         "closes": "A copied backup or docker inspect output exposing your logins",
-        "body": "Keep the dashboard on loopback or behind a VPN such as Tailscale or WireGuard, and never forward its port. Move the encryption key out of the data folder with CASHPILOT_ENCRYPTION_KEY_FILE, and set CASHPILOT_EARNER_SECRETS=file to keep earner passwords out of docker inspect.",
+        "body": "Keep the dashboard on loopback or behind a VPN such as Tailscale or WireGuard, and never forward its port. Move the encryption key out of the data folder with CASHPILOT_ENCRYPTION_KEY_FILE, and set CASHPILOT_EARNER_SECRETS=file to keep supported earners' passwords out of docker inspect.",
         "effort": "Two settings and a redeploy",
         "cost": "Free",
-        "scope": "Back up the moved key yourself, because nobody can recover it for you. The secrets setting covers catalog services. Custom services keep theirs in the container environment.",
+        "scope": "Back up the moved key yourself, because nobody can recover it for you. The secrets setting covers supported catalog services. An earner that cannot start that way keeps its passwords in plain text, and custom services always do. After you redeploy, check with docker inspect.",
         "link": "Keep the dashboard private",
         "linkKey": "Move the encryption key",
         "linkSecrets": "Keep passwords out of Docker"
@@ -1179,7 +1179,7 @@
         "fix": "Leave CASHPILOT_PROXY_BIND_MOUNTS and CASHPILOT_COMPOSE_DIR unset, as they are by default. Then the proxy lets no host folder be bound."
       },
       "rawSocket": {
-        "text": "The one-shot cashpilot-migrate container holds the raw Docker socket, as root with no network, each time docker compose up runs. Installs without the proxy (TrueNAS, Cosmos, and Unraid workers set up before the proxy template) give the worker the raw socket.",
+        "text": "In 3.7.x, the one-shot cashpilot-migrate container holds the raw Docker socket, as root with no network, each time docker compose up runs. Installs without the proxy (TrueNAS, Cosmos, and Unraid workers set up before the proxy template) give the worker the raw socket.",
         "title": "Raw Docker socket",
         "fix": "Use the Docker Compose install or the current Unraid template: both ship the proxy. On TrueNAS or Cosmos, run the Compose install in a VM on its own VLAN."
       },
@@ -1214,7 +1214,7 @@
       "fullLink": "Read the full side-by-side comparison with file links",
       "rows": {
         "socket": {
-          "cp": "sockguard, pinned by digest, filters every call the worker makes",
+          "cp": "sockguard, pinned by digest in 3.7.x, filters every call the worker makes",
           "m4b": "Watchtower holds raw socket",
           "igm": "Guard on (default for new installs): sockguard 2.4.6 (tag, no digest) on an internal network over plain TCP 2375. Guard off: Watchtower holds the raw socket",
           "ii": "Up to 4 docker:cli restart helpers (browser apps, Proxylite) and Watchtower :nightly (off by default) hold the raw socket",
@@ -1248,14 +1248,14 @@
         },
         "reporting": {
           "label": "Private vulnerability reporting",
-          "cp": "8 repos, plus security.txt",
+          "cp": "7 active repos, plus security.txt",
           "m4b": "A SECURITY.md asks you to contact the developers"
         }
       },
       "partial": "Partial",
       "notesTitle": "Notes on our column",
       "notes": {
-        "socket": "Docker Compose and new Unraid installs. The one-shot cashpilot-migrate container holds the raw socket as root at each compose up. TrueNAS and Unraid workers from before the proxy template still get the raw socket.",
+        "socket": "Docker Compose and new Unraid installs. In 3.7.x, the one-shot cashpilot-migrate container holds the raw socket as root at each compose up. TrueNAS and Unraid workers from before the proxy template still get the raw socket.",
         "lan": "An upgraded install turns the fence on from the Fleet page.",
         "signing": "Our own images published since signing began. Earlier tags and teneo-beacon are not signed."
       }

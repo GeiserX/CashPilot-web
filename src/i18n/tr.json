@@ -997,7 +997,7 @@
       "lastVerified": "Son doğrulama {date}",
       "socket_proxy": {
         "title": "Soket vekili ve ayrıcalıklı mod yok",
-        "body": "Docker Compose kurulumunda worker ham Docker soketine asla dokunmaz. Digest ile sabitlenmiş bir sockguard vekili her API çağrısını filtreler. Ayrıcalıklı konteynerleri, ana makinenin PID, IPC, user ve cgroup ad alanlarını ve kesin bir listenin dışındaki ana makine klasörlerini reddeder.",
+        "body": "Docker Compose kurulumunda worker ham Docker soketine asla dokunmaz. 3.7.x sürümünde digest ile sabitlenmiş bir sockguard vekili her API çağrısını filtreler. Ayrıcalıklı konteynerleri, ana makinenin PID, IPC, user ve cgroup ad alanlarını ve kesin bir listenin dışındaki ana makine klasörlerini reddeder.",
         "scope": "Kapsam: Docker Compose (ve vekil şablonuyla yapılan yeni Unraid kurulumları). TrueNAS, Cosmos, CasaOS PR'ı ve vekil şablonundan önce yapılmış Unraid kurulumları dahil değildir.",
         "test": "CI, her compose dosyasının vekil politikasını katalogla karşılaştırır ve her politika denetiminin başarısız olabildiğini gösterir. Worker API testleri, ayrıcalıklı bir dağıtım tanımının 403 aldığını doğrular.",
         "extra": "Worker API ayrıcalıklı konteynerleri reddeder",
@@ -1028,7 +1028,7 @@
       "encrypted_logins": {
         "title": "Diskinizde şifrelenmiş oturum bilgileri",
         "body": "Sağlayıcı kimlik bilgileri UI veritabanında Fernet ile durağan halde şifrelenir. CASHPILOT_ENCRYPTION_KEY_FILE ile anahtarı veri klasörünün dışına taşıyabilirsiniz.",
-        "scope": "Kapsam: diskte saklanan kimlik bilgileri. Uygulama parolalarını docker inspect dışında tutmak CASHPILOT_EARNER_SECRETS=file ile isteğe bağlıdır; özel hizmetler kendi parolalarını her zaman kapsayıcı ortamında tutar.",
+        "scope": "Kapsam: diskte saklanan kimlik bilgileri. Uygulama parolalarını docker inspect dışında tutmak CASHPILOT_EARNER_SECRETS=file ile desteklenen katalog hizmetleri için isteğe bağlıdır; özel hizmetler kendi parolalarını her zaman kapsayıcı ortamında tutar.",
         "test": "Testler anahtar kalıcılığını, özel dosya izinlerini, harici anahtar önceliğini ve uyumsuz anahtarda başlatmanın reddedilmesini doğrular.",
         "applies": "Saklanan her oturum bilgisi"
       },
@@ -1051,9 +1051,9 @@
       },
       "vm": {
         "title": "Secure VM (bilgisayar başına bir sanal makine)",
-        "body": "Aynı bilgisayardaki bir sanal makinenin içine ikinci bir worker ekler. Buna dağıttığınız kazanç uygulamaları ayrı bir konuk çekirdeği alır ve yerel ağınızdan, ana makineden ve tailnet'inizden çitle ayrılmış kalır. Linux'ta kurma, denetleme ve kaldırma birer komutla yapılır.",
-        "cost": "Tek kazanç uygulamasıyla 580 ila 810 MB RAM (en fazla 2 GB) ve yaklaşık 1,7 GB disk",
-        "scope": "Kapsam: KVM destekli x86_64 Linux veya CashPilotClub Desktop'ta Hyper-V ile Windows 11 Pro.",
+        "body": "Kazanç uygulamalarını aynı bilgisayardaki bir sanal makinenin içinde çalıştırır. Uygulamalar ayrı bir konuk çekirdeği alır ve yerel ağınızdan, ana makineden ve tailnet'inizden çitle ayrılmış kalır. Linux'ta kurma, denetleme ve kaldırma birer komutla yapılır.",
+        "cost": "Linux'ta: tek kazanç uygulamasıyla 580 ila 810 MB RAM (en fazla 2 GB) ve yaklaşık 1,7 GB disk",
+        "scope": "Kapsam: KVM destekli x86_64 Linux veya CashPilotClub Desktop'ta Apple çipli bir Mac üzerinde macOS 26 ya da daha yenisi. Mac'teki sanal makine, yalnızca masaüstü uygulaması olarak sunulan kazanç uygulamaları içindir; 6 GB RAM ve en fazla 80 GB disk gerektirir.",
         "link": "Secure VM kılavuzunu okuyun",
         "closes": "Bir çekirdek açığının ana makineye ulaşması",
         "effort": "Linux'ta bir komut"
@@ -1106,16 +1106,16 @@
         "body": "Kazanç uygulamalarını seçtiğiniz bir ev proxy'si veya VPN üzerinden, proxy başına veri sınırı koyarak yönlendirin. Dağıtım sırasında rotayı seçin; kazanç uygulaması hiçbir zaman kendi IP adresinizden başlamaz. Tünel durursa trafiği de durur.",
         "effort": "Uygulama başına bir rota",
         "cost": "Proxy planınız",
-        "scope": "Bazı kazanç uygulamaları proxy üzerinden çalışamaz ve bazı sağlayıcılar bunu yasaklar: dağıtım formu nedenini belirtir. Diğerlerinin DNS sorgularını izlemek veya filtrelemek için yönlendiricinizin kazanç makinesinden gelen 53 numaralı portu Pi-hole veya AdGuard Home'a yönlendirmesini sağlayın; çünkü çitli kazanç uygulamaları yerel ağınızdaki bir çözümleyiciye kendileri ulaşamaz. Şifreli DNS kullanan bir uygulama bu filtreyi aşar.",
+        "scope": "Bazı kazanç uygulamaları proxy üzerinden çalışamaz ve bazı sağlayıcılar bunu yasaklar: dağıtım formu nedenini belirtir. Proxy kullanan kazanç uygulamaları adları proxy veya VPN üzerinden çözer, bu yüzden evinizdeki bir DNS filtresi bunları hiç görmez. Doğrudan bağlanan uygulamaların DNS sorgularını izlemek veya filtrelemek için yönlendiricinizin kazanç makinesinden gelen 53 numaralı portu Pi-hole veya AdGuard Home'a yönlendirmesini sağlayın; çünkü çitli kazanç uygulamaları yerel ağınızdaki bir çözümleyiciye kendileri ulaşamaz. Şifreli DNS kullanan bir uygulama bu filtreyi aşar.",
         "link": "Kazanç uygulamalarını proxy üzerinden yönlendirin"
       },
       "access": {
         "title": "Özel pano ve gizli veriler",
         "closes": "Kopyalanan bir yedeğin veya docker inspect çıktısının oturum bilgilerinizi açığa çıkarması",
-        "body": "Panoyu loopback üzerinde veya Tailscale ya da WireGuard gibi bir VPN arkasında tutun ve portunu asla dışarıya yönlendirmeyin. CASHPILOT_ENCRYPTION_KEY_FILE ile şifreleme anahtarını veri klasörünün dışına taşıyın ve kazanç uygulaması parolalarını docker inspect dışında tutmak için CASHPILOT_EARNER_SECRETS=file ayarını yapın.",
+        "body": "Panoyu loopback üzerinde veya Tailscale ya da WireGuard gibi bir VPN arkasında tutun ve portunu asla dışarıya yönlendirmeyin. CASHPILOT_ENCRYPTION_KEY_FILE ile şifreleme anahtarını veri klasörünün dışına taşıyın ve desteklenen kazanç uygulamalarının parolalarını docker inspect dışında tutmak için CASHPILOT_EARNER_SECRETS=file ayarını yapın.",
         "effort": "İki ayar ve yeniden dağıtım",
         "cost": "Ücretsiz",
-        "scope": "Taşıdığınız anahtarı kendiniz yedekleyin, çünkü kimse sizin için kurtaramaz. Gizli veri ayarı katalog hizmetlerini kapsar. Özel hizmetler kendi parolalarını konteyner ortamında tutar.",
+        "scope": "Taşıdığınız anahtarı kendiniz yedekleyin, çünkü kimse sizin için kurtaramaz. Gizli veri ayarı desteklenen katalog hizmetlerini kapsar. Bu şekilde başlatılamayan bir kazanç uygulaması parolalarını düz metin olarak tutar; özel hizmetler bunu her zaman yapar. Yeniden dağıttıktan sonra docker inspect ile kontrol edin.",
         "link": "Panoyu gizli tutun",
         "linkKey": "Şifreleme anahtarını taşıyın",
         "linkSecrets": "Parolaları Docker dışında tutun"
@@ -1179,7 +1179,7 @@
         "fix": "CASHPILOT_PROXY_BIND_MOUNTS ve CASHPILOT_COMPOSE_DIR değişkenlerini varsayılan olarak ayarlanmamış bırakın. Bu durumda vekil hiçbir ana makine klasörünün bağlanmasına izin vermez."
       },
       "rawSocket": {
-        "text": "Tek seferlik cashpilot-migrate konteyneri, docker compose up her çalıştığında ham Docker soketini root olarak ve ağ olmadan tutar. Vekilsiz kurulumlar (TrueNAS, Cosmos ve vekil şablonundan önce kurulmuş Unraid worker'ları) worker'a ham soketi verir.",
+        "text": "3.7.x sürümünde tek seferlik cashpilot-migrate konteyneri, docker compose up her çalıştığında ham Docker soketini root olarak ve ağ olmadan tutar. Vekilsiz kurulumlar (TrueNAS, Cosmos ve vekil şablonundan önce kurulmuş Unraid worker'ları) worker'a ham soketi verir.",
         "title": "Ham Docker soketi",
         "fix": "Docker Compose kurulumunu veya güncel Unraid şablonunu kullanın: ikisi de vekil ile gelir. TrueNAS veya Cosmos üzerinde Compose kurulumunu kendi VLAN'ındaki bir VM içinde çalıştırın."
       },
@@ -1214,7 +1214,7 @@
       "fullLink": "Dosya bağlantılarıyla yan yana tam karşılaştırmayı okuyun",
       "rows": {
         "socket": {
-          "cp": "Digest ile sabitlenmiş sockguard, worker'ın yaptığı her çağrıyı filtreler",
+          "cp": "3.7.x sürümünde digest ile sabitlenmiş sockguard, worker'ın yaptığı her çağrıyı filtreler",
           "m4b": "Watchtower ham soketi tutar",
           "igm": "Guard açık (yeni kurulumlarda varsayılan): dahili bir ağda düz TCP 2375 üzerinden sockguard 2.4.6 (etiket, digest yok). Guard kapalı: ham soketi Watchtower tutar",
           "ii": "En fazla 4 docker:cli yeniden başlatma yardımcısı (tarayıcı uygulamaları, Proxylite) ve Watchtower :nightly (varsayılan olarak kapalı) ham soketi tutar",
@@ -1248,14 +1248,14 @@
         },
         "reporting": {
           "label": "Gizli güvenlik açığı bildirimi",
-          "cp": "8 depo ve security.txt",
+          "cp": "7 etkin depo ve security.txt",
           "m4b": "Bir SECURITY.md geliştiricilerle iletişime geçmenizi ister"
         }
       },
       "partial": "Kısmi",
       "notesTitle": "Sütunumuzla ilgili notlar",
       "notes": {
-        "socket": "Docker Compose ve yeni Unraid kurulumları. Tek seferlik cashpilot-migrate konteyneri her compose up sırasında ham soketi root olarak tutar. Vekil şablonundan önceki TrueNAS ve Unraid worker'ları hâlâ ham soketi alır.",
+        "socket": "Docker Compose ve yeni Unraid kurulumları. 3.7.x sürümünde tek seferlik cashpilot-migrate konteyneri her compose up sırasında ham soketi root olarak tutar. Vekil şablonundan önceki TrueNAS ve Unraid worker'ları hâlâ ham soketi alır.",
         "lan": "Güncellenmiş bir kurulum çiti Filo sayfasından açar.",
         "signing": "İmzalamaya başlandıktan sonra yayımlanan kendi imajlarımız. Önceki etiketler ve teneo-beacon imzalı değildir."
       }

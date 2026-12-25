@@ -997,7 +997,7 @@
       "lastVerified": "최근 검증 {date}",
       "socket_proxy": {
         "title": "소켓 프록시 및 권한 상승 모드 금지",
-        "body": "Docker Compose 설치에서 워커는 원시 Docker 소켓에 절대 접근하지 않습니다. 다이제스트로 고정된 sockguard 프록시가 모든 API 호출을 필터링합니다. 특권 컨테이너, 호스트의 PID·IPC·사용자·cgroup 네임스페이스, 정확한 목록에 없는 호스트 폴더는 거부됩니다.",
+        "body": "Docker Compose 설치에서 워커는 원시 Docker 소켓에 절대 접근하지 않습니다. 3.7.x에서는 다이제스트로 고정된 sockguard 프록시가 모든 API 호출을 필터링합니다. 특권 컨테이너, 호스트의 PID·IPC·사용자·cgroup 네임스페이스, 정확한 목록에 없는 호스트 폴더는 거부됩니다.",
         "scope": "범위: Docker Compose(및 프록시 템플릿을 사용한 신규 Unraid 설치). TrueNAS, Cosmos, CasaOS PR, 프록시 템플릿 이전의 Unraid 설치는 제외됩니다.",
         "test": "CI가 모든 compose 파일의 프록시 정책을 카탈로그와 대조하고, 각 정책 검사가 실제로 실패할 수 있음을 보여 줍니다. 워커 API 테스트는 특권 배포 사양이 403을 받는지 확인합니다.",
         "extra": "워커 API는 특권 컨테이너를 거부",
@@ -1028,7 +1028,7 @@
       "encrypted_logins": {
         "title": "디스크에 암호화되어 저장되는 로그인",
         "body": "제공자 자격 증명은 UI 데이터베이스에 Fernet으로 저장 시 암호화됩니다. CASHPILOT_ENCRYPTION_KEY_FILE로 키를 데이터 폴더 밖으로 옮길 수 있습니다.",
-        "scope": "범위: 디스크에 저장된 자격 증명. 앱 비밀번호를 docker inspect에서 빼는 것은 CASHPILOT_EARNER_SECRETS=file로 선택하며, 사용자 지정 서비스는 항상 컨테이너 환경에 비밀번호를 둡니다.",
+        "scope": "범위: 디스크에 저장된 자격 증명. 앱 비밀번호를 docker inspect에서 빼는 것은 CASHPILOT_EARNER_SECRETS=file로 지원되는 카탈로그 서비스에 한해 선택할 수 있으며, 사용자 지정 서비스는 항상 컨테이너 환경에 비밀번호를 둡니다.",
         "test": "테스트가 키 지속성, 비공개 파일 권한, 외부 키 우선순위 및 키 불일치 시 시작 거부를 검증합니다.",
         "applies": "저장된 모든 로그인"
       },
@@ -1051,9 +1051,9 @@
       },
       "vm": {
         "title": "Secure VM(컴퓨터당 VM 1개)",
-        "body": "같은 컴퓨터의 가상 머신 안에 두 번째 워커를 추가합니다. 여기에 배포한 수익 앱은 별도의 게스트 커널을 사용하며 LAN, 호스트, tailnet으로부터 펜스 격리된 상태를 유지합니다. Linux에서는 설치, 확인, 제거를 각각 명령 하나로 수행합니다.",
-        "cost": "수익 앱 1개 기준 RAM 580~810 MB(최대 2 GB), 디스크 약 1.7 GB",
-        "scope": "범위: KVM이 있는 x86_64 Linux 또는 CashPilotClub Desktop에서 Hyper-V를 사용하는 Windows 11 Pro.",
+        "body": "수익 앱을 같은 컴퓨터의 가상 머신 안에서 실행합니다. 수익 앱은 별도의 게스트 커널을 사용하며 LAN, 호스트, tailnet으로부터 펜스 격리된 상태를 유지합니다. Linux에서는 설치, 확인, 제거를 각각 명령 하나로 수행합니다.",
+        "cost": "Linux: 수익 앱 1개 기준 RAM 580~810 MB(최대 2 GB), 디스크 약 1.7 GB",
+        "scope": "범위: KVM이 있는 x86_64 Linux 또는 CashPilotClub Desktop을 사용하는 Apple 칩 탑재 Mac의 macOS 26 이상. Mac VM은 데스크톱 앱으로만 제공되는 수익 앱용이며 RAM 6 GB와 최대 80 GB의 디스크가 필요합니다.",
         "link": "Secure VM 가이드 읽기",
         "closes": "커널 익스플로잇이 호스트에 도달하는 것",
         "effort": "Linux에서 명령 1개"
@@ -1106,16 +1106,16 @@
         "body": "선택한 가정용 프록시나 VPN을 통해 수익 앱을 라우팅하고 프록시별 데이터 한도를 설정하세요. 배포할 때 경로를 고르면 수익 앱이 내 IP에서 시작되는 일이 없습니다. 터널이 멈추면 트래픽도 함께 멈춥니다.",
         "effort": "수익 앱별 경로 설정",
         "cost": "프록시 요금제 비용",
-        "scope": "일부 수익 앱은 프록시로 실행할 수 없으며, 일부 제공업체는 이를 금지합니다. 배포 양식에 그 이유가 표시됩니다. 나머지 앱의 조회를 관찰하거나 필터링하려면 공유기가 수익 기기의 포트 53을 Pi-hole 또는 AdGuard Home으로 보내도록 설정하세요. 펜스 격리된 수익 앱은 LAN의 리졸버에 직접 도달할 수 없습니다. 암호화된 DNS를 쓰는 앱은 이 필터를 우회합니다.",
+        "scope": "일부 수익 앱은 프록시로 실행할 수 없으며, 일부 제공업체는 이를 금지합니다. 배포 양식에 그 이유가 표시됩니다. 프록시를 쓰는 수익 앱은 프록시나 VPN을 통해 이름을 조회하므로 집에 있는 DNS 필터에는 전혀 보이지 않습니다. 직접 연결하는 앱의 조회를 관찰하거나 필터링하려면 공유기가 수익 기기의 포트 53을 Pi-hole 또는 AdGuard Home으로 보내도록 설정하세요. 펜스 격리된 수익 앱은 LAN의 리졸버에 직접 도달할 수 없습니다. 암호화된 DNS를 쓰는 앱은 이 필터를 우회합니다.",
         "link": "프록시를 통해 수익 앱 라우팅하기"
       },
       "access": {
         "title": "비공개 대시보드 및 비밀 정보",
         "closes": "복사된 백업이나 docker inspect 출력으로 로그인이 노출되는 것",
-        "body": "대시보드는 loopback에 두거나 Tailscale, WireGuard 같은 VPN 뒤에 배치하고 포트를 절대 포워딩하지 마세요. CASHPILOT_ENCRYPTION_KEY_FILE로 암호화 키를 데이터 폴더 밖으로 옮기고, CASHPILOT_EARNER_SECRETS=file을 설정해 수익 앱 비밀번호가 docker inspect에 나타나지 않게 하세요.",
+        "body": "대시보드는 loopback에 두거나 Tailscale, WireGuard 같은 VPN 뒤에 배치하고 포트를 절대 포워딩하지 마세요. CASHPILOT_ENCRYPTION_KEY_FILE로 암호화 키를 데이터 폴더 밖으로 옮기고, CASHPILOT_EARNER_SECRETS=file을 설정해 지원되는 수익 앱의 비밀번호가 docker inspect에 나타나지 않게 하세요.",
         "effort": "설정 2개 및 재배포",
         "cost": "무료",
-        "scope": "옮긴 키는 직접 백업하세요. 아무도 대신 복구해 줄 수 없습니다. 비밀 정보 설정은 카탈로그 서비스에 적용됩니다. 사용자 지정 서비스는 컨테이너 환경에 그대로 둡니다.",
+        "scope": "옮긴 키는 직접 백업하세요. 아무도 대신 복구해 줄 수 없습니다. 비밀 정보 설정은 지원되는 카탈로그 서비스에 적용됩니다. 이 방식으로 시작할 수 없는 앱의 비밀번호는 평문으로 남으며, 사용자 지정 서비스는 항상 그렇습니다. 다시 배포한 뒤 docker inspect로 확인하세요.",
         "link": "대시보드 비공개 유지하기",
         "linkKey": "암호화 키 옮기기",
         "linkSecrets": "Docker에서 비밀번호 숨기기"
@@ -1179,7 +1179,7 @@
         "fix": "기본값 그대로 CASHPILOT_PROXY_BIND_MOUNTS와 CASHPILOT_COMPOSE_DIR을 설정하지 않은 상태로 두세요. 그러면 프록시는 어떤 호스트 폴더도 바인드하지 못하게 합니다."
       },
       "rawSocket": {
-        "text": "한 번 실행 후 종료되는 cashpilot-migrate 컨테이너는 docker compose up을 실행할 때마다 네트워크 없이 root로 원시 Docker 소켓을 보유합니다. 프록시가 없는 설치(TrueNAS, Cosmos, 프록시 템플릿 이전에 설정된 Unraid 워커)에서는 워커가 원시 소켓을 받습니다.",
+        "text": "3.7.x에서는 한 번 실행 후 종료되는 cashpilot-migrate 컨테이너는 docker compose up을 실행할 때마다 네트워크 없이 root로 원시 Docker 소켓을 보유합니다. 프록시가 없는 설치(TrueNAS, Cosmos, 프록시 템플릿 이전에 설정된 Unraid 워커)에서는 워커가 원시 소켓을 받습니다.",
         "title": "원시 Docker 소켓",
         "fix": "Docker Compose 설치 또는 현재 Unraid 템플릿을 사용하세요. 둘 다 프록시가 포함됩니다. TrueNAS나 Cosmos에서는 전용 VLAN 위의 VM에서 Compose 설치를 실행하세요."
       },
@@ -1214,7 +1214,7 @@
       "fullLink": "파일 링크가 포함된 전체 나란히 비교 읽기",
       "rows": {
         "socket": {
-          "cp": "다이제스트로 고정된 sockguard가 워커의 모든 호출을 필터링",
+          "cp": "3.7.x에서 다이제스트로 고정된 sockguard가 워커의 모든 호출을 필터링",
           "m4b": "Watchtower가 원시 소켓 보유",
           "igm": "Guard 켜짐(신규 설치 기본값): 내부 네트워크에서 평문 TCP 2375로 sockguard 2.4.6(태그, 다이제스트 없음). Guard 꺼짐: Watchtower가 원시 소켓 보유",
           "ii": "최대 4개의 docker:cli 재시작 도우미(브라우저 앱, Proxylite)와 Watchtower :nightly(기본값 꺼짐)가 원시 소켓 보유",
@@ -1248,14 +1248,14 @@
         },
         "reporting": {
           "label": "비공개 취약점 제보",
-          "cp": "8개 저장소 및 security.txt",
+          "cp": "활성 저장소 7개 및 security.txt",
           "m4b": "SECURITY.md에서 개발자에게 연락하도록 안내"
         }
       },
       "partial": "일부",
       "notesTitle": "우리 열에 대한 참고 사항",
       "notes": {
-        "socket": "Docker Compose 및 신규 Unraid 설치. 한 번 실행 후 종료되는 cashpilot-migrate 컨테이너는 compose up 때마다 root로 원시 소켓을 보유합니다. 프록시 템플릿 이전의 TrueNAS 및 Unraid 워커는 여전히 원시 소켓을 받습니다.",
+        "socket": "Docker Compose 및 신규 Unraid 설치. 3.7.x에서는 한 번 실행 후 종료되는 cashpilot-migrate 컨테이너는 compose up 때마다 root로 원시 소켓을 보유합니다. 프록시 템플릿 이전의 TrueNAS 및 Unraid 워커는 여전히 원시 소켓을 받습니다.",
         "lan": "업그레이드된 설치는 플릿 페이지에서 펜스를 켤 수 있습니다.",
         "signing": "서명 시작 이후 게시된 자체 이미지. 이전 태그와 teneo-beacon은 서명되지 않았습니다."
       }

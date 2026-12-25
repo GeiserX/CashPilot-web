@@ -997,7 +997,7 @@
       "lastVerified": "Verificado el {date}",
       "socket_proxy": {
         "title": "Proxy del socket y sin modo privilegiado",
-        "body": "En la instalación con Docker Compose, el worker nunca toca el socket directo de Docker. Un proxy sockguard fijado por digest filtra cada llamada a la API. Rechaza contenedores privilegiados, los namespaces PID, IPC, de usuario y de cgroup del host, y las carpetas del host que no estén en una lista exacta.",
+        "body": "En la instalación con Docker Compose, el worker nunca toca el socket directo de Docker. En 3.7.x, un proxy sockguard fijado por digest filtra cada llamada a la API. Rechaza contenedores privilegiados, los namespaces PID, IPC, de usuario y de cgroup del host, y las carpetas del host que no estén en una lista exacta.",
         "scope": "Alcance: Docker Compose (y las instalaciones nuevas de Unraid con la plantilla con proxy). No TrueNAS, no Cosmos, no el PR de CasaOS ni las instalaciones de Unraid anteriores a la plantilla con proxy.",
         "test": "CI comprueba la política del proxy de cada archivo compose frente al catálogo y demuestra que cada comprobación de la política puede fallar. Las pruebas de la API del worker comprueban que una especificación de despliegue privilegiada recibe un 403.",
         "extra": "La API del worker rechaza contenedores privilegiados",
@@ -1028,7 +1028,7 @@
       "encrypted_logins": {
         "title": "Credenciales cifradas en tu disco",
         "body": "Las credenciales de proveedores se cifran en reposo con Fernet en la base de datos de la UI. Puedes mover la clave fuera de la carpeta de datos con CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Alcance: credenciales guardadas en disco. Sacar las contraseñas de los earners de docker inspect es opcional con CASHPILOT_EARNER_SECRETS=file, y los servicios personalizados siempre las mantienen en el entorno del contenedor.",
+        "scope": "Alcance: credenciales guardadas en disco. Sacar las contraseñas de los earners de docker inspect es opcional con CASHPILOT_EARNER_SECRETS=file en los servicios del catálogo compatibles, y los servicios personalizados siempre las mantienen en el entorno del contenedor.",
         "test": "Las pruebas verifican la persistencia de la clave, permisos privados, prioridad de clave externa y rechazo al arrancar con clave incorrecta.",
         "applies": "Cada credencial guardada"
       },
@@ -1051,9 +1051,9 @@
       },
       "vm": {
         "title": "Secure VM (una VM por equipo)",
-        "body": "Añade un segundo worker dentro de una máquina virtual en el mismo equipo. Los earners que despliegues en él tienen un kernel invitado aparte y siguen aislados de tu LAN, del host y de tu tailnet. En Linux, un comando lo instala, otro lo comprueba y otro lo quita.",
-        "cost": "De 580 a 810 MB de RAM con un earner (2 GB como máximo) y unos 1,7 GB de disco",
-        "scope": "Alcance: Linux x86_64 con KVM, o Windows 11 Pro con Hyper-V en CashPilotClub Desktop.",
+        "body": "Ejecuta los earners dentro de una máquina virtual en el mismo equipo. Tienen un kernel invitado aparte y siguen aislados de tu LAN, del host y de tu tailnet. En Linux, un comando lo instala, otro lo comprueba y otro lo quita.",
+        "cost": "En Linux: de 580 a 810 MB de RAM con un earner (2 GB como máximo) y unos 1,7 GB de disco",
+        "scope": "Alcance: Linux x86_64 con KVM, o macOS 26 o posterior en un Mac con chip de Apple, con CashPilotClub Desktop. La VM del Mac es para earners que solo existen como app de escritorio y necesita 6 GB de RAM y hasta 80 GB de disco.",
         "link": "Leer la guía de Secure VM",
         "closes": "Un exploit del kernel que llega al host",
         "effort": "Un comando en Linux"
@@ -1106,16 +1106,16 @@
         "body": "Enruta los earners por un proxy residencial o una VPN que elijas, con un límite de datos por proxy. Elige la ruta al desplegar y el earner nunca arranca desde tu propia IP. Si el túnel se para, su tráfico también.",
         "effort": "Una ruta por earner",
         "cost": "Tu plan de proxy",
-        "scope": "Algunos earners no pueden funcionar por un proxy y algunos proveedores lo prohíben: el formulario de despliegue dice por qué. Para vigilar o filtrar las consultas DNS de los demás, haz que tu router envíe el puerto 53 de la máquina de los earners a Pi-hole o AdGuard Home, porque los earners tras la valla no pueden llegar por sí mismos a un servidor DNS de tu LAN. Una app que use DNS cifrado se salta este filtro.",
+        "scope": "Algunos earners no pueden funcionar por un proxy y algunos proveedores lo prohíben: el formulario de despliegue dice por qué. Los earners con proxy resuelven los nombres a través del proxy o la VPN, así que un filtro DNS en tu casa nunca los ve. Para vigilar o filtrar las consultas DNS de los earners con conexión directa, haz que tu router envíe el puerto 53 de la máquina de los earners a Pi-hole o AdGuard Home, porque los earners tras la valla no pueden llegar por sí mismos a un servidor DNS de tu LAN. Una app que use DNS cifrado se salta este filtro.",
         "link": "Enrutar earners por un proxy"
       },
       "access": {
         "title": "Panel privado y secretos",
         "closes": "Una copia de seguridad copiada o una salida de docker inspect que exponga tus credenciales",
-        "body": "Mantén el panel en loopback o detrás de una VPN como Tailscale o WireGuard, y nunca redirijas su puerto. Saca la clave de cifrado de la carpeta de datos con CASHPILOT_ENCRYPTION_KEY_FILE y define CASHPILOT_EARNER_SECRETS=file para que las contraseñas de los earners no aparezcan en docker inspect.",
+        "body": "Mantén el panel en loopback o detrás de una VPN como Tailscale o WireGuard, y nunca redirijas su puerto. Saca la clave de cifrado de la carpeta de datos con CASHPILOT_ENCRYPTION_KEY_FILE y define CASHPILOT_EARNER_SECRETS=file para que las contraseñas de los earners compatibles no aparezcan en docker inspect.",
         "effort": "Dos ajustes y un nuevo despliegue",
         "cost": "Gratis",
-        "scope": "Haz tú la copia de seguridad de la clave que has movido, porque nadie puede recuperarla por ti. El ajuste de secretos cubre los servicios del catálogo. Los servicios personalizados mantienen los suyos en el entorno del contenedor.",
+        "scope": "Haz tú la copia de seguridad de la clave que has movido, porque nadie puede recuperarla por ti. El ajuste de secretos cubre los servicios del catálogo compatibles. Un earner que no puede arrancar así deja sus contraseñas en texto plano, y los servicios personalizados siempre lo hacen. Después de volver a desplegar, compruébalo con docker inspect.",
         "link": "Mantener el panel privado",
         "linkKey": "Mover la clave de cifrado",
         "linkSecrets": "Sacar las contraseñas de Docker"
@@ -1179,7 +1179,7 @@
         "fix": "Deja CASHPILOT_PROXY_BIND_MOUNTS y CASHPILOT_COMPOSE_DIR sin definir, como vienen por defecto. Así el proxy no permite montar ninguna carpeta del host."
       },
       "rawSocket": {
-        "text": "El contenedor cashpilot-migrate, que se ejecuta una vez y termina, tiene el socket directo de Docker, como root y sin red, cada vez que se ejecuta docker compose up. Las instalaciones sin proxy (TrueNAS, Cosmos y los workers de Unraid instalados antes de la plantilla con proxy) dan al worker el socket directo.",
+        "text": "En 3.7.x, el contenedor cashpilot-migrate, que se ejecuta una vez y termina, tiene el socket directo de Docker, como root y sin red, cada vez que se ejecuta docker compose up. Las instalaciones sin proxy (TrueNAS, Cosmos y los workers de Unraid instalados antes de la plantilla con proxy) dan al worker el socket directo.",
         "title": "Socket directo de Docker",
         "fix": "Usa la instalación con Docker Compose o la plantilla actual de Unraid: ambas incluyen el proxy. En TrueNAS o Cosmos, ejecuta la instalación con Compose en una VM en su propia VLAN."
       },
@@ -1214,7 +1214,7 @@
       "fullLink": "Ver la comparativa completa con enlaces a archivos",
       "rows": {
         "socket": {
-          "cp": "sockguard, fijado por digest, filtra cada llamada que hace el worker",
+          "cp": "sockguard, fijado por digest en 3.7.x, filtra cada llamada que hace el worker",
           "m4b": "Watchtower tiene el socket directo",
           "igm": "Guard activo (por defecto en instalaciones nuevas): sockguard 2.4.6 (etiqueta, sin digest) en una red interna por TCP 2375 sin cifrar. Guard apagado: Watchtower tiene el socket directo",
           "ii": "Hasta 4 contenedores auxiliares docker:cli de reinicio (apps de navegador, Proxylite) y Watchtower :nightly (desactivado por defecto) tienen el socket directo",
@@ -1248,14 +1248,14 @@
         },
         "reporting": {
           "label": "Reporte privado de vulnerabilidades",
-          "cp": "8 repos, más security.txt",
+          "cp": "7 repos activos, más security.txt",
           "m4b": "Un SECURITY.md pide contactar con los desarrolladores"
         }
       },
       "partial": "Parcial",
       "notesTitle": "Notas sobre nuestra columna",
       "notes": {
-        "socket": "Docker Compose e instalaciones nuevas de Unraid. El contenedor cashpilot-migrate, que se ejecuta una vez y termina, tiene el socket directo como root en cada compose up. Los workers de TrueNAS y los de Unraid anteriores a la plantilla con proxy siguen recibiendo el socket directo.",
+        "socket": "Docker Compose e instalaciones nuevas de Unraid. En 3.7.x, el contenedor cashpilot-migrate, que se ejecuta una vez y termina, tiene el socket directo como root en cada compose up. Los workers de TrueNAS y los de Unraid anteriores a la plantilla con proxy siguen recibiendo el socket directo.",
         "lan": "En una instalación actualizada, la valla se activa desde la página Fleet.",
         "signing": "Nuestras propias imágenes publicadas desde que empezó la firma. Las etiquetas anteriores y teneo-beacon no están firmadas."
       }

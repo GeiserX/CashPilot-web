@@ -997,7 +997,7 @@
       "lastVerified": "最近验证 {date}",
       "socket_proxy": {
         "title": "套接字代理与禁止特权模式",
-        "body": "在 Docker Compose 安装中，worker 从不接触原始 Docker 套接字。按摘要固定的 sockguard 代理会过滤每次 API 调用。它会拒绝特权容器、宿主机的 PID、IPC、user 和 cgroup 命名空间，以及不在精确列表中的宿主机目录。",
+        "body": "在 Docker Compose 安装中，worker 从不接触原始 Docker 套接字。在 3.7.x 中，按摘要固定的 sockguard 代理会过滤每次 API 调用。它会拒绝特权容器、宿主机的 PID、IPC、user 和 cgroup 命名空间，以及不在精确列表中的宿主机目录。",
         "scope": "范围：Docker Compose（以及使用代理模板的全新 Unraid 安装）。不含 TrueNAS、Cosmos、CasaOS PR，也不含代理模板出现之前的 Unraid 安装。",
         "test": "CI 会对照目录检查每个 compose 文件的代理策略，并证明每项策略检查都确实可能失败。worker API 测试会确认特权部署配置收到 403。",
         "extra": "worker API 拒绝特权容器",
@@ -1028,7 +1028,7 @@
       "encrypted_logins": {
         "title": "登录凭据在本地磁盘加密",
         "body": "服务商凭据在界面数据库中通过 Fernet 静态加密存储。您可以使用 CASHPILOT_ENCRYPTION_KEY_FILE 将密钥移出数据目录。",
-        "scope": "范围：存储在磁盘上的凭据。通过 CASHPILOT_EARNER_SECRETS=file 可选择让应用密码不出现在 docker inspect 中，而自定义服务始终把密码保留在容器环境变量里。",
+        "scope": "范围：存储在磁盘上的凭据。通过 CASHPILOT_EARNER_SECRETS=file 可选择让受支持的目录服务的密码不出现在 docker inspect 中，而自定义服务始终把密码保留在容器环境变量里。",
         "test": "测试验证密钥持久化、私有文件权限、外部密钥优先级以及密钥不匹配时拒绝启动。",
         "applies": "每条已保存的登录凭据"
       },
@@ -1051,9 +1051,9 @@
       },
       "vm": {
         "title": "Secure VM（每台电脑一台虚拟机）",
-        "body": "在同一台电脑的虚拟机中添加第二个 worker。部署到其中的收益应用拥有独立的客户机内核，并与您的局域网、宿主机和 tailnet 保持围栏隔离。在 Linux 上，安装、检查和移除各只需一条命令。",
-        "cost": "单个收益应用占用 580 至 810 MB 内存（最高 2 GB），磁盘约 1.7 GB",
-        "scope": "范围：支持 KVM 的 x86_64 Linux，或在 CashPilotClub Desktop 中使用 Hyper-V 的 Windows 11 Pro。",
+        "body": "在同一台电脑的虚拟机中运行收益应用。这些应用拥有独立的客户机内核，并与您的局域网、宿主机和 tailnet 保持围栏隔离。在 Linux 上，安装、检查和移除各只需一条命令。",
+        "cost": "Linux：单个收益应用占用 580 至 810 MB 内存（最高 2 GB），磁盘约 1.7 GB",
+        "scope": "范围：支持 KVM 的 x86_64 Linux，或在搭载 Apple 芯片的 Mac 上通过 CashPilotClub Desktop 使用 macOS 26 或更高版本。Mac 虚拟机用于仅提供桌面版的收益应用，需要 6 GB 内存和最多 80 GB 磁盘。",
         "link": "阅读 Secure VM 指南",
         "closes": "内核漏洞利用触及宿主机",
         "effort": "Linux 上一条命令"
@@ -1106,16 +1106,16 @@
         "body": "让收益应用通过您选定的住宅代理或 VPN 转发流量，并为每个代理设置流量上限。部署时指定线路，收益应用便绝不会从您自己的 IP 启动。若隧道中断，其流量也会随之停止。",
         "effort": "为每个收益应用选择线路",
         "cost": "您的代理套餐费用",
-        "scope": "部分收益应用无法通过代理运行，也有部分服务商禁止使用代理：部署表单会说明原因。如需监控或过滤其他应用的域名查询，请让路由器将收益主机的 53 端口转发到 Pi-hole 或 AdGuard Home，因为处于围栏内的收益应用自身无法访问您局域网内的解析器。使用加密 DNS 的应用会绕过此过滤。",
+        "scope": "部分收益应用无法通过代理运行，也有部分服务商禁止使用代理：部署表单会说明原因。使用代理的收益应用通过代理或 VPN 解析域名，因此您家中的 DNS 过滤器永远看不到这些查询。如需监控或过滤直连收益应用的域名查询，请让路由器将收益主机的 53 端口转发到 Pi-hole 或 AdGuard Home，因为处于围栏内的收益应用自身无法访问您局域网内的解析器。使用加密 DNS 的应用会绕过此过滤。",
         "link": "通过代理转发收益应用流量"
       },
       "access": {
         "title": "私密控制面板与机密信息",
         "closes": "复制的备份或 docker inspect 输出泄露您的登录凭据",
-        "body": "将控制面板保持在回环地址上，或置于 Tailscale、WireGuard 等 VPN 之后，切勿转发其端口。使用 CASHPILOT_ENCRYPTION_KEY_FILE 将加密密钥移出数据目录，并设置 CASHPILOT_EARNER_SECRETS=file 以避免收益应用密码出现在 docker inspect 中。",
+        "body": "将控制面板保持在回环地址上，或置于 Tailscale、WireGuard 等 VPN 之后，切勿转发其端口。使用 CASHPILOT_ENCRYPTION_KEY_FILE 将加密密钥移出数据目录，并设置 CASHPILOT_EARNER_SECRETS=file 以避免受支持的收益应用的密码出现在 docker inspect 中。",
         "effort": "两项设置加一次重新部署",
         "cost": "免费",
-        "scope": "请自行备份移出的密钥，因为任何人都无法替您恢复。机密信息设置适用于目录服务。自定义服务仍将密码保留在容器环境变量中。",
+        "scope": "请自行备份移出的密钥，因为任何人都无法替您恢复。机密信息设置适用于受支持的目录服务。无法以这种方式启动的收益应用仍以明文保存密码，自定义服务则始终如此。重新部署后，请用 docker inspect 检查。",
         "link": "保持控制面板私密",
         "linkKey": "移出加密密钥",
         "linkSecrets": "将密码移出 Docker 环境"
@@ -1179,7 +1179,7 @@
         "fix": "保持默认，不设置 CASHPILOT_PROXY_BIND_MOUNTS 和 CASHPILOT_COMPOSE_DIR。这样代理就不会允许绑定任何宿主机目录。"
       },
       "rawSocket": {
-        "text": "每次运行 docker compose up 时，只运行一次即退出的 cashpilot-migrate 容器都会以 root 身份、在无网络的情况下持有原始 Docker 套接字。未使用代理的安装（TrueNAS、Cosmos，以及在代理模板出现之前设置的 Unraid worker）会把原始套接字交给 worker。",
+        "text": "在 3.7.x 中，每次运行 docker compose up 时，只运行一次即退出的 cashpilot-migrate 容器都会以 root 身份、在无网络的情况下持有原始 Docker 套接字。未使用代理的安装（TrueNAS、Cosmos，以及在代理模板出现之前设置的 Unraid worker）会把原始套接字交给 worker。",
         "title": "原始 Docker 套接字",
         "fix": "使用 Docker Compose 安装或当前的 Unraid 模板：两者均内置代理。在 TrueNAS 或 Cosmos 上，请在独立 VLAN 中的虚拟机里运行 Compose 安装。"
       },
@@ -1214,7 +1214,7 @@
       "fullLink": "阅读带文件链接的完整并排对比",
       "rows": {
         "socket": {
-          "cp": "按摘要固定的 sockguard 过滤 worker 的每一次调用",
+          "cp": "3.7.x 中按摘要固定的 sockguard 过滤 worker 的每一次调用",
           "m4b": "Watchtower 持有原始套接字",
           "igm": "开启 Guard（新安装默认）：sockguard 2.4.6（标签，无摘要）在内部网络上经明文 TCP 2375 通信。关闭 Guard：Watchtower 持有原始套接字",
           "ii": "最多 4 个 docker:cli 重启助手（浏览器类应用、Proxylite）和 Watchtower :nightly（默认关闭）持有原始套接字",
@@ -1248,14 +1248,14 @@
         },
         "reporting": {
           "label": "私密漏洞报告",
-          "cp": "8 个仓库及 security.txt",
+          "cp": "7 个活跃仓库及 security.txt",
           "m4b": "SECURITY.md 要求联系开发者"
         }
       },
       "partial": "部分",
       "notesTitle": "关于我们这一列的说明",
       "notes": {
-        "socket": "Docker Compose 及全新 Unraid 安装。只运行一次的 cashpilot-migrate 容器在每次 compose up 时以 root 身份持有原始套接字。代理模板出现之前的 TrueNAS 和 Unraid worker 仍会获得原始套接字。",
+        "socket": "Docker Compose 及全新 Unraid 安装。在 3.7.x 中，只运行一次的 cashpilot-migrate 容器在每次 compose up 时以 root 身份持有原始套接字。代理模板出现之前的 TrueNAS 和 Unraid worker 仍会获得原始套接字。",
         "lan": "升级后的安装可在机群页面开启围栏。",
         "signing": "开始签名之后发布的自有镜像。更早的标签和 teneo-beacon 未签名。"
       }
