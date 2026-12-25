@@ -132,10 +132,10 @@ function ghHeaders(): Record<string, string> {
   return h;
 }
 
-async function get(url: string, headers: Record<string, string> = {}, tries = 3): Promise<Response> {
+async function get(url: string, headers: Record<string, string> = {}, tries = 3, method = "GET"): Promise<Response> {
   for (let i = 1; ; i++) {
     try {
-      const res = await fetch(url, { headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
+      const res = await fetch(url, { method, headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
       if (res.ok) return res;
       if (res.status < 500 || i >= tries) throw new Error(`${res.status} ${res.statusText} for ${url}`);
     } catch (e) {
@@ -310,18 +310,54 @@ export async function fetchSecureVm(): Promise<Record<string, SecureVm>> {
 }
 
 /**
- * A release by tag, or the latest one. Desktop and Android are read at the
- * tag pinned in pins.json, so their download links change only through a PR
- * (scripts/bump-pins.ts checks every linked file first). The web release
- * follows the latest release, see fetchWebRelease.
+ * A release by tag, or the latest one. Desktop is read at the tag pinned in
+ * pins.json, so its download links change only through a PR
+ * (scripts/bump-pins.ts checks every linked file first). The web and Android
+ * releases follow new releases, see fetchWebRelease and fetchAndroidRelease.
  */
 async function fetchRelease(repoSlug: string, tag?: string): Promise<Release> {
-  const r = await gh(`repos/${repoSlug}/releases/${tag ? `tags/${tag}` : "latest"}`);
-  return {
-    tag: r.tag_name,
-    publishedAt: r.published_at,
-    assets: (r.assets ?? []).map((a: any) => ({ name: a.name, size: a.size })),
-  };
+  return toRelease(await gh(`repos/${repoSlug}/releases/${tag ? `tags/${tag}` : "latest"}`));
+}
+
+const toRelease = (r: any): Release => ({
+  tag: r.tag_name,
+  publishedAt: r.published_at,
+  assets: (r.assets ?? []).map((a: any) => ({ name: a.name, size: a.size })),
+});
+
+/** Whether a release holds the APK the download button links, fully uploaded. */
+const hasApk = (r: any) => Array.isArray(r?.assets) && r.assets.some((a: any) => a?.name === files.apk && a.state === "uploaded" && a.size > 0);
+
+/**
+ * The Android release the site offers: the newest published stable release that
+ * holds the APK, if the APK's public URL answers. Each Pages build reads it
+ * again, so the page follows new releases by itself. When GitHub gives no usable answer, it is the tag pinned
+ * in pins.json, whose APK scripts/bump-pins.ts checked. This never fails: the
+ * link needs only the tag, and without the asset list the page leaves out the
+ * file size.
+ */
+export async function fetchAndroidRelease(log: (m: string) => void = console.warn): Promise<Release> {
+  const slug = `${OWNER}/${REPOS.android}`;
+  try {
+    const list = await gh(`repos/${slug}/releases?per_page=100`);
+    if (!Array.isArray(list)) throw new Error("the release list is not a list");
+    const newest = list
+      .filter((r) => r?.draft === false && r.prerelease === false && /^v\d+\.\d+\.\d+$/.test(r.tag_name) && Date.parse(r.published_at) > 0 && hasApk(r))
+      .sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at))[0];
+    if (!newest) throw new Error(`no stable release holds ${files.apk}`);
+    // The page links this exact URL, so it has to answer before it is published.
+    await get(releaseFile(slug, newest.tag_name, files.apk), {}, 3, "HEAD");
+    return toRelease(newest);
+  } catch (e) {
+    log(`[data] release android: ${(e as Error).message}; using the pinned ${pins.android}`);
+  }
+  try {
+    const pinned = await gh(`repos/${slug}/releases/tags/${pins.android}`);
+    if (pinned?.tag_name === pins.android && hasApk(pinned)) return toRelease(pinned);
+  } catch {
+    // Only the file size is lost.
+  }
+  return { tag: pins.android, publishedAt: "", assets: [] };
 }
 
 async function fetchPulls(image: string): Promise<number> {
@@ -445,7 +481,7 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     attempt("pulls worker", () => fetchPulls("drumsergio/cashpilot-worker")),
     attempt("release web", () => fetchWebRelease(log)),
     attempt("release desktop", () => fetchRelease(desktopRelease.repo, desktopRelease.tag)),
-    attempt("release android", () => fetchRelease(`${OWNER}/${REPOS.android}`, pins.android)),
+    fetchAndroidRelease(log),
     attempt("release mcp", () => fetchRelease(`${OWNER}/${REPOS.mcp}`)),
     attempt("rating rules", fetchRatingRules),
     attempt("collectors", fetchCollectors),

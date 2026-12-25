@@ -67,9 +67,9 @@ export const releaseFile = (repoSlug: string, tag: string, name: string) =>
 export const desktopReleases = (repoSlug: string = desktopRelease.repo) => `https://github.com/${repoSlug}/releases`;
 
 /**
- * Download links pinned to the release tags in src/data/pins.json, so the
- * version, sizes and checksums on the page always describe the file the button
- * gives. A `releases/latest/download/...` link would move to a new release the
+ * Download links by exact release tag, so the version, sizes and checksums on
+ * the page always describe the file the button gives. Desktop's tag is pinned in
+ * src/data/pins.json; Android's comes from fetchAndroidRelease. A `releases/latest/download/...` link would move to a new release the
  * moment it publishes, before anyone checked its files.
  */
 export function downloadsFor(desktopTag: string, androidTag: string, desktopRepo: string = desktopRelease.repo) {

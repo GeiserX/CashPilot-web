@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/images/banner.svg" alt="cashpilot.club" width="100%">
+  <img src="docs/images/banner.svg" alt="CashPilotClub: every earner, every box, one view" width="100%">
 </p>
 
-<h1 align="center">cashpilot.club</h1>
+<h1 align="center">CashPilotClub website</h1>
 
 <p align="center">
   <a href="https://github.com/GeiserX/CashPilot-web/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/GeiserX/CashPilot-web/pages.yml?style=flat-square&label=deploy" alt="Deploy"></a>
@@ -29,7 +29,11 @@ The build reads live data from GitHub and Docker Hub: the service catalog, star 
 
 Provider Pulse marks a provider as having paid the project when the project's published payout record (`docs/research/our-payouts.md` in GeiserX/CashPilot) has a confirmed receipt date for it. The build reads that page with the catalog, so record a new receipt there, not here. A receipt that names no catalog service fails the build. Catalog ratings and community reports are separate from this list.
 
-Download buttons point at the release tags pinned in `src/data/pins.json`, so the version, sizes and checksums on the page always match the file. `.github/workflows/bump-pins.yml` checks every hour for new CashPilot, Desktop and Android releases. When one is out and every file the site links for it answers HTTP 200, it opens a PR that moves the pin. A release with a missing file is not pinned, and the run fails with the file named. The `desktop` entry names its repo too, and a release of that repo with no `CashPilot-Desktop-*` file (a server-only release) is never the Desktop pin. `bun scripts/bump-pins.ts --dry-run` runs the same check locally.
+Every download button links one exact release tag, so the version, sizes and checksums on the page always match the file.
+
+The Android button follows new releases by itself. Each build, at least once a day, takes the newest stable CashPilot-android release that has `app-release.apk` attached. If GitHub gives no usable answer, the build uses the Android tag in `src/data/pins.json`, so that tag is only the fallback and may be older.
+
+The Desktop button uses the tag pinned in `src/data/pins.json`. `.github/workflows/bump-pins.yml` checks every hour for new CashPilot, Desktop and Android releases. When one is out and every file the site links for it answers HTTP 200, it opens a PR that moves the pin. A release with a missing file is not pinned, and the run fails with the file named. The `desktop` entry names its repo too, and a release of that repo with no `CashPilot-Desktop-*` file (a server-only release) is never the Desktop pin. `bun scripts/bump-pins.ts --dry-run` runs the same check locally.
 
 ### Checks
 
