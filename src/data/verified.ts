@@ -1,7 +1,8 @@
 // Fetches the CI-written security control verification stamp published by
 // GeiserX/CashPilot at build time. If the fetch fails, times out, or returns a
 // non-200 status (e.g. before the first deploy or during offline builds), it
-// returns an empty map so the page renders "not yet verified" — never a fake date.
+// returns an empty map, and the page says only that CI enforces the control,
+// never a date it does not have.
 
 export const VERIFIED_STAMP_URL = "https://geiserx.github.io/CashPilot/verified.json";
 const TIMEOUT_MS = 10_000;

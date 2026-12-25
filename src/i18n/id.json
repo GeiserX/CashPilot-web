@@ -983,15 +983,11 @@
     "hero": {
       "pill": "Berpagar, dipatok digest, ditandatangani, dan sumber terbuka",
       "title": "Aplikasi penghasil adalah perangkat lunak sumber tertutup dari orang asing. CashPilotClub menjalankannya seolah-olah bermusuhan.",
-      "lead": "Sumber terbuka, GPL-3.0. Setiap kontrol bawaan di bawah ini tertaut ke kode dan pengujian yang menjaganya tetap benar.",
-      "scope": "Dasbor di loopback secara bawaan di Docker Compose. Unraid memublikasikan 8080, 8081, dan 8443."
+      "lead": "Sumber terbuka, GPL-3.0. Setiap kontrol bawaan di bawah ini tertaut ke kode dan pengujian yang menjaganya tetap benar."
     },
     "demo": {
-      "badge": "Demo yang direncanakan",
       "title": "Kontainer bermusuhan yang sama, dua pengaturan",
-      "lead": "Kami sedang membangun kontainer uji yang tidak berbahaya, yang bertingkah seperti aplikasi penghasil jahat. Klipnya akan menunjukkan apa saja yang bisa dijangkaunya dengan bawaan CashPilotClub dan pada tumpukan biasa.",
-      "comingSoon": "Belum direkam",
-      "placeholderNote": "Rekaman pengujian dan skrip publik untuk menjalankannya ulang akan muncul di sini setelah diterbitkan.",
+      "lead": "Kontainer uji yang tidak berbahaya bertingkah seperti aplikasi penghasil yang bermusuhan. Lihat apa saja yang bisa dijangkaunya dengan bawaan CashPilotClub dan pada tumpukan biasa.",
       "rerun": "Jalankan sendiri"
     },
     "defaults": {
@@ -999,56 +995,130 @@
       "lead": "Setiap kontrol di bawah ini aktif pada pemasangan Docker Compose baru tanpa perlu disunting. Setiap kartu tertaut ke kode dan pengujian yang menegakkannya.",
       "howWeTest": "Cara kami mengujinya",
       "lastVerified": "Terakhir diverifikasi {date}",
-      "notYetVerified": "Belum diverifikasi",
       "socket_proxy": {
         "title": "Proksi soket dan tanpa mode istimewa",
         "body": "Pada pemasangan Docker Compose, worker tidak pernah menyentuh soket Docker mentah. Proksi sockguard yang dipatok digest menyaring setiap panggilan API. Proksi ini menolak kontainer privileged, namespace PID, IPC, user, dan cgroup milik host, serta folder host di luar daftar yang ditetapkan persis.",
         "scope": "Cakupan: Docker Compose (dan pemasangan Unraid baru dengan templat proksi). Tidak mencakup TrueNAS, Cosmos, PR CasaOS, atau pemasangan Unraid yang dibuat sebelum ada templat proksi.",
         "test": "CI memeriksa kebijakan proksi setiap berkas compose terhadap katalog dan menunjukkan bahwa setiap pemeriksaan kebijakan bisa gagal. Pengujian API worker memastikan spesifikasi deploy privileged mendapat 403.",
-        "extra": "API worker menolak kontainer privileged"
+        "extra": "API worker menolak kontainer privileged",
+        "applies": "Pemasangan Docker Compose dan Unraid baru"
       },
       "lan_fence": {
         "title": "Pagar LAN pada pemasangan baru",
         "body": "Pemasangan baru memagari aplikasi penghasil dari LAN, tailnet, dan metadata cloud Anda. Tabel firewall (nftables, atau iptables jika nft tidak ada) membuang RFC1918, CGNAT/tailnet, metadata link-local, dan host itu sendiri.",
         "scope": "Cakupan: instalasi Docker baru. Instalasi yang ditingkatkan dengan aplikasi di bridge bawaan Docker tetap tanpa pagar sampai Anda menyalakan isolasi dari halaman Armada. Aplikasi yang sedang berhenti saat itu tetap tanpa pagar sampai Anda men-deploy-nya lagi. Podman dan aplikasi di luar Docker tidak dipagari.",
         "test": "Uji pagarnya sendiri dari dasbor. Pengujian otomatis memeriksa aturan firewall dan pemilihan mode pemasangan baru.",
-        "extra": "Uji pagarnya sendiri dari dasbor"
+        "extra": "Uji pagarnya sendiri dari dasbor",
+        "applies": "Pemasangan Docker baru"
       },
       "min_capabilities": {
         "title": "Kapabilitas minimum dan pengerasan",
         "body": "Setiap aplikasi penghasil kehilangan semua kapabilitas Linux kecuali yang dibutuhkan entri katalognya, tanpa hak istimewa baru dan dengan batas proses.",
         "scope": "Cakupan: selalu aktif untuk setiap kontainer penghasil yang diterapkan, tanpa tombol mati.",
-        "test": "Pengujian worker memastikan bahwa deploy menetapkan cap_drop ALL, no-new-privileges, privileged=False, dan batas pids, serta bahwa fungsi deploy tidak bisa diminta menjalankan mode privileged."
+        "test": "Pengujian worker memastikan bahwa deploy menetapkan cap_drop ALL, no-new-privileges, privileged=False, dan batas pids, serta bahwa fungsi deploy tidak bisa diminta menjalankan mode privileged.",
+        "applies": "Setiap aplikasi penghasil yang diterapkan"
       },
       "digest_pinning": {
         "title": "Citra dipatok dengan digest",
-        "body": "Seluruh 30 citra aplikasi penghasil katalog yang dapat diterapkan dipatok dengan digest.",
+        "body": "Setiap citra aplikasi penghasil yang dapat diterapkan di katalog dipatok dengan digest sha256-nya, sehingga tidak ada yang dapat menukar build di balik sebuah tag.",
         "scope": "Cakupan: citra katalog. Citra kustom yang Anda tambahkan diperkeras, tetapi tidak kami patok digest-nya.",
-        "test": "CI gagal jika ada citra katalog aktif atau beta yang tidak memiliki digest @sha256."
+        "test": "CI gagal jika ada citra katalog aktif atau beta yang tidak memiliki digest @sha256.",
+        "applies": "Setiap citra katalog"
       },
       "encrypted_logins": {
         "title": "Login terenkripsi di disk Anda",
         "body": "Kredensial penyedia dienkripsi saat tersimpan dengan Fernet di basis data UI. Anda dapat memindahkan kunci ke luar folder data dengan CASHPILOT_ENCRYPTION_KEY_FILE.",
         "scope": "Cakupan: kredensial tersimpan di disk. Menjauhkan kata sandi aplikasi dari docker inspect bersifat opsional lewat CASHPILOT_EARNER_SECRETS=file, dan layanan kustom selalu menyimpan miliknya di lingkungan kontainer.",
-        "test": "Pengujian memverifikasi ketahanan kunci, izin berkas privat, prioritas kunci eksternal, dan penolakan startup jika kunci tidak cocok."
-      }
+        "test": "Pengujian memverifikasi ketahanan kunci, izin berkas privat, prioritas kunci eksternal, dan penolakan startup jika kunci tidak cocok.",
+        "applies": "Setiap login yang tersimpan"
+      },
+      "ports": "Dasbor di loopback secara bawaan di Docker Compose. Unraid memublikasikan 8080, 8081, dan 8443.",
+      "on": "Aktif bawaan",
+      "ci": "Ditegakkan CI",
+      "details": "Cakupan, pengujian, dan kode"
     },
     "layers": {
       "title": "Lapisan yang dapat Anda tambahkan",
-      "lead": "Tambahkan gVisor atau Secure VM dengan satu perintah, dan batalkan dengan cara yang sama. Tidak ada yang dipaksakan pada pemasangan yang sudah ada.",
+      "lead": "Tambahkan batas kedua di bagian yang Anda inginkan: di sekitar mesin, setiap aplikasi penghasil, lalu lintasnya, atau login Anda. Setiap lapisan bersifat opsional.",
       "gvisor": {
         "title": "gVisor (kernel ruang pengguna per aplikasi penghasil)",
-        "body": "Menjalankan aplikasi di kernel ruang pengguna milik gVisor, sehingga aplikasi yang lolos dari kontainernya bertemu gVisor, bukan kernel host Anda. Satu perintah memasangnya, tetapi itu tidak mengubah aplikasi apa pun: Anda memilih gVisor per aplikasi atau sebagai bawaan worker. Salinan yang dirutekan lewat salah satu proksi Anda berjalan di runtime standar. Dasbor memeriksanya, dan satu perintah menghapusnya.",
-        "cost": "Biaya umum: sekitar 6× CPU untuk lalu lintas yang sama, dengan throughput mendekati standar",
-        "scope": "Cakupan: Docker di Linux. Tidak didukung di Unraid atau Docker Desktop.",
-        "link": "Baca panduan gVisor"
+        "body": "Menjalankan aplikasi penghasil di kernel ruang pengguna milik gVisor sendiri, sehingga panggilan sistemnya bertemu gVisor sebelum kernel host Anda. Halaman Armada memberi Anda satu perintah untuk memasangnya dan satu perintah untuk menghapusnya, serta memeriksa apakah berfungsi. Anda lalu memilihnya per aplikasi penghasil atau sebagai bawaan worker.",
+        "cost": "Sekitar 6× CPU untuk lalu lintas yang sama, dengan throughput mendekati standar",
+        "scope": "Hanya Docker di Linux. Tidak didukung di Unraid atau Docker Desktop. Mysterium, penambang GPU, dan salinan yang dirutekan melalui proksi tetap berada di runtime standar.",
+        "link": "Baca panduan gVisor",
+        "closes": "aplikasi penghasil yang menyerang kernel host Anda",
+        "effort": "Satu perintah, lalu pilihan per aplikasi penghasil"
       },
       "vm": {
         "title": "Secure VM (satu VM per komputer)",
-        "body": "Menambahkan worker kedua di dalam mesin virtual pada komputer yang sama. Aplikasi penghasil yang Anda deploy ke worker ini berjalan di dalam VM, terpagar dari LAN, host, dan tailnet Anda. Di Linux, memasang, memeriksa, dan menghapusnya masing-masing cukup dengan satu perintah.",
-        "cost": "Biaya umum: 580 hingga 810 MB RAM dengan satu aplikasi penghasil (paling banyak 2 GB), dan sekitar 1,7 GB disk",
+        "body": "Menambahkan worker kedua di dalam mesin virtual pada komputer yang sama. Aplikasi penghasil yang Anda terapkan ke sana mendapat kernel tamu terpisah dan tetap terpagar dari LAN, host, dan tailnet Anda. Di Linux, masing-masing satu perintah untuk memasang, memeriksa, dan menghapusnya.",
+        "cost": "580 hingga 810 MB RAM dengan satu aplikasi penghasil (paling banyak 2 GB), dan sekitar 1,7 GB disk",
         "scope": "Cakupan: Linux x86_64 dengan KVM, atau Windows 11 Pro dengan Hyper-V di CashPilotClub Desktop.",
-        "link": "Baca panduan Secure VM"
+        "link": "Baca panduan Secure VM",
+        "closes": "eksploitasi kernel yang menjangkau host",
+        "effort": "Satu perintah di Linux"
+      },
+      "closes": "Melindungi dari",
+      "effort": "Upaya",
+      "cost": "Biaya",
+      "badges": {
+        "network": "Jaringan",
+        "host": "Host",
+        "kernel": "Kernel",
+        "traffic": "Lalu lintas",
+        "secrets": "Rahasia"
+      },
+      "tiers": {
+        "machine": {
+          "title": "Di sekitar mesin",
+          "text": "Membatasi apa yang ditemukan aplikasi penghasil jika suatu saat berhasil lolos."
+        },
+        "earner": {
+          "title": "Di sekitar aplikasi penghasil",
+          "text": "Menempatkan kernel lain di antara aplikasi penghasil dan kernel host Anda."
+        },
+        "access": {
+          "title": "Di sekitar lalu lintas dan akses",
+          "text": "Menjauhkan lalu lintas orang asing dari IP Anda dan menjaga login Anda tetap privat."
+        }
+      },
+      "vlan": {
+        "title": "VLAN atau jaringan tamu",
+        "closes": "aplikasi penghasil yang lolos menjangkau NAS, router, atau perangkat lain Anda",
+        "body": "Tempatkan mesin penghasil di VLAN sendiri atau di jaringan tamu router Anda, dengan aturan yang menolaknya mengakses rentang privat Anda dan halaman admin router. Router yang menegakkannya, sehingga tetap berlaku meski aplikasi penghasil lolos dari kontainernya atau sebuah kontainer memakai jaringan host.",
+        "effort": "Satu aturan di router Anda",
+        "cost": "Tanpa CPU atau RAM",
+        "scope": "Storj, Sia, dan Mysterium tetap berfungsi: arahkan penerusan port-nya ke segmen baru. Jika dasbor berjalan di tempat lain, izinkan hanya lalu lintas antara dasbor dan worker. Jika mesin berada di tailnet Anda, batasi juga di sana. Untuk mengujinya, buka NAS Anda dari mesin tersebut: seharusnya gagal.",
+        "link": "Siapkan jaringan terpisah"
+      },
+      "machine": {
+        "title": "Mesin khusus, VM, atau LXC",
+        "closes": "pelolosan yang mendarat di sebelah berkas, foto, dan kata sandi Anda",
+        "body": "Jalankan aplikasi penghasil di mini PC atau komputer papan tunggal yang tidak menyimpan apa pun lagi, atau di dalam VM pada Proxmox, Unraid, atau host KVM lain, jauh dari NAS dan berkas pribadi Anda. Aplikasi penghasil yang lolos akan mendarat di mesin tanpa apa pun milik Anda di dalamnya.",
+        "effort": "Mesin cadangan atau VM baru",
+        "cost": "Perangkat keras, atau RAM untuk VM",
+        "scope": "Pilih VM dibanding LXC bila memungkinkan: VM memiliki kernel sendiri, sedangkan kontainer LXC berbagi kernel host.",
+        "link": "Mengapa mesin terpisah membantu"
+      },
+      "proxy": {
+        "title": "Proksi residensial dan penyaringan DNS",
+        "closes": "lalu lintas orang asing keluar melalui IP rumah Anda",
+        "body": "Rutekan aplikasi penghasil melalui proksi residensial atau VPN pilihan Anda, dengan batas data per proksi. Pilih rutenya saat Anda menerapkan, sehingga aplikasi penghasil tidak pernah mulai dari IP Anda sendiri. Jika terowongan berhenti, lalu lintasnya ikut berhenti.",
+        "effort": "Satu rute per aplikasi penghasil",
+        "cost": "Paket proksi Anda",
+        "scope": "Sebagian aplikasi penghasil tidak dapat berjalan melalui proksi, dan sebagian penyedia melarangnya: formulir penerapan menjelaskan alasannya. Untuk memantau atau menyaring pencarian DNS dari yang lain, atur router Anda agar mengirim port 53 dari mesin penghasil ke Pi-hole atau AdGuard Home, karena aplikasi penghasil yang dipagari tidak dapat menjangkau resolver di LAN Anda sendiri. Aplikasi yang memakai DNS terenkripsi melewati penyaring ini.",
+        "link": "Rutekan aplikasi penghasil melalui proksi"
+      },
+      "access": {
+        "title": "Dasbor privat dan rahasia",
+        "closes": "salinan cadangan atau keluaran docker inspect yang memaparkan login Anda",
+        "body": "Simpan dasbor di loopback atau di balik VPN seperti Tailscale atau WireGuard, dan jangan pernah meneruskan port-nya. Pindahkan kunci enkripsi keluar dari folder data dengan CASHPILOT_ENCRYPTION_KEY_FILE, dan atur CASHPILOT_EARNER_SECRETS=file agar kata sandi aplikasi penghasil tidak muncul di docker inspect.",
+        "effort": "Dua pengaturan dan penerapan ulang",
+        "cost": "Gratis",
+        "scope": "Cadangkan sendiri kunci yang dipindahkan, karena tidak ada yang dapat memulihkannya untuk Anda. Pengaturan rahasia mencakup layanan katalog. Layanan kustom tetap menyimpan rahasianya di lingkungan kontainer.",
+        "link": "Jaga dasbor tetap privat",
+        "linkKey": "Pindahkan kunci enkripsi",
+        "linkSecrets": "Jauhkan kata sandi dari Docker"
       }
     },
     "never": {
@@ -1096,28 +1166,55 @@
       "bestPracticesStatus": "Sedang berlangsung",
       "challengeTitle": "Temukan celah",
       "challengeText": "Menemukan cara menembus pagar LAN, kebijakan proksi soket, atau API worker? Laporkan secara pribadi. Laporan yang sah kami beri kredit di imbauan keamanan dan di SECURITY.md.",
-      "challengeLink": "Cara melapor, di SECURITY.md"
+      "challengeLink": "Cara melapor, di SECURITY.md",
+      "signedSummary": "Citra mana yang ditandatangani"
     },
     "limits": {
-      "title": "Batasan jujur",
-      "lead": "Lima batasan yang perlu Anda ketahui. Daftar lengkapnya ada di model ancaman.",
-      "nestedPaths": "Proksi soket bukan batas root penuh jika satu jalur bind yang diizinkan berada di dalam jalur lain (termasuk CASHPILOT_COMPOSE_DIR). Pisahkan jalur host yang terdaftar.",
-      "rawSocket": "Kontainer cashpilot-migrate yang sekali jalan lalu berhenti memegang soket Docker mentah, sebagai root tanpa jaringan, setiap kali docker compose up dijalankan. Pemasangan tanpa proksi (TrueNAS, Cosmos, dan worker Unraid yang disiapkan sebelum ada templat proksi) memberikan soket mentah kepada worker.",
-      "compromisedWorker": "Worker yang disusupi mengendalikan aplikasi penghasilnya sendiri. Worker itu juga bisa memulai kontainer berjaringan host dengan NET_ADMIN dan mengeluarkan aplikasi penghasil dari pagar. Proksi mengizinkan ini karena pembantu pagar LAN memerlukan hak yang sama.",
-      "sharedKernel": "Aplikasi penghasil berbagi kernel host secara bawaan. Aktifkan gVisor atau Secure VM untuk menutup batas tersebut.",
-      "hostRoot": "Root di host dapat membaca semuanya, dan setiap penyedia melihat lalu lintas serta IP yang disewanya.",
-      "link": "Baca model ancaman lengkap"
+      "title": "Model ancaman, dan cara menutup setiap celah",
+      "lead": "Tidak ada pengaturan yang sepenuhnya kebal. Ini yang tetap terbuka secara bawaan, dan lapisan yang menutup atau mempersempitnya.",
+      "link": "Baca model ancaman lengkap",
+      "nestedPaths": {
+        "text": "Proksi soket bukan batas root penuh jika satu jalur bind yang diizinkan berada di dalam jalur lain (termasuk CASHPILOT_COMPOSE_DIR). Pisahkan jalur host yang terdaftar.",
+        "title": "Folder host bersarang",
+        "fix": "Biarkan CASHPILOT_PROXY_BIND_MOUNTS dan CASHPILOT_COMPOSE_DIR tidak diatur, sebagaimana bawaannya. Dengan begitu proksi tidak mengizinkan folder host mana pun di-bind."
+      },
+      "rawSocket": {
+        "text": "Kontainer cashpilot-migrate yang sekali jalan lalu berhenti memegang soket Docker mentah, sebagai root tanpa jaringan, setiap kali docker compose up dijalankan. Pemasangan tanpa proksi (TrueNAS, Cosmos, dan worker Unraid yang disiapkan sebelum ada templat proksi) memberikan soket mentah kepada worker.",
+        "title": "Soket Docker mentah",
+        "fix": "Gunakan pemasangan Docker Compose atau templat Unraid terbaru: keduanya menyertakan proksi. Di TrueNAS atau Cosmos, jalankan pemasangan Compose di dalam VM pada VLAN sendiri."
+      },
+      "compromisedWorker": {
+        "text": "Worker yang disusupi mengendalikan aplikasi penghasilnya sendiri. Worker itu juga bisa memulai kontainer berjaringan host dengan NET_ADMIN dan mengeluarkan aplikasi penghasil dari pagar. Proksi mengizinkan ini karena pembantu pagar LAN memerlukan hak yang sama.",
+        "title": "Worker yang disusupi",
+        "fix": "Jalankan dasbor di mesin tanpa worker, dan tempatkan mesin penghasil di VLAN sendiri."
+      },
+      "gap": "Yang tetap terbuka",
+      "fix": "Cara menutupnya",
+      "sharedKernel": {
+        "title": "Kernel bersama",
+        "text": "Aplikasi penghasil berbagi kernel host secara bawaan, sehingga celah kernel yang dieksploitasi oleh salah satunya menjangkau host.",
+        "fix": "Jalankan di bawah gVisor atau di dalam Secure VM. VLAN membatasi apa yang masih tersisa untuk dijangkau."
+      },
+      "provider": {
+        "title": "Alamat IP Anda",
+        "text": "Setiap penyedia melihat lalu lintas dan IP yang disewanya, dan lalu lintas pelanggannya keluar melalui alamat Anda.",
+        "fix": "Rutekan aplikasi penghasil melalui proksi dengan batas data, dan lewati penyedia mana pun yang ketentuannya tidak Anda setujui."
+      },
+      "hostRoot": {
+        "title": "Root di host",
+        "text": "Root di host dapat membaca semuanya. Tidak ada kontrol di sini yang melindungi dari seseorang yang sudah menjadi root.",
+        "fix": "Beri aplikasi penghasil mesin atau VM sendiri, dan simpan akses adminnya hanya untuk Anda sendiri."
+      }
     },
     "compare": {
       "title": "Perbandingan dengan yang lain",
-      "lead": "Tidak satu pun dari empat pesaing yang kami periksa mematok citra aplikasinya dengan digest atau menandatangani apa yang dirilisnya (money4band 5.0.0 di af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "lead": "Tidak satu pun dari empat pesaing yang kami periksa mematok citra aplikasinya dengan digest atau menandatangani apa yang dirilisnya.",
       "igmCredit": "Apresiasi yang layak: income-generator (IGM) menambahkan penjaga LAN dan proksi soket sockguard pada 2026-12-04, di komit {commit}.",
       "colControl": "Kontrol",
       "fullLink": "Baca perbandingan lengkap berdampingan dengan tautan berkas",
       "rows": {
         "socket": {
-          "label": "Soket Docker",
-          "cp": "Pemasangan Compose: sockguard 3.0.0 (dipatok digest) menyaring panggilan worker; cashpilot-migrate sekali jalan memegang soket mentah sebagai root di setiap compose up. Worker TrueNAS dan worker Unraid yang dibuat sebelum templat proksi masih mendapat soket mentah.",
+          "cp": "sockguard, dipatok dengan digest, menyaring setiap panggilan yang dibuat worker",
           "m4b": "Watchtower memegang soket mentah",
           "igm": "Guard aktif (bawaan untuk pemasangan baru): sockguard 2.4.6 (tag, tanpa digest) di jaringan internal lewat TCP 2375 biasa tanpa enkripsi. Guard mati: Watchtower memegang soket mentah",
           "ii": "Hingga 4 pembantu restart docker:cli (aplikasi peramban, Proxylite) dan Watchtower :nightly (mati secara bawaan) memegang soket mentah",
@@ -1125,23 +1222,20 @@
         },
         "hardening": {
           "label": "Pengerasan aplikasi penghasil",
-          "cp": "Semua kapabilitas dibuang kecuali yang diberikan entri katalog; no-new-privileges; batas 512 proses secara bawaan; privileged ditolak",
+          "cp": "Semua kapabilitas dibuang kecuali yang diberikan katalog, no-new-privileges, dan batas proses",
           "m4b": "no-new-privileges pada aplikasi non-privileged",
           "igm": "Tidak ada pada layanan aplikasi",
-          "ii": "Hanya NetYield (cap_drop ALL, no-new-privileges, hanya-baca); Ebesucher berjalan dengan seccomp=unconfined",
-          "cf": "Tidak ada"
+          "ii": "Hanya NetYield (cap_drop ALL, no-new-privileges, hanya-baca); Ebesucher berjalan dengan seccomp=unconfined"
         },
         "lan": {
           "label": "Isolasi LAN",
           "cp": "Pagar nftables aktif untuk pemasangan Docker baru",
           "m4b": "Subnet bridge sendiri (tidak memblokir LAN)",
-          "igm": "IGM Guard: aktif untuk pemasangan baru; pemasangan yang sudah menjalankan aplikasi IGM tetap mati sampai Anda menyalakannya",
-          "ii": "Tidak ada",
-          "cf": "Tidak ada"
+          "igm": "IGM Guard: aktif untuk pemasangan baru; pemasangan yang sudah menjalankan aplikasi IGM tetap mati sampai Anda menyalakannya"
         },
         "pinning": {
           "label": "Pematokan citra aplikasi",
-          "cp": "30/30 citra katalog yang dapat diterapkan dipatok digest",
+          "cp": "Setiap citra katalog yang dapat diterapkan",
           "m4b": "Semua 15 memakai :latest",
           "igm": "Sebagian besar tanpa tag (:latest)",
           "ii": "Sebagian besar :latest",
@@ -1149,20 +1243,21 @@
         },
         "signing": {
           "label": "Bertanda tangan / SBOM / asal-usul",
-          "cp": "Ya / Ya / Ya (Sigstore) untuk citra kami sendiri yang dipublikasikan sejak penandatanganan dimulai; tag sebelumnya dan teneo-beacon belum",
-          "m4b": "Tidak",
-          "igm": "Tidak (pemasang memeriksa berkas SHA256SUMS dari rilis yang sama)",
-          "ii": "Tidak",
-          "cf": "Tidak"
+          "cp": "Tanda tangan Sigstore, SBOM, dan asal-usul",
+          "igm": "Pemasang memeriksa berkas SHA256SUMS dari rilis yang sama"
         },
         "reporting": {
           "label": "Pelaporan kerentanan privat",
-          "cp": "Aktif (8 repo + security.txt)",
-          "m4b": "Mati (sebuah SECURITY.md meminta Anda menghubungi pengembang)",
-          "igm": "Mati",
-          "ii": "Mati",
-          "cf": "Mati"
+          "cp": "8 repo, ditambah security.txt",
+          "m4b": "Sebuah SECURITY.md meminta Anda menghubungi pengembang"
         }
+      },
+      "partial": "Sebagian",
+      "notesTitle": "Catatan untuk kolom kami",
+      "notes": {
+        "socket": "Pemasangan Docker Compose dan Unraid baru. Kontainer cashpilot-migrate sekali jalan memegang soket mentah sebagai root di setiap compose up. Worker TrueNAS dan worker Unraid sebelum templat proksi masih mendapat soket mentah.",
+        "lan": "Pemasangan yang ditingkatkan mengaktifkan pagar dari halaman Armada.",
+        "signing": "Citra kami sendiri yang dipublikasikan sejak penandatanganan dimulai. Tag sebelumnya dan teneo-beacon tidak ditandatangani."
       }
     },
     "report": {
@@ -1172,6 +1267,105 @@
       "siteAdvisoryLabel": "Imbauan keamanan situs web",
       "emailLabel": "Email",
       "policyLabel": "Kebijakan dan berkas RFC 9116"
+    },
+    "glance": {
+      "label": "Sekilas",
+      "pins": {
+        "title": "Katalog dipatok digest",
+        "text": "Setiap citra yang dapat diterapkan"
+      },
+      "proxy": {
+        "title": "Proksi soket Docker",
+        "text": "Aktif di pemasangan Compose"
+      },
+      "fence": {
+        "title": "Pagar LAN nftables",
+        "text": "Aktif untuk pemasangan Docker baru"
+      },
+      "signed": {
+        "title": "Citra bertanda tangan + SBOM",
+        "text": "Sigstore, dengan asal-usul"
+      },
+      "privacy": {
+        "title": "Tanpa telemetri",
+        "text": "GPL-3.0, baca setiap baris"
+      }
+    },
+    "nav": {
+      "label": "Di halaman ini",
+      "paths": "Jalur serangan",
+      "defaults": "Bawaan",
+      "layers": "Lapisan tambahan",
+      "verify": "Verifikasi",
+      "compare": "Bandingkan",
+      "limits": "Model ancaman"
+    },
+    "paths": {
+      "title": "Di mana setiap jalur serangan berakhir",
+      "lead": "Ikuti apa yang mungkin dicoba aplikasi penghasil yang bermusuhan, dari dalam kontainernya ke luar. Setiap jalur berjalan sampai ada lapisan yang menghentikannya.",
+      "modeLabel": "Pilih pengaturan",
+      "modes": {
+        "plain": {
+          "name": "Docker biasa",
+          "text": "Pengaturan bawaan Docker sendiri, citra :latest, dan pengelola yang memegang soket Docker mentah."
+        },
+        "defaults": {
+          "name": "Bawaan CashPilotClub",
+          "text": "Pemasangan Docker Compose baru tanpa ada yang diubah."
+        },
+        "added": {
+          "name": "Bawaan + tambahan",
+          "text": "Pemasangan yang sama, ditambah gVisor atau Secure VM, serta mesin berada di VLAN sendiri."
+        }
+      },
+      "count": "{count} dari {total} jalur dihentikan",
+      "start": "Kontainer penghasil",
+      "optional": "Tambahan",
+      "layers": {
+        "pin": "Citra dipatok",
+        "caps": "Kapabilitas dibuang",
+        "proxy": "Proksi soket",
+        "fence": "Pagar LAN",
+        "kernel": "gVisor atau VM",
+        "vlan": "VLAN"
+      },
+      "stopped": "Dihentikan: {layer}",
+      "reaches": "Tembus: {target}",
+      "rows": {
+        "swap": {
+          "label": "Menukar citra di balik tag-nya",
+          "target": "build baru berjalan"
+        },
+        "caps": {
+          "label": "Memakai hak istimewa kernel tambahan",
+          "target": "set bawaan Docker"
+        },
+        "root": {
+          "label": "Membajak pengelola dan meminta root ke Docker",
+          "target": "root di host"
+        },
+        "lan": {
+          "label": "Memindai NAS, router, dan rumah pintar Anda",
+          "target": "LAN Anda"
+        },
+        "host": {
+          "label": "Membuka layanan di mesin itu sendiri",
+          "target": "host"
+        },
+        "tailnet": {
+          "label": "Menjangkau tailnet atau metadata cloud Anda",
+          "target": "keduanya, jika ada"
+        },
+        "kernel": {
+          "label": "Mengeksploitasi celah di kernel",
+          "target": "kernel host"
+        },
+        "spread": {
+          "label": "Lolos dari kontainer, lalu berpindah ke perangkat lain",
+          "target": "LAN Anda"
+        }
+      },
+      "note": "Peta ini menunjukkan lapisan mana yang menghadang setiap jalur. Ini bukan jaminan: lapisan mana pun bisa memiliki celah, itulah sebabnya lapisan-lapisan ini ditumpuk. Peta ini mengasumsikan citra katalog."
     }
   }
 }
