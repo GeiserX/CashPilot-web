@@ -415,7 +415,16 @@
       "what": "De Android-app houdt de verdien-apps op je telefoon in de gaten en meldt hun status aan je CashPilotClub-server of desktop-app. De app heeft een van die twee nodig om zich bij te melden.",
       "qr": "Scan met je telefoon om de APK te downloaden.",
       "qrAlt": "QR-code voor de downloadlink van de Android-APK",
-      "stores": "Niet in Google Play. F-Droid: binnenkort."
+      "stores": "F-Droid: binnenkort.",
+      "test": {
+        "title": "Help mee testen op Google Play",
+        "lead": "We hebben je hulp nodig. We mogen de app van Google pas publiceren als 12 mensen 14 dagen achter elkaar aan de test hebben meegedaan. Gebruik voor alle drie de stappen hetzelfde Google-account: het account dat je in de Play Store gebruikt.",
+        "step1": "Word lid van de <a href=\"{group}\">testersgroep</a>.",
+        "step2": "Open de <a href=\"{test}\">testpagina</a> en word tester.",
+        "step3": "Installeer de app via <a href=\"{store}\">Google Play</a>. Deze link werkt pas na stap 1 en 2.",
+        "stay": "Blijf minstens 14 dagen in de test en houd de app zo lang geïnstalleerd. Meld problemen in de <a href=\"{issues}\">GitHub-issues</a>.",
+        "differs": "De Google Play-versie wordt als aparte app naast de GitHub-versie geïnstalleerd. Die versie houdt 10 verdien-apps in de gaten, de GitHub-versie 19."
+      }
     },
     "docker": {
       "metaTitle": "CashPilotClub zelf hosten met Docker",
@@ -974,15 +983,11 @@
     "hero": {
       "pill": "Afgeschermd, per digest vastgezet, ondertekend en open source",
       "title": "Earners zijn closed-source apps van onbekenden. CashPilotClub draait ze alsof ze vijandig zijn.",
-      "lead": "Open source, GPL-3.0. Elke standaardmaatregel hieronder linkt naar de code en de test die hem waar houden.",
-      "scope": "Dashboard standaard op loopback in Docker Compose. Unraid publiceert 8080, 8081 en 8443."
+      "lead": "Open source, GPL-3.0. Elke standaardmaatregel hieronder linkt naar de code en de test die hem waar houden."
     },
     "demo": {
-      "badge": "Geplande demo",
       "title": "Dezelfde vijandige container, twee setups",
-      "lead": "We bouwen een onschadelijke testcontainer die zich gedraagt als een vijandige earner. De clip laat zien wat hij kan bereiken met de standaardinstellingen van CashPilotClub en in een gangbare stack.",
-      "comingSoon": "Nog niet opgenomen",
-      "placeholderNote": "De opname en het openbare script om het zelf te draaien verschijnen hier zodra ze gepubliceerd zijn.",
+      "lead": "Een onschadelijke testcontainer gedraagt zich als een vijandige earner. Bekijk wat hij bereikt onder de standaardinstellingen van CashPilotClub en in een gangbare stack.",
       "rerun": "Zelf uitvoeren"
     },
     "defaults": {
@@ -990,56 +995,130 @@
       "lead": "Elke maatregel hieronder is actief bij een nieuwe Docker Compose-installatie zonder aanpassingen. Elke kaart linkt naar de code en test.",
       "howWeTest": "Hoe we het testen",
       "lastVerified": "Laatst geverifieerd op {date}",
-      "notYetVerified": "Nog niet geverifieerd",
       "socket_proxy": {
         "title": "Socket-proxy en geen privileged-modus",
-        "body": "In de Docker Compose-installatie raakt de worker de ruwe Docker-socket nooit aan. Een per digest vastgezette sockguard-proxy filtert elke API-aanroep. Hij weigert privileged containers, de PID-, IPC-, user- en cgroup-namespaces van de host, en hostmappen buiten een exacte lijst.",
+        "body": "In de Docker Compose-installatie raakt de worker de ruwe Docker-socket nooit aan. In 3.7.x filtert een per digest vastgezette sockguard-proxy elke API-aanroep. Hij weigert privileged containers, de PID-, IPC-, user- en cgroup-namespaces van de host, en hostmappen buiten een exacte lijst.",
         "scope": "Bereik: Docker Compose (en nieuwe Unraid-installaties met het proxysjabloon). Niet TrueNAS, niet Cosmos, niet de CasaOS-PR en niet Unraid-installaties van vóór het proxysjabloon.",
         "test": "CI controleert het proxybeleid van elk compose-bestand tegen de catalogus en laat zien dat elke beleidscontrole kan falen. Tests van de worker-API controleren dat een privileged deploy-specificatie een 403 krijgt.",
-        "extra": "Worker-API weigert privileged containers"
+        "extra": "Worker-API weigert privileged containers",
+        "applies": "Docker Compose en nieuwe Unraid-installaties"
       },
       "lan_fence": {
         "title": "LAN-hek op nieuwe installaties",
         "body": "Nieuwe installaties schermen earners af van je LAN, je tailnet en cloudmetadata. Een firewalltabel (nftables, of iptables waar nft ontbreekt) blokkeert RFC1918, CGNAT/tailnet, link-local metadata en de host zelf.",
         "scope": "Bereik: nieuwe Docker-installaties. Een bijgewerkte installatie waarvan de earners op Dockers standaardbridge staan, blijft zonder hek tot je isolatie aanzet op de pagina Vloot. Een earner die op dat moment gestopt is, blijft zonder hek tot je hem opnieuw uitrolt. Podman en apps buiten Docker krijgen geen hek.",
         "test": "Test het hek zelf vanuit het dashboard. Geautomatiseerde tests controleren de firewallregels en de moduskeuze bij nieuwe installaties.",
-        "extra": "Test het hek zelf vanuit het dashboard"
+        "extra": "Test het hek zelf vanuit het dashboard",
+        "applies": "Nieuwe Docker-installaties"
       },
       "min_capabilities": {
         "title": "Minimale capabilities en verharding",
         "body": "Elke earner verliest alle Linux-capabilities behalve die zijn catalogusvermelding nodig heeft, en krijgt no-new-privileges en een proceslimiet.",
         "scope": "Bereik: altijd actief voor elke uitgerolde earner-container, zonder uitschakelknop.",
-        "test": "Workertests controleren dat een deploy cap_drop ALL, no-new-privileges, privileged=False en een pids-limiet instelt, en dat je de deployfunctie niet om privileged-modus kunt vragen."
+        "test": "Workertests controleren dat een deploy cap_drop ALL, no-new-privileges, privileged=False en een pids-limiet instelt, en dat je de deployfunctie niet om privileged-modus kunt vragen.",
+        "applies": "Elke uitgerolde earner"
       },
       "digest_pinning": {
         "title": "Images vastgezet per digest",
-        "body": "Alle 30 uitrolbare earner-images uit de catalogus zijn per digest vastgezet.",
+        "body": "Elke uitrolbare earner-image in de catalogus is vastgezet op zijn sha256-digest, zodat niemand de build achter een tag kan verwisselen.",
         "scope": "Bereik: catalogus-images. Eigen images die je toevoegt, worden verhard, maar niet door ons per digest vastgezet.",
-        "test": "CI faalt als een actieve of bèta-image uit de catalogus geen @sha256-digest heeft."
+        "test": "CI faalt als een actieve of bèta-image uit de catalogus geen @sha256-digest heeft.",
+        "applies": "Elke catalogus-image"
       },
       "encrypted_logins": {
         "title": "Inloggegevens versleuteld op schijf",
         "body": "Providergegevens worden in rust versleuteld met Fernet in de UI-database. Je kunt de sleutel buiten de datamap plaatsen met CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Bereik: opgeslagen inloggegevens op schijf. Wachtwoorden van earners buiten docker inspect houden is optioneel via CASHPILOT_EARNER_SECRETS=file, en eigen diensten houden die van hen altijd in de containeromgeving.",
-        "test": "Tests verifiëren sleutelopslag, privé-rechten, voorrang van externe sleutels en weigering bij opstarten met een verkeerde sleutel."
-      }
+        "scope": "Bereik: opgeslagen inloggegevens op schijf. Wachtwoorden van earners buiten docker inspect houden is optioneel via CASHPILOT_EARNER_SECRETS=file voor ondersteunde catalogusdiensten, en eigen diensten houden die van hen altijd in de containeromgeving.",
+        "test": "Tests verifiëren sleutelopslag, privé-rechten, voorrang van externe sleutels en weigering bij opstarten met een verkeerde sleutel.",
+        "applies": "Elke opgeslagen login"
+      },
+      "ports": "Dashboard standaard op loopback in Docker Compose. Unraid publiceert 8080, 8081 en 8443.",
+      "on": "Standaard aan",
+      "ci": "Afgedwongen door CI",
+      "details": "Bereik, tests en code"
     },
     "layers": {
       "title": "Lagen die je kunt toevoegen",
-      "lead": "Voeg gVisor of een Secure VM toe met één commando en maak het op dezelfde manier ongedaan. Niets wordt geforceerd op bestaande installaties.",
+      "lead": "Voeg een tweede grens toe waar je die wilt: rond de machine, elke earner, het verkeer of je inloggegevens. Elke laag is optioneel.",
       "gvisor": {
         "title": "gVisor (kernel in gebruikersruimte per earner)",
-        "body": "Draait een earner op gVisors eigen kernel in user-space, zodat een earner die uit zijn container ontsnapt gVisor tegenkomt, niet de kernel van je host. Eén commando installeert het, maar dat verandert geen enkele earner: je kiest gVisor per earner of als standaard van de worker. Een kopie die via een van je proxy's loopt, draait op de standaardruntime. Het dashboard controleert het en één commando verwijdert het.",
-        "cost": "Typische kosten: ongeveer 6× de CPU voor hetzelfde verkeer, met een doorvoer die dicht bij standaard ligt",
-        "scope": "Bereik: Docker op Linux. Niet ondersteund op Unraid of Docker Desktop.",
-        "link": "Lees de gVisor-gids"
+        "body": "Draait een earner op gVisors eigen kernel in user-space, zodat zijn systeemaanroepen eerst gVisor raken voordat ze de kernel van je host bereiken. De pagina Vloot geeft je één commando om het te installeren en één om het te verwijderen, en controleert of het werkt. Daarna kies je het per earner of als standaard van de worker.",
+        "cost": "Ongeveer 6× de CPU voor hetzelfde verkeer, met een doorvoer die dicht bij standaard ligt",
+        "scope": "Alleen Docker op Linux. Niet ondersteund op Unraid of Docker Desktop. Mysterium, GPU-miners en kopieën die via een proxy lopen blijven op de standaardruntime.",
+        "link": "Lees de gVisor-gids",
+        "closes": "Een earner die de kernel van je host aanvalt",
+        "effort": "Eén commando, daarna een keuze per earner"
       },
       "vm": {
         "title": "Secure VM (één VM per computer)",
-        "body": "Voegt een tweede worker toe in een virtuele machine op dezelfde computer. Earners die je daarop uitrolt, draaien in de VM, afgeschermd van je LAN, de host en je tailnet. Op Linux installeer, controleer en verwijder je het met telkens één commando.",
-        "cost": "Typische kosten: 580 tot 810 MB RAM met één earner (maximaal 2 GB) en ongeveer 1,7 GB schijfruimte",
-        "scope": "Bereik: x86_64 Linux met KVM, of Windows 11 Pro met Hyper-V in CashPilotClub Desktop.",
-        "link": "Lees de Secure VM-gids"
+        "body": "Draait earners in een virtuele machine op dezelfde computer. Ze krijgen een aparte gastkernel en blijven afgeschermd van je LAN, de host en je tailnet. Op Linux installeer, controleer en verwijder je het met telkens één commando.",
+        "cost": "Op Linux: 580 tot 810 MB RAM met één earner (maximaal 2 GB) en ongeveer 1,7 GB schijfruimte",
+        "scope": "Bereik: x86_64 Linux met KVM, of macOS 26 of nieuwer op een Mac met Apple-chip in CashPilotClub Desktop. De Mac-VM is voor earners die alleen als desktopapp bestaan en heeft 6 GB RAM en tot 80 GB schijfruimte nodig.",
+        "link": "Lees de Secure VM-gids",
+        "closes": "Een kernelexploit die de host bereikt",
+        "effort": "Eén commando op Linux"
+      },
+      "closes": "Beschermt tegen",
+      "effort": "Moeite",
+      "cost": "Kosten",
+      "badges": {
+        "network": "Netwerk",
+        "host": "Host",
+        "kernel": "Kernel",
+        "traffic": "Verkeer",
+        "secrets": "Geheimen"
+      },
+      "tiers": {
+        "machine": {
+          "title": "Rond de machine",
+          "text": "Beperkt wat een earner vindt als hij ooit uitbreekt."
+        },
+        "earner": {
+          "title": "Rond de earner",
+          "text": "Plaatst een andere kernel tussen een earner en die van je host."
+        },
+        "access": {
+          "title": "Rond verkeer en toegang",
+          "text": "Houdt verkeer van onbekenden weg van je IP en houdt je inloggegevens privé."
+        }
+      },
+      "vlan": {
+        "title": "VLAN of gastnetwerk",
+        "closes": "Een ontsnapte earner die je NAS, router of andere apparaten bereikt",
+        "body": "Zet de earner-machine op een eigen VLAN of op het gastnetwerk van je router, met een regel die je privé-bereiken en de beheerpagina van je router blokkeert. De router dwingt dit af, dus het blijft gelden als een earner uit zijn container ontsnapt of een container het hostnetwerk gebruikt.",
+        "effort": "Eén regel op je router",
+        "cost": "Geen CPU of RAM",
+        "scope": "Storj, Sia en Mysterium blijven werken: stuur hun port forwards naar het nieuwe segment. Draait het dashboard ergens anders, sta dan alleen verkeer toe tussen het dashboard en de worker. Staat de machine in je tailnet, beperk hem daar ook. Open je NAS vanaf de machine om te testen: dat moet mislukken.",
+        "link": "Een apart netwerk instellen"
+      },
+      "machine": {
+        "title": "Aparte machine, VM of LXC",
+        "closes": "Een ontsnapping naast je bestanden, foto's en wachtwoorden",
+        "body": "Draai earners op een mini-pc of single-board computer waar niets anders op staat, of in een VM op Proxmox, Unraid of een andere KVM-host, weg van je NAS en persoonlijke bestanden. Een earner die uitbreekt, belandt op een machine waar niets van jou op staat.",
+        "effort": "Een reserve-machine of een nieuwe VM",
+        "cost": "De hardware, of RAM voor de VM",
+        "scope": "Kies liever een VM dan LXC als dat kan: een VM heeft een eigen kernel, terwijl een LXC-container die van de host deelt.",
+        "link": "Waarom een aparte machine helpt"
+      },
+      "proxy": {
+        "title": "Residentiële proxy's en DNS-filtering",
+        "closes": "Verkeer van onbekenden dat via je thuis-IP naar buiten gaat",
+        "body": "Stuur earners via een residentiële proxy of VPN naar keuze, met een datalimiet per proxy. Kies de route bij het uitrollen, zodat de earner nooit vanaf je eigen IP start. Stopt de tunnel, dan stopt ook het verkeer.",
+        "effort": "Een route per earner",
+        "cost": "Je proxy-abonnement",
+        "scope": "Sommige earners kunnen niet via een proxy draaien en sommige aanbieders verbieden het: het uitrolformulier legt uit waarom. Earners met een proxy zoeken namen op via de proxy of VPN, dus een DNS-filter bij je thuis ziet ze nooit. Om de opzoekingen van earners met een directe verbinding te bekijken of te filteren, laat je je router poort 53 vanaf de earner-machine doorsturen naar Pi-hole of AdGuard Home, omdat afgeschermde earners zelf geen resolver op je LAN kunnen bereiken. Een app die versleutelde DNS gebruikt, omzeilt dit filter.",
+        "link": "Earners via een proxy routeren"
+      },
+      "access": {
+        "title": "Privé-dashboard en geheimen",
+        "closes": "Een gekopieerde back-up of uitvoer van docker inspect die je inloggegevens blootlegt",
+        "body": "Houd het dashboard op loopback of achter een VPN zoals Tailscale of WireGuard, en zet de poort nooit open. Verplaats de encryptiesleutel uit de datamap met CASHPILOT_ENCRYPTION_KEY_FILE en stel CASHPILOT_EARNER_SECRETS=file in om wachtwoorden van ondersteunde earners uit docker inspect te houden.",
+        "effort": "Twee instellingen en opnieuw uitrollen",
+        "cost": "Gratis",
+        "scope": "Maak zelf een back-up van de verplaatste sleutel, want niemand kan die voor je herstellen. De instelling voor geheimen geldt voor ondersteunde catalogusdiensten. Een earner die zo niet kan starten, houdt zijn wachtwoorden in leesbare tekst, en eigen diensten doen dat altijd. Controleer het na het opnieuw uitrollen met docker inspect.",
+        "link": "Het dashboard privé houden",
+        "linkKey": "De encryptiesleutel verplaatsen",
+        "linkSecrets": "Wachtwoorden uit Docker houden"
       }
     },
     "never": {
@@ -1087,28 +1166,55 @@
       "bestPracticesStatus": "In uitvoering",
       "challengeTitle": "Vind een omzeiling",
       "challengeText": "Een manier gevonden om langs het LAN-hek, het beleid van de socket-proxy of de worker-API te komen? Meld het privé. Geldige meldingen krijgen een vermelding in het beveiligingsadvies en in SECURITY.md.",
-      "challengeLink": "Hoe je het meldt, in SECURITY.md"
+      "challengeLink": "Hoe je het meldt, in SECURITY.md",
+      "signedSummary": "Welke images ondertekend zijn"
     },
     "limits": {
-      "title": "Eerlijke grenzen",
-      "lead": "Vijf grenzen die je moet kennen. Het dreigingsmodel heeft de volledige lijst.",
-      "nestedPaths": "De socket-proxy is geen volledige root-grens als één toegestaan pad binnen een ander ligt (inclusief CASHPILOT_COMPOSE_DIR). Houd paden gescheiden.",
-      "rawSocket": "De eenmalige container cashpilot-migrate krijgt de ruwe Docker-socket, als root en zonder netwerk, telkens wanneer docker compose up draait. Installaties zonder de proxy (TrueNAS, Cosmos en Unraid-workers van vóór het proxysjabloon) geven de worker de ruwe socket.",
-      "compromisedWorker": "Een gecompromitteerde worker beheert zijn eigen earners. Hij kan ook een container met hostnetwerk en NET_ADMIN starten en een earner buiten het hek halen. De proxy staat dit toe omdat de helper van het LAN-hek dezelfde rechten nodig heeft.",
-      "sharedKernel": "Earners delen standaard de hostkernel. Kies voor gVisor of de Secure VM om die grens te sluiten.",
-      "hostRoot": "Root op de host kan alles lezen, en elke provider ziet het verkeer en IP dat hij huurt.",
-      "link": "Lees het volledige dreigingsmodel"
+      "title": "Dreigingsmodel en hoe je elk gat sluit",
+      "lead": "Geen enkele setup is waterdicht. Dit blijft standaard open, en dit is de laag die het sluit of verkleint.",
+      "link": "Lees het volledige dreigingsmodel",
+      "nestedPaths": {
+        "text": "De socket-proxy is geen volledige root-grens als één toegestaan pad binnen een ander ligt (inclusief CASHPILOT_COMPOSE_DIR). Houd paden gescheiden.",
+        "title": "Geneste hostmappen",
+        "fix": "Laat CASHPILOT_PROXY_BIND_MOUNTS en CASHPILOT_COMPOSE_DIR oningevuld, zoals ze standaard zijn. Dan staat de proxy geen enkele hostmap als bind-mount toe."
+      },
+      "rawSocket": {
+        "text": "In 3.7.x krijgt de eenmalige container cashpilot-migrate de ruwe Docker-socket, als root en zonder netwerk, telkens wanneer docker compose up draait. Installaties zonder de proxy (TrueNAS, Cosmos en Unraid-workers van vóór het proxysjabloon) geven de worker de ruwe socket.",
+        "title": "Ruwe Docker-socket",
+        "fix": "Gebruik de Docker Compose-installatie of het huidige Unraid-sjabloon: beide leveren de proxy mee. Draai op TrueNAS of Cosmos de Compose-installatie in een VM op een eigen VLAN."
+      },
+      "compromisedWorker": {
+        "text": "Een gecompromitteerde worker beheert zijn eigen earners. Hij kan ook een container met hostnetwerk en NET_ADMIN starten en een earner buiten het hek halen. De proxy staat dit toe omdat de helper van het LAN-hek dezelfde rechten nodig heeft.",
+        "title": "Een gecompromitteerde worker",
+        "fix": "Draai het dashboard op een machine zonder worker en zet de earner-machine op een eigen VLAN."
+      },
+      "gap": "Wat open blijft",
+      "fix": "Hoe je het sluit",
+      "sharedKernel": {
+        "title": "Gedeelde kernel",
+        "text": "Earners delen standaard de kernel van de host, dus een kernelfout die een earner misbruikt, bereikt de host.",
+        "fix": "Draai ze onder gVisor of in de Secure VM. Een VLAN beperkt wat er daarna nog te bereiken valt."
+      },
+      "provider": {
+        "title": "Je IP-adres",
+        "text": "Elke provider ziet het verkeer en het IP dat hij huurt, en het verkeer van zijn klanten vertrekt vanaf jouw adres.",
+        "fix": "Stuur earners via een proxy met een datalimiet, en sla elke provider over waarvan je de voorwaarden niet accepteert."
+      },
+      "hostRoot": {
+        "title": "Root op de host",
+        "text": "Root op de host kan alles lezen. Geen enkele maatregel hier beschermt tegen iemand die al root is.",
+        "fix": "Geef earners een eigen machine of VM, en houd beheerderstoegang daarop voor jezelf."
+      }
     },
     "compare": {
       "title": "Hoe anderen vergelijken",
-      "lead": "Geen van de vier concurrenten die we bekeken, zet zijn app-images per digest vast of ondertekent wat hij uitbrengt (money4band 5.0.0 op af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "lead": "Geen van de vier concurrenten die we bekeken, zet zijn app-images per digest vast of ondertekent wat hij uitbrengt.",
       "igmCredit": "Ere wie ere toekomt: income-generator (IGM) voegde op 2026-12-04 een LAN-guard en een sockguard-socketproxy toe, in commit {commit}.",
       "colControl": "Maatregel",
       "fullLink": "Lees de volledige vergelijking met bestandslinks",
       "rows": {
         "socket": {
-          "label": "Docker-socket",
-          "cp": "Compose-installatie: sockguard 3.0.0 (per digest vastgezet) filtert de aanroepen van de worker; de eenmalige cashpilot-migrate heeft bij elke compose up de ruwe socket als root. TrueNAS-workers en Unraid-workers van vóór het proxysjabloon krijgen nog de ruwe socket.",
+          "cp": "sockguard, in 3.7.x per digest vastgezet, filtert elke aanroep van de worker",
           "m4b": "Watchtower houdt ruwe socket vast",
           "igm": "Guard aan (standaard voor nieuwe installaties): sockguard 2.4.6 (tag, geen digest) op een intern netwerk via gewone TCP 2375. Guard uit: Watchtower houdt de ruwe socket vast",
           "ii": "Tot 4 docker:cli-herstarthelpers (browser-apps, Proxylite) en Watchtower :nightly (standaard uit) houden de ruwe socket vast",
@@ -1116,23 +1222,20 @@
         },
         "hardening": {
           "label": "Earner-verharding",
-          "cp": "Alle capabilities weg behalve die de catalogusvermelding toekent; no-new-privileges; standaard een limiet van 512 processen; privileged geweigerd",
+          "cp": "Alle capabilities verwijderd behalve die de catalogus toekent, no-new-privileges en een proceslimiet",
           "m4b": "no-new-privileges op niet-privileged apps",
           "igm": "Geen op app-services",
-          "ii": "Alleen NetYield (cap_drop ALL, no-new-privileges, alleen-lezen); Ebesucher draait met seccomp=unconfined",
-          "cf": "Geen"
+          "ii": "Alleen NetYield (cap_drop ALL, no-new-privileges, alleen-lezen); Ebesucher draait met seccomp=unconfined"
         },
         "lan": {
           "label": "LAN-isolatie",
           "cp": "nftables-hek aan voor nieuwe Docker-installaties",
           "m4b": "Eigen bridge-subnet (blokkeert LAN niet)",
-          "igm": "IGM Guard: aan voor nieuwe installaties; een installatie waarop al IGM-apps draaien, blijft uit tot je het aanzet",
-          "ii": "Geen",
-          "cf": "Geen"
+          "igm": "IGM Guard: aan voor nieuwe installaties; een installatie waarop al IGM-apps draaien, blijft uit tot je het aanzet"
         },
         "pinning": {
           "label": "Image-pinning",
-          "cp": "30/30 uitrolbare catalogus-images per digest vastgezet",
+          "cp": "Elke uitrolbare catalogus-image",
           "m4b": "Alle 15 op :latest",
           "igm": "Meestal zonder tag (:latest)",
           "ii": "Meestal :latest",
@@ -1140,20 +1243,21 @@
         },
         "signing": {
           "label": "Ondertekend / SBOM / provenance",
-          "cp": "Ja / Ja / Ja (Sigstore) voor onze eigen images sinds we met ondertekenen begonnen; oudere tags en teneo-beacon nog niet",
-          "m4b": "Nee",
-          "igm": "Nee (installer controleert een SHA256SUMS-bestand uit dezelfde release)",
-          "ii": "Nee",
-          "cf": "Nee"
+          "cp": "Sigstore-handtekening, SBOM en provenance",
+          "igm": "De installer controleert een SHA256SUMS-bestand uit dezelfde release"
         },
         "reporting": {
           "label": "Privé kwetsbaarheden melden",
-          "cp": "Aan (8 repo's + security.txt)",
-          "m4b": "Uit (een SECURITY.md vraagt je contact op te nemen met de ontwikkelaars)",
-          "igm": "Uit",
-          "ii": "Uit",
-          "cf": "Uit"
+          "cp": "7 actieve repo's, plus security.txt",
+          "m4b": "Een SECURITY.md vraagt je contact op te nemen met de ontwikkelaars"
         }
+      },
+      "partial": "Gedeeltelijk",
+      "notesTitle": "Opmerkingen bij onze kolom",
+      "notes": {
+        "socket": "Docker Compose en nieuwe Unraid-installaties. In 3.7.x heeft de eenmalige container cashpilot-migrate bij elke compose up de ruwe socket als root. TrueNAS- en Unraid-workers van vóór het proxysjabloon krijgen nog de ruwe socket.",
+        "lan": "Een bijgewerkte installatie zet het hek aan op de pagina Vloot.",
+        "signing": "Onze eigen images die zijn gepubliceerd sinds het ondertekenen begon. Eerdere tags en teneo-beacon zijn niet ondertekend."
       }
     },
     "report": {
@@ -1163,6 +1267,105 @@
       "siteAdvisoryLabel": "Website-meldingen",
       "emailLabel": "E-mail",
       "policyLabel": "Beleid en RFC 9116-bestand"
+    },
+    "glance": {
+      "label": "In één oogopslag",
+      "pins": {
+        "title": "Per digest vastgezette catalogus",
+        "text": "Elke uitrolbare image"
+      },
+      "proxy": {
+        "title": "Docker-socketproxy",
+        "text": "Aan in de Compose-installatie"
+      },
+      "fence": {
+        "title": "nftables LAN-hek",
+        "text": "Aan bij nieuwe Docker-installaties"
+      },
+      "signed": {
+        "title": "Ondertekende images + SBOM",
+        "text": "Sigstore, met provenance"
+      },
+      "privacy": {
+        "title": "Geen telemetrie",
+        "text": "GPL-3.0, lees elke regel"
+      }
+    },
+    "nav": {
+      "label": "Op deze pagina",
+      "paths": "Aanvalspaden",
+      "defaults": "Standaardinstellingen",
+      "layers": "Extra lagen",
+      "verify": "Verifiëren",
+      "compare": "Vergelijken",
+      "limits": "Dreigingsmodel"
+    },
+    "paths": {
+      "title": "Waar elk aanvalspad eindigt",
+      "lead": "Volg wat een vijandige earner kan proberen, vanuit zijn container naar buiten toe. Elke lijn loopt door tot een laag hem stopt.",
+      "modeLabel": "Kies een setup",
+      "modes": {
+        "plain": {
+          "name": "Standaard Docker",
+          "text": "Dockers eigen instellingen, een :latest-image en een beheerder met toegang tot de ruwe Docker-socket."
+        },
+        "defaults": {
+          "name": "CashPilotClub-standaard",
+          "text": "Een nieuwe Docker Compose-installatie zonder aanpassingen."
+        },
+        "added": {
+          "name": "Standaard + extra lagen",
+          "text": "Dezelfde installatie, plus gVisor of een Secure VM, en de machine op een eigen VLAN."
+        }
+      },
+      "count": "{count} van de {total} paden gestopt",
+      "start": "Earner-container",
+      "optional": "Extra",
+      "layers": {
+        "pin": "Vastgezette image",
+        "caps": "Verwijderde capabilities",
+        "proxy": "Socket-proxy",
+        "fence": "LAN-hek",
+        "kernel": "gVisor of VM",
+        "vlan": "VLAN"
+      },
+      "stopped": "Gestopt: {layer}",
+      "reaches": "Komt erdoor: {target}",
+      "rows": {
+        "swap": {
+          "label": "De image achter de tag verwisselen",
+          "target": "de nieuwe build draait"
+        },
+        "caps": {
+          "label": "Extra kernelrechten gebruiken",
+          "target": "de standaardset van Docker"
+        },
+        "root": {
+          "label": "De beheerder kapen en Docker om root vragen",
+          "target": "root op de host"
+        },
+        "lan": {
+          "label": "Je NAS, router en smart home scannen",
+          "target": "je LAN"
+        },
+        "host": {
+          "label": "Diensten op de machine zelf openen",
+          "target": "de host"
+        },
+        "tailnet": {
+          "label": "Je tailnet of cloudmetadata bereiken",
+          "target": "beide, indien aanwezig"
+        },
+        "kernel": {
+          "label": "Een fout in de kernel misbruiken",
+          "target": "de kernel van de host"
+        },
+        "spread": {
+          "label": "Uitbreken en doordringen naar andere apparaten",
+          "target": "je LAN"
+        }
+      },
+      "note": "Het overzicht laat zien welke laag op elk pad staat. Het is geen garantie: elke laag kan een fout bevatten, daarom stapelen ze. Het gaat uit van een catalogus-image."
     }
   }
 }

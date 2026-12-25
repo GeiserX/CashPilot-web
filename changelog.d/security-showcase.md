@@ -1,0 +1,1 @@
+- Rebuild the security page around an attack-path map that shows which layer stops each path, and add VLANs, separate machines, proxies with DNS filtering, and private access to the layers you can add. Each limit now names the layer that closes or narrows it, and a control shows its verified date only when CI has published one.
