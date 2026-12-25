@@ -132,10 +132,10 @@ function ghHeaders(): Record<string, string> {
   return h;
 }
 
-async function get(url: string, headers: Record<string, string> = {}, tries = 3): Promise<Response> {
+async function get(url: string, headers: Record<string, string> = {}, tries = 3, method = "GET"): Promise<Response> {
   for (let i = 1; ; i++) {
     try {
-      const res = await fetch(url, { headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
+      const res = await fetch(url, { method, headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
       if (res.ok) return res;
       if (res.status < 500 || i >= tries) throw new Error(`${res.status} ${res.statusText} for ${url}`);
     } catch (e) {
@@ -330,8 +330,8 @@ const hasApk = (r: any) => Array.isArray(r?.assets) && r.assets.some((a: any) =>
 
 /**
  * The Android release the site offers: the newest published stable release that
- * holds the APK. Each Pages build reads it again, so the page follows new
- * releases by itself. When GitHub gives no usable answer, it is the tag pinned
+ * holds the APK, if the APK's public URL answers. Each Pages build reads it
+ * again, so the page follows new releases by itself. When GitHub gives no usable answer, it is the tag pinned
  * in pins.json, whose APK scripts/bump-pins.ts checked. This never fails: the
  * link needs only the tag, and without the asset list the page leaves out the
  * file size.
@@ -345,6 +345,8 @@ export async function fetchAndroidRelease(log: (m: string) => void = console.war
       .filter((r) => r?.draft === false && r.prerelease === false && /^v\d+\.\d+\.\d+$/.test(r.tag_name) && Date.parse(r.published_at) > 0 && hasApk(r))
       .sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at))[0];
     if (!newest) throw new Error(`no stable release holds ${files.apk}`);
+    // The page links this exact URL, so it has to answer before it is published.
+    await get(releaseFile(slug, newest.tag_name, files.apk), {}, 3, "HEAD");
     return toRelease(newest);
   } catch (e) {
     log(`[data] release android: ${(e as Error).message}; using the pinned ${pins.android}`);

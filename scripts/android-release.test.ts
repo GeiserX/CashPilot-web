@@ -18,12 +18,13 @@ const release = (tag: string, day: number, extra: object = {}) => ({
 const stable = release("v9.1.0", 2);
 const realFetch = globalThis.fetch;
 
-/** Serves the release list, and the pinned release unless it is null. */
-function serve(list: () => Response, pinned: object | null = release(pins.android, 1)) {
+/** Serves the release list, the pinned release, and every APK unless apkStatus says otherwise. */
+function serve(list: () => Response, apkStatus = 200) {
   globalThis.fetch = (async (input: string | URL | Request) => {
     const url = String(input instanceof Request ? input.url : input);
     if (url.startsWith(`${api}?`)) return list();
-    if (url === `${api}/tags/${pins.android}` && pinned) return Response.json(pinned);
+    if (url === `${api}/tags/${pins.android}`) return Response.json(release(pins.android, 1));
+    if (url.endsWith("/app-release.apk")) return new Response(null, { status: apkStatus });
     return new Response("", { status: 404 });
   }) as typeof fetch;
 }
@@ -76,6 +77,13 @@ describe("the Android download follows the newest stable release with the APK", 
       expect(got.assets).toContainEqual({ name: apk.name, size: apk.size });
       expect(logs.join("\n")).toContain(`using the pinned ${pins.android}`);
     });
+
+  test("an APK whose public URL does not answer falls back to the pinned tag", async () => {
+    serve(() => Response.json([stable]), 404);
+    const { release: got, logs } = await pick();
+    expect(got.tag).toBe(pins.android);
+    expect(logs.join("\n")).toContain("404");
+  });
 
   test("with GitHub fully down the pinned tag still gives a whole link, only without a size", async () => {
     globalThis.fetch = (async () => { throw new Error("offline"); }) as unknown as typeof fetch;
