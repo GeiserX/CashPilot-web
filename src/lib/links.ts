@@ -6,14 +6,17 @@ export const DOCS = "https://geiserx.github.io/CashPilot";
 export const SITE = "https://cashpilot.club";
 export const CONTACT_EMAIL = "info@cashpilot.club";
 
+// Every link to the main repo builds on this line, so a repo rename changes only it.
+const MAIN_REPO = `${GH}/CashPilot`;
+
 export const repo = {
-  web: `${GH}/CashPilot`,
+  web: MAIN_REPO,
   desktop: `${GH}/CashPilot-Desktop`,
   android: `${GH}/CashPilot-android`,
   mcp: `${GH}/cashpilot-mcp`,
   ha: `${GH}/cashpilot-ha`,
   site: `${GH}/cashpilot-web`,
-  discussions: `${GH}/CashPilot/discussions`,
+  discussions: `${MAIN_REPO}/discussions`,
   trademark: `${GH}/CashPilot-web/blob/main/TRADEMARK.md`,
 };
 
@@ -125,6 +128,13 @@ export function docsFor(locale: string) {
     discontinued: `${base}/discontinued-services/`,
     comparisonOutbound: `${base}/comparison/#side-by-side`,
     forAgents: `${base}/for-ai-agents/`,
+    // The add-on layers on the security page.
+    vlan: `${base}/home-network-security/#1-give-it-its-own-network-segment`,
+    separateMachine: `${base}/home-network-security/#4-dont-run-it-next-to-what-you-cannot-lose`,
+    privateDashboard: `${base}/home-network-security/#3-keep-cashpilots-control-plane-private`,
+    encryptionKey: `${base}/encryption-key/`,
+    earnerSecrets: `${base}/earner-secrets/`,
+    routeAtDeploy: `${base}/proxies/#route-a-service-at-deploy`,
     // The security page's "banned by design" list.
     neverDo: `${base}/security/#banned-by-design`,
   };
@@ -142,7 +152,7 @@ export const securityLinks = {
   advisoryWeb: `${repo.web}/security/advisories/new`,
   advisorySite: `${GH}/CashPilot-web/security/advisories/new`,
   securityTxt: "/.well-known/security.txt",
-  scorecard: "https://scorecard.dev/viewer/?uri=github.com/GeiserX/CashPilot",
+  scorecard: `https://scorecard.dev/viewer/?uri=${repo.web.replace("https://", "")}`,
   bestPractices: "https://www.bestpractices.dev/en/projects/17887",
   rivals: {
     money4band: "https://github.com/MRColorR/money4band/tree/af9d903e1908f5e7fc205ab6871bad2e0ca51f28",

@@ -983,15 +983,11 @@
     "hero": {
       "pill": "May bakod, naka-pin sa digest, may lagda at open source",
       "title": "Ang mga earner ay closed-source na app mula sa mga estranghero. Pinatatakbo sila ng CashPilotClub na parang mapanganib.",
-      "lead": "Open source, GPL-3.0. Bawat default na kontrol sa ibaba ay nakalink sa code at test na nagpapanatiling totoo nito.",
-      "scope": "Nasa loopback ang dashboard bilang default sa Docker Compose. Naglalathala ang Unraid ng 8080, 8081 at 8443."
+      "lead": "Open source, GPL-3.0. Bawat default na kontrol sa ibaba ay nakalink sa code at test na nagpapanatiling totoo nito."
     },
     "demo": {
-      "badge": "Nakaplanong demo",
       "title": "Parehong mapanganib na container, dalawang setup",
-      "lead": "Gumagawa kami ng isang ligtas na probe container na kumikilos na parang mapanganib na earner. Ipapakita ng clip kung ano ang maaabot nito sa mga default ng CashPilotClub at sa isang karaniwang stack.",
-      "comingSoon": "Hindi pa naire-record",
-      "placeholderNote": "Lalabas dito ang naka-record na run at pampublikong script kapag nailathala na.",
+      "lead": "Isang ligtas na probe container ang kumikilos na parang mapanganib na earner. Tingnan kung ano ang maaabot nito sa mga default ng CashPilotClub at sa isang karaniwang stack.",
       "rerun": "Subukan mo mismo"
     },
     "defaults": {
@@ -999,56 +995,130 @@
       "lead": "Aktibo ang bawat kontrol sa ibaba sa bagong install ng Docker Compose nang walang binabago. Bawat card ay nakalink sa code at test na nagpapatupad nito.",
       "howWeTest": "Paano namin ito sinusubukan",
       "lastVerified": "Huling naberipika {date}",
-      "notYetVerified": "Hindi pa naberipika",
       "socket_proxy": {
         "title": "Socket proxy at walang privileged mode",
-        "body": "Sa install ng Docker Compose, hindi kailanman hinahawakan ng worker ang raw Docker socket. Sinasala ng digest-pinned na sockguard proxy ang bawat tawag sa API. Tinatanggihan nito ang mga privileged container, ang PID, IPC, user at cgroup namespace ng host, at mga host folder na wala sa isang eksaktong listahan.",
+        "body": "Sa install ng Docker Compose, hindi kailanman hinahawakan ng worker ang raw Docker socket. Sa 3.7.x, sinasala ng digest-pinned na sockguard proxy ang bawat tawag sa API. Tinatanggihan nito ang mga privileged container, ang PID, IPC, user at cgroup namespace ng host, at mga host folder na wala sa isang eksaktong listahan.",
         "scope": "Saklaw: Docker Compose (at mga bagong Unraid install na may proxy template). Hindi kasama ang TrueNAS, Cosmos, ang CasaOS PR, o mga Unraid install mula bago ang proxy template.",
         "test": "Sinusuri ng CI ang patakaran ng proxy ng bawat compose file laban sa katalogo at ipinapakitang kayang bumagsak ng bawat policy check. Tinitiyak ng mga test ng worker API na 403 ang natatanggap ng isang privileged deploy spec.",
-        "extra": "Tinatanggihan ng worker API ang mga privileged container"
+        "extra": "Tinatanggihan ng worker API ang mga privileged container",
+        "applies": "Docker Compose at mga bagong Unraid install"
       },
       "lan_fence": {
         "title": "LAN fence sa mga bagong install",
         "body": "Ibinubukod ng mga bagong install ang mga earner mula sa iyong LAN, tailnet, at cloud metadata. Hinaharang ng isang firewall table (nftables, o iptables kung walang nft) ang RFC1918, CGNAT/tailnet, link-local metadata, at ang host mismo.",
         "scope": "Saklaw: mga bagong install ng Docker. Ang na-upgrade na install na ang mga earner ay nasa default bridge ng Docker ay mananatiling walang bakod hanggang buksan mo ang isolation mula sa pahina ng Fleet. Ang earner na nakahinto sa sandaling iyon ay mananatiling walang bakod hanggang i-deploy mo ito ulit. Hindi binabakuran ang Podman at mga app na hindi Docker.",
         "test": "Subukan mismo ang bakod mula sa dashboard. Sinusuri ng mga awtomatikong test ang firewall ruleset at pagpili ng mode sa bagong install.",
-        "extra": "Subukan mismo ang bakod mula sa dashboard"
+        "extra": "Subukan mismo ang bakod mula sa dashboard",
+        "applies": "Mga bagong install ng Docker"
       },
       "min_capabilities": {
         "title": "Pinakamababang kapabilidad at pagpapatatag",
         "body": "Nawawala sa bawat earner ang lahat ng Linux capability maliban sa kailangan ng entry nito sa katalogo, walang bagong pribilehiyo, at may limitasyon sa proseso.",
         "scope": "Saklaw: laging naka-on para sa bawat naka-deploy na earner container, walang off switch.",
-        "test": "Tinitiyak ng mga worker test na itinatakda ng isang deploy ang cap_drop ALL, no-new-privileges, privileged=False at isang pids limit, at na hindi mahihiling sa deploy function ang privileged mode."
+        "test": "Tinitiyak ng mga worker test na itinatakda ng isang deploy ang cap_drop ALL, no-new-privileges, privileged=False at isang pids limit, at na hindi mahihiling sa deploy function ang privileged mode.",
+        "applies": "Bawat naka-deploy na earner"
       },
       "digest_pinning": {
         "title": "Mga image na naka-pin sa digest",
-        "body": "Lahat ng 30 deployable na catalog earner image ay naka-pin sa digest.",
+        "body": "Naka-pin sa sha256 digest nito ang bawat deployable na earner image sa katalogo, kaya walang makapagpapalit ng build sa likod ng isang tag.",
         "scope": "Saklaw: mga catalog image. Pinatatatag ang mga custom image na idinaragdag mo, ngunit hindi namin sila naka-pin sa digest.",
-        "test": "Bumabagsak ang CI kung may aktibo o beta na catalog image na walang @sha256 digest."
+        "test": "Bumabagsak ang CI kung may aktibo o beta na catalog image na walang @sha256 digest.",
+        "applies": "Bawat catalog image"
       },
       "encrypted_logins": {
         "title": "Naka-encrypt na login sa iyong disk",
         "body": "Naka-encrypt ang mga kredensyal ng provider habang nakaimbak gamit ang Fernet sa UI database. Maaari mong ilipat ang susi sa labas ng data folder gamit ang CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Saklaw: mga credential na naka-save sa disk. Opsyonal ang pag-iwas ng mga password ng earner sa docker inspect gamit ang CASHPILOT_EARNER_SECRETS=file, at laging nasa environment ng container ang sa mga custom service.",
-        "test": "Bineberipika ng mga test ang pananatili ng susi, pribadong permiso, prayoridad ng panlabas na susi, at pagtanggi sa startup kapag hindi tugma ang susi."
-      }
+        "scope": "Saklaw: mga credential na naka-save sa disk. Opsyonal ang pag-iwas ng mga password ng earner sa docker inspect gamit ang CASHPILOT_EARNER_SECRETS=file para sa mga suportadong catalog service, at laging nasa environment ng container ang sa mga custom service.",
+        "test": "Bineberipika ng mga test ang pananatili ng susi, pribadong permiso, prayoridad ng panlabas na susi, at pagtanggi sa startup kapag hindi tugma ang susi.",
+        "applies": "Bawat nakaimbak na login"
+      },
+      "ports": "Nasa loopback ang dashboard bilang default sa Docker Compose. Naglalathala ang Unraid ng 8080, 8081 at 8443.",
+      "on": "Naka-on bilang default",
+      "ci": "Pinapatupad ng CI",
+      "details": "Saklaw, mga test at code"
     },
     "layers": {
       "title": "Mga layer na maaari mong idagdag",
-      "lead": "Magdagdag ng gVisor o Secure VM sa isang utos, at alisin sa parehong paraan. Walang ipinipilit sa mga kasalukuyang install.",
+      "lead": "Magdagdag ng pangalawang hangganan kung saan mo gusto: sa paligid ng makina, bawat earner, trapiko nito o iyong mga login. Opsyonal ang bawat layer.",
       "gvisor": {
         "title": "gVisor (user-space kernel bawat earner)",
-        "body": "Pinapatakbo ang earner sa sariling user-space kernel ng gVisor, kaya ang earner na nakatakas sa container nito ay gVisor ang tatamaan, hindi ang kernel ng host mo. Isang command ang nag-i-install nito, pero walang earner na nababago: pipiliin mo ang gVisor kada earner o bilang default ng worker. Ang kopyang dumadaan sa isa sa mga proxy mo ay tumatakbo sa standard runtime. Sinusuri ito ng dashboard, at isang command ang nag-aalis nito.",
-        "cost": "Karaniwang gastos: mga 6× ang CPU para sa parehong trapiko, at halos kapareho ng standard ang throughput",
-        "scope": "Saklaw: Docker sa Linux. Hindi suportado sa Unraid o Docker Desktop.",
-        "link": "Basahin ang gabay sa gVisor"
+        "body": "Pinatatakbo ang isang earner sa sariling user-space kernel ng gVisor, kaya sa gVisor muna tumatama ang mga system call nito bago sa kernel ng iyong host. Nagbibigay ang pahina ng Fleet ng isang utos para i-install ito at isa para alisin ito, at sinusuri nito kung gumagana ito. Pagkatapos ay pipiliin mo ito kada earner o bilang default ng worker.",
+        "cost": "Mga 6× ang CPU para sa parehong trapiko, at halos kapareho ng standard ang throughput",
+        "scope": "Docker sa Linux lamang. Hindi suportado sa Unraid o Docker Desktop. Nananatili sa standard runtime ang Mysterium, mga GPU miner at mga kopyang dinadaan sa proxy.",
+        "link": "Basahin ang gabay sa gVisor",
+        "closes": "isang earner na umaatake sa kernel ng iyong host",
+        "effort": "Isang utos, saka pagpili kada earner"
       },
       "vm": {
         "title": "Secure VM (isang VM bawat computer)",
-        "body": "Nagdaragdag ng pangalawang worker sa loob ng isang virtual machine sa parehong computer. Ang mga earner na ide-deploy mo rito ay tatakbo sa VM, nakabakod mula sa iyong LAN, sa host at sa iyong tailnet. Sa Linux, tig-isang utos ang pag-install, pagsuri at pag-alis nito.",
-        "cost": "Karaniwang gastos: 580 hanggang 810 MB na RAM sa isang earner (2 GB sa pinakamataas), at mga 1.7 GB na disk",
-        "scope": "Saklaw: x86_64 Linux na may KVM, o Windows 11 Pro na may Hyper-V sa CashPilotClub Desktop.",
-        "link": "Basahin ang gabay sa Secure VM"
+        "body": "Pinapatakbo ang mga earner sa loob ng isang virtual machine sa parehong computer. Nakakakuha ang mga ito ng hiwalay na guest kernel at nananatiling nakabakod mula sa iyong LAN, sa host at sa iyong tailnet. Sa Linux, tig-isang utos ang pag-install, pagsuri at pag-alis nito.",
+        "cost": "Sa Linux: 580 hanggang 810 MB na RAM sa isang earner (2 GB sa pinakamataas), at mga 1.7 GB na disk",
+        "scope": "Saklaw: x86_64 Linux na may KVM, o macOS 26 o mas bago sa Mac na may Apple chip, sa CashPilotClub Desktop. Ang VM sa Mac ay para sa mga earner na desktop app lang, at kailangan nito ng 6 GB na RAM at hanggang 80 GB na disk.",
+        "link": "Basahin ang gabay sa Secure VM",
+        "closes": "kernel exploit na aabot sa host",
+        "effort": "Isang utos sa Linux"
+      },
+      "closes": "Panangga laban sa",
+      "effort": "Trabaho",
+      "cost": "Gastos",
+      "badges": {
+        "network": "Network",
+        "host": "Host",
+        "kernel": "Kernel",
+        "traffic": "Trapiko",
+        "secrets": "Mga lihim"
+      },
+      "tiers": {
+        "machine": {
+          "title": "Sa paligid ng makina",
+          "text": "Nililimitahan kung ano ang mahahanap ng isang earner kung sakaling makatakas ito."
+        },
+        "earner": {
+          "title": "Sa paligid ng earner",
+          "text": "Naglalagay ng isa pang kernel sa pagitan ng earner at ng kernel ng host mo."
+        },
+        "access": {
+          "title": "Sa paligid ng trapiko at access",
+          "text": "Inilalayo ang trapiko ng mga estranghero sa iyong IP at pinananatiling pribado ang iyong mga login."
+        }
+      },
+      "vlan": {
+        "title": "VLAN o guest network",
+        "closes": "nakatakas na earner na aabot sa iyong NAS, router o iba pang device",
+        "body": "Ilagay ang makinang nagpapatakbo ng earner sa sarili nitong VLAN o sa guest network ng iyong router, na may panuntunang nagbabawal dito sa iyong mga pribadong range at sa admin page ng router. Ipinapatupad ito ng router, kaya nananatili itong epektibo kahit makatakas ang isang earner sa container nito o gumamit ang isang container ng network ng host.",
+        "effort": "Isang panuntunan sa iyong router",
+        "cost": "Walang CPU o RAM",
+        "scope": "Gagana pa rin ang Storj, Sia at Mysterium: ituro ang kanilang mga port forward sa bagong segment. Kung sa ibang lugar tumatakbo ang dashboard, payagan lang ang trapiko sa pagitan nito at ng worker. Kung nasa tailnet mo ang makina, limitahan din ito roon. Para subukan ito, buksan ang iyong NAS mula sa makina: dapat itong mabigo.",
+        "link": "Mag-set up ng hiwalay na network"
+      },
+      "machine": {
+        "title": "Nakalaang makina, VM o LXC",
+        "closes": "pagtakas na babagsak sa tabi ng iyong mga file, larawan at password",
+        "body": "Patakbuhin ang mga earner sa isang mini PC o single-board computer na walang ibang laman, o sa isang VM sa Proxmox, Unraid o iba pang KVM host, malayo sa iyong NAS at mga personal na file. Ang earner na makatakas ay babagsak sa makinang walang anumang pag-aari mo.",
+        "effort": "Isang reserbang makina o bagong VM",
+        "cost": "Ang hardware, o RAM para sa VM",
+        "scope": "Piliin ang VM kaysa LXC hangga't maaari: may sariling kernel ang VM, habang nakikibahagi sa kernel ng host ang isang LXC container.",
+        "link": "Bakit nakatutulong ang hiwalay na makina"
+      },
+      "proxy": {
+        "title": "Mga residential proxy at DNS filtering",
+        "closes": "trapiko ng mga estranghero na lumalabas gamit ang iyong home IP",
+        "body": "Idaan ang mga earner sa isang residential proxy o VPN na pipiliin mo, na may data cap bawat proxy. Piliin ang ruta kapag nag-deploy ka, at hindi kailanman magsisimula ang earner mula sa sarili mong IP. Kung huminto ang tunnel, hihinto rin ang trapiko nito.",
+        "effort": "Isang ruta kada earner",
+        "cost": "Ang iyong proxy plan",
+        "scope": "Hindi maaaring patakbuhin sa proxy ang ilang earner, at ipinagbabawal ito ng ilang provider: sinasabi ng deploy form kung bakit. Sa proxy o VPN dumaraan ang mga lookup ng mga earner na naka-proxy, kaya hindi kailanman nakikita ng DNS filter sa bahay mo ang mga ito. Para bantayan o salain ang mga lookup ng mga earner na direktang nakakonekta, ipadala ng iyong router ang port 53 mula sa makinang nagpapatakbo ng earner patungo sa Pi-hole o AdGuard Home, dahil hindi mismo maabot ng mga nakabakod na earner ang resolver sa iyong LAN. Nalulusutan ng app na gumagamit ng naka-encrypt na DNS ang filter na ito.",
+        "link": "Idaan ang mga earner sa proxy"
+      },
+      "access": {
+        "title": "Pribadong dashboard at mga lihim",
+        "closes": "kinopyang backup o output ng docker inspect na naglalantad ng iyong mga login",
+        "body": "Panatilihin ang dashboard sa loopback o sa likod ng VPN gaya ng Tailscale o WireGuard, at huwag kailanman i-forward ang port nito. Ilipat ang encryption key sa labas ng data folder gamit ang CASHPILOT_ENCRYPTION_KEY_FILE, at itakda ang CASHPILOT_EARNER_SECRETS=file upang mailayo ang mga password ng mga suportadong earner sa docker inspect.",
+        "effort": "Dalawang setting at isang redeploy",
+        "cost": "Libre",
+        "scope": "I-back up mo mismo ang inilipat na susi, dahil walang makababawi nito para sa iyo. Saklaw ng setting ng mga lihim ang mga suportadong catalog service. Nananatiling plain text ang mga password ng earner na hindi makapagsimula sa ganitong paraan, at ganoon palagi ang mga custom service. Pagkatapos mag-redeploy, suriin gamit ang docker inspect.",
+        "link": "Panatilihing pribado ang dashboard",
+        "linkKey": "Ilipat ang encryption key",
+        "linkSecrets": "Ilayo ang mga password sa Docker"
       }
     },
     "never": {
@@ -1096,28 +1166,55 @@
       "bestPracticesStatus": "Isinasagawa",
       "challengeTitle": "Humanap ng bypass",
       "challengeText": "May nakita ka bang paraan para malusutan ang LAN fence, ang patakaran ng socket proxy o ang worker API? Iulat ito nang pribado. Kinikilala namin ang mga wastong ulat sa advisory at sa SECURITY.md.",
-      "challengeLink": "Paano mag-ulat, sa SECURITY.md"
+      "challengeLink": "Paano mag-ulat, sa SECURITY.md",
+      "signedSummary": "Aling mga image ang nilagdaan"
     },
     "limits": {
-      "title": "Tapat na mga limitasyon",
-      "lead": "Limang limitasyong dapat mong malaman. Nasa threat model ang buong listahan.",
-      "nestedPaths": "Hindi ganap na root boundary ang socket proxy kung ang isang pinapayagang bind path ay nasa loob ng isa pa (kasama ang CASHPILOT_COMPOSE_DIR). Paghiwalayin ang mga nakalistang host path.",
-      "rawSocket": "Hawak ng one-shot na cashpilot-migrate container (tumatakbo nang isang beses at humihinto) ang raw Docker socket, bilang root at walang network, sa bawat pagtakbo ng docker compose up. Sa mga install na walang proxy (TrueNAS, Cosmos, at mga Unraid worker na na-set up bago ang proxy template), raw socket ang ibinibigay sa worker.",
-      "compromisedWorker": "Kontrolado ng nakompromisong worker ang sarili nitong mga earner. Maaari rin itong magsimula ng host-network container na may NET_ADMIN at alisin ang isang earner sa bakod. Pinapayagan ito ng proxy dahil kailangan ng LAN fence helper ang parehong mga karapatan.",
-      "sharedKernel": "Nakikibahagi ang mga earner sa host kernel bilang default. Piliin ang gVisor o Secure VM upang isara ang hangganang iyon.",
-      "hostRoot": "Mababasa ng root sa host ang lahat, at nakikita ng bawat provider ang trapiko at IP na inuupahan nito.",
-      "link": "Basahin ang buong threat model"
+      "title": "Threat model, at kung paano isara ang bawat puwang",
+      "lead": "Walang setup na hindi matitinag. Ito ang nananatiling bukas bilang default, at ang layer na nagsasara o nagpapaliit dito.",
+      "link": "Basahin ang buong threat model",
+      "nestedPaths": {
+        "text": "Hindi ganap na root boundary ang socket proxy kung ang isang pinapayagang bind path ay nasa loob ng isa pa (kasama ang CASHPILOT_COMPOSE_DIR). Paghiwalayin ang mga nakalistang host path.",
+        "title": "Mga host folder na nasa loob ng isa pa",
+        "fix": "Hayaang hindi nakatakda ang CASHPILOT_PROXY_BIND_MOUNTS at CASHPILOT_COMPOSE_DIR, gaya ng default. Sa gayon, walang host folder na papayagang i-bind ng proxy."
+      },
+      "rawSocket": {
+        "text": "Sa 3.7.x, hawak ng one-shot na cashpilot-migrate container (tumatakbo nang isang beses at humihinto) ang raw Docker socket, bilang root at walang network, sa bawat pagtakbo ng docker compose up. Sa mga install na walang proxy (TrueNAS, Cosmos, at mga Unraid worker na na-set up bago ang proxy template), raw socket ang ibinibigay sa worker.",
+        "title": "Raw Docker socket",
+        "fix": "Gamitin ang Docker Compose install o ang kasalukuyang Unraid template: parehong may kasamang proxy. Sa TrueNAS o Cosmos, patakbuhin ang Compose install sa loob ng VM sa sarili nitong VLAN."
+      },
+      "compromisedWorker": {
+        "text": "Kontrolado ng nakompromisong worker ang sarili nitong mga earner. Maaari rin itong magsimula ng host-network container na may NET_ADMIN at alisin ang isang earner sa bakod. Pinapayagan ito ng proxy dahil kailangan ng LAN fence helper ang parehong mga karapatan.",
+        "title": "Isang nakompromisong worker",
+        "fix": "Patakbuhin ang dashboard sa makinang walang worker, at ilagay ang makinang nagpapatakbo ng earner sa sarili nitong VLAN."
+      },
+      "gap": "Ano ang nananatiling bukas",
+      "fix": "Paano ito isasara",
+      "sharedKernel": {
+        "title": "Pinagsasaluhang kernel",
+        "text": "Nakikibahagi ang mga earner sa kernel ng host bilang default, kaya ang isang bug sa kernel na sasamantalahin ng isa ay aabot sa host.",
+        "fix": "Patakbuhin sila sa ilalim ng gVisor o sa Secure VM. Nililimitahan ng VLAN kung ano pa ang maaaring maabot."
+      },
+      "provider": {
+        "title": "Ang iyong IP address",
+        "text": "Nakikita ng bawat provider ang trapiko at IP na inuupahan nito, at lumalabas sa iyong address ang trapiko ng mga customer nito.",
+        "fix": "Idaan ang mga earner sa proxy na may data cap, at laktawan ang anumang provider na hindi mo tanggap ang mga tuntunin."
+      },
+      "hostRoot": {
+        "title": "Root sa host",
+        "text": "Mababasa ng root sa host ang lahat. Walang kontrol dito na magpoprotekta laban sa isang taong root na.",
+        "fix": "Bigyan ang mga earner ng sariling makina o VM, at panatilihin para sa iyo lang ang admin access dito."
+      }
     },
     "compare": {
       "title": "Paano maihahambing ang iba",
-      "lead": "Wala sa apat na karibal na sinuri namin ang nagpi-pin ng kanilang app image sa digest o naglalagda ng kanilang inilalabas (money4band 5.0.0 sa af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "lead": "Wala sa apat na karibal na sinuri namin ang nagpi-pin ng kanilang app image sa digest o naglalagda ng kanilang inilalabas.",
       "igmCredit": "Pagkilala kung saan nararapat: nagdagdag ang income-generator (IGM) ng LAN guard at sockguard socket proxy noong 2026-12-04, sa commit na {commit}.",
       "colControl": "Kontrol",
       "fullLink": "Basahin ang buong paghahambing na may mga link sa file",
       "rows": {
         "socket": {
-          "label": "Docker socket",
-          "cp": "Compose install: sinasala ng sockguard 3.0.0 (digest-pinned) ang mga tawag ng worker; hawak ng one-shot na cashpilot-migrate ang raw socket bilang root sa bawat compose up. Raw socket pa rin ang nakukuha ng mga worker sa TrueNAS at sa Unraid na na-set up bago ang proxy template.",
+          "cp": "Sinasala ng sockguard, na naka-pin sa digest sa 3.7.x, ang bawat tawag ng worker",
           "m4b": "Hawak ng Watchtower ang raw socket",
           "igm": "Naka-on ang Guard (default sa mga bagong install): sockguard 2.4.6 (tag, walang digest) sa internal network gamit ang plain TCP 2375. Naka-off ang Guard: hawak ng Watchtower ang raw socket",
           "ii": "Hanggang 4 na docker:cli restart helper (mga browser app, Proxylite) at Watchtower :nightly (naka-off bilang default) ang may hawak ng raw socket",
@@ -1125,23 +1222,20 @@
         },
         "hardening": {
           "label": "Pagpapatatag ng earner",
-          "cp": "Inaalis ang lahat ng capability maliban sa ibinibigay ng entry sa katalogo; no-new-privileges; limitasyong 512 proseso bilang default; tinatanggihan ang privileged",
+          "cp": "Inalis ang lahat ng capability maliban sa ibinibigay ng katalogo, no-new-privileges at limitasyon sa proseso",
           "m4b": "no-new-privileges sa mga non-privileged app",
           "igm": "Wala sa mga app service",
-          "ii": "NetYield lamang (cap_drop ALL, no-new-privileges, read-only); tumatakbo ang Ebesucher nang seccomp=unconfined",
-          "cf": "Wala"
+          "ii": "NetYield lamang (cap_drop ALL, no-new-privileges, read-only); tumatakbo ang Ebesucher nang seccomp=unconfined"
         },
         "lan": {
           "label": "Pagbukod ng LAN",
           "cp": "Naka-on ang nftables fence para sa mga bagong Docker install",
           "m4b": "Sariling bridge subnet (hindi hinaharang ang LAN)",
-          "igm": "IGM Guard: naka-on para sa mga bagong install; ang install na may tumatakbo nang IGM app ay mananatiling naka-off hanggang i-on mo ito",
-          "ii": "Wala",
-          "cf": "Wala"
+          "igm": "IGM Guard: naka-on para sa mga bagong install; ang install na may tumatakbo nang IGM app ay mananatiling naka-off hanggang i-on mo ito"
         },
         "pinning": {
           "label": "Pag-pin ng app image",
-          "cp": "30/30 deployable na catalog image naka-pin sa digest",
+          "cp": "Bawat deployable na catalog image",
           "m4b": "Lahat ng 15 ay nasa :latest",
           "igm": "Karamihan walang tag (:latest)",
           "ii": "Karamihan :latest",
@@ -1149,20 +1243,21 @@
         },
         "signing": {
           "label": "Nilagdaan / SBOM / provenance",
-          "cp": "Oo / Oo / Oo (Sigstore) para sa sarili naming mga image na nailathala mula nang magsimula ang paglagda; hindi pa ang mga naunang tag at teneo-beacon",
-          "m4b": "Hindi",
-          "igm": "Hindi (sinusuri ng installer ang isang SHA256SUMS file mula sa parehong release)",
-          "ii": "Hindi",
-          "cf": "Hindi"
+          "cp": "Sigstore signature, SBOM at provenance",
+          "igm": "Sinusuri ng installer ang isang SHA256SUMS file mula sa parehong release"
         },
         "reporting": {
           "label": "Pribadong pag-uulat ng kahinaan",
-          "cp": "Naka-on (8 repo + security.txt)",
-          "m4b": "Naka-off (hinihiling ng isang SECURITY.md na kontakin mo ang mga developer)",
-          "igm": "Naka-off",
-          "ii": "Naka-off",
-          "cf": "Naka-off"
+          "cp": "7 aktibong repo, dagdag ang security.txt",
+          "m4b": "Hinihiling ng isang SECURITY.md na kontakin mo ang mga developer"
         }
+      },
+      "partial": "Bahagya",
+      "notesTitle": "Mga tala sa aming kolum",
+      "notes": {
+        "socket": "Docker Compose at mga bagong Unraid install. Sa 3.7.x, hawak ng one-shot na cashpilot-migrate container ang raw socket bilang root sa bawat compose up. Raw socket pa rin ang nakukuha ng mga worker sa TrueNAS at Unraid mula bago ang proxy template.",
+        "lan": "Binubuksan ng na-upgrade na install ang bakod mula sa pahina ng Fleet.",
+        "signing": "Sarili naming mga image na nailathala mula nang magsimula ang paglagda. Hindi nilagdaan ang mga naunang tag at ang teneo-beacon."
       }
     },
     "report": {
@@ -1172,6 +1267,105 @@
       "siteAdvisoryLabel": "Mga advisory ng website",
       "emailLabel": "Email",
       "policyLabel": "Patakaran at RFC 9116 file"
+    },
+    "glance": {
+      "label": "Sa isang tingin",
+      "pins": {
+        "title": "Katalogong naka-pin sa digest",
+        "text": "Bawat deployable na image"
+      },
+      "proxy": {
+        "title": "Docker socket proxy",
+        "text": "Naka-on sa Compose install"
+      },
+      "fence": {
+        "title": "nftables LAN fence",
+        "text": "Naka-on sa mga bagong Docker install"
+      },
+      "signed": {
+        "title": "Mga nilagdaang image + SBOM",
+        "text": "Sigstore, may provenance"
+      },
+      "privacy": {
+        "title": "Walang telemetry",
+        "text": "GPL-3.0, basahin ang bawat linya"
+      }
+    },
+    "nav": {
+      "label": "Sa pahinang ito",
+      "paths": "Mga landas ng atake",
+      "defaults": "Mga default",
+      "layers": "Mga dagdag na layer",
+      "verify": "I-verify",
+      "compare": "Ihambing",
+      "limits": "Threat model"
+    },
+    "paths": {
+      "title": "Saan nagtatapos ang bawat landas ng atake",
+      "lead": "Sundan ang maaaring subukan ng isang mapanganib na earner, mula sa loob ng container nito palabas. Nagpapatuloy ang bawat linya hanggang pigilan ito ng isang layer.",
+      "modeLabel": "Pumili ng setup",
+      "modes": {
+        "plain": {
+          "name": "Plain Docker",
+          "text": "Sariling mga setting ng Docker, isang :latest na image at isang manager na may hawak ng raw Docker socket."
+        },
+        "defaults": {
+          "name": "Mga default ng CashPilotClub",
+          "text": "Isang bagong install ng Docker Compose na walang binabago."
+        },
+        "added": {
+          "name": "Mga default + dagdag",
+          "text": "Parehong install, dagdag ang gVisor o Secure VM, at nasa sariling VLAN ang makina."
+        }
+      },
+      "count": "{count} sa {total} landas ang napigilan",
+      "start": "Earner container",
+      "optional": "Dagdag",
+      "layers": {
+        "pin": "Naka-pin na image",
+        "caps": "Inalis na capability",
+        "proxy": "Socket proxy",
+        "fence": "LAN fence",
+        "kernel": "gVisor o VM",
+        "vlan": "VLAN"
+      },
+      "stopped": "Napigilan: {layer}",
+      "reaches": "Lumulusot: {target}",
+      "rows": {
+        "swap": {
+          "label": "Palitan ang image sa likod ng tag nito",
+          "target": "tumatakbo ang bagong build"
+        },
+        "caps": {
+          "label": "Gumamit ng dagdag na pribilehiyo ng kernel",
+          "target": "default set ng Docker"
+        },
+        "root": {
+          "label": "Agawin ang manager at humingi ng root sa Docker",
+          "target": "root sa host"
+        },
+        "lan": {
+          "label": "I-scan ang iyong NAS, router at smart home",
+          "target": "iyong LAN"
+        },
+        "host": {
+          "label": "Buksan ang mga serbisyo sa mismong makina",
+          "target": "ang host"
+        },
+        "tailnet": {
+          "label": "Abutin ang iyong tailnet o cloud metadata",
+          "target": "pareho, kung naroroon"
+        },
+        "kernel": {
+          "label": "Samantalahin ang bug sa kernel",
+          "target": "kernel ng host"
+        },
+        "spread": {
+          "label": "Tumakas, saka lumipat sa ibang mga device",
+          "target": "iyong LAN"
+        }
+      },
+      "note": "Ipinapakita ng mapa kung aling layer ang nakaharang sa bawat landas. Hindi ito garantiya: maaaring magkaroon ng bug ang anumang layer, kaya sila magkapatong. Ipinapalagay nitong catalog image ang gamit."
     }
   }
 }

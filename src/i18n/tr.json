@@ -983,15 +983,11 @@
     "hero": {
       "pill": "Çitli, sabitlenmiş, imzalı ve açık kaynak",
       "title": "Kazanç uygulamaları yabancılardan gelen kapalı kaynak yazılımlardır. CashPilotClub onları düşmancılmış gibi çalıştırır.",
-      "lead": "Açık kaynak, GPL-3.0. Aşağıdaki her varsayılan denetim, onu doğru tutan koda ve teste bağlanır.",
-      "scope": "Docker Compose'da pano varsayılan olarak loopback üzerindedir. Unraid 8080, 8081 ve 8443 portlarını yayınlar."
+      "lead": "Açık kaynak, GPL-3.0. Aşağıdaki her varsayılan denetim, onu doğru tutan koda ve teste bağlanır."
     },
     "demo": {
-      "badge": "Planlanan demo",
       "title": "Aynı düşmanca konteyner, iki kurulum",
-      "lead": "Düşmanca bir kazanç uygulaması gibi davranan zararsız bir yoklama konteyneri hazırlıyoruz. Video, bu konteynerin CashPilotClub varsayılanlarında ve tipik bir kurulumda nelere erişebildiğini gösterecek.",
-      "comingSoon": "Henüz kaydedilmedi",
-      "placeholderNote": "Kayıtlı çalıştırma ve herkese açık yeniden çalıştırma betiği yayımlandığında burada görünecektir.",
+      "lead": "Zararsız bir yoklama konteyneri düşmanca bir kazanç uygulaması gibi davranır. CashPilotClub varsayılanlarında ve tipik bir kurulumda nelere ulaştığını görün.",
       "rerun": "Kendiniz çalıştırın"
     },
     "defaults": {
@@ -999,56 +995,130 @@
       "lead": "Aşağıdaki her denetim, temiz bir Docker Compose kurulumunda düzenleme yapmadan etkindir. Her kart bunu zorunlu kılan koda ve teste bağlanır.",
       "howWeTest": "Nasıl test ediyoruz",
       "lastVerified": "Son doğrulama {date}",
-      "notYetVerified": "Henüz doğrulanmadı",
       "socket_proxy": {
         "title": "Soket vekili ve ayrıcalıklı mod yok",
-        "body": "Docker Compose kurulumunda worker ham Docker soketine asla dokunmaz. Digest ile sabitlenmiş bir sockguard vekili her API çağrısını filtreler. Ayrıcalıklı konteynerleri, ana makinenin PID, IPC, user ve cgroup ad alanlarını ve kesin bir listenin dışındaki ana makine klasörlerini reddeder.",
+        "body": "Docker Compose kurulumunda worker ham Docker soketine asla dokunmaz. 3.7.x sürümünde digest ile sabitlenmiş bir sockguard vekili her API çağrısını filtreler. Ayrıcalıklı konteynerleri, ana makinenin PID, IPC, user ve cgroup ad alanlarını ve kesin bir listenin dışındaki ana makine klasörlerini reddeder.",
         "scope": "Kapsam: Docker Compose (ve vekil şablonuyla yapılan yeni Unraid kurulumları). TrueNAS, Cosmos, CasaOS PR'ı ve vekil şablonundan önce yapılmış Unraid kurulumları dahil değildir.",
         "test": "CI, her compose dosyasının vekil politikasını katalogla karşılaştırır ve her politika denetiminin başarısız olabildiğini gösterir. Worker API testleri, ayrıcalıklı bir dağıtım tanımının 403 aldığını doğrular.",
-        "extra": "Worker API ayrıcalıklı konteynerleri reddeder"
+        "extra": "Worker API ayrıcalıklı konteynerleri reddeder",
+        "applies": "Docker Compose ve yeni Unraid kurulumları"
       },
       "lan_fence": {
         "title": "Yeni kurulumlarda LAN çiti",
         "body": "Yeni kurulumlar kazanç uygulamalarını yerel ağınızdan, tailnet'inizden ve bulut meta verilerinden ayırır. Bir güvenlik duvarı tablosu (nftables, nft yoksa iptables) RFC1918, CGNAT/tailnet, bağlantı-yerel meta verileri ve ana makinenin kendisini düşürür.",
         "scope": "Kapsam: yeni Docker kurulumları. Uygulamaları Docker'ın varsayılan köprüsünde duran güncellenmiş bir kurulum, Filo sayfasından yalıtımı açana kadar çitsiz kalır. O anda durdurulmuş bir uygulama, onu yeniden dağıtana kadar çitsiz kalır. Podman ve Docker dışı uygulamalar çitlenmez.",
         "test": "Çiti panodan kendiniz test edin. Otomatik testler güvenlik duvarı kurallarını ve temiz kurulum mod seçimini kontrol eder.",
-        "extra": "Çiti panodan kendiniz test edin"
+        "extra": "Çiti panodan kendiniz test edin",
+        "applies": "Yeni Docker kurulumları"
       },
       "min_capabilities": {
         "title": "En az yetenek ve sıkılaştırma",
         "body": "Her kazanç uygulaması, katalog girdisinin gerektirdikleri dışındaki tüm Linux yeteneklerini kaybeder, yeni ayrıcalık alamaz ve bir süreç sınırına tabi olur.",
         "scope": "Kapsam: dağıtılan her kazanç konteyneri için her zaman açıktır, kapatma anahtarı yoktur.",
-        "test": "Worker testleri, bir dağıtımın cap_drop ALL, no-new-privileges, privileged=False ve bir pids sınırı ayarladığını ve dağıtım işlevinden ayrıcalıklı mod istenemeyeceğini doğrular."
+        "test": "Worker testleri, bir dağıtımın cap_drop ALL, no-new-privileges, privileged=False ve bir pids sınırı ayarladığını ve dağıtım işlevinden ayrıcalıklı mod istenemeyeceğini doğrular.",
+        "applies": "Dağıtılan her kazanç uygulaması"
       },
       "digest_pinning": {
         "title": "Digest ile sabitlenmiş imajlar",
-        "body": "Katalogdaki dağıtılabilir 30 kazanç uygulaması imajının tamamı digest ile sabitlenmiştir.",
+        "body": "Katalogdaki dağıtılabilir her kazanç uygulaması imajı sha256 digest değeriyle sabitlenmiştir; böylece kimse bir etiketin arkasındaki derlemeyi değiştiremez.",
         "scope": "Kapsam: katalog imajları. Eklediğiniz özel imajlar sıkılaştırılır ancak bizim tarafımızdan digest ile sabitlenmez.",
-        "test": "Aktif veya beta bir katalog imajında @sha256 digest yoksa CI başarısız olur."
+        "test": "Aktif veya beta bir katalog imajında @sha256 digest yoksa CI başarısız olur.",
+        "applies": "Her katalog imajı"
       },
       "encrypted_logins": {
         "title": "Diskinizde şifrelenmiş oturum bilgileri",
         "body": "Sağlayıcı kimlik bilgileri UI veritabanında Fernet ile durağan halde şifrelenir. CASHPILOT_ENCRYPTION_KEY_FILE ile anahtarı veri klasörünün dışına taşıyabilirsiniz.",
-        "scope": "Kapsam: diskte saklanan kimlik bilgileri. Uygulama parolalarını docker inspect dışında tutmak CASHPILOT_EARNER_SECRETS=file ile isteğe bağlıdır; özel hizmetler kendi parolalarını her zaman kapsayıcı ortamında tutar.",
-        "test": "Testler anahtar kalıcılığını, özel dosya izinlerini, harici anahtar önceliğini ve uyumsuz anahtarda başlatmanın reddedilmesini doğrular."
-      }
+        "scope": "Kapsam: diskte saklanan kimlik bilgileri. Uygulama parolalarını docker inspect dışında tutmak CASHPILOT_EARNER_SECRETS=file ile desteklenen katalog hizmetleri için isteğe bağlıdır; özel hizmetler kendi parolalarını her zaman kapsayıcı ortamında tutar.",
+        "test": "Testler anahtar kalıcılığını, özel dosya izinlerini, harici anahtar önceliğini ve uyumsuz anahtarda başlatmanın reddedilmesini doğrular.",
+        "applies": "Saklanan her oturum bilgisi"
+      },
+      "ports": "Docker Compose'da pano varsayılan olarak loopback üzerindedir. Unraid 8080, 8081 ve 8443 portlarını yayınlar.",
+      "on": "Varsayılan açık",
+      "ci": "CI zorunlu",
+      "details": "Kapsam, testler ve kod"
     },
     "layers": {
       "title": "Ekleyebileceğiniz katmanlar",
-      "lead": "Tek komutla gVisor veya Secure VM ekleyin ve aynı şekilde geri alın. Mevcut kurulumlara hiçbir şey zorlanmaz.",
+      "lead": "İstediğiniz yere ikinci bir sınır ekleyin: makinenin, her kazanç uygulamasının, trafiğinin veya oturum bilgilerinizin etrafına. Her katman isteğe bağlıdır.",
       "gvisor": {
         "title": "gVisor (her kazanç uygulaması için kullanıcı alanı çekirdeği)",
-        "body": "Bir uygulamayı gVisor'un kendi kullanıcı alanı çekirdeğinde çalıştırır; böylece kapsayıcısından kaçan bir uygulama ana makinenizin çekirdeğiyle değil gVisor ile karşılaşır. Tek komut onu kurar ama bu hiçbir uygulamayı değiştirmez: gVisor'u uygulama başına ya da worker'ın varsayılanı olarak seçersiniz. Proxy'lerinizden biri üzerinden yönlendirilen bir kopya standart çalışma zamanında çalışır. Panel onu denetler, tek komut kaldırır.",
-        "cost": "Tipik maliyet: aynı trafik için yaklaşık 6× CPU, aktarım hızı ise standarda yakın",
-        "scope": "Kapsam: Linux üzerinde Docker. Unraid veya Docker Desktop üzerinde desteklenmez.",
-        "link": "gVisor kılavuzunu okuyun"
+        "body": "Bir kazanç uygulamasını gVisor'un kendi kullanıcı alanı çekirdeğinde çalıştırır; böylece sistem çağrıları ana makinenizin çekirdeğinden önce gVisor ile karşılaşır. Filo sayfası bunu kurmak için bir, kaldırmak için bir komut verir ve çalıştığını doğrular. Ardından bunu uygulama başına veya worker'ın varsayılanı olarak seçersiniz.",
+        "cost": "Aynı trafik için yaklaşık 6× CPU, aktarım hızı ise standarda yakın",
+        "scope": "Yalnızca Linux üzerinde Docker. Unraid veya Docker Desktop üzerinde desteklenmez. Mysterium, GPU madencileri ve bir proxy üzerinden yönlendirilen kopyalar standart çalışma zamanında kalır.",
+        "link": "gVisor kılavuzunu okuyun",
+        "closes": "Bir kazanç uygulamasının ana makinenizin çekirdeğine saldırması",
+        "effort": "Bir komut, ardından uygulama başına seçim"
       },
       "vm": {
         "title": "Secure VM (bilgisayar başına bir sanal makine)",
-        "body": "Aynı bilgisayardaki bir sanal makinenin içine ikinci bir worker ekler. Buna dağıttığınız kazanç uygulamaları sanal makinede çalışır ve yerel ağınızdan, ana makineden ve tailnet'inizden çitle ayrılır. Linux'ta kurma, denetleme ve kaldırma birer komutla yapılır.",
-        "cost": "Tipik maliyet: tek kazanç uygulamasıyla 580 ila 810 MB RAM (en fazla 2 GB) ve yaklaşık 1,7 GB disk",
-        "scope": "Kapsam: KVM destekli x86_64 Linux veya CashPilotClub Desktop'ta Hyper-V ile Windows 11 Pro.",
-        "link": "Secure VM kılavuzunu okuyun"
+        "body": "Kazanç uygulamalarını aynı bilgisayardaki bir sanal makinenin içinde çalıştırır. Uygulamalar ayrı bir konuk çekirdeği alır ve yerel ağınızdan, ana makineden ve tailnet'inizden çitle ayrılmış kalır. Linux'ta kurma, denetleme ve kaldırma birer komutla yapılır.",
+        "cost": "Linux'ta: tek kazanç uygulamasıyla 580 ila 810 MB RAM (en fazla 2 GB) ve yaklaşık 1,7 GB disk",
+        "scope": "Kapsam: KVM destekli x86_64 Linux veya CashPilotClub Desktop'ta Apple çipli bir Mac üzerinde macOS 26 ya da daha yenisi. Mac'teki sanal makine, yalnızca masaüstü uygulaması olarak sunulan kazanç uygulamaları içindir; 6 GB RAM ve en fazla 80 GB disk gerektirir.",
+        "link": "Secure VM kılavuzunu okuyun",
+        "closes": "Bir çekirdek açığının ana makineye ulaşması",
+        "effort": "Linux'ta bir komut"
+      },
+      "closes": "Koruduğu risk",
+      "effort": "Çaba",
+      "cost": "Maliyet",
+      "badges": {
+        "network": "Ağ",
+        "host": "Ana makine",
+        "kernel": "Çekirdek",
+        "traffic": "Trafik",
+        "secrets": "Gizli veriler"
+      },
+      "tiers": {
+        "machine": {
+          "title": "Makinenin etrafında",
+          "text": "Bir kazanç uygulaması kaçarsa bulabileceklerini sınırlar."
+        },
+        "earner": {
+          "title": "Kazanç uygulamasının etrafında",
+          "text": "Kazanç uygulaması ile ana makinenizin çekirdeği arasına başka bir çekirdek koyar."
+        },
+        "access": {
+          "title": "Trafik ve erişim etrafında",
+          "text": "Yabancıların trafiğini IP adresinizden uzak, oturum bilgilerinizi gizli tutar."
+        }
+      },
+      "vlan": {
+        "title": "VLAN veya misafir ağı",
+        "closes": "Kaçan bir kazanç uygulamasının NAS'ınıza, yönlendiricinize veya diğer cihazlarınıza ulaşması",
+        "body": "Kazanç makinesini kendi VLAN'ına veya yönlendiricinizin misafir ağına alın ve özel IP aralıklarınıza ile yönlendiricinin yönetim sayfasına erişimini engelleyen bir kural ekleyin. Kuralı yönlendirici uygular; bu nedenle bir kazanç uygulaması konteynerinden kaçsa veya bir konteyner ana makine ağını kullansa bile geçerliliğini korur.",
+        "effort": "Yönlendiricinizde bir kural",
+        "cost": "CPU veya RAM maliyeti yok",
+        "scope": "Storj, Sia ve Mysterium çalışmaya devam eder: port yönlendirmelerini yeni segmente çevirin. Pano başka bir yerde çalışıyorsa yalnızca pano ile worker arasındaki trafiğe izin verin. Makine tailnet'inizdeyse onu orada da sınırlayın. Test etmek için makineden NAS'ınızı açmayı deneyin: başarısız olmalıdır.",
+        "link": "Ayrı bir ağ kurun"
+      },
+      "machine": {
+        "title": "Ayrı makine, VM veya LXC",
+        "closes": "Kaçışın dosyalarınızın, fotoğraflarınızın ve parolalarınızın yanına düşmesi",
+        "body": "Kazanç uygulamalarını içinde başka hiçbir şey bulunmayan bir mini PC veya tek kartlı bilgisayarda ya da Proxmox, Unraid veya başka bir KVM ana makinesindeki bir VM içinde, NAS'ınızdan ve kişisel dosyalarınızdan uzakta çalıştırın. Kaçan bir kazanç uygulaması, size ait hiçbir şeyin olmadığı bir makineye düşer.",
+        "effort": "Yedek bir makine veya yeni bir VM",
+        "cost": "Donanım veya VM için RAM",
+        "scope": "Mümkün olduğunda LXC yerine VM tercih edin: VM'nin kendi çekirdeği vardır, LXC konteyneri ise ana makinenin çekirdeğini paylaşır.",
+        "link": "Ayrı bir makine neden yardımcı olur"
+      },
+      "proxy": {
+        "title": "Ev proxy'leri ve DNS filtreleme",
+        "closes": "Yabancıların trafiğinin ev IP adresinizden çıkması",
+        "body": "Kazanç uygulamalarını seçtiğiniz bir ev proxy'si veya VPN üzerinden, proxy başına veri sınırı koyarak yönlendirin. Dağıtım sırasında rotayı seçin; kazanç uygulaması hiçbir zaman kendi IP adresinizden başlamaz. Tünel durursa trafiği de durur.",
+        "effort": "Uygulama başına bir rota",
+        "cost": "Proxy planınız",
+        "scope": "Bazı kazanç uygulamaları proxy üzerinden çalışamaz ve bazı sağlayıcılar bunu yasaklar: dağıtım formu nedenini belirtir. Proxy kullanan kazanç uygulamaları adları proxy veya VPN üzerinden çözer, bu yüzden evinizdeki bir DNS filtresi bunları hiç görmez. Doğrudan bağlanan uygulamaların DNS sorgularını izlemek veya filtrelemek için yönlendiricinizin kazanç makinesinden gelen 53 numaralı portu Pi-hole veya AdGuard Home'a yönlendirmesini sağlayın; çünkü çitli kazanç uygulamaları yerel ağınızdaki bir çözümleyiciye kendileri ulaşamaz. Şifreli DNS kullanan bir uygulama bu filtreyi aşar.",
+        "link": "Kazanç uygulamalarını proxy üzerinden yönlendirin"
+      },
+      "access": {
+        "title": "Özel pano ve gizli veriler",
+        "closes": "Kopyalanan bir yedeğin veya docker inspect çıktısının oturum bilgilerinizi açığa çıkarması",
+        "body": "Panoyu loopback üzerinde veya Tailscale ya da WireGuard gibi bir VPN arkasında tutun ve portunu asla dışarıya yönlendirmeyin. CASHPILOT_ENCRYPTION_KEY_FILE ile şifreleme anahtarını veri klasörünün dışına taşıyın ve desteklenen kazanç uygulamalarının parolalarını docker inspect dışında tutmak için CASHPILOT_EARNER_SECRETS=file ayarını yapın.",
+        "effort": "İki ayar ve yeniden dağıtım",
+        "cost": "Ücretsiz",
+        "scope": "Taşıdığınız anahtarı kendiniz yedekleyin, çünkü kimse sizin için kurtaramaz. Gizli veri ayarı desteklenen katalog hizmetlerini kapsar. Bu şekilde başlatılamayan bir kazanç uygulaması parolalarını düz metin olarak tutar; özel hizmetler bunu her zaman yapar. Yeniden dağıttıktan sonra docker inspect ile kontrol edin.",
+        "link": "Panoyu gizli tutun",
+        "linkKey": "Şifreleme anahtarını taşıyın",
+        "linkSecrets": "Parolaları Docker dışında tutun"
       }
     },
     "never": {
@@ -1096,28 +1166,55 @@
       "bestPracticesStatus": "Devam ediyor",
       "challengeTitle": "Bir aşma yolu bulun",
       "challengeText": "LAN çitini, soket vekili politikasını veya worker API'yi aşmanın bir yolunu mu buldunuz? Bize gizlice bildirin. Geçerli bildirimlerin sahiplerini güvenlik bülteninde ve SECURITY.md'de anarız.",
-      "challengeLink": "Nasıl bildirilir: SECURITY.md"
+      "challengeLink": "Nasıl bildirilir: SECURITY.md",
+      "signedSummary": "Hangi imajlar imzalıdır"
     },
     "limits": {
-      "title": "Dürüst sınırlar",
-      "lead": "Bilmeniz gereken beş sınır. Tam liste tehdit modelinde.",
-      "nestedPaths": "İzin verilen bir bağlama yolu bir diğerinin içinde yer alıyorsa (CASHPILOT_COMPOSE_DIR dahil), soket vekili tam bir root sınırı değildir. Listelenen ana makine yollarını ayrı tutun.",
-      "rawSocket": "Tek seferlik cashpilot-migrate konteyneri, docker compose up her çalıştığında ham Docker soketini root olarak ve ağ olmadan tutar. Vekilsiz kurulumlar (TrueNAS, Cosmos ve vekil şablonundan önce kurulmuş Unraid worker'ları) worker'a ham soketi verir.",
-      "compromisedWorker": "Ele geçirilmiş bir worker kendi kazanç uygulamalarını kontrol eder. Ayrıca NET_ADMIN ile ana makine ağında bir konteyner başlatıp bir kazanç uygulamasını çitin dışına çıkarabilir. LAN çiti yardımcısı aynı haklara ihtiyaç duyduğu için vekil buna izin verir.",
-      "sharedKernel": "Kazanç uygulamaları varsayılan olarak ana makine çekirdeğini paylaşır. Bu sınırı kapatmak için gVisor veya Secure VM'yi etkinleştirin.",
-      "hostRoot": "Ana makinedeki root her şeyi okuyabilir ve her sağlayıcı kiraladığı trafiği ve IP'yi görür.",
-      "link": "Tehdit modelinin tamamını okuyun"
+      "title": "Tehdit modeli ve her boşluğu kapatma yolu",
+      "lead": "Hiçbir kurulum kurşun geçirmez değildir. Varsayılan olarak açık kalanlar ve bunları kapatan ya da daraltan katmanlar aşağıdadır.",
+      "link": "Tehdit modelinin tamamını okuyun",
+      "nestedPaths": {
+        "text": "İzin verilen bir bağlama yolu bir diğerinin içinde yer alıyorsa (CASHPILOT_COMPOSE_DIR dahil), soket vekili tam bir root sınırı değildir. Listelenen ana makine yollarını ayrı tutun.",
+        "title": "İç içe ana makine klasörleri",
+        "fix": "CASHPILOT_PROXY_BIND_MOUNTS ve CASHPILOT_COMPOSE_DIR değişkenlerini varsayılan olarak ayarlanmamış bırakın. Bu durumda vekil hiçbir ana makine klasörünün bağlanmasına izin vermez."
+      },
+      "rawSocket": {
+        "text": "3.7.x sürümünde tek seferlik cashpilot-migrate konteyneri, docker compose up her çalıştığında ham Docker soketini root olarak ve ağ olmadan tutar. Vekilsiz kurulumlar (TrueNAS, Cosmos ve vekil şablonundan önce kurulmuş Unraid worker'ları) worker'a ham soketi verir.",
+        "title": "Ham Docker soketi",
+        "fix": "Docker Compose kurulumunu veya güncel Unraid şablonunu kullanın: ikisi de vekil ile gelir. TrueNAS veya Cosmos üzerinde Compose kurulumunu kendi VLAN'ındaki bir VM içinde çalıştırın."
+      },
+      "compromisedWorker": {
+        "text": "Ele geçirilmiş bir worker kendi kazanç uygulamalarını kontrol eder. Ayrıca NET_ADMIN ile ana makine ağında bir konteyner başlatıp bir kazanç uygulamasını çitin dışına çıkarabilir. LAN çiti yardımcısı aynı haklara ihtiyaç duyduğu için vekil buna izin verir.",
+        "title": "Ele geçirilmiş bir worker",
+        "fix": "Panoyu worker bulunmayan bir makinede çalıştırın ve kazanç makinesini kendi VLAN'ına alın."
+      },
+      "gap": "Açık kalanlar",
+      "fix": "Nasıl kapatılır",
+      "sharedKernel": {
+        "title": "Paylaşılan çekirdek",
+        "text": "Kazanç uygulamaları varsayılan olarak ana makinenin çekirdeğini paylaşır; bu yüzden birinin yararlandığı bir çekirdek hatası ana makineye ulaşır.",
+        "fix": "Onları gVisor altında veya Secure VM içinde çalıştırın. Bir VLAN geriye kalan erişim alanını sınırlar."
+      },
+      "provider": {
+        "title": "IP adresiniz",
+        "text": "Her sağlayıcı kiraladığı trafiği ve IP'yi görür ve müşterilerinin trafiği sizin adresinizden çıkar.",
+        "fix": "Kazanç uygulamalarını veri sınırlı bir proxy üzerinden yönlendirin ve koşullarını kabul etmediğiniz sağlayıcıları kullanmayın."
+      },
+      "hostRoot": {
+        "title": "Ana makinede root",
+        "text": "Ana makinedeki root her şeyi okuyabilir. Buradaki hiçbir denetim zaten root olan birine karşı korumaz.",
+        "fix": "Kazanç uygulamalarına kendilerine ait bir makine veya VM verin ve buna yönetici erişimini yalnızca kendinizde tutun."
+      }
     },
     "compare": {
       "title": "Diğerleri nasıl karşılaştırılır",
-      "lead": "İncelediğimiz dört rakibin hiçbiri uygulama imajlarını digest ile sabitlemiyor veya dağıttığını imzalamıyor (money4band 5.0.0 / af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "lead": "İncelediğimiz dört rakibin hiçbiri uygulama imajlarını digest ile sabitlemiyor veya dağıttığını imzalamıyor.",
       "igmCredit": "Hakkını teslim edelim: income-generator (IGM), 2026-12-04 tarihinde {commit} commit'iyle bir LAN koruması ve bir sockguard soket vekili ekledi.",
       "colControl": "Denetim",
       "fullLink": "Dosya bağlantılarıyla yan yana tam karşılaştırmayı okuyun",
       "rows": {
         "socket": {
-          "label": "Docker soketi",
-          "cp": "Compose kurulumu: sockguard 3.0.0 (digest ile sabitlenmiş) worker'ın çağrılarını filtreler; tek seferlik cashpilot-migrate her compose up'ta ham soketi root olarak tutar. TrueNAS ve vekil şablonundan önce kurulmuş Unraid worker'ları hâlâ ham soketi alır.",
+          "cp": "3.7.x sürümünde digest ile sabitlenmiş sockguard, worker'ın yaptığı her çağrıyı filtreler",
           "m4b": "Watchtower ham soketi tutar",
           "igm": "Guard açık (yeni kurulumlarda varsayılan): dahili bir ağda düz TCP 2375 üzerinden sockguard 2.4.6 (etiket, digest yok). Guard kapalı: ham soketi Watchtower tutar",
           "ii": "En fazla 4 docker:cli yeniden başlatma yardımcısı (tarayıcı uygulamaları, Proxylite) ve Watchtower :nightly (varsayılan olarak kapalı) ham soketi tutar",
@@ -1125,23 +1222,20 @@
         },
         "hardening": {
           "label": "Kazanç uygulaması sıkılaştırması",
-          "cp": "Katalog girdisinin verdikleri dışında tüm yetenekler kaldırılır; no-new-privileges; varsayılan olarak 512 süreç sınırı; ayrıcalıklı mod reddedilir",
+          "cp": "Kataloğun verdikleri dışında tüm yetenekler kaldırılır, no-new-privileges ve süreç sınırı",
           "m4b": "Ayrıcalıklı olmayan uygulamalarda no-new-privileges",
           "igm": "Uygulama servislerinde yok",
-          "ii": "Yalnızca NetYield (cap_drop ALL, no-new-privileges, salt okunur); Ebesucher seccomp=unconfined ile çalışır",
-          "cf": "Yok"
+          "ii": "Yalnızca NetYield (cap_drop ALL, no-new-privileges, salt okunur); Ebesucher seccomp=unconfined ile çalışır"
         },
         "lan": {
           "label": "LAN yalıtımı",
           "cp": "Yeni Docker kurulumlarında nftables çiti açık",
           "m4b": "Kendi köprü alt ağı (LAN'ı engellemez)",
-          "igm": "IGM Guard: yeni kurulumlarda açık; zaten IGM uygulamaları çalıştıran bir kurulumda siz açana kadar kapalı kalır",
-          "ii": "Yok",
-          "cf": "Yok"
+          "igm": "IGM Guard: yeni kurulumlarda açık; zaten IGM uygulamaları çalıştıran bir kurulumda siz açana kadar kapalı kalır"
         },
         "pinning": {
           "label": "Uygulama imajı sabitleme",
-          "cp": "30/30 dağıtılabilir katalog imajı digest ile sabitlenmiş",
+          "cp": "Dağıtılabilir her katalog imajı",
           "m4b": "15'inin tamamı :latest",
           "igm": "Çoğunlukla etiketsiz (:latest)",
           "ii": "Çoğunlukla :latest",
@@ -1149,20 +1243,21 @@
         },
         "signing": {
           "label": "İmzalı / SBOM / köken",
-          "cp": "İmzalamaya başlandıktan sonra yayımlanan kendi imajlarımız için Evet / Evet / Evet (Sigstore); önceki etiketler ve teneo-beacon henüz değil",
-          "m4b": "Hayır",
-          "igm": "Hayır (kurulum betiği aynı sürümdeki bir SHA256SUMS dosyasını denetler)",
-          "ii": "Hayır",
-          "cf": "Hayır"
+          "cp": "Sigstore imzası, SBOM ve derleme kökeni",
+          "igm": "Kurulum betiği aynı sürümdeki bir SHA256SUMS dosyasını denetler"
         },
         "reporting": {
           "label": "Gizli güvenlik açığı bildirimi",
-          "cp": "Açık (8 depo + security.txt)",
-          "m4b": "Kapalı (bir SECURITY.md geliştiricilerle iletişime geçmenizi ister)",
-          "igm": "Kapalı",
-          "ii": "Kapalı",
-          "cf": "Kapalı"
+          "cp": "7 etkin depo ve security.txt",
+          "m4b": "Bir SECURITY.md geliştiricilerle iletişime geçmenizi ister"
         }
+      },
+      "partial": "Kısmi",
+      "notesTitle": "Sütunumuzla ilgili notlar",
+      "notes": {
+        "socket": "Docker Compose ve yeni Unraid kurulumları. 3.7.x sürümünde tek seferlik cashpilot-migrate konteyneri her compose up sırasında ham soketi root olarak tutar. Vekil şablonundan önceki TrueNAS ve Unraid worker'ları hâlâ ham soketi alır.",
+        "lan": "Güncellenmiş bir kurulum çiti Filo sayfasından açar.",
+        "signing": "İmzalamaya başlandıktan sonra yayımlanan kendi imajlarımız. Önceki etiketler ve teneo-beacon imzalı değildir."
       }
     },
     "report": {
@@ -1172,6 +1267,105 @@
       "siteAdvisoryLabel": "Web sitesi güvenlik bildirimleri",
       "emailLabel": "E-posta",
       "policyLabel": "Politika ve RFC 9116 dosyası"
+    },
+    "glance": {
+      "label": "Bir bakışta",
+      "pins": {
+        "title": "Digest ile sabitlenmiş katalog",
+        "text": "Dağıtılabilir her imaj"
+      },
+      "proxy": {
+        "title": "Docker soket vekili",
+        "text": "Compose kurulumunda açık"
+      },
+      "fence": {
+        "title": "nftables LAN çiti",
+        "text": "Yeni Docker kurulumlarında açık"
+      },
+      "signed": {
+        "title": "İmzalı imajlar + SBOM",
+        "text": "Sigstore, derleme kökeniyle"
+      },
+      "privacy": {
+        "title": "Telemetri yok",
+        "text": "GPL-3.0, her satırı okuyun"
+      }
+    },
+    "nav": {
+      "label": "Bu sayfada",
+      "paths": "Saldırı yolları",
+      "defaults": "Varsayılanlar",
+      "layers": "Ek katmanlar",
+      "verify": "Doğrula",
+      "compare": "Karşılaştır",
+      "limits": "Tehdit modeli"
+    },
+    "paths": {
+      "title": "Her saldırı yolunun bittiği yer",
+      "lead": "Düşmanca bir kazanç uygulamasının konteynerinin içinden dışarıya doğru neler deneyebileceğini izleyin. Her çizgi bir katman onu durdurana kadar ilerler.",
+      "modeLabel": "Bir kurulum seçin",
+      "modes": {
+        "plain": {
+          "name": "Yalın Docker",
+          "text": "Docker'ın kendi ayarları, bir :latest imajı ve ham Docker soketini tutan bir yönetici."
+        },
+        "defaults": {
+          "name": "CashPilotClub varsayılanları",
+          "text": "Hiçbir şey değiştirilmemiş yeni bir Docker Compose kurulumu."
+        },
+        "added": {
+          "name": "Varsayılanlar + ek katmanlar",
+          "text": "Aynı kurulum, artı gVisor veya Secure VM ve makinenin kendi VLAN'ında olması."
+        }
+      },
+      "count": "{total} yoldan {count} tanesi durduruldu",
+      "start": "Kazanç konteyneri",
+      "optional": "Ek katman",
+      "layers": {
+        "pin": "Sabitlenmiş imaj",
+        "caps": "Kaldırılan yetenekler",
+        "proxy": "Soket vekili",
+        "fence": "LAN çiti",
+        "kernel": "gVisor veya VM",
+        "vlan": "VLAN"
+      },
+      "stopped": "Durduruldu: {layer}",
+      "reaches": "Geçer: {target}",
+      "rows": {
+        "swap": {
+          "label": "Etiketinin arkasındaki imajı değiştirmek",
+          "target": "yeni derleme çalışır"
+        },
+        "caps": {
+          "label": "Fazladan çekirdek ayrıcalıkları kullanmak",
+          "target": "Docker'ın varsayılan kümesi"
+        },
+        "root": {
+          "label": "Yöneticiyi ele geçirip Docker'dan root istemek",
+          "target": "ana makinede root"
+        },
+        "lan": {
+          "label": "NAS'ınızı, yönlendiricinizi ve akıllı evinizi taramak",
+          "target": "yerel ağınız"
+        },
+        "host": {
+          "label": "Makinenin kendi üzerindeki hizmetleri açmak",
+          "target": "ana makine"
+        },
+        "tailnet": {
+          "label": "Tailnet'inize veya bulut meta verilerine ulaşmak",
+          "target": "varsa her ikisi"
+        },
+        "kernel": {
+          "label": "Çekirdekteki bir hatadan yararlanmak",
+          "target": "ana makinenin çekirdeği"
+        },
+        "spread": {
+          "label": "Konteynerden kaçıp diğer cihazlara geçmek",
+          "target": "yerel ağınız"
+        }
+      },
+      "note": "Harita her yolun önünde hangi katmanın durduğunu gösterir. Bu bir garanti değildir: herhangi bir katmanda hata olabilir, bu yüzden üst üste konurlar. Bir katalog imajı kullanıldığını varsayar."
     }
   }
 }
