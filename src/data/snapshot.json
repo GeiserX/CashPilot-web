@@ -11248,8 +11248,7 @@
         "browser-extension",
         "windows",
         "macos",
-        "linux",
-        "android"
+        "linux"
       ],
       "detail": {
         "description": "Titan Network uses idle bandwidth and computing resources for web data and infrastructure tasks. The browser extension earns Points and USDC on eligible tasks. Titan also offers native apps. The referral link is for the extension.",
