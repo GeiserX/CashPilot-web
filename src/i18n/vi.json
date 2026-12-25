@@ -983,15 +983,11 @@
     "hero": {
       "pill": "Rào mạng, ghim digest, có chữ ký và mã nguồn mở",
       "title": "Ứng dụng kiếm tiền là phần mềm mã nguồn đóng từ người lạ. CashPilotClub chạy chúng như thể chúng độc hại.",
-      "lead": "Mã nguồn mở, GPL-3.0. Mỗi biện pháp mặc định bên dưới đều liên kết tới mã nguồn và bài kiểm thử giữ cho nó luôn đúng.",
-      "scope": "Bảng điều khiển mặc định chạy trên loopback trong Docker Compose. Unraid mở cổng 8080, 8081 và 8443."
+      "lead": "Mã nguồn mở, GPL-3.0. Mỗi biện pháp mặc định bên dưới đều liên kết tới mã nguồn và bài kiểm thử giữ cho nó luôn đúng."
     },
     "demo": {
-      "badge": "Bản trình diễn dự kiến",
       "title": "Cùng một container độc hại, hai cấu hình",
-      "lead": "Chúng tôi đang xây dựng một container thăm dò vô hại, hoạt động như một ứng dụng kiếm tiền độc hại. Đoạn video sẽ cho thấy nó chạm tới được những gì dưới mặc định của CashPilotClub và trong một hệ thống thông thường.",
-      "comingSoon": "Chưa ghi hình",
-      "placeholderNote": "Bản ghi chạy thử và tập lệnh công khai để bạn tự chạy lại sẽ xuất hiện tại đây khi được phát hành.",
+      "lead": "Một container thăm dò vô hại hành động như một ứng dụng kiếm tiền độc hại. Xem nó chạm tới được những gì dưới mặc định của CashPilotClub và trong một hệ thống thông thường.",
       "rerun": "Tự chạy thử"
     },
     "defaults": {
@@ -999,56 +995,130 @@
       "lead": "Mọi biện pháp kiểm soát dưới đây đều hoạt động trên bản cài đặt Docker Compose mới mà không cần chỉnh sửa. Mỗi thẻ liên kết tới mã nguồn và bài kiểm thử thực thi nó.",
       "howWeTest": "Cách chúng tôi kiểm thử",
       "lastVerified": "Xác minh lần cuối {date}",
-      "notYetVerified": "Chưa xác minh",
       "socket_proxy": {
         "title": "Proxy socket và không có chế độ đặc quyền",
-        "body": "Trong bản cài Docker Compose, worker không bao giờ chạm vào Docker socket thô. Một proxy sockguard được ghim theo digest lọc mọi lệnh gọi API. Nó từ chối container đặc quyền, các namespace PID, IPC, user và cgroup của máy chủ, cùng các thư mục máy chủ nằm ngoài một danh sách cố định.",
+        "body": "Trong bản cài Docker Compose, worker không bao giờ chạm vào Docker socket thô. Trong 3.7.x, một proxy sockguard được ghim theo digest lọc mọi lệnh gọi API. Nó từ chối container đặc quyền, các namespace PID, IPC, user và cgroup của máy chủ, cùng các thư mục máy chủ nằm ngoài một danh sách cố định.",
         "scope": "Phạm vi: Docker Compose (và các bản cài Unraid mới dùng mẫu proxy). Không áp dụng cho TrueNAS, Cosmos, PR CasaOS và các bản cài Unraid được thiết lập trước khi có mẫu proxy.",
         "test": "CI kiểm tra chính sách proxy của từng tệp compose với danh mục và chứng minh mỗi bước kiểm tra chính sách đều có thể thất bại. Kiểm thử worker API xác nhận cấu hình triển khai đặc quyền nhận về 403.",
-        "extra": "Worker API từ chối container đặc quyền"
+        "extra": "Worker API từ chối container đặc quyền",
+        "applies": "Bản cài Docker Compose và Unraid mới"
       },
       "lan_fence": {
         "title": "Rào chắn LAN trên bản cài mới",
         "body": "Các bản cài mới cô lập ứng dụng kiếm tiền khỏi mạng LAN, tailnet và siêu dữ liệu đám mây của bạn. Một bảng tường lửa (nftables, hoặc iptables nếu không có nft) chặn RFC1918, CGNAT/tailnet, siêu dữ liệu link-local và chính máy chủ.",
         "scope": "Phạm vi: các bản cài Docker mới. Bản cài đã nâng cấp có ứng dụng nằm trên bridge mặc định của Docker vẫn chưa có hàng rào cho đến khi bạn bật cô lập từ trang Đội máy. Ứng dụng đang dừng vào lúc đó vẫn chưa có hàng rào cho đến khi bạn triển khai lại. Podman và ứng dụng ngoài Docker không có hàng rào.",
         "test": "Tự kiểm tra rào chắn từ bảng điều khiển. Các bài kiểm thử tự động kiểm tra bộ quy tắc tường lửa và việc chọn chế độ khi cài mới.",
-        "extra": "Tự kiểm tra rào chắn từ bảng điều khiển"
+        "extra": "Tự kiểm tra rào chắn từ bảng điều khiển",
+        "applies": "Các bản cài Docker mới"
       },
       "min_capabilities": {
         "title": "Quyền hạn tối thiểu và tăng cường bảo mật",
         "body": "Mọi ứng dụng kiếm tiền đều bị tước toàn bộ capability Linux ngoại trừ những gì mục danh mục yêu cầu, không được nâng đặc quyền và bị giới hạn số tiến trình.",
         "scope": "Phạm vi: luôn bật cho mọi container ứng dụng kiếm tiền được triển khai, không có nút tắt.",
-        "test": "Các bài kiểm thử worker xác nhận mỗi lần triển khai đều đặt cap_drop ALL, no-new-privileges, privileged=False và giới hạn pids, và hàm triển khai không thể bị yêu cầu chạy chế độ đặc quyền."
+        "test": "Các bài kiểm thử worker xác nhận mỗi lần triển khai đều đặt cap_drop ALL, no-new-privileges, privileged=False và giới hạn pids, và hàm triển khai không thể bị yêu cầu chạy chế độ đặc quyền.",
+        "applies": "Mọi ứng dụng kiếm tiền được triển khai"
       },
       "digest_pinning": {
         "title": "Image được ghim theo digest",
-        "body": "Toàn bộ 30 image ứng dụng kiếm tiền có thể triển khai trong danh mục đều được ghim theo digest.",
+        "body": "Mọi image ứng dụng kiếm tiền có thể triển khai trong danh mục đều được ghim theo digest sha256 của nó, nên không ai có thể đánh tráo bản dựng đằng sau một tag.",
         "scope": "Phạm vi: image trong danh mục. Image tùy chỉnh bạn tự thêm được tăng cường bảo mật nhưng không do chúng tôi ghim digest.",
-        "test": "CI sẽ thất bại nếu bất kỳ image đang hoạt động hoặc beta nào trong danh mục thiếu digest @sha256."
+        "test": "CI sẽ thất bại nếu bất kỳ image đang hoạt động hoặc beta nào trong danh mục thiếu digest @sha256.",
+        "applies": "Mọi image trong danh mục"
       },
       "encrypted_logins": {
         "title": "Thông tin đăng nhập được mã hóa trên ổ đĩa",
         "body": "Thông tin xác thực nhà cung cấp được mã hóa khi lưu trữ bằng Fernet trong cơ sở dữ liệu giao diện. Bạn có thể chuyển khóa ra ngoài thư mục dữ liệu bằng CASHPILOT_ENCRYPTION_KEY_FILE.",
-        "scope": "Phạm vi: thông tin đăng nhập lưu trên đĩa. Giữ mật khẩu ứng dụng ngoài docker inspect là tùy chọn qua CASHPILOT_EARNER_SECRETS=file, và các dịch vụ tùy chỉnh luôn giữ mật khẩu của chúng trong môi trường container.",
-        "test": "Các bài kiểm thử xác minh tính bền vững của khóa, quyền tệp riêng tư, độ ưu tiên khóa ngoài và từ chối khởi động khi khóa không khớp."
-      }
+        "scope": "Phạm vi: thông tin đăng nhập lưu trên đĩa. Giữ mật khẩu ứng dụng ngoài docker inspect là tùy chọn qua CASHPILOT_EARNER_SECRETS=file cho các dịch vụ trong danh mục được hỗ trợ, và các dịch vụ tùy chỉnh luôn giữ mật khẩu của chúng trong môi trường container.",
+        "test": "Các bài kiểm thử xác minh tính bền vững của khóa, quyền tệp riêng tư, độ ưu tiên khóa ngoài và từ chối khởi động khi khóa không khớp.",
+        "applies": "Mọi thông tin đăng nhập đã lưu"
+      },
+      "ports": "Bảng điều khiển mặc định chạy trên loopback trong Docker Compose. Unraid mở cổng 8080, 8081 và 8443.",
+      "on": "Mặc định bật",
+      "ci": "CI kiểm soát",
+      "details": "Phạm vi, kiểm thử và mã nguồn"
     },
     "layers": {
       "title": "Các lớp bạn có thể thêm",
-      "lead": "Thêm gVisor hoặc Secure VM bằng một lệnh và hoàn tác theo cùng cách. Không ép buộc gì lên các bản cài hiện có.",
+      "lead": "Thêm một ranh giới thứ hai ở nơi bạn muốn: quanh máy tính, từng ứng dụng kiếm tiền, lưu lượng của nó hoặc thông tin đăng nhập của bạn. Mọi lớp đều tùy chọn.",
       "gvisor": {
         "title": "gVisor (nhân không gian người dùng cho từng ứng dụng)",
-        "body": "Chạy một ứng dụng trên nhân không gian người dùng riêng của gVisor, nên ứng dụng thoát khỏi container sẽ gặp gVisor chứ không phải nhân của máy bạn. Một lệnh cài đặt nó, nhưng việc đó không đổi ứng dụng nào: bạn chọn gVisor cho từng ứng dụng hoặc làm mặc định của worker. Bản sao đi qua một proxy của bạn chạy trên runtime tiêu chuẩn. Bảng điều khiển kiểm tra nó, và một lệnh gỡ nó.",
-        "cost": "Chi phí điển hình: khoảng 6× CPU cho cùng lưu lượng, thông lượng gần như bình thường",
-        "scope": "Phạm vi: Docker trên Linux. Không hỗ trợ trên Unraid hoặc Docker Desktop.",
-        "link": "Đọc hướng dẫn gVisor"
+        "body": "Chạy một ứng dụng kiếm tiền trên nhân không gian người dùng riêng của gVisor, nên các lời gọi hệ thống của nó đi qua gVisor trước khi tới nhân máy chủ của bạn. Trang Đội máy cung cấp cho bạn một lệnh để cài đặt và một lệnh để gỡ bỏ, đồng thời kiểm tra xem nó có hoạt động không. Sau đó bạn chọn nó cho từng ứng dụng kiếm tiền hoặc làm mặc định của worker.",
+        "cost": "Khoảng 6× CPU cho cùng lưu lượng, thông lượng gần với tiêu chuẩn",
+        "scope": "Chỉ hỗ trợ Docker trên Linux. Không hỗ trợ trên Unraid hoặc Docker Desktop. Mysterium, các trình đào GPU và các bản sao định tuyến qua proxy vẫn chạy trên runtime tiêu chuẩn.",
+        "link": "Đọc hướng dẫn gVisor",
+        "closes": "việc một ứng dụng kiếm tiền tấn công nhân máy chủ của bạn",
+        "effort": "Một lệnh, rồi chọn cho từng ứng dụng kiếm tiền"
       },
       "vm": {
         "title": "Secure VM (một máy ảo cho mỗi máy tính)",
-        "body": "Thêm một worker thứ hai bên trong máy ảo trên cùng máy tính. Các ứng dụng kiếm tiền bạn triển khai lên worker này chạy trong máy ảo, được rào khỏi mạng LAN, máy chủ và tailnet của bạn. Trên Linux, cài đặt, kiểm tra và gỡ bỏ đều chỉ cần một lệnh cho mỗi việc.",
-        "cost": "Chi phí điển hình: 580 đến 810 MB RAM với một ứng dụng kiếm tiền (tối đa 2 GB), và khoảng 1,7 GB ổ đĩa",
-        "scope": "Phạm vi: Linux x86_64 có KVM, hoặc Windows 11 Pro có Hyper-V trong CashPilotClub Desktop.",
-        "link": "Đọc hướng dẫn Secure VM"
+        "body": "Chạy các ứng dụng kiếm tiền bên trong máy ảo trên cùng máy tính. Chúng có nhân khách riêng và vẫn được rào chắn khỏi mạng LAN, máy chủ và tailnet của bạn. Trên Linux, mỗi thao tác cài đặt, kiểm tra và gỡ bỏ chỉ cần một lệnh.",
+        "cost": "Trên Linux: 580 đến 810 MB RAM với một ứng dụng kiếm tiền (tối đa 2 GB), và khoảng 1,7 GB ổ đĩa",
+        "scope": "Phạm vi: Linux x86_64 có KVM, hoặc macOS 26 trở lên trên máy Mac dùng chip Apple trong CashPilotClub Desktop. Máy ảo trên Mac dành cho các ứng dụng kiếm tiền chỉ có bản máy tính, cần 6 GB RAM và tối đa 80 GB ổ đĩa.",
+        "link": "Đọc hướng dẫn Secure VM",
+        "closes": "việc khai thác lỗi nhân chạm tới máy chủ",
+        "effort": "Một lệnh trên Linux"
+      },
+      "closes": "Bảo vệ trước",
+      "effort": "Công sức",
+      "cost": "Chi phí",
+      "badges": {
+        "network": "Mạng",
+        "host": "Máy chủ",
+        "kernel": "Nhân",
+        "traffic": "Lưu lượng",
+        "secrets": "Bí mật"
+      },
+      "tiers": {
+        "machine": {
+          "title": "Quanh máy tính",
+          "text": "Giới hạn những gì một ứng dụng kiếm tiền tìm thấy nếu nó thoát ra được."
+        },
+        "earner": {
+          "title": "Quanh ứng dụng kiếm tiền",
+          "text": "Đặt thêm một nhân khác giữa ứng dụng kiếm tiền và nhân máy chủ của bạn."
+        },
+        "access": {
+          "title": "Quanh lưu lượng và quyền truy cập",
+          "text": "Giữ lưu lượng của người lạ khỏi IP của bạn và giữ thông tin đăng nhập của bạn riêng tư."
+        }
+      },
+      "vlan": {
+        "title": "VLAN hoặc mạng khách",
+        "closes": "việc một ứng dụng kiếm tiền thoát ra ngoài chạm tới NAS, bộ định tuyến hoặc các thiết bị khác của bạn",
+        "body": "Đặt máy chạy ứng dụng kiếm tiền trên VLAN riêng hoặc mạng khách của bộ định tuyến, kèm quy tắc chặn nó truy cập các dải mạng riêng và trang quản trị bộ định tuyến. Bộ định tuyến thực thi quy tắc này, nên nó vẫn có hiệu lực kể cả khi một ứng dụng kiếm tiền thoát khỏi container hoặc một container dùng mạng của máy chủ.",
+        "effort": "Một quy tắc trên bộ định tuyến của bạn",
+        "cost": "Không tốn CPU hay RAM",
+        "scope": "Storj, Sia và Mysterium vẫn hoạt động: hãy trỏ chuyển tiếp cổng của chúng vào phân đoạn mạng mới. Nếu bảng điều khiển chạy ở nơi khác, chỉ cho phép lưu lượng giữa nó và worker. Nếu máy nằm trong tailnet của bạn, hãy giới hạn nó ở đó nữa. Để kiểm tra, hãy mở NAS từ máy đó: kết nối phải thất bại.",
+        "link": "Thiết lập mạng tách biệt"
+      },
+      "machine": {
+        "title": "Máy riêng, VM hoặc LXC",
+        "closes": "việc thoát container rơi ngay cạnh tệp, ảnh và mật khẩu của bạn",
+        "body": "Chạy ứng dụng kiếm tiền trên một mini PC hoặc máy tính bo mạch đơn không chứa gì khác, hoặc trong một máy ảo trên Proxmox, Unraid hay máy chủ KVM khác, tách khỏi NAS và tệp cá nhân của bạn. Một ứng dụng kiếm tiền thoát ra ngoài sẽ rơi vào chiếc máy không có gì của bạn trên đó.",
+        "effort": "Một máy dự phòng hoặc VM mới",
+        "cost": "Phần cứng, hoặc RAM cho VM",
+        "scope": "Ưu tiên VM hơn LXC khi bạn có thể: VM có nhân riêng, còn container LXC dùng chung nhân với máy chủ.",
+        "link": "Vì sao máy tách biệt có ích"
+      },
+      "proxy": {
+        "title": "Proxy dân cư và lọc DNS",
+        "closes": "việc lưu lượng của người lạ đi ra qua IP gia đình của bạn",
+        "body": "Định tuyến ứng dụng kiếm tiền qua proxy dân cư hoặc VPN bạn chọn, kèm giới hạn dữ liệu cho từng proxy. Chọn tuyến khi bạn triển khai, và ứng dụng kiếm tiền sẽ không bao giờ khởi chạy từ IP của chính bạn. Nếu đường hầm dừng, lưu lượng của nó cũng dừng theo.",
+        "effort": "Một tuyến cho mỗi ứng dụng kiếm tiền",
+        "cost": "Gói proxy của bạn",
+        "scope": "Một số ứng dụng kiếm tiền không thể chạy qua proxy, và một số nhà cung cấp cấm việc đó: biểu mẫu triển khai sẽ nêu lý do. Ứng dụng kiếm tiền dùng proxy phân giải tên qua proxy hoặc VPN, nên bộ lọc DNS ở nhà bạn không bao giờ thấy chúng. Để theo dõi hoặc lọc các truy vấn DNS của các ứng dụng kết nối trực tiếp, hãy cấu hình bộ định tuyến chuyển cổng 53 từ máy kiếm tiền sang Pi-hole hoặc AdGuard Home, vì các ứng dụng kiếm tiền bị rào chắn không thể tự kết nối tới máy phân giải trên mạng LAN của bạn. Ứng dụng dùng DNS mã hóa sẽ đi vòng qua bộ lọc này.",
+        "link": "Định tuyến ứng dụng kiếm tiền qua proxy"
+      },
+      "access": {
+        "title": "Bảng điều khiển riêng tư và bí mật",
+        "closes": "việc bản sao lưu bị chép hoặc đầu ra docker inspect làm lộ thông tin đăng nhập của bạn",
+        "body": "Giữ bảng điều khiển trên loopback hoặc sau một VPN như Tailscale hay WireGuard, và không bao giờ mở cổng cho nó. Di chuyển khóa mã hóa ra ngoài thư mục dữ liệu bằng CASHPILOT_ENCRYPTION_KEY_FILE, và đặt CASHPILOT_EARNER_SECRETS=file để giữ mật khẩu của các ứng dụng kiếm tiền được hỗ trợ ngoài docker inspect.",
+        "effort": "Hai thiết lập và triển khai lại",
+        "cost": "Miễn phí",
+        "scope": "Hãy tự sao lưu khóa đã di chuyển, vì không ai có thể khôi phục nó giúp bạn. Thiết lập bí mật áp dụng cho các dịch vụ trong danh mục được hỗ trợ. Ứng dụng không thể khởi động theo cách đó sẽ giữ mật khẩu ở dạng văn bản thuần, và dịch vụ tùy chỉnh luôn như vậy. Sau khi triển khai lại, hãy kiểm tra bằng docker inspect.",
+        "link": "Giữ bảng điều khiển riêng tư",
+        "linkKey": "Di chuyển khóa mã hóa",
+        "linkSecrets": "Giữ mật khẩu ngoài Docker"
       }
     },
     "never": {
@@ -1096,28 +1166,55 @@
       "bestPracticesStatus": "Đang tiến hành",
       "challengeTitle": "Tìm cách vượt rào",
       "challengeText": "Bạn tìm ra cách vượt qua rào chắn LAN, chính sách proxy socket hoặc worker API? Hãy báo cáo riêng cho chúng tôi. Báo cáo hợp lệ sẽ được ghi công trong khuyến cáo bảo mật và trong SECURITY.md.",
-      "challengeLink": "Cách báo cáo, trong SECURITY.md"
+      "challengeLink": "Cách báo cáo, trong SECURITY.md",
+      "signedSummary": "Những image nào được ký"
     },
     "limits": {
-      "title": "Giới hạn trung thực",
-      "lead": "Năm giới hạn bạn nên biết. Danh sách đầy đủ nằm trong mô hình mối đe dọa.",
-      "nestedPaths": "Proxy socket không phải ranh giới root hoàn toàn nếu một đường dẫn bind được phép nằm bên trong đường dẫn khác (bao gồm CASHPILOT_COMPOSE_DIR). Hãy giữ các đường dẫn máy chủ tách biệt.",
-      "rawSocket": "Container cashpilot-migrate chạy một lần rồi thoát giữ Docker socket thô, với quyền root và không có mạng, mỗi khi docker compose up chạy. Các bản cài không có proxy (TrueNAS, Cosmos và các worker Unraid được thiết lập trước khi có mẫu proxy) trao socket thô cho worker.",
-      "compromisedWorker": "Worker bị xâm nhập kiểm soát các ứng dụng kiếm tiền của chính nó. Nó cũng có thể khởi chạy một container dùng mạng máy chủ với NET_ADMIN và đưa một ứng dụng kiếm tiền ra khỏi rào chắn. Proxy cho phép điều này vì trình trợ giúp rào chắn LAN cần đúng các quyền đó.",
-      "sharedKernel": "Các ứng dụng kiếm tiền mặc định dùng chung nhân máy chủ. Hãy bật gVisor hoặc Secure VM để khép ranh giới đó.",
-      "hostRoot": "Quyền root trên máy chủ có thể đọc mọi thứ, và mỗi nhà cung cấp thấy lưu lượng cũng như IP mà họ thuê.",
-      "link": "Đọc toàn bộ mô hình mối đe dọa"
+      "title": "Mô hình mối đe dọa, và cách khép từng khoảng hở",
+      "lead": "Không có cấu hình nào miễn nhiễm hoàn toàn. Đây là những gì vẫn mở theo mặc định, và lớp giúp khép lại hoặc thu hẹp nó.",
+      "link": "Đọc toàn bộ mô hình mối đe dọa",
+      "nestedPaths": {
+        "text": "Proxy socket không phải ranh giới root hoàn toàn nếu một đường dẫn bind được phép nằm bên trong đường dẫn khác (bao gồm CASHPILOT_COMPOSE_DIR). Hãy giữ các đường dẫn máy chủ tách biệt.",
+        "title": "Thư mục máy chủ lồng nhau",
+        "fix": "Để CASHPILOT_PROXY_BIND_MOUNTS và CASHPILOT_COMPOSE_DIR chưa được đặt, đúng như mặc định. Khi đó proxy không cho phép gắn bất kỳ thư mục máy chủ nào."
+      },
+      "rawSocket": {
+        "text": "Trong 3.7.x, container cashpilot-migrate chạy một lần rồi thoát giữ Docker socket thô, với quyền root và không có mạng, mỗi khi docker compose up chạy. Các bản cài không có proxy (TrueNAS, Cosmos và các worker Unraid được thiết lập trước khi có mẫu proxy) trao socket thô cho worker.",
+        "title": "Docker socket thô",
+        "fix": "Dùng bản cài Docker Compose hoặc mẫu Unraid hiện tại: cả hai đều đi kèm proxy. Trên TrueNAS hoặc Cosmos, hãy chạy bản cài Compose trong một VM trên VLAN riêng."
+      },
+      "compromisedWorker": {
+        "text": "Worker bị xâm nhập kiểm soát các ứng dụng kiếm tiền của chính nó. Nó cũng có thể khởi chạy một container dùng mạng máy chủ với NET_ADMIN và đưa một ứng dụng kiếm tiền ra khỏi rào chắn. Proxy cho phép điều này vì trình trợ giúp rào chắn LAN cần đúng các quyền đó.",
+        "title": "Worker bị xâm nhập",
+        "fix": "Chạy bảng điều khiển trên một máy không có worker, và đặt máy kiếm tiền trên VLAN riêng."
+      },
+      "gap": "Những gì vẫn mở",
+      "fix": "Cách khép lại",
+      "sharedKernel": {
+        "title": "Nhân dùng chung",
+        "text": "Các ứng dụng kiếm tiền mặc định dùng chung nhân máy chủ, nên lỗi nhân mà một ứng dụng khai thác sẽ chạm tới máy chủ.",
+        "fix": "Chạy chúng dưới gVisor hoặc trong Secure VM. Một mạng VLAN giúp giới hạn những gì còn lại có thể tiếp cận."
+      },
+      "provider": {
+        "title": "Địa chỉ IP của bạn",
+        "text": "Mỗi nhà cung cấp thấy lưu lượng và IP mà họ thuê, và lưu lượng của khách hàng họ đi ra từ địa chỉ của bạn.",
+        "fix": "Định tuyến ứng dụng kiếm tiền qua proxy có giới hạn dữ liệu, và bỏ qua mọi nhà cung cấp có điều khoản bạn không chấp nhận."
+      },
+      "hostRoot": {
+        "title": "Root trên máy chủ",
+        "text": "Quyền root trên máy chủ có thể đọc mọi thứ. Không biện pháp nào ở đây bảo vệ trước người đã có quyền root.",
+        "fix": "Dành cho ứng dụng kiếm tiền một máy hoặc VM riêng, và giữ quyền quản trị máy đó cho riêng bạn."
+      }
     },
     "compare": {
       "title": "So sánh với các giải pháp khác",
-      "lead": "Không đối thủ nào trong bốn đối thủ chúng tôi kiểm tra ghim image ứng dụng theo digest hay ký những gì họ phát hành (money4band 5.0.0 tại af9d903, IGM 79f0193, InternetIncome 91c3389, CashFactory 0ff4bd0).",
+      "lead": "Không đối thủ nào trong bốn đối thủ chúng tôi kiểm tra ghim image ứng dụng theo digest hay ký những gì họ phát hành.",
       "igmCredit": "Ghi nhận xứng đáng: income-generator (IGM) đã thêm lớp bảo vệ LAN và proxy socket sockguard vào ngày 2026-12-04, trong commit {commit}.",
       "colControl": "Biện pháp",
       "fullLink": "Đọc bảng so sánh đầy đủ kèm liên kết tệp",
       "rows": {
         "socket": {
-          "label": "Docker socket",
-          "cp": "Bản cài Compose: sockguard 3.0.0 (ghim digest) lọc lệnh gọi của worker; cashpilot-migrate chạy một lần giữ socket thô với quyền root mỗi lần compose up. Worker TrueNAS và worker Unraid có từ trước mẫu proxy vẫn nhận socket thô.",
+          "cp": "sockguard, được ghim theo digest trong 3.7.x, lọc mọi lệnh gọi mà worker thực hiện",
           "m4b": "Watchtower giữ socket thô",
           "igm": "Bật Guard (mặc định cho bản cài mới): sockguard 2.4.6 (tag, không digest) trên mạng nội bộ qua TCP 2375 không mã hóa. Tắt Guard: Watchtower giữ socket thô",
           "ii": "Tối đa 4 trình trợ giúp khởi động lại docker:cli (ứng dụng trình duyệt, Proxylite) và Watchtower :nightly (tắt theo mặc định) giữ socket thô",
@@ -1125,23 +1222,20 @@
         },
         "hardening": {
           "label": "Tăng cường bảo mật ứng dụng",
-          "cp": "Bỏ mọi capability trừ những gì mục danh mục cấp; no-new-privileges; giới hạn 512 tiến trình theo mặc định; từ chối privileged",
+          "cp": "Bỏ mọi capability trừ những gì danh mục cấp, no-new-privileges và giới hạn số tiến trình",
           "m4b": "no-new-privileges cho ứng dụng không đặc quyền",
           "igm": "Không có trên dịch vụ ứng dụng",
-          "ii": "Chỉ NetYield (cap_drop ALL, no-new-privileges, chỉ đọc); Ebesucher chạy với seccomp=unconfined",
-          "cf": "Không có"
+          "ii": "Chỉ NetYield (cap_drop ALL, no-new-privileges, chỉ đọc); Ebesucher chạy với seccomp=unconfined"
         },
         "lan": {
           "label": "Cô lập LAN",
           "cp": "Rào chắn nftables bật sẵn cho bản cài Docker mới",
           "m4b": "Mạng con bridge riêng (không chặn LAN)",
-          "igm": "IGM Guard: bật cho bản cài mới; bản cài đã chạy ứng dụng IGM sẽ để tắt cho đến khi bạn bật",
-          "ii": "Không có",
-          "cf": "Không có"
+          "igm": "IGM Guard: bật cho bản cài mới; bản cài đã chạy ứng dụng IGM sẽ để tắt cho đến khi bạn bật"
         },
         "pinning": {
           "label": "Ghim image ứng dụng",
-          "cp": "30/30 image có thể triển khai trong danh mục được ghim theo digest",
+          "cp": "Mọi image có thể triển khai trong danh mục",
           "m4b": "Cả 15 đều dùng :latest",
           "igm": "Phần lớn không gắn thẻ (:latest)",
           "ii": "Phần lớn :latest",
@@ -1149,20 +1243,21 @@
         },
         "signing": {
           "label": "Chữ ký / SBOM / nguồn gốc",
-          "cp": "Có / Có / Có (Sigstore) cho image của chúng tôi phát hành từ khi bắt đầu ký; các tag trước đó và teneo-beacon thì chưa",
-          "m4b": "Không",
-          "igm": "Không (trình cài đặt kiểm tra tệp SHA256SUMS từ cùng bản phát hành)",
-          "ii": "Không",
-          "cf": "Không"
+          "cp": "Chữ ký Sigstore, SBOM và nguồn gốc bản dựng",
+          "igm": "Trình cài đặt kiểm tra tệp SHA256SUMS từ cùng bản phát hành"
         },
         "reporting": {
           "label": "Báo cáo lỗ hổng riêng tư",
-          "cp": "Bật (8 kho + security.txt)",
-          "m4b": "Tắt (một tệp SECURITY.md đề nghị bạn liên hệ nhà phát triển)",
-          "igm": "Tắt",
-          "ii": "Tắt",
-          "cf": "Tắt"
+          "cp": "7 kho đang hoạt động, cộng thêm security.txt",
+          "m4b": "Một tệp SECURITY.md đề nghị bạn liên hệ nhà phát triển"
         }
+      },
+      "partial": "Một phần",
+      "notesTitle": "Ghi chú về cột của chúng tôi",
+      "notes": {
+        "socket": "Các bản cài Docker Compose và Unraid mới. Trong 3.7.x, container cashpilot-migrate chạy một lần giữ socket thô với quyền root ở mỗi lần compose up. Worker TrueNAS và worker Unraid có từ trước mẫu proxy vẫn nhận socket thô.",
+        "lan": "Bản cài đã nâng cấp bật rào chắn từ trang Đội máy.",
+        "signing": "Các image của chúng tôi phát hành từ khi bắt đầu ký. Các tag trước đó và teneo-beacon không được ký."
       }
     },
     "report": {
@@ -1172,6 +1267,105 @@
       "siteAdvisoryLabel": "Khuyến cáo bảo mật trang web",
       "emailLabel": "Email",
       "policyLabel": "Chính sách và tệp RFC 9116"
+    },
+    "glance": {
+      "label": "Tổng quan nhanh",
+      "pins": {
+        "title": "Danh mục ghim digest",
+        "text": "Mọi image có thể triển khai"
+      },
+      "proxy": {
+        "title": "Proxy Docker socket",
+        "text": "Bật trong bản cài Compose"
+      },
+      "fence": {
+        "title": "Rào chắn LAN nftables",
+        "text": "Bật cho bản cài Docker mới"
+      },
+      "signed": {
+        "title": "Image đã ký + SBOM",
+        "text": "Sigstore, kèm nguồn gốc"
+      },
+      "privacy": {
+        "title": "Không gửi telemetry",
+        "text": "GPL-3.0, đọc từng dòng mã"
+      }
+    },
+    "nav": {
+      "label": "Trên trang này",
+      "paths": "Đường tấn công",
+      "defaults": "Mặc định",
+      "layers": "Lớp bổ sung",
+      "verify": "Xác minh",
+      "compare": "So sánh",
+      "limits": "Mô hình mối đe dọa"
+    },
+    "paths": {
+      "title": "Nơi mỗi đường tấn công dừng lại",
+      "lead": "Theo dõi những gì một ứng dụng kiếm tiền độc hại có thể thử, từ bên trong container hướng ra ngoài. Mỗi đường chạy tiếp cho đến khi một lớp chặn nó lại.",
+      "modeLabel": "Chọn cấu hình",
+      "modes": {
+        "plain": {
+          "name": "Docker thuần",
+          "text": "Thiết lập gốc của Docker, một image :latest và trình quản lý giữ Docker socket thô."
+        },
+        "defaults": {
+          "name": "Mặc định CashPilotClub",
+          "text": "Một bản cài Docker Compose mới không thay đổi gì."
+        },
+        "added": {
+          "name": "Mặc định + lớp bổ sung",
+          "text": "Cùng bản cài đó, thêm gVisor hoặc Secure VM, và đặt máy trên VLAN riêng."
+        }
+      },
+      "count": "Đã chặn {count} trên {total} đường",
+      "start": "Container kiếm tiền",
+      "optional": "Bổ sung",
+      "layers": {
+        "pin": "Image đã ghim",
+        "caps": "Đã bỏ capability",
+        "proxy": "Proxy socket",
+        "fence": "Rào chắn LAN",
+        "kernel": "gVisor hoặc VM",
+        "vlan": "VLAN"
+      },
+      "stopped": "Đã chặn: {layer}",
+      "reaches": "Lọt qua: {target}",
+      "rows": {
+        "swap": {
+          "label": "Đánh tráo image đằng sau tag của nó",
+          "target": "bản dựng mới chạy"
+        },
+        "caps": {
+          "label": "Dùng thêm đặc quyền nhân",
+          "target": "bộ mặc định của Docker"
+        },
+        "root": {
+          "label": "Chiếm quyền trình quản lý và xin quyền root từ Docker",
+          "target": "root trên máy chủ"
+        },
+        "lan": {
+          "label": "Quét NAS, bộ định tuyến và thiết bị nhà thông minh của bạn",
+          "target": "mạng LAN của bạn"
+        },
+        "host": {
+          "label": "Mở các dịch vụ ngay trên chính máy đó",
+          "target": "máy chủ"
+        },
+        "tailnet": {
+          "label": "Chạm tới tailnet hoặc siêu dữ liệu đám mây của bạn",
+          "target": "cả hai, nếu có"
+        },
+        "kernel": {
+          "label": "Khai thác lỗ hổng trong nhân",
+          "target": "nhân của máy chủ"
+        },
+        "spread": {
+          "label": "Thoát khỏi container rồi di chuyển sang thiết bị khác",
+          "target": "mạng LAN của bạn"
+        }
+      },
+      "note": "Sơ đồ cho thấy lớp nào đứng chắn trên từng đường. Đây không phải lời bảo đảm: bất kỳ lớp nào cũng có thể có lỗi, đó là lý do chúng được xếp chồng lên nhau. Sơ đồ giả định sử dụng image trong danh mục."
     }
   }
 }
