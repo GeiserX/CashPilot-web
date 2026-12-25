@@ -1,8 +1,8 @@
 # Builds cashpilot.club and deploys it to GitHub Pages.
 # Runs on every push to main, once a day (so star counts, Docker pulls, the
-# catalog and the latest CashPilot release for the Docker install stay current)
-# and on demand. Desktop and Android releases reach the site through the PRs of
-# bump-pins.yml.
+# catalog, the latest CashPilot release for the Docker install and the latest
+# Android release stay current) and on demand. Desktop releases reach the site
+# through the PRs of bump-pins.yml.
 name: Pages
 
 on:
