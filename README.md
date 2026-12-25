@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/images/banner.svg" alt="cashpilot.club" width="100%">
+  <img src="docs/images/banner.svg" alt="CashPilotClub: every earner, every box, one view" width="100%">
 </p>
 
-<h1 align="center">cashpilot.club</h1>
+<h1 align="center">CashPilotClub website</h1>
 
 <p align="center">
   <a href="https://github.com/GeiserX/CashPilot-web/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/GeiserX/CashPilot-web/pages.yml?style=flat-square&label=deploy" alt="Deploy"></a>
