@@ -14,6 +14,12 @@ export interface Shop {
   /** The affiliate link, or null while the project has no code with this shop. */
   url: string | null;
   /**
+   * True only when the shop's affiliate programme uses a dedicated redirect
+   * endpoint (such as a WHMCS `aff.php` link on a billing subdomain) rather
+   * than a query parameter on `plain`.
+   */
+  redirect?: true;
+  /**
    * Puts the code in `url` on another page of the same shop, so a deeper link
    * (a search for the device) and its paid link open the same page. A shop
    * without it is linked at its front page only.
@@ -96,7 +102,14 @@ export const shops = {
     url: "https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB",
   },
   netcup: { name: "netcup", plain: "https://www.netcup.com/en/server/vps", url: null },
-  racknerd: { name: "RackNerd", plain: "https://www.racknerd.com/kvm-vps", url: null },
+  // RackNerd WHMCS affiliate link (aff=22927): sets the affiliate cookie on
+  // my.racknerd.com and redirects to racknerd.com.
+  racknerd: {
+    name: "RackNerd",
+    plain: "https://www.racknerd.com/kvm-vps",
+    url: "https://my.racknerd.com/aff.php?aff=22927",
+    redirect: true,
+  },
   // Vultr referral (cashpilot-referrals docs/growth-2026-12/signups-2026-12-09.md):
   // the new customer gets Vultr's referral credit to try it, and the project earns
   // a referral reward under Vultr's terms. Brand account info@cashpilot.club,
@@ -124,10 +137,20 @@ export const shops = {
   okx: { name: "OKX", plain: "https://www.okx.com/", url: null, ...exchange },
   // Hardware wallets and privacy tools for /secure-setup/.
   // Never cross-link these from individual earner pages.
+  adguardvpn: {
+    name: "AdGuard VPN",
+    plain: "https://adguard-vpn.com/",
+    url: "https://adguard-vpn.com/?aid=138805",
+  },
   bitbox: {
     name: "BitBox",
     plain: "https://bitbox.swiss/",
     url: "https://bitbox.swiss/?ref=zqjjajhn",
+  },
+  keystone: {
+    name: "Keystone",
+    plain: "https://keyst.one/",
+    url: "https://keyst.one/?rfsn=9448743.9f89a3",
   },
   ledger: {
     name: "Ledger",
@@ -135,6 +158,11 @@ export const shops = {
     url: "https://shop.ledger.com/?r=338845272f7e",
   },
   proton: { name: "Proton", plain: "https://proton.me/", url: null },
+  safepal: {
+    name: "SafePal",
+    plain: "https://www.safepal.com/store/s1",
+    url: "https://www.safepal.com/store/s1?ref=yznhnwz",
+  },
   trezor: { name: "Trezor", plain: "https://trezor.io/", url: null },
   // Crypto tax tools for /cash-out/: after a sale, the visitor reports it.
   // Koinly gives the user no discount, and its terms ban paid ads and coupon
@@ -188,16 +216,17 @@ export interface ShopLink {
   plain?: string;
 }
 
-// A paid link must open the same page as the plain link it replaces. A shop
-// with onPage is checked where a page links deeper; every other paid link must
-// keep its plain link's origin and path, so the build fails here otherwise.
-// This also covers the /referrals/ list.
+// A paid link must open the same page as the plain link it replaces, unless
+// the shop's programme requires a dedicated redirect endpoint (`redirect: true`).
+// A shop with onPage is checked where a page links deeper; every other paid
+// link must keep its plain link's origin and path, so the build fails here
+// otherwise. This also covers the /referrals/ list.
 const samePage = (a: string, b: string) => {
   const [x, y] = [new URL(a), new URL(b)];
   return x.origin === y.origin && x.pathname === y.pathname;
 };
 for (const [id, shop] of Object.entries(shops) as [string, Shop][]) {
-  if (shop.url && !samePage(shop.url, shop.plain))
+  if (shop.url && !shop.redirect && !samePage(shop.url, shop.plain))
     throw new Error(`shops.ts: ${id}'s url opens another page than its plain link ${shop.plain}`);
 }
 
