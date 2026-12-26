@@ -14,11 +14,11 @@ export interface Shop {
   /** The affiliate link, or null while the project has no code with this shop. */
   url: string | null;
   /**
-   * True only when the shop's affiliate programme uses a dedicated redirect
-   * endpoint (such as a WHMCS `aff.php` link on a billing subdomain) rather
-   * than a query parameter on `plain`.
+   * Bare HTTPS affiliate redirect endpoint (e.g. a WHMCS `aff.php` endpoint on
+   * a billing subdomain) when the shop's programme cannot attach its code to
+   * `plain`. The build validates that `url` matches this exact origin + path.
    */
-  redirect?: true;
+  redirectEndpoint?: string;
   /**
    * Puts the code in `url` on another page of the same shop, so a deeper link
    * (a search for the device) and its paid link open the same page. A shop
@@ -108,7 +108,7 @@ export const shops = {
     name: "RackNerd",
     plain: "https://www.racknerd.com/kvm-vps",
     url: "https://my.racknerd.com/aff.php?aff=22927",
-    redirect: true,
+    redirectEndpoint: "https://my.racknerd.com/aff.php",
   },
   // Vultr referral (cashpilot-referrals docs/growth-2026-12/signups-2026-12-09.md):
   // the new customer gets Vultr's referral credit to try it, and the project earns
@@ -217,17 +217,23 @@ export interface ShopLink {
 }
 
 // A paid link must open the same page as the plain link it replaces, unless
-// the shop's programme requires a dedicated redirect endpoint (`redirect: true`).
-// A shop with onPage is checked where a page links deeper; every other paid
-// link must keep its plain link's origin and path, so the build fails here
-// otherwise. This also covers the /referrals/ list.
+// the shop declares an explicit bare HTTPS `redirectEndpoint` for a dedicated
+// affiliate redirector (such as WHMCS `aff.php`). Every paid link must match
+// its target's exact origin and path, so the build fails here otherwise.
+// This also covers the /referrals/ list.
 const samePage = (a: string, b: string) => {
   const [x, y] = [new URL(a), new URL(b)];
   return x.origin === y.origin && x.pathname === y.pathname;
 };
 for (const [id, shop] of Object.entries(shops) as [string, Shop][]) {
-  if (shop.url && !shop.redirect && !samePage(shop.url, shop.plain))
-    throw new Error(`shops.ts: ${id}'s url opens another page than its plain link ${shop.plain}`);
+  if (shop.redirectEndpoint) {
+    const ep = new URL(shop.redirectEndpoint);
+    if (ep.protocol !== "https:" || ep.search || ep.hash)
+      throw new Error(`shops.ts: ${id}'s redirectEndpoint must be a bare HTTPS URL without query or hash`);
+  }
+  const expected = shop.redirectEndpoint ?? shop.plain;
+  if (shop.url && !samePage(shop.url, expected))
+    throw new Error(`shops.ts: ${id}'s url opens another page than ${expected}`);
 }
 
 /**
