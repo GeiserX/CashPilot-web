@@ -47,9 +47,9 @@
     "en": "Removed 300,000+ bot accounts, cancelled 17 billion points",
     "text": "Eliminó más de 300 000 cuentas de bots y anuló 17 000 millones de puntos"
   },
-  "f18dec4d1863": {
-    "en": "Nodepay V2 runs on the web, Android, and iOS. CashPilot cannot deploy or update it. We could not find current terms covering servers or containers.",
-    "text": "Nodepay V2 funciona en la web, Android e iOS. CashPilotClub no puede desplegarlo ni actualizarlo. No encontramos condiciones actuales que cubran servidores o contenedores."
+  "ba781992eed6": {
+    "en": "Nodepay V2 is a website, and its Android app only sends you there. CashPilotClub cannot deploy or update it. We could not find current terms covering servers or containers.",
+    "text": "Nodepay V2 es un sitio web, y su app de Android solo te lleva a él. CashPilotClub no puede desplegarlo ni actualizarlo. No encontramos condiciones actuales que cubran servidores o contenedores."
   },
   "421110861425": {
     "en": "The privacy policy mentions bandwidth shared, and the docs say Node Collect gathers public market and social data, but neither says who uses your connection.",
