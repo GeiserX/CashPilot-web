@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html lang="en" dir="ltr" data-theme="classic">
+<head>
+  <script src="/demo/demo.js" data-prefix="/demo/" data-now="1796863161574"></script>
+  <link rel="stylesheet" href="/demo/demo.css">
+  <script defer src="https://umami.geiser.cloud/script.js" data-website-id="5038894d-03c2-4006-8e8f-ea63b96e7109" data-domains="cashpilot.club" data-exclude-search="true" data-exclude-hash="true"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>Demo: Service Catalog - CashPilotClub</title>
+  <link rel="icon" type="image/svg+xml" href="/demo/static/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/demo/static/css/style.css">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" data-async-style>
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"></noscript>
+  <script nonce="Otsj5k6v9-OLgWXdntDk_Q">
+    (function(){var T={"default": "classic", "ids": ["classic", "dark", "light", "sunrise", "warm"]},d=document.documentElement,ok=function(id){return T.ids.indexOf(id)>=0},s=d.getAttribute('data-theme'),k=null;window.CP_THEMES=T;if(ok(s)&&d.getAttribute('data-theme-fallback')===null){try{localStorage.setItem('cp-theme',s)}catch(e){}return}try{k=localStorage.getItem('cp-theme')}catch(e){}d.setAttribute('data-theme',ok(k)?k:T.default)})();
+  </script>
+  
+  <script nonce="Otsj5k6v9-OLgWXdntDk_Q">
+    // Async font loading used an inline onload= handler, which a nonce cannot
+    // cover — a nonce applies to a script element, never to an inline event
+    // attribute. Same effect, one listener, no 'unsafe-inline'.
+    function asyncStyleSwap() {
+      document.querySelectorAll('link[data-async-style]').forEach((link) => {
+        if (link.rel === 'stylesheet') return;
+        link.addEventListener('load', () => { link.rel = 'stylesheet'; }, { once: true });
+        if (link.sheet) link.rel = 'stylesheet';
+      });
+    }
+    asyncStyleSwap();
+  </script>
+</head>
+<body data-page="catalog">
+
+
+
+  <!-- One bar, no sidebar: the page is the fleet, the chrome stays out of its way. -->
+  <div class="main-content">
+    <header class="topbar">
+      <a href="/demo/" class="topbar-brand" aria-label="CashPilotClub home">
+      <svg width="20" height="20" viewBox="0 0 256 256" role="img" aria-label="CashPilotClub">
+        <defs>
+          <linearGradient id="cpSun" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#FFD54F"/>
+            <stop offset="40%" stop-color="#FF9800"/>
+            <stop offset="72%" stop-color="#E91E63"/>
+            <stop offset="100%" stop-color="#AB47BC"/>
+          </linearGradient>
+          <mask id="cpBands">
+            <rect width="256" height="256" fill="#fff"/>
+            <rect x="16" y="150" width="224" height="10" fill="#000"/>
+            <rect x="16" y="172" width="224" height="13" fill="#000"/>
+            <rect x="16" y="197" width="224" height="16" fill="#000"/>
+          </mask>
+        </defs>
+        <g transform="translate(128,128) scale(1.3333333) translate(-128,-132)">
+          <circle cx="128" cy="132" r="96" fill="url(#cpSun)" mask="url(#cpBands)"/>
+          <g transform="translate(130,112) rotate(-17) scale(1.85)" fill="#000010" opacity="0.65">
+            <path d="M37,1.2 C35.8,-1.8 32,-3.8 26,-3.9 L-22,-3.9 L-36.5,-4.8 L-37.6,-3.2 L-15,3.6 L24,3.8 C30.5,3.8 35,3 37,1.2 Z"/>
+            <path d="M-25,-3.9 L-31.8,-18.4 L-37.2,-18.6 L-36.4,-4.6 Z"/>
+            <path d="M-28.8,-18.6 L-42.5,-19.6 L-42.2,-17.6 L-31,-16.8 Z"/>
+            <path d="M-10,-7.2 L-23,-7.2 C-25.4,-7.2 -25.4,-1.8 -23,-1.8 L-10,-1.8 C-8.4,-1.8 -8.4,-7.2 -10,-7.2 Z"/>
+            <path d="M9,3 L-6,3.4 L-16.8,12.6 L-19.5,9.4 L-20.2,9.6 L-18.6,13.4 L-12.2,13.2 Z"/>
+          </g>
+        </g>
+      </svg>
+        <span>CashPilotClub</span>
+      </a>
+      <nav class="topnav" aria-label="Main">
+        <a href="/demo/" class="sidebar-link " data-key="d">Dashboard</a>
+        <a href="/demo/fleet/" class="sidebar-link " data-key="f">Fleet</a>
+        <a href="/demo/catalog/" class="sidebar-link active" data-key="c">Catalog</a>
+        
+        <!-- Only the owner can deploy (/api/deploy), so the others get no Add
+             button. They still reach the wizard's categories and sign-up links. -->
+        <a href="/download/" class="sidebar-link " data-key="a">Setup</a>
+        
+      </nav>
+      <div class="topbar-right">
+        
+        <div class="topbar-earnings" title="Total balance across every service">
+          <span id="topbar-total">&mdash;</span>
+          <select id="topbar-currency" class="topbar-currency-select" title="Display currency"></select>
+        </div>
+        <div class="topbar-notifications" id="topbar-notifications">
+          <button class="topbar-icon-btn topbar-notify-btn" id="notify-toggle" title="Collector alerts" aria-label="Collector alerts">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/>
+            </svg>
+            <span class="notify-badge" id="notify-badge" style="display:none;">0</span>
+          </button>
+          <div class="notify-dropdown" id="notify-dropdown">
+            <div class="notify-header">Collector alerts</div>
+            <div class="notify-list" id="notify-list"></div>
+          </div>
+        </div>
+        
+        <div class="topbar-avatar-wrap" id="avatar-wrap">
+          <button class="topbar-avatar" id="avatar-toggle" aria-label="User menu">G</button>
+          <div class="avatar-dropdown" id="avatar-dropdown">
+            <div class="avatar-dropdown-header">
+              <span class="avatar-dropdown-name">guest</span>
+              <span class="badge badge-viewer">viewer</span>
+            </div>
+            <div class="avatar-dropdown-divider"></div>
+            <!-- Every signed-in role picks its own theme, saved to its account. -->
+            <div class="avatar-theme" role="group" aria-label="Theme">
+              <span class="avatar-theme-title">Theme</span>
+              <div class="avatar-theme-options">
+                <button type="button" data-theme-choice="classic" aria-pressed="false"><span class="theme-swatch" data-swatch="classic" aria-hidden="true"></span>Classic night <span class="avatar-theme-default">(default)</span></button>
+                <button type="button" data-theme-choice="dark" aria-pressed="false"><span class="theme-swatch" data-swatch="dark" aria-hidden="true"></span>Dark</button>
+                <button type="button" data-theme-choice="light" aria-pressed="false"><span class="theme-swatch" data-swatch="light" aria-hidden="true"></span>Light</button>
+                <button type="button" data-theme-choice="sunrise" aria-pressed="false"><span class="theme-swatch" data-swatch="sunrise" aria-hidden="true"></span>Sunrise</button>
+                <button type="button" data-theme-choice="warm" aria-pressed="false"><span class="theme-swatch" data-swatch="warm" aria-hidden="true"></span>Warm</button>
+              </div>
+            </div>
+            <div class="avatar-dropdown-divider"></div>
+            
+<label class="lang-picker">
+  <span class="lang-picker-title">Language</span>
+  <select class="form-input lang-picker-select" data-lang-choice>
+    <option value="auto" selected>Automatic (browser language)</option>
+    <option value="en" lang="en" dir="ltr">English</option>
+    <option value="es" lang="es" dir="ltr">Español</option>
+    <option value="pt-BR" lang="pt-BR" dir="ltr">Português (Brasil)</option>
+    <option value="fr" lang="fr" dir="ltr">Français</option>
+    <option value="de" lang="de" dir="ltr">Deutsch</option>
+    <option value="it" lang="it" dir="ltr">Italiano</option>
+    <option value="nl" lang="nl" dir="ltr">Nederlands</option>
+    <option value="pl" lang="pl" dir="ltr">Polski</option>
+    <option value="ru" lang="ru" dir="ltr">Русский</option>
+    <option value="uk" lang="uk" dir="ltr">Українська</option>
+    <option value="tr" lang="tr" dir="ltr">Türkçe</option>
+    <option value="ar" lang="ar" dir="rtl">العربية</option>
+    <option value="hi" lang="hi" dir="ltr">हिन्दी</option>
+    <option value="id" lang="id" dir="ltr">Bahasa Indonesia</option>
+    <option value="vi" lang="vi" dir="ltr">Tiếng Việt</option>
+    <option value="th" lang="th" dir="ltr">ไทย</option>
+    <option value="fil" lang="fil" dir="ltr">Filipino</option>
+    <option value="zh-Hans" lang="zh-Hans" dir="ltr">中文（简体）</option>
+    <option value="ja" lang="ja" dir="ltr">日本語</option>
+    <option value="ko" lang="ko" dir="ltr">한국어</option>
+  </select>
+</label>
+            <div class="avatar-dropdown-divider"></div>
+            <button class="avatar-dropdown-item" id="change-password-btn" data-action="openChangePasswordModal">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+              Change password
+            </button>
+            <div class="avatar-dropdown-divider"></div>
+            <form method="post" action="/logout" style="display:contents">
+              <button type="submit" class="avatar-dropdown-item avatar-dropdown-logout">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                Sign out
+              </button>
+            </form>
+          </div>
+        </div>
+        
+      </div>
+    </header>
+
+    <!-- A newer release is available (CashPilot-w0ss). Hidden by default and
+         populated by CP.checkForUpdate(); it stays hidden when the check is off,
+         has not run, failed, or this build is not a release. Unknown is unknown,
+         never "up to date". -->
+    <div class="update-banner" id="update-banner" hidden>
+      <span id="update-banner-text"></span>
+      <a id="update-banner-link" href="#" target="_blank" rel="noopener noreferrer">Release notes</a>
+      <button type="button" id="update-banner-dismiss" aria-label="Dismiss">&times;</button>
+    </div>
+
+    <!-- Page content -->
+    <main class="page-content">
+      <div class="page-head">
+        <h1 class="page-title">Catalog</h1>
+        <div class="page-actions"></div>
+      </div>
+      
+<!-- Filter Bar -->
+<div class="filter-bar">
+  <div class="filter-tabs">
+    <button class="filter-tab active" data-category="all">All</button>
+    <button class="filter-tab" data-category="bandwidth">Bandwidth</button>
+    <button class="filter-tab" data-category="depin">DePIN</button>
+    <button class="filter-tab" data-category="storage">Storage</button>
+    <button class="filter-tab" data-category="compute">Compute</button>
+    <button class="filter-tab" data-category="mining">Mining</button>
+    <button class="filter-tab" data-category="sensors">Sensors</button>
+  </div>
+  <div class="search-box">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+    </svg>
+    <input class="form-input" type="search" id="catalog-search" placeholder="Search services" aria-keyshortcuts="/">
+    <kbd class="search-kbd">/</kbd>
+  </div>
+</div>
+
+<!-- The user's own services, added from an image reference (filled by CP.loadCustomServices) -->
+<div class="custom-services" id="custom-services"></div>
+
+<!-- Service Grid -->
+<div class="catalog-list table-scroll" id="catalog-grid">
+  <div class="loading-line"><div class="spinner"></div> Loading the catalog</div>
+</div>
+<p class="referral-note">Visit and Sign Up links may be referral links: the maintainer may earn a commission, at no extra cost to you.</p>
+
+    </main>
+    <footer class="page-foot">
+      <span class="sidebar-footer-version">CashPilotClub demo</span>
+      <a href="https://github.com/GeiserX/CashPilot" target="_blank" rel="noopener">Source</a>
+      <a href="https://github.com/GeiserX/CashPilot/issues" target="_blank" rel="noopener">Report a problem</a>
+      <a href="https://geiserx.github.io/CashPilot/tools/" target="_blank" rel="noopener">Tools &amp; discounts</a>
+    </footer>
+  </div>
+
+  <!-- Logs Modal (global) -->
+  <div class="modal-overlay" id="logs-modal">
+    <div class="modal modal-xl">
+      <div class="modal-header">
+        <h3 class="modal-title" id="logs-modal-title">Logs</h3>
+        <div class="modal-header-actions">
+          <button class="btn btn-ghost btn-sm" id="log-wrap-toggle" data-action="toggleLogWrap" aria-pressed="false" title="Wrap long lines">Wrap lines</button>
+          <button class="modal-close" data-action="closeModal" data-a1="logs-modal" data-then="stopLogPolling" aria-label="Close">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="log-viewer log-viewer-modal" id="log-content">(no logs)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Service Detail Modal (global) -->
+  <div class="modal-overlay" id="service-detail-modal">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3 class="modal-title" id="service-detail-title">Service</h3>
+        <button class="modal-close" data-action="closeModal" data-a1="service-detail-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="service-detail-body">
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Service Editor (global: opened from the catalog and from a service's detail) -->
+  <div class="modal-overlay" id="custom-service-modal">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3 class="modal-title" id="custom-service-title">Custom service</h3>
+        <button class="modal-close" data-action="closeModal" data-a1="custom-service-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="custom-service-body">
+      </div>
+    </div>
+  </div>
+
+  
+  <!-- Change Password Modal (global) -->
+  <div class="modal-overlay" id="password-modal">
+    <div class="modal modal-sm">
+      <div class="modal-header">
+        <h3 class="modal-title">Change password</h3>
+        <button class="modal-close" data-action="closeModal" data-a1="password-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label class="form-label" for="chpw-current">Current password</label>
+          <input class="form-input" type="password" id="chpw-current" autocomplete="current-password" placeholder="Enter current password">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="chpw-new">New password</label>
+          <input class="form-input" type="password" id="chpw-new" autocomplete="new-password" placeholder="At least 10 characters">
+          <div class="form-hint">Use at least 10 characters.</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="chpw-confirm">Confirm new password</label>
+          <input class="form-input" type="password" id="chpw-confirm" autocomplete="new-password" placeholder="Re-enter new password">
+        </div>
+        <div id="chpw-error" class="form-error" style="display:none;"></div>
+        <div class="modal-actions modal-actions-end">
+          <button class="btn btn-ghost" data-action="closeModal" data-a1="password-modal">Cancel</button>
+          <button class="btn btn-primary" id="pwd-submit" data-action="submitPasswordChange">Change password</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- A wallet seed phrase, shown once after a deploy made it, or on the owner's Reveal (app/wallet_seed.py). -->
+  <div class="modal-overlay" id="wallet-modal">
+    <div class="modal modal-sm" role="dialog" aria-modal="true" aria-labelledby="wallet-modal-title">
+      <div class="modal-header">
+        <h3 class="modal-title" id="wallet-modal-title">Your new wallet</h3>
+        <button class="modal-close" data-action="closeModal" data-a1="wallet-modal" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="wallet-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Password step-up (app/step_up.py): asked before an action that can take a wallet or identity. -->
+  <div class="modal-overlay" id="stepup-modal">
+    <div class="modal modal-sm" role="dialog" aria-modal="true" aria-labelledby="stepup-title">
+      <div class="modal-header">
+        <h3 class="modal-title" id="stepup-title">Confirm with your password</h3>
+        <button class="modal-close" id="stepup-close" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="stepup-message"></p>
+        <div class="form-group">
+          <label class="form-label" for="stepup-password">Password</label>
+          <input class="form-input" type="password" id="stepup-password" autocomplete="current-password">
+        </div>
+        <div class="modal-actions modal-actions-end">
+          <button class="btn btn-ghost" id="stepup-cancel">Cancel</button>
+          <button class="btn btn-primary" id="stepup-submit">Confirm</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+  
+  <script nonce="Otsj5k6v9-OLgWXdntDk_Q">window._userRole = 'viewer';</script>
+  
+  <script async src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js" integrity="sha384-T/4KgSWuZEPozpPz7rnnp/5lDSnpY1VPJCojf1S81uTHS1E38qgLfMgVsAeRCWc4" crossorigin="anonymous"></script>
+  <script src="/demo/i18n/en.js"></script>
+  <script src="/demo/static/js/i18n.js"></script>
+  <script src="/demo/static/js/app.js"></script>
+  
+  <script src="/demo/static/js/delegate.js"></script>
+</body>
+</html>

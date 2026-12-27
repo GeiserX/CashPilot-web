@@ -1,0 +1,93 @@
+---
+// /screens/<key>/: one screen from "A look inside" on the home page, whole.
+// The bare 2880 px image opens fitted to a phone's width, smaller than the
+// crop on the home page. Here a wide screen keeps at least --min of width and
+// scrolls sideways, and the image links to the full-size file.
+import { getImage } from "astro:assets";
+import Base from "../../../layouts/Base.astro";
+import Icon from "../../../components/Icon.astro";
+import { AVAILABLE, localeFromPath, useT } from "../../../i18n";
+import { TOUR_SCREENS, type TourScreen } from "../../../lib/tour";
+
+export function getStaticPaths() {
+  return AVAILABLE.flatMap((l) => Object.keys(TOUR_SCREENS).map((shot) => ({ params: { locale: l.path || undefined, shot } })));
+}
+
+const t = useT(localeFromPath(Astro.params.locale));
+const key = Astro.params.shot as TourScreen;
+const img = TOUR_SCREENS[key];
+const full = (await getImage({ src: img, format: "webp" })).src;
+// The Android screen is a phone screen: it fits a phone as it is.
+const tall = img.height > img.width;
+const title = t(`home.tour.${key}.title`);
+---
+<Base t={t} route={`/screens/${key}/`} title={title} description={t(`home.tour.${key}.text`)} noindex>
+  <section class="page-hero">
+    <div class="container">
+      <p class="screen__back">
+        <a href={`${t.href("/")}#tour-title`}><Icon name="arrow" /> {t("home.tour.title")}</a>
+      </p>
+      <h1>{title}</h1>
+      <p>{t(`home.tour.${key}.text`)}</p>
+    </div>
+  </section>
+  <div class="container screen">
+    {!tall && <p class="screen__hint">{t("home.tour.screenHint")}</p>}
+    <div class:list={["screen__scroll", { "screen__scroll--tall": tall }]} tabindex="0" role="region" aria-label={title}>
+      <a href={full}>
+        <img src={full} width={img.width} height={img.height} alt={t(`home.tour.${key}.alt`)} decoding="async" />
+      </a>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .screen {
+    --min: 960px;
+    padding-bottom: var(--section);
+  }
+  .screen__back {
+    margin-bottom: 0.75rem;
+    font-size: 0.9375rem;
+  }
+  .screen__back a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .screen__back :global(.icon) {
+    width: 1rem;
+    height: 1rem;
+    transform: scaleX(-1);
+  }
+  :global([dir="rtl"]) .screen__back :global(.icon) {
+    transform: none;
+  }
+  .screen__hint {
+    margin: 0 0 0.75rem;
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+  .screen__scroll {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .screen__scroll img {
+    display: block;
+    width: max(100%, var(--min));
+    max-width: none;
+    height: auto;
+  }
+  .screen__scroll--tall img {
+    width: min(100%, 420px);
+    margin-inline: auto;
+  }
+  /* Wide enough to show the whole screen without scrolling: no hint needed. */
+  @media (min-width: 1040px) {
+    .screen__hint {
+      display: none;
+    }
+  }
+</style>

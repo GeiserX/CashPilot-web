@@ -1,0 +1,86 @@
+{
+  "88f817c25848": {
+    "en": "Decentralized compute marketplace - GLM tokens via Yagna agent",
+    "text": "Mercado de computación descentralizado: tokens GLM mediante el agente Yagna"
+  },
+  "46b5e953836b": {
+    "en": "Golem Network is a decentralized compute marketplace where you share CPU and GPU resources in exchange for GLM tokens. Providers run the Yagna agent which manages workload execution in sandboxed environments. One of the oldest decentralized compute projects (founded 2016). Supports CPU tasks, GPU rendering, and general-purpose compute. Payments via Polygon L2.",
+    "text": "Golem Network es un mercado de computación descentralizado en el que compartes recursos de CPU y GPU a cambio de tokens GLM. Los proveedores ejecutan el agente Yagna, que gestiona la ejecución de las cargas de trabajo en entornos aislados. Es uno de los proyectos de computación descentralizada más antiguos (fundado en 2016). Admite tareas de CPU, renderizado por GPU y computación de uso general. Pagos mediante la L2 Polygon."
+  },
+  "1036d0c453bb": {
+    "en": "Per task completion",
+    "text": "Al completar cada tarea"
+  },
+  "79497f60d42b": {
+    "en": "Golem pays only in GLM. It documents payments on Polygon and Ethereum.",
+    "text": "Golem solo paga en GLM. Documenta pagos en Polygon y Ethereum."
+  },
+  "37a4dfb0b5dc": {
+    "en": "Customers submit workloads to a public network that anyone can join.",
+    "text": "Los clientes envían cargas de trabajo a una red pública a la que cualquiera puede unirse."
+  },
+  "b7bc33aa66fb": {
+    "en": "Golem retired its legacy Clay platform and moved to a new mainnet with a new token.",
+    "text": "Golem retiró su antigua plataforma Clay y pasó a una nueva red principal (mainnet) con un nuevo token."
+  },
+  "bcacb899db4f": {
+    "en": "The provider agent, yagna, is open source under the GPL-3.0.",
+    "text": "El agente del proveedor, yagna, es de código abierto bajo la GPL-3.0."
+  },
+  "46c47cc22b05": {
+    "en": "No account: you set a payout wallet in the provider setup.",
+    "text": "Sin cuenta: indicas una cartera de cobro en la configuración del proveedor."
+  },
+  "c2cf7bd5f171": {
+    "en": "The network has run for about ten years.",
+    "text": "La red lleva funcionando unos diez años."
+  },
+  "bae79b651923": {
+    "en": "Golem's privacy policy names the operator, Golem Factory GmbH in Zug, Switzerland.",
+    "text": "La política de privacidad de Golem nombra al operador, Golem Factory GmbH, con sede en Zug (Suiza)."
+  },
+  "3adb7cb75c99": {
+    "en": "Golem recommends Docker for running a provider and publishes its own provider image.",
+    "text": "Golem recomienda Docker para ejecutar un proveedor y publica su propia imagen de proveedor."
+  },
+  "196a3ce04457": {
+    "en": "Payments are on-chain per task; we have no provider of our own to report.",
+    "text": "Los pagos se hacen en cadena por tarea; no tenemos un proveedor propio del que informar."
+  },
+  "57506c7d6396": {
+    "en": "Golem jobs pay in GLM on Polygon or Ethereum.",
+    "text": "Los trabajos de Golem pagan en GLM en Polygon o Ethereum."
+  },
+  "37dec5a09dc1": {
+    "en": "There is no account to ban.",
+    "text": "No hay ninguna cuenta que bloquear."
+  },
+  "22998def29f3": {
+    "en": "CashPilot does not run Golem. Operators set up their own provider node.",
+    "text": "CashPilotClub no ejecuta Golem. Los operadores instalan su propio nodo de proveedor."
+  },
+  "e3d2e3d7202f": {
+    "en": "Golem explains how customers send workloads to providers. The public network is open to anyone.",
+    "text": "Golem explica cómo envían los clientes las cargas de trabajo a los proveedores. La red pública está abierta a cualquiera."
+  },
+  "0b4c7ea4fd52": {
+    "en": "Open-source provider agent, yagna (GPL-3.0)",
+    "text": "Agente de proveedor de código abierto, yagna (GPL-3.0)"
+  },
+  "6f8340e2d002": {
+    "en": "No account, just a payout wallet",
+    "text": "Sin cuenta, solo una cartera de cobro"
+  },
+  "aca6fbdd7974": {
+    "en": "Golem offers community and direct support. We did not verify how consistently it answers provider questions.",
+    "text": "Golem ofrece soporte de la comunidad y soporte directo. No verificamos con qué regularidad responde a las preguntas de los proveedores."
+  },
+  "cbd0af77edf9": {
+    "en": "Golem publishes provider earnings and a guide to setting prices. We did not verify typical earnings for a home node.",
+    "text": "Golem publica las ganancias de los proveedores y una guía para fijar precios. No verificamos las ganancias habituales de un nodo doméstico."
+  },
+  "facce9c20eeb": {
+    "en": "Golem Factory GmbH operates the network. Golem relaunched it as Yagna in 2021 and migrated its token.",
+    "text": "Golem Factory GmbH opera la red. Golem la relanzó como Yagna en 2021 y migró su token."
+  }
+}

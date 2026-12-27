@@ -21,6 +21,7 @@ reviews:
     - "!.astro/**"
     - "!bun.lock"
     - "!src/data/snapshot.json"
+    - "!public/demo/api.json"
     - "!screenshots/**"
   tools:
     gitleaks:

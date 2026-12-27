@@ -11,7 +11,8 @@
     "github": "GitHub",
     "download": "Descargar",
     "main": "Principal",
-    "stars": "estrellas"
+    "stars": "estrellas",
+    "security": "Seguridad"
   },
   "lang": {
     "label": "Idioma",
@@ -88,6 +89,7 @@
     "categories": {
       "title": "{count} servicios en {groups} grupos",
       "count": "{count} servicios",
+      "countOne": "{count} servicio",
       "bandwidth": {
         "name": "Compartir ancho de banda",
         "text": "Comparte el ancho de banda de internet que no usas con empresas de datos y de proxies."
@@ -106,7 +108,7 @@
       },
       "mining": {
         "name": "Minería",
-        "text": "Mina con tu CPU o tu GPU, y consulta los mineros ASIC de tu red. En beta."
+        "text": "Mina con tu CPU o tu GPU, y consulta los mineros ASIC de tu red."
       },
       "sensors": {
         "name": "Sensores",
@@ -120,21 +122,20 @@
     "tour": {
       "demo": {
         "title": "Guía del primer inicio",
-        "lead": "Un vídeo sin sonido que muestra una instalación nueva de CashPilotClub con datos de prueba.",
-        "transcript": "Leer la guía",
+        "lead": "Un vídeo que muestra una instalación nueva de CashPilotClub con datos de prueba.",
         "steps": {
           "welcome": "Abre CashPilotClub después de instalarlo e inicia el asistente de bienvenida.",
           "account": "Crea la cuenta del propietario con el código de configuración de un solo uso que aparece en los registros del servidor.",
-          "providers": "Revisa los registros opcionales en proveedores y continúa.",
           "services": "Abre «Añadir servicios» y elige las categorías que quieres configurar."
         }
       },
       "title": "Un vistazo por dentro",
       "lead": "Pantallas reales de las apps, con datos de demostración. Selecciona una pantalla para verla entera.",
+      "screenHint": "Desplázate hacia los lados para ver la pantalla entera. Elige la imagen para abrir el archivo a tamaño completo.",
       "fleet": {
         "title": "Flota",
         "text": "Cada máquina, su sistema y cuándo informó por última vez. Una máquina que deja de informar se pone en rojo.",
-        "alt": "La página Flota: cinco máquinas con su sistema, su versión y cuándo informó cada una por última vez. Una máquina está desconectada."
+        "alt": "La página Flota: tres máquinas con su sistema, su versión, cuándo informó cada una por última vez y las capas de seguridad que usa cada una."
       },
       "catalog": {
         "title": "Catálogo",
@@ -195,7 +196,7 @@
       },
       "stop": {
         "title": "Para lo que quieras, cuando quieras",
-        "text": "Con un clic paras o eliminas un servicio. Una guía explica cómo desinstalar CashPilotClub por completo."
+        "text": "Con un clic paras o eliminas un servicio. Una <a href=\"{uninstallUrl}\">guía</a> explica cómo desinstalar CashPilotClub por completo."
       },
       "ratings": "Cada proveedor recibe una nota de la A a la F con las mismas diez preguntas, y cada respuesta enlaza a su fuente.",
       "ratingsLink": "Ver las notas de los proveedores"
@@ -272,7 +273,6 @@
         "gplReadme": "Archivo GPL-3.0, pero el README prohíbe copias modificadas",
         "estimates": "No, solo estimaciones",
         "claimed": "Lo afirma, en código cerrado",
-        "betaMining": "Sí, minería en beta",
         "lanReachable": "No, tu red sigue accesible",
         "partly": "En parte",
         "igmGuard": "Sí, en instalaciones nuevas desde 3.0.0-beta.10",
@@ -367,7 +367,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Servidor"
+        "hint": "Servidor o Raspberry Pi"
       }
     },
     "runtime": "Los servicios funcionan en contenedores. La app funciona con Docker o Podman, y su asistente de instalación te ayuda a instalar Docker si no lo tienes.",
@@ -391,7 +391,7 @@
       "type": "Archivo zip",
       "arch": "Apple silicon (M1 y posteriores).",
       "minimum": "Necesita macOS 12 Monterey o posterior.",
-      "requires": "Firmado y notarizado por Apple. Descomprímelo y abre cashpilot-desktop.app.",
+      "requires": "Firmada con el Apple Developer ID del autor y notarizada por Apple. Descomprímela y abre cashpilot-desktop.app.",
       "intel": "¿Tienes un Mac con Intel? No hay versión para Intel de la app de escritorio. <a href=\"{dockerUrl}\">Ejecuta el servidor con Docker</a> en su lugar.",
       "verify": "En Terminal:"
     },
@@ -415,7 +415,16 @@
       "what": "La app de Android vigila las apps que generan ingresos en tu móvil e informa de su estado a tu servidor de CashPilotClub o a tu app de escritorio. Necesita uno de los dos para informar.",
       "qr": "Escanéalo con el móvil para descargar el APK.",
       "qrAlt": "Código QR con el enlace de descarga del APK de Android",
-      "stores": "No está en Google Play. F-Droid: próximamente."
+      "stores": "F-Droid: próximamente.",
+      "test": {
+        "title": "Ayúdanos a probar la app en Google Play",
+        "lead": "Necesitamos tu ayuda. Google solo nos deja publicar la app cuando 12 personas llevan 14 días seguidos en la prueba. Usa la misma cuenta de Google en los tres pasos: la que usas en Play Store.",
+        "step1": "Únete al <a href=\"{group}\">grupo de testers</a>.",
+        "step2": "Abre la <a href=\"{test}\">página de la prueba</a> y hazte tester.",
+        "step3": "Instala la app desde <a href=\"{store}\">Google Play</a>. Este enlace solo funciona después de los pasos 1 y 2.",
+        "stay": "Quédate en la prueba y mantén la app instalada al menos 14 días. Si algo falla, cuéntanoslo en los <a href=\"{issues}\">issues de GitHub</a>.",
+        "differs": "La versión de Google Play se instala junto a la de GitHub como una app independiente. Vigila 10 apps que generan ingresos; la de GitHub vigila 19."
+      }
     },
     "docker": {
       "metaTitle": "Instala CashPilotClub en tu servidor con Docker",
@@ -425,6 +434,7 @@
       "step1": "Descarga el archivo compose y arranca CashPilotClub:",
       "step2": "Muestra el token de configuración:",
       "step3": "Abre {url} e introduce el token. El asistente de configuración hace el resto.",
+      "headless": "En un servidor o una Pi sin pantalla, el panel solo escucha en esa máquina. Ejecuta primero {cmd} en tu propio ordenador, como muestra la <a href=\"{url}\">guía</a>. Sustituye {host} por tu nombre de usuario SSH y la dirección de tu servidor.",
       "viewSource": "Descarga el archivo compose para leerlo antes de ejecutarlo",
       "images": "El archivo compose fija las imágenes {ui} y {worker}.",
       "guide": "Guía completa: primeros pasos"
@@ -463,6 +473,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Ejecuta los comandos de Docker de arriba en Raspberry Pi OS de 64 bits.",
+          "prereq": "Primero instala Docker con el plugin de Compose, como explican los <a href=\"{url}\">requisitos previos</a>.",
           "skills": "Uso básico de la terminal",
           "tools": "Una Pi 3, 4 o 5 con Docker"
         },
@@ -470,7 +481,7 @@
           "title": "Varias máquinas",
           "text": "Ejecuta un panel y un worker en cada máquina. Todas las cifras se muestran por máquina.",
           "skills": "Docker Compose y tu red doméstica",
-          "tools": "Dos o más máquinas con Docker"
+          "tools": "Una máquina con Docker para el panel, y Docker o la app de escritorio en cada una de las demás"
         }
       }
     },
@@ -508,7 +519,8 @@
         "title": "Integración con Home Assistant",
         "text": "Muestra tus ganancias y servicios de CashPilotClub en Home Assistant."
       }
-    }
+    },
+    "signingPolicy": "La <a href=\"{policyUrl}\">política de firma de código</a> explica qué compilaciones se firman y cómo."
   },
   "hardware": {
     "title": "Hardware para CashPilotClub",
@@ -544,7 +556,7 @@
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Un Deeper Connect es un router que gana en la Deeper Network. Primero compras el dispositivo, por unos $200 a $500. CashPilotClub no lo ejecuta ni lo lee. El catálogo de CashPilotClub prevé que gane de {low} a {high} al mes, pagados en {token}, un token cuyo precio puede bajar. Las recompensas también dependen de una puntuación de crédito que crece despacio. Puede que nunca llegue a pagarse solo."
+        "text": "Un Deeper Connect es un router que gana en la Deeper Network. Primero compras el dispositivo, por unos $200 a $500. CashPilotClub no lo ejecuta ni lo lee. Paga en {token}, un token cuyo precio puede bajar. Las recompensas también dependen de una puntuación de crédito que crece despacio. Puede que nunca llegue a pagarse solo."
       },
       "devices": {
         "title": "Dispositivos para otras redes",
@@ -555,7 +567,7 @@
     "deeperDisclosure": "Si compras a través de este enlace, Deeper le paga una comisión al proyecto. Esto no aumenta tu precio.",
     "how": {
       "title": "Cómo elegimos los enlaces a tiendas",
-      "p1": "Cada enlace a una tienda lleva a la página de la propia tienda, y las tiendas aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con una tienda, su enlace indica \"Enlace remunerado\", y al lado hay un enlace directo sin el código. Ambos abren la misma página. Un enlace a un servicio del catálogo de CashPilotClub, como Deeper Network, siempre lleva el código de referido del proyecto. La comisión no cambia tu precio, el orden ni lo que dice esta página."
+      "p1": "Cada enlace a una tienda lleva a la página de la propia tienda, y las tiendas aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con una tienda, su enlace lleva ese código e indica \"Enlace remunerado\". Un enlace a un servicio del catálogo de CashPilotClub, como Deeper Network, siempre lleva el código de referido del proyecto. La comisión no cambia tu precio, el orden ni lo que dice esta página."
     }
   },
   "vps": {
@@ -597,7 +609,7 @@
     },
     "how": {
       "title": "Cómo elegimos los enlaces de hosting",
-      "p1": "Cada enlace de hosting lleva a la página del propio proveedor de hosting. El orden se basa en la facturación y el precio, como indica la tabla. Cuando el proyecto tiene un código de afiliado con un proveedor de hosting, su enlace dice \"Enlace remunerado\", y al lado hay un enlace directo sin el código. La comisión no cambia tu precio, el orden ni lo que dice esta página."
+      "p1": "Cada enlace de hosting lleva a la página del propio proveedor de hosting. El orden se basa en la facturación y el precio, como indica la tabla. Cuando el proyecto tiene un código de afiliado con un proveedor de hosting, su enlace lleva ese código e indica \"Enlace remunerado\". La comisión no cambia tu precio, el orden ni lo que dice esta página."
     }
   },
   "cashOut": {
@@ -645,7 +657,7 @@
     },
     "how": {
       "title": "Cómo elegimos los enlaces de plataformas",
-      "p1": "Cada plataforma enlaza a su propia web, y las plataformas aparecen por orden alfabético. Cuando el proyecto tiene un código de afiliado con una plataforma, su enlace dice \"Enlace remunerado\", y al lado hay un enlace directo sin el código. La comisión no cambia qué plataformas aparecen, el orden ni lo que dice esta página."
+      "p1": "Cada plataforma enlaza a su propia web, y las plataformas aparecen por orden alfabético. Cuando el proyecto tiene un código de afiliado con una plataforma, su enlace lleva ese código e indica \"Enlace remunerado\". La comisión no cambia qué plataformas aparecen, el orden ni lo que dice esta página."
     }
   },
   "referrals": {
@@ -766,7 +778,8 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot ahora se llama CashPilotClub.",
-    "botnet": "¿Es esto una botnet?"
+    "botnet": "¿Es esto una botnet?",
+    "security": "Seguridad"
   },
   "categories": {
     "bandwidth": "Compartir ancho de banda",
@@ -787,7 +800,6 @@
   },
   "paid": {
     "label": "Enlace remunerado",
-    "direct": "enlace directo",
     "amazonNotice": "Como Afiliado de Amazon, obtengo ingresos por las compras que cumplen los requisitos aplicables.",
     "packetstreamNotice": "Gano una comisión si te registras en PacketStream con este enlace. No sube tu precio."
   },
@@ -818,16 +830,16 @@
     },
     "how": {
       "title": "Cómo elegimos los enlaces",
-      "p1": "Las herramientas y las billeteras de hardware aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con un vendedor, su enlace indica \"Enlace remunerado\", y a su lado hay un enlace directo sin el código. La comisión no cambia tu precio, el orden ni lo que dice esta página."
+      "p1": "Las herramientas y las billeteras de hardware aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con un vendedor, su enlace lleva ese código e indica \"Enlace remunerado\". La comisión no cambia tu precio, el orden ni lo que dice esta página."
     }
   },
   "pulse": {
     "title": "Pulso de proveedores",
     "metaTitle": "Pulso de proveedores: ¿sigue pagando?",
-    "description": "Estado de verificación de pagos, activos de pago y fechas de revisión de cada proveedor activo del catálogo de CashPilotClub.",
-    "lead": "¿Sigue pagando un proveedor? Esta página muestra el estado de verificación de pagos, los tipos de activo de pago y las fechas de revisión del catálogo de CashPilotClub. Aquí no se publican cifras privadas de ganancias ni importes en dólares.",
+    "description": "Calificaciones de pagos, recibos fechados del proyecto, activos de pago y fechas de revisión de cada proveedor activo del catálogo de CashPilotClub.",
+    "lead": "¿Sigue pagando un proveedor? Esta página muestra la calificación de pagos de cada proveedor en el catálogo de CashPilotClub, si el proyecto tiene un recibo fechado suyo, los tipos de activo de pago y las fechas de revisión. Aquí no se publican cifras privadas de ganancias ni importes en dólares.",
     "scope": {
-      "projectPayout": "Un pago verificado a CashPilotClub significa que el proyecto ha confirmado la recepción de al menos un pago del proveedor.",
+      "projectPayout": "«Pago a CashPilotClub» es una columna aparte. «Recibido» significa que el proyecto ha publicado una fecha de recepción confirmada. «Sin recibo fechado» significa que no figura ninguna fecha así, aunque el proyecto haya informado de liquidaciones automáticas. La calificación de pagos puede basarse en informes de usuarios, así que un proveedor puede mostrar «Los pagos llegan» sin un recibo fechado.",
       "title": "Qué muestra esta tabla",
       "p1": "Cada fila muestra la calificación de pagos del catálogo, el activo o método de pago y la fecha de la última revisión. Los ingresos varían mucho según el país y la conexión, y nunca se presentan como resultados típicos.",
       "p2": "Los veredictos de estado siguen el <a href=\"{ratingsUrl}\">método de calificación</a> publicado. ¿Tienes una confirmación de pago reciente o un pago no recibido que reportar? Compártelo en <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -836,20 +848,20 @@
       "label": "Resumen del estado de los pagos"
     },
     "status": {
-      "good": "Pagos verificados",
+      "good": "Los pagos llegan",
       "fair": "Retrasos reportados",
       "poor": "Problemas reportados",
       "unknown": "Sin verificar"
     },
     "projectPayout": {
       "verified": "Recibido",
-      "unconfirmed": "Sin registro"
+      "unconfirmed": "Sin recibo fechado"
     },
     "table": {
       "projectPayout": "Pago a CashPilotClub",
-      "caption": "Estado de verificación de pagos de los proveedores activos de CashPilotClub",
+      "caption": "Calificaciones de pagos y recibos fechados del proyecto para los proveedores activos de CashPilotClub",
       "provider": "Proveedor",
-      "status": "Estado del pago",
+      "status": "Calificación de pagos",
       "asset": "Activo / método de pago",
       "checked": "Última revisión",
       "links": "Enlaces",
@@ -891,7 +903,7 @@
     },
     "how": {
       "title": "Cómo elegimos los enlaces de proveedores",
-      "p1": "Los proveedores de proxies aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con un proveedor, su enlace indica \"Enlace pagado\" y, a su lado, hay un enlace directo sin el código. La comisión no cambia tu precio, el orden ni lo que dice esta página."
+      "p1": "Los proveedores de proxies aparecen en orden alfabético. Cuando el proyecto tiene un código de afiliado con un proveedor, su enlace lleva ese código e indica \"Enlace remunerado\". La comisión no cambia tu precio, el orden ni lo que dice esta página."
     }
   },
   "botnet": {
@@ -956,12 +968,404 @@
         "fence": "Deja el aislamiento activado. En una instalación actualizada, actívalo desde la página de la flota.",
         "separate": "Ejecuta las apps en una máquina sin nada privado, y nunca en una red de trabajo.",
         "watch": "Vigila tu conexión. Si tu IP acaba en listas de bloqueo o tu proveedor se queja, para las apps de ancho de banda.",
+        "speed": "Las apps de ancho de banda pueden ralentizar tu conexión, porque usan parte de tu subida y tu bajada. La respuesta a <a href=\"{slowUrl}\">¿Va a ralentizar mi conexión a internet?</a> explica cómo ver qué consume más y pararlo.",
         "stop": "Para cada app desde el panel. <code>docker compose down</code> solo para CashPilotClub, y las apps que desplegó siguen funcionando."
       }
     },
     "report": {
       "title": "¿Has encontrado un problema?",
       "p1": "Si encuentras un fallo de seguridad en CashPilotClub, avísanos en privado con un <a href=\"{advisoryUrl}\">aviso de seguridad de GitHub</a>. Para preguntas, usa <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+    }
+  },
+  "security": {
+    "metaTitle": "Seguridad",
+    "description": "Cómo CashPilotClub aísla, endurece y fija por digest las apps de terceros para ganar dinero, y firma sus propias imágenes: con código, pruebas, límites honestos y comparativa.",
+    "hero": {
+      "pill": "Aislado, fijado por digest, firmado y de código abierto",
+      "title": "Los earners son apps cerradas de desconocidos. CashPilotClub los ejecuta como si fueran hostiles.",
+      "lead": "Código abierto, GPL-3.0. Cada control por defecto de abajo enlaza al código y a la prueba que lo garantizan."
+    },
+    "demo": {
+      "title": "El mismo contenedor hostil, dos configuraciones",
+      "lead": "Un contenedor de prueba inofensivo se comporta como un earner hostil. Mira qué alcanza con los valores por defecto de CashPilotClub y con una pila típica.",
+      "rerun": "Ejecútalo tú mismo"
+    },
+    "defaults": {
+      "title": "Qué viene activo desde el primer arranque",
+      "lead": "Todos los controles siguientes están activos en una instalación nueva de Docker Compose sin cambios. Cada tarjeta enlaza al código y a la prueba que lo exige.",
+      "howWeTest": "Cómo lo probamos",
+      "lastVerified": "Verificado el {date}",
+      "socket_proxy": {
+        "title": "Proxy del socket y sin modo privilegiado",
+        "body": "En la instalación con Docker Compose, el worker nunca toca el socket directo de Docker. En 3.7.x, un proxy sockguard fijado por digest filtra cada llamada a la API. Rechaza contenedores privilegiados, los namespaces PID, IPC, de usuario y de cgroup del host, y las carpetas del host que no estén en una lista exacta.",
+        "scope": "Alcance: Docker Compose (y las instalaciones nuevas de Unraid con la plantilla con proxy). No TrueNAS, no Cosmos, no el PR de CasaOS ni las instalaciones de Unraid anteriores a la plantilla con proxy.",
+        "test": "CI comprueba la política del proxy de cada archivo compose frente al catálogo y demuestra que cada comprobación de la política puede fallar. Las pruebas de la API del worker comprueban que una especificación de despliegue privilegiada recibe un 403.",
+        "extra": "La API del worker rechaza contenedores privilegiados",
+        "applies": "Docker Compose e instalaciones nuevas de Unraid"
+      },
+      "lan_fence": {
+        "title": "Valla LAN en instalaciones nuevas",
+        "body": "Las instalaciones nuevas aíslan los earners de tu LAN, tu tailnet y los metadatos de la nube. Una tabla de cortafuegos (nftables, o iptables si falta nft) descarta RFC1918, CGNAT/tailnet, metadatos link-local y el propio host.",
+        "scope": "Alcance: instalaciones nuevas con Docker. Una instalación actualizada cuyos earners están en el bridge por defecto de Docker sigue sin valla hasta que activas el aislamiento desde la página Fleet. Un earner que esté parado en ese momento sigue sin valla hasta que la vuelvas a desplegar. Podman y las apps que no usan Docker no tienen valla.",
+        "test": "Prueba la valla tú mismo desde el panel. Las pruebas automáticas verifican las reglas del cortafuegos y el modo de instalación nueva.",
+        "extra": "Prueba la valla tú mismo desde el panel",
+        "applies": "Instalaciones nuevas de Docker"
+      },
+      "min_capabilities": {
+        "title": "Capacidades mínimas y endurecimiento",
+        "body": "Cada earner pierde todas las capacidades de Linux salvo las que necesita su entrada del catálogo, y recibe no-new-privileges y un límite de procesos.",
+        "scope": "Alcance: siempre activo en cada contenedor earner desplegado, sin interruptor de apagado.",
+        "test": "Las pruebas del worker comprueban que cada despliegue fija cap_drop ALL, no-new-privileges, privileged=False y un límite de pids, y que no se puede pedir el modo privilegiado a la función de despliegue.",
+        "applies": "Cada earner desplegado"
+      },
+      "digest_pinning": {
+        "title": "Imágenes fijadas por digest",
+        "body": "Cada imagen de earner desplegable del catálogo está fijada por su digest sha256, así que nadie puede cambiar la compilación que hay detrás de una etiqueta.",
+        "scope": "Alcance: imágenes del catálogo. Las imágenes personalizadas que añadas se endurecen, pero no las fijamos por digest.",
+        "test": "CI falla si alguna imagen activa o beta del catálogo no tiene un digest @sha256.",
+        "applies": "Cada imagen del catálogo"
+      },
+      "encrypted_logins": {
+        "title": "Credenciales cifradas en tu disco",
+        "body": "Las credenciales de proveedores se cifran en reposo con Fernet en la base de datos de la UI. Puedes mover la clave fuera de la carpeta de datos con CASHPILOT_ENCRYPTION_KEY_FILE.",
+        "scope": "Alcance: credenciales guardadas en disco. Sacar las contraseñas de los earners de docker inspect es opcional con CASHPILOT_EARNER_SECRETS=file en los servicios del catálogo compatibles, y los servicios personalizados siempre las mantienen en el entorno del contenedor.",
+        "test": "Las pruebas verifican la persistencia de la clave, permisos privados, prioridad de clave externa y rechazo al arrancar con clave incorrecta.",
+        "applies": "Cada credencial guardada"
+      },
+      "ports": "Panel en loopback por defecto en Docker Compose. Unraid publica 8080, 8081 y 8443.",
+      "on": "Activo por defecto",
+      "ci": "Exigido por CI",
+      "details": "Alcance, pruebas y código"
+    },
+    "layers": {
+      "title": "Capas opcionales que puedes añadir",
+      "lead": "Añade una segunda barrera donde la quieras: alrededor de la máquina, de cada earner, de su tráfico o de tus credenciales. Todas las capas son opcionales.",
+      "gvisor": {
+        "title": "gVisor (kernel en espacio de usuario por earner)",
+        "body": "Ejecuta un earner sobre el kernel propio de gVisor en espacio de usuario, así que sus llamadas al sistema se topan con gVisor antes que con el kernel de tu host. La página Fleet te da un comando para instalarlo y otro para quitarlo, y comprueba que funciona. Después lo eliges por earner o como valor por defecto del worker.",
+        "cost": "Unas 6× la CPU para el mismo tráfico, con un rendimiento cercano al estándar",
+        "scope": "Solo Docker en Linux. No soportado en Unraid ni Docker Desktop. Mysterium, los mineros de GPU y las copias que salen por un proxy siguen en el runtime estándar.",
+        "link": "Leer la guía de gVisor",
+        "closes": "Un earner que ataca el kernel de tu host",
+        "effort": "Un comando y luego una elección por earner"
+      },
+      "vm": {
+        "title": "Secure VM (una VM por equipo)",
+        "body": "Ejecuta los earners dentro de una máquina virtual en el mismo equipo. Tienen un kernel invitado aparte y siguen aislados de tu LAN, del host y de tu tailnet. En Linux, un comando lo instala, otro lo comprueba y otro lo quita.",
+        "cost": "En Linux: de 580 a 810 MB de RAM con un earner (2 GB como máximo) y unos 1,7 GB de disco",
+        "scope": "Alcance: Linux x86_64 con KVM, o macOS 26 o posterior en un Mac con chip de Apple, con CashPilotClub Desktop. La VM del Mac es para earners que solo existen como app de escritorio y necesita 6 GB de RAM y hasta 80 GB de disco.",
+        "link": "Leer la guía de Secure VM",
+        "closes": "Un exploit del kernel que llega al host",
+        "effort": "Un comando en Linux"
+      },
+      "closes": "Protege frente a",
+      "effort": "Esfuerzo",
+      "cost": "Coste",
+      "badges": {
+        "network": "Red",
+        "host": "Host",
+        "kernel": "Kernel",
+        "traffic": "Tráfico",
+        "secrets": "Secretos"
+      },
+      "tiers": {
+        "machine": {
+          "title": "Alrededor de la máquina",
+          "text": "Limita lo que encuentra un earner si alguna vez escapa."
+        },
+        "earner": {
+          "title": "Alrededor del earner",
+          "text": "Pone otro kernel entre un earner y el de tu host."
+        },
+        "access": {
+          "title": "Alrededor del tráfico y del acceso",
+          "text": "Mantiene el tráfico de desconocidos fuera de tu IP y tus credenciales en privado."
+        }
+      },
+      "vlan": {
+        "title": "VLAN o red de invitados",
+        "closes": "Un earner que ha escapado y llega a tu NAS, tu router u otros dispositivos",
+        "body": "Pon la máquina de los earners en su propia VLAN o en la red de invitados de tu router, con una regla que le niegue el acceso a tus rangos privados y a la página de administración del router. La regla la aplica el router, así que sigue en pie aunque un earner escape de su contenedor o un contenedor use la red del host.",
+        "effort": "Una regla en tu router",
+        "cost": "Nada de CPU ni de RAM",
+        "scope": "Storj, Sia y Mysterium siguen funcionando: apunta sus redirecciones de puertos al nuevo segmento. Si el panel se ejecuta en otro sitio, permite solo el tráfico entre él y el worker. Si la máquina está en tu tailnet, limítala también ahí. Para probarlo, abre tu NAS desde la máquina: debería fallar.",
+        "link": "Configurar una red separada"
+      },
+      "machine": {
+        "title": "Máquina dedicada, VM o LXC",
+        "closes": "Una fuga que acaba junto a tus archivos, fotos y contraseñas",
+        "body": "Ejecuta los earners en un mini PC o un ordenador de placa única que no tenga nada más, o en una VM en Proxmox, Unraid u otro host KVM, lejos de tu NAS y de tus archivos personales. Un earner que escape acaba en una máquina donde no hay nada tuyo.",
+        "effort": "Una máquina libre o una VM nueva",
+        "cost": "El hardware, o la RAM para la VM",
+        "scope": "Elige una VM antes que LXC cuando puedas: una VM tiene su propio kernel, mientras que un contenedor LXC comparte el del host.",
+        "link": "Por qué ayuda una máquina separada"
+      },
+      "proxy": {
+        "title": "Proxies residenciales y filtrado DNS",
+        "closes": "Tráfico de desconocidos que sale con la IP de tu casa",
+        "body": "Enruta los earners por un proxy residencial o una VPN que elijas, con un límite de datos por proxy. Elige la ruta al desplegar y el earner nunca arranca desde tu propia IP. Si el túnel se para, su tráfico también.",
+        "effort": "Una ruta por earner",
+        "cost": "Tu plan de proxy",
+        "scope": "Algunos earners no pueden funcionar por un proxy y algunos proveedores lo prohíben: el formulario de despliegue dice por qué. Los earners con proxy resuelven los nombres a través del proxy o la VPN, así que un filtro DNS en tu casa nunca los ve. Para vigilar o filtrar las consultas DNS de los earners con conexión directa, haz que tu router envíe el puerto 53 de la máquina de los earners a Pi-hole o AdGuard Home, porque los earners tras la valla no pueden llegar por sí mismos a un servidor DNS de tu LAN. Una app que use DNS cifrado se salta este filtro.",
+        "link": "Enrutar earners por un proxy"
+      },
+      "access": {
+        "title": "Panel privado y secretos",
+        "closes": "Una copia de seguridad copiada o una salida de docker inspect que exponga tus credenciales",
+        "body": "Mantén el panel en loopback o detrás de una VPN como Tailscale o WireGuard, y nunca redirijas su puerto. Saca la clave de cifrado de la carpeta de datos con CASHPILOT_ENCRYPTION_KEY_FILE y define CASHPILOT_EARNER_SECRETS=file para que las contraseñas de los earners compatibles no aparezcan en docker inspect.",
+        "effort": "Dos ajustes y un nuevo despliegue",
+        "cost": "Gratis",
+        "scope": "Haz tú la copia de seguridad de la clave que has movido, porque nadie puede recuperarla por ti. El ajuste de secretos cubre los servicios del catálogo compatibles. Un earner que no puede arrancar así deja sus contraseñas en texto plano, y los servicios personalizados siempre lo hacen. Después de volver a desplegar, compruébalo con docker inspect.",
+        "link": "Mantener el panel privado",
+        "linkKey": "Mover la clave de cifrado",
+        "linkSecrets": "Sacar las contraseñas de Docker"
+      }
+    },
+    "never": {
+      "title": "Lo que nunca haremos",
+      "lead": "Seis líneas rojas que no cruzaremos.",
+      "telemetry": {
+        "title": "Sin telemetría",
+        "text": "Sin analíticas ni datos de uso. La comprobación diaria de versiones no envía ningún identificador, y CASHPILOT_UPDATE_CHECK=off la desactiva. El panel sigue cargando sus fuentes desde Google Fonts."
+      },
+      "fee": {
+        "title": "Sin comisiones",
+        "text": "Software libre GPL-3.0. CashPilotClub no añade ninguna comisión y solo mina para tu billetera. Nuestros únicos ingresos son enlaces de referido, y cada uno está marcado."
+      },
+      "keyServer": {
+        "title": "Sin servidor de claves",
+        "text": "Nunca guardaremos tus claves de cifrado, contraseñas ni semillas en un servidor bajo nuestro control."
+      },
+      "keyRecovery": {
+        "title": "Sin recuperación de claves",
+        "text": "Si pierdes la clave, no podemos descifrar tus datos. Haz copia de /data/.fernet_key, del archivo indicado en CASHPILOT_ENCRYPTION_KEY_FILE o del valor de CASHPILOT_ENCRYPTION_KEY."
+      },
+      "multiAccount": {
+        "title": "Sin herramientas multicuentas",
+        "text": "Nunca publicaremos herramientas diseñadas para evadir los límites de cuentas por hogar de un proveedor."
+      },
+      "paidRatings": {
+        "title": "Sin valoraciones pagadas",
+        "text": "Las notas salen de preguntas públicas y de sus fuentes. Una valoración no tiene ningún campo para una nota, un patrocinador o un puesto destacado, así que nadie puede pagar por ellos."
+      },
+      "link": "Mira dónde se aplica cada línea en el código"
+    },
+    "verify": {
+      "title": "Verifícanos",
+      "lead": "Nuestras imágenes firmadas llevan una firma de Sigstore, un SBOM y procedencia de compilación. Comprueba el digest antes de ejecutar una.",
+      "cosignTitle": "Verificar firmas con cosign",
+      "cosignText": "Resuelve la etiqueta a un digest una vez y verifícalo contra nuestro flujo de compilación en GitHub Actions.",
+      "signedScope": "Imágenes firmadas: drumsergio/cashpilot, cashpilot-worker, cashpilot-tunnel, cashpilot-xmrig, cashpilot-earnapp, cashpilot-anyone, cashpilot-krig y cashpilot-srbminer-multi. Las etiquetas publicadas antes de empezar a firmar no están firmadas. drumsergio/cashpilot-teneo-beacon aún no está firmada.",
+      "sbomTitle": "Inspeccionar SBOM y procedencia",
+      "sbomText": "Cada imagen firmada incluye también un SBOM SPDX (lista de materiales de software) y una atestación de procedencia de compilación.",
+      "guideLink": "Instrucciones completas de verificación en SECURITY.md",
+      "badgesTitle": "Controles públicos de seguridad",
+      "scorecardLabel": "OpenSSF Scorecard",
+      "scorecardValue": "Puntuación en vivo",
+      "bestPracticesLabel": "OpenSSF Best Practices",
+      "bestPracticesStatus": "En curso",
+      "challengeTitle": "Encuentra un bypass",
+      "challengeText": "¿Has encontrado una forma de saltarte la valla LAN, la política del proxy del socket o la API del worker? Repórtalo en privado. Damos crédito a los reportes válidos en el aviso de seguridad y en SECURITY.md.",
+      "challengeLink": "Cómo reportarlo, en SECURITY.md",
+      "signedSummary": "Qué imágenes están firmadas"
+    },
+    "limits": {
+      "title": "Modelo de amenazas y cómo cerrar cada hueco",
+      "lead": "Ninguna configuración es infalible. Esto es lo que queda abierto por defecto, y la capa que lo cierra o lo reduce.",
+      "link": "Leer el modelo de amenazas completo",
+      "nestedPaths": {
+        "text": "El proxy del socket no es una frontera completa de root si una ruta de montaje permitida está dentro de otra (incluido CASHPILOT_COMPOSE_DIR). Mantén separadas las rutas del host de la lista.",
+        "title": "Carpetas del host anidadas",
+        "fix": "Deja CASHPILOT_PROXY_BIND_MOUNTS y CASHPILOT_COMPOSE_DIR sin definir, como vienen por defecto. Así el proxy no permite montar ninguna carpeta del host."
+      },
+      "rawSocket": {
+        "text": "En 3.7.x, el contenedor cashpilot-migrate, que se ejecuta una vez y termina, tiene el socket directo de Docker, como root y sin red, cada vez que se ejecuta docker compose up. Las instalaciones sin proxy (TrueNAS, Cosmos y los workers de Unraid instalados antes de la plantilla con proxy) dan al worker el socket directo.",
+        "title": "Socket directo de Docker",
+        "fix": "Usa la instalación con Docker Compose o la plantilla actual de Unraid: ambas incluyen el proxy. En TrueNAS o Cosmos, ejecuta la instalación con Compose en una VM en su propia VLAN."
+      },
+      "compromisedWorker": {
+        "text": "Un worker comprometido controla sus propios earners. También puede iniciar un contenedor con la red del host y NET_ADMIN, y sacar a un earner de la valla. El proxy lo permite porque el contenedor auxiliar de la valla LAN necesita los mismos permisos.",
+        "title": "Un worker comprometido",
+        "fix": "Ejecuta el panel en una máquina sin worker y pon la máquina de los earners en su propia VLAN."
+      },
+      "gap": "Qué queda abierto",
+      "fix": "Cómo cerrarlo",
+      "sharedKernel": {
+        "title": "Kernel compartido",
+        "text": "Los earners comparten el kernel del host por defecto, así que un fallo del kernel que uno de ellos explote llega al host.",
+        "fix": "Ejecútalos con gVisor o en la Secure VM. Una VLAN limita lo que queda al alcance."
+      },
+      "provider": {
+        "title": "Tu dirección IP",
+        "text": "Cada proveedor ve el tráfico y la IP que alquila, y el tráfico de sus clientes sale con tu dirección.",
+        "fix": "Enruta los earners por un proxy con límite de datos y descarta cualquier proveedor cuyas condiciones no aceptes."
+      },
+      "hostRoot": {
+        "title": "Root en el host",
+        "text": "Root en el host puede leerlo todo. Ningún control de los que hay aquí protege frente a alguien que ya es root.",
+        "fix": "Da a los earners una máquina o VM propia y reserva para ti el acceso de administrador."
+      }
+    },
+    "compare": {
+      "title": "Cómo se comparan otros",
+      "lead": "Ninguno de los cuatro rivales que revisamos fija por digest sus imágenes de apps ni firma lo que publica.",
+      "igmCredit": "Hay que reconocerlo: income-generator (IGM) añadió una protección de LAN y un proxy de socket sockguard el 2026-12-04, en el commit {commit}.",
+      "colControl": "Control",
+      "fullLink": "Ver la comparativa completa con enlaces a archivos",
+      "rows": {
+        "socket": {
+          "cp": "sockguard, fijado por digest en 3.7.x, filtra cada llamada que hace el worker",
+          "m4b": "Watchtower tiene el socket directo",
+          "igm": "Guard activo (por defecto en instalaciones nuevas): sockguard 2.4.6 (etiqueta, sin digest) en una red interna por TCP 2375 sin cifrar. Guard apagado: Watchtower tiene el socket directo",
+          "ii": "Hasta 4 contenedores auxiliares docker:cli de reinicio (apps de navegador, Proxylite) y Watchtower :nightly (desactivado por defecto) tienen el socket directo",
+          "cf": "Portainer CE :latest en todas las interfaces + 2 Watchtower"
+        },
+        "hardening": {
+          "label": "Endurecimiento de earners",
+          "cp": "Todas las capacidades eliminadas salvo las que concede el catálogo, no-new-privileges y un límite de procesos",
+          "m4b": "no-new-privileges en apps no privilegiadas",
+          "igm": "Ninguno en servicios de apps",
+          "ii": "Solo NetYield (cap_drop ALL, no-new-privileges, solo lectura); Ebesucher usa seccomp=unconfined"
+        },
+        "lan": {
+          "label": "Aislamiento LAN",
+          "cp": "Valla nftables activa en instalaciones nuevas de Docker",
+          "m4b": "Subred bridge propia (no bloquea la LAN)",
+          "igm": "IGM Guard: activo en instalaciones nuevas; en una instalación que ya ejecuta apps de IGM sigue apagado hasta que lo actives"
+        },
+        "pinning": {
+          "label": "Fijado de imágenes",
+          "cp": "Cada imagen desplegable del catálogo",
+          "m4b": "Las 15 con :latest",
+          "igm": "Casi todas sin etiqueta (:latest)",
+          "ii": "Casi todas :latest",
+          "cf": ":latest o sin etiqueta (EarnApp :lite)"
+        },
+        "signing": {
+          "label": "Firma / SBOM / procedencia",
+          "cp": "Firma de Sigstore, SBOM y procedencia",
+          "igm": "El instalador comprueba un archivo SHA256SUMS de la misma release"
+        },
+        "reporting": {
+          "label": "Reporte privado de vulnerabilidades",
+          "cp": "7 repos activos, más security.txt",
+          "m4b": "Un SECURITY.md pide contactar con los desarrolladores"
+        }
+      },
+      "partial": "Parcial",
+      "notesTitle": "Notas sobre nuestra columna",
+      "notes": {
+        "socket": "Docker Compose e instalaciones nuevas de Unraid. En 3.7.x, el contenedor cashpilot-migrate, que se ejecuta una vez y termina, tiene el socket directo como root en cada compose up. Los workers de TrueNAS y los de Unraid anteriores a la plantilla con proxy siguen recibiendo el socket directo.",
+        "lan": "En una instalación actualizada, la valla se activa desde la página Fleet.",
+        "signing": "Nuestras propias imágenes publicadas desde que empezó la firma. Las etiquetas anteriores y teneo-beacon no están firmadas."
+      }
+    },
+    "report": {
+      "title": "Reportar un problema",
+      "lead": "Por favor, no abras un issue público para un fallo de seguridad. Usa nuestros canales privados de security.txt.",
+      "advisoryLabel": "Avisos de CashPilotClub (preferido)",
+      "siteAdvisoryLabel": "Avisos del sitio web",
+      "emailLabel": "Correo electrónico",
+      "policyLabel": "Política y archivo RFC 9116"
+    },
+    "glance": {
+      "label": "De un vistazo",
+      "pins": {
+        "title": "Catálogo fijado por digest",
+        "text": "Todas las imágenes desplegables"
+      },
+      "proxy": {
+        "title": "Proxy del socket de Docker",
+        "text": "Activo en la instalación con Compose"
+      },
+      "fence": {
+        "title": "Valla LAN con nftables",
+        "text": "Activa en instalaciones nuevas de Docker"
+      },
+      "signed": {
+        "title": "Imágenes firmadas + SBOM",
+        "text": "Sigstore, con procedencia"
+      },
+      "privacy": {
+        "title": "Sin telemetría",
+        "text": "GPL-3.0, lee cada línea"
+      }
+    },
+    "nav": {
+      "label": "En esta página",
+      "paths": "Rutas de ataque",
+      "defaults": "Por defecto",
+      "layers": "Capas extra",
+      "verify": "Verificar",
+      "compare": "Comparar",
+      "limits": "Modelo de amenazas"
+    },
+    "paths": {
+      "title": "Dónde termina cada ruta de ataque",
+      "lead": "Sigue lo que podría intentar un earner hostil, desde dentro de su contenedor hacia fuera. Cada línea avanza hasta que una capa la detiene.",
+      "modeLabel": "Elige una configuración",
+      "modes": {
+        "plain": {
+          "name": "Docker a secas",
+          "text": "Los ajustes propios de Docker, una imagen :latest y un gestor que tiene el socket directo de Docker."
+        },
+        "defaults": {
+          "name": "CashPilotClub por defecto",
+          "text": "Una instalación nueva con Docker Compose, sin cambiar nada."
+        },
+        "added": {
+          "name": "Por defecto + extras",
+          "text": "La misma instalación, más gVisor o una Secure VM, y la máquina en su propia VLAN."
+        }
+      },
+      "count": "Rutas detenidas: {count} de {total}",
+      "start": "Contenedor earner",
+      "optional": "Extra",
+      "layers": {
+        "pin": "Imagen fijada",
+        "caps": "Capacidades retiradas",
+        "proxy": "Proxy del socket",
+        "fence": "Valla LAN",
+        "kernel": "gVisor o VM",
+        "vlan": "VLAN"
+      },
+      "stopped": "Detenido por: {layer}",
+      "reaches": "Llega hasta: {target}",
+      "rows": {
+        "swap": {
+          "label": "Cambiar la imagen que hay detrás de su etiqueta",
+          "target": "la ejecución de la nueva compilación"
+        },
+        "caps": {
+          "label": "Usar privilegios adicionales del kernel",
+          "target": "el conjunto por defecto de Docker"
+        },
+        "root": {
+          "label": "Secuestrar el gestor y pedir root a Docker",
+          "target": "root en el host"
+        },
+        "lan": {
+          "label": "Escanear tu NAS, tu router y tu domótica",
+          "target": "tu LAN"
+        },
+        "host": {
+          "label": "Abrir servicios de la propia máquina",
+          "target": "el host"
+        },
+        "tailnet": {
+          "label": "Acceder a tu tailnet o a los metadatos de la nube",
+          "target": "ambos, si existen"
+        },
+        "kernel": {
+          "label": "Explotar un fallo del kernel",
+          "target": "el kernel del host"
+        },
+        "spread": {
+          "label": "Escapar y saltar a otros dispositivos",
+          "target": "tu LAN"
+        }
+      },
+      "note": "El mapa muestra qué capa se interpone en cada ruta. No es una garantía: cualquier capa puede tener un fallo, y por eso se superponen. Da por hecho que usas una imagen del catálogo."
     }
   }
 }

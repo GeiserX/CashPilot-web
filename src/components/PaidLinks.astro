@@ -1,8 +1,7 @@
 ---
 // Links to the shops that sell a device, in alphabetical order. Each shop
 // links to its own page. Once the project has an affiliate code with a shop,
-// its paid link shows first with a "Paid link" label, and the plain link stays
-// beside it, so a visitor can always buy without the code.
+// only its paid link shows, with a "Paid link" label (see ShopLink).
 import ShopLink from "./ShopLink.astro";
 import type { Translator } from "../i18n";
 import { forPage, notices, type ShopId, type ShopLink as ShopRef } from "../lib/shops";

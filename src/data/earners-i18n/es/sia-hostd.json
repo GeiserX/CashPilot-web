@@ -1,0 +1,142 @@
+{
+  "b0ced885ebf3": {
+    "en": "Sia Foundation storage node - official Docker image, earn Siacoin",
+    "text": "Nodo de almacenamiento de la Sia Foundation: imagen de Docker oficial, gana Siacoin"
+  },
+  "9bda6a29079f": {
+    "en": "Sia is a decentralized storage marketplace run by the Sia Foundation (a Swiss non-profit) that has operated since 2015. Run the Foundation's official hostd node to rent out spare disk space and earn Siacoin from storage and bandwidth contracts. You must buy some Siacoin before the node can earn: hosts lock collateral against every contract and pay a fee for each storage proof. The collateral comes back when a contract completes and is burned if the node goes offline or loses data, so it needs an always-on machine (Sia says 95% uptime at least). Earnings depend on how much data renters actually store; Sia recommends pricing storage at $1 per TB per month, so it suits machines with large spare disks rather than small VPS slices.",
+    "text": "Sia es un mercado de almacenamiento descentralizado gestionado por la Sia Foundation (una fundación suiza sin ánimo de lucro) que funciona desde 2015. Ejecuta el nodo oficial hostd de la Fundación para alquilar el espacio en disco que te sobra y ganar Siacoin con contratos de almacenamiento y de ancho de banda. Tienes que comprar algo de Siacoin antes de que el nodo pueda ganar: los hosts bloquean una garantía (colateral) por cada contrato y pagan una comisión por cada prueba de almacenamiento. La garantía se devuelve cuando un contrato se completa y se quema si el nodo se desconecta o pierde datos, así que necesita una máquina siempre encendida (Sia pide al menos un 95 % de tiempo en línea). Las ganancias dependen de cuántos datos guarden realmente los inquilinos; Sia recomienda fijar el precio del almacenamiento en $1 por TB al mes, así que encaja con máquinas con discos grandes libres más que con pequeñas porciones de VPS."
+  },
+  "feb277d10fc3": {
+    "en": "Disk space and the bandwidth to serve it.",
+    "text": "Espacio en disco y el ancho de banda para servirlo."
+  },
+  "b382f0dedda8": {
+    "en": "No. Renters store encrypted file fragments on your disk and fetch them back. Other people do not route arbitrary traffic through your IP.",
+    "text": "No. Los inquilinos guardan fragmentos de archivos cifrados en tu disco y los recuperan. Otras personas no enrutan tráfico arbitrario a través de tu IP."
+  },
+  "ed668332f74c": {
+    "en": "Your Sia wallet address, host public key, and the public IP:port the node announces so renters can reach it.",
+    "text": "La dirección de tu cartera de Sia, la clave pública del host y la IP:puerto públicos que anuncia el nodo para que los inquilinos puedan llegar a él."
+  },
+  "5667d9bb1bbd": {
+    "en": "Sustained upload/download traffic on the line, similar to running any storage server; no anonymised third-party web traffic is attributed to you.",
+    "text": "Tráfico sostenido de subida y bajada en la línea, como con cualquier servidor de almacenamiento; no se te atribuye tráfico web anonimizado de terceros."
+  },
+  "b397ece8c8b1": {
+    "en": "Permissionless: no signup or account. Collateral is burned if the node misses storage proofs, by going offline or losing data.",
+    "text": "Sin permiso previo: sin registro ni cuenta. La garantía se quema si el nodo no entrega pruebas de almacenamiento, por desconectarse o perder datos."
+  },
+  "ce66470e18f3": {
+    "en": "$0",
+    "text": "$0"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "c703c483d7de": {
+    "en": "A stable public address with ports 9981 (TCP, consensus) and 9984 (TCP and UDP, renter contracts) forwarded. Datacenter/VPS hosting is common on Sia. The wallet needs Siacoin before the node can take contracts.",
+    "text": "Una dirección pública estable con los puertos 9981 (TCP, consenso) y 9984 (TCP y UDP, contratos con inquilinos) redirigidos. En Sia es habitual alojar en centros de datos o VPS. La cartera necesita Siacoin antes de que el nodo pueda aceptar contratos."
+  },
+  "0174a9e20e38": {
+    "en": "On deploy, CashPilot creates a new wallet on the machine that runs the node and shows its seed phrase once: write it down. To use a wallet you already have, paste its seed phrase instead. After the deploy, send some Siacoin to the node's wallet for collateral and fees, then add the storage folder (/storage), set prices and announce the host in the dashboard.",
+    "text": "Al desplegar, CashPilotClub crea una cartera nueva en la máquina que ejecuta el nodo y muestra su frase semilla una sola vez: apúntala. Para usar una cartera que ya tienes, pega su frase semilla en su lugar. Después del despliegue, envía algo de Siacoin a la cartera del nodo para la garantía y las comisiones; luego añade la carpeta de almacenamiento (/storage), fija los precios y anuncia el host en el panel."
+  },
+  "deab002c0c25": {
+    "en": "Earnings are Siacoin in your own wallet: there is no payout to a bank, so you sell on an exchange yourself.",
+    "text": "Las ganancias son Siacoin en tu propia cartera: no hay cobro a un banco, así que vendes tú mismo en un exchange (plataforma de intercambio)."
+  },
+  "bba604ff84a8": {
+    "en": "Collateral is locked per contract and burned if the host misses storage proofs by going offline or losing data.",
+    "text": "La garantía se bloquea por contrato y se quema si el host no entrega pruebas de almacenamiento por desconectarse o perder datos."
+  },
+  "9d6e510fc17d": {
+    "en": "Only about 30% of the storage offered on the network is in use, so a new host competes for little demand.",
+    "text": "Solo se usa alrededor del 30 % del almacenamiento ofrecido en la red, así que un host nuevo compite por poca demanda."
+  },
+  "7c08211baa39": {
+    "en": "Renters store encrypted file fragments and nobody routes traffic through your IP, but we did not find where Sia says who the renters are or how they are checked.",
+    "text": "Los inquilinos guardan fragmentos de archivos cifrados y nadie enruta tráfico a través de tu IP, pero no encontramos dónde dice Sia quiénes son los inquilinos ni cómo se les comprueba."
+  },
+  "fc5085d984bd": {
+    "en": "hostd is developed in the open by the Sia Foundation, since 2022.",
+    "text": "La Sia Foundation desarrolla hostd de forma abierta desde 2022."
+  },
+  "a1f7384689ac": {
+    "en": "hostd is open source under the MIT licence.",
+    "text": "hostd es de código abierto bajo la licencia MIT."
+  },
+  "9bff2e45b3d5": {
+    "en": "The Sia Foundation publishes hostd as a container image.",
+    "text": "La Sia Foundation publica hostd como imagen de contenedor."
+  },
+  "f1f8d4114f1e": {
+    "en": "Permissionless: no signup or account.",
+    "text": "Sin permiso previo: sin registro ni cuenta."
+  },
+  "44e8110ac64c": {
+    "en": "We checked Sia's contract settlement docs and public host accounts. We have no first-hand payout or enough independent reports to establish a record.",
+    "text": "Revisamos la documentación de Sia sobre la liquidación de contratos y cuentas públicas de hosts. No tenemos ningún cobro propio ni suficientes informes independientes para establecer un historial."
+  },
+  "0f8cbf7a77eb": {
+    "en": "Siacoin to your own wallet, you sell on an exchange",
+    "text": "Siacoin a tu propia cartera; vendes tú en un exchange"
+  },
+  "ebfe8dec5c45": {
+    "en": "Collateral burned if the host misses storage proofs",
+    "text": "Garantía quemada si el host no entrega pruebas de almacenamiento"
+  },
+  "b67e49a0816d": {
+    "en": "Published as a container image by the Sia Foundation",
+    "text": "Publicado como imagen de contenedor por la Sia Foundation"
+  },
+  "e549d6acf9bf": {
+    "en": "Encrypted fragments, no IP routing, renters not described",
+    "text": "Fragmentos cifrados, sin enrutar por tu IP, inquilinos sin describir"
+  },
+  "ca2442b75461": {
+    "en": "Open-source hostd (MIT)",
+    "text": "hostd de código abierto (MIT)"
+  },
+  "5eac86c89229": {
+    "en": "Permissionless, no signup or account",
+    "text": "Sin permiso previo, sin registro ni cuenta"
+  },
+  "8211fff4e88f": {
+    "en": "The Sia Foundation lists email and community support. We did not establish a pattern of ticket responses.",
+    "text": "La Sia Foundation ofrece soporte por correo electrónico y en la comunidad. No establecimos un patrón de respuestas a tickets."
+  },
+  "c5bfdfbb16d4": {
+    "en": "Only about 30% of offered storage is in use",
+    "text": "Solo se usa alrededor del 30 % del almacenamiento ofrecido"
+  },
+  "566d7ebdf5ca": {
+    "en": "Developed in the open by the Sia Foundation since 2022",
+    "text": "Desarrollado de forma abierta por la Sia Foundation desde 2022"
+  },
+  "8dd38106e7a8": {
+    "en": "Wallet seed phrase",
+    "text": "Frase semilla de la cartera"
+  },
+  "b6567587dec1": {
+    "en": "BIP-39 seed phrase that controls the host's Siacoin wallet. Generate one with `docker run --rm ghcr.io/siafoundation/hostd seed` and back it up -- it is the ONLY way to reach the earnings",
+    "text": "Frase semilla BIP-39 que controla la cartera de Siacoin del host. Genera una con `docker run --rm ghcr.io/siafoundation/hostd seed` y haz una copia de seguridad: es la ÚNICA forma de acceder a las ganancias"
+  },
+  "0d698d17c770": {
+    "en": "Dashboard password",
+    "text": "Contraseña del panel"
+  },
+  "8008360c6e3f": {
+    "en": "Password for the hostd web UI and local API (BasicAuth). Any long passphrase",
+    "text": "Contraseña para la interfaz web de hostd y la API local (BasicAuth). Cualquier frase de contraseña larga"
+  },
+  "e5e630e5c8d5": {
+    "en": "Storage directory",
+    "text": "Directorio de almacenamiento"
+  },
+  "f6d6275a3a95": {
+    "en": "Host path on your largest disk where renter data is stored (e.g. /srv/sia). Needs at least 256GB free",
+    "text": "Ruta del host en tu disco más grande donde se guardan los datos de los inquilinos (p. ej., /srv/sia). Necesita al menos 256GB libres"
+  }
+}

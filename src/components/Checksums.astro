@@ -1,7 +1,7 @@
 ---
 import CodeBlock from "./CodeBlock.astro";
 import type { Translator } from "../i18n";
-import { repo } from "../lib/links";
+import { repo, desktopReleases } from "../lib/links";
 
 interface Props {
   t: Translator;
@@ -36,7 +36,7 @@ const rows = files.filter((f) => sums[f]);
     <p class="checksums__links">
       <a href={sumsUrl}>{t("download.checksums.all")}</a>
       <a href={repo.desktop}>{t("download.source")}</a>
-      <a href={`${repo.desktop}/releases`}>{t("download.allReleases")}</a>
+      <a href={desktopReleases()}>{t("download.allReleases")}</a>
     </p>
   </div>
 </details>

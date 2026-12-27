@@ -1,0 +1,126 @@
+{
+  "67b33077256d": {
+    "en": "Mine Monero with your CPU and your choice of pool",
+    "text": "Mina Monero con tu CPU y el pool que elijas"
+  },
+  "a578c826aa2d": {
+    "en": "Mine Monero with your CPU. CashPilot runs XMRig, and your chosen pool pays Monero to your public payout address. XMRig uses 1% of hashing time to support its developers. Electricity can cost more than the XMR you earn.",
+    "text": "Mina Monero con tu CPU. CashPilotClub ejecuta XMRig, y el pool que elijas paga Monero a tu dirección de cobro pública. XMRig dedica el 1 % del tiempo de hash a apoyar a sus desarrolladores. La electricidad puede costar más que los XMR que ganes."
+  },
+  "b04a12f6483e": {
+    "en": "compute",
+    "text": "computación"
+  },
+  "a74a269d9be1": {
+    "en": "No. The miner sends work to mining pools.",
+    "text": "No. El minero envía trabajo a pools de minería."
+  },
+  "bd3caa18d6e2": {
+    "en": "Your Monero address, worker name and IP address go to the pool.",
+    "text": "Tu dirección de Monero, el nombre del worker y tu dirección IP llegan al pool."
+  },
+  "6e2ea365730d": {
+    "en": "Some networks and DNS resolvers block mining pool connections.",
+    "text": "Algunas redes y resolutores DNS bloquean las conexiones a pools de minería."
+  },
+  "c27e407843d1": {
+    "en": "Most Monero pools identify you by your public payout address.",
+    "text": "La mayoría de los pools de Monero te identifican por tu dirección de cobro pública."
+  },
+  "69f37901c92d": {
+    "en": "0.003 XMR (MoneroOcean, after you lower it)",
+    "text": "0.003 XMR (MoneroOcean, después de que lo reduzcas)"
+  },
+  "6c6d28b5c7e0": {
+    "en": "When the pool threshold is reached",
+    "text": "Cuando se alcanza el umbral del pool"
+  },
+  "8896f33e3cc8": {
+    "en": "This machine reports a hosting connection. Check your provider's terms before mining. Some providers, including Hetzner Cloud, prohibit it. Check your actual power costs before relying on a profit estimate.",
+    "text": "Esta máquina indica una conexión de alojamiento (hosting). Revisa las condiciones de tu proveedor antes de minar. Algunos proveedores, como Hetzner Cloud, lo prohíben. Comprueba tu coste real de electricidad antes de fiarte de una estimación de beneficios."
+  },
+  "4c765903b56d": {
+    "en": "A payout requires enough XMR to meet your pool threshold.",
+    "text": "Para cobrar necesitas suficientes XMR para alcanzar el umbral de tu pool."
+  },
+  "e2c2f6aed230": {
+    "en": "The extra electricity can cost more than the XMR earned.",
+    "text": "La electricidad adicional puede costar más que los XMR obtenidos."
+  },
+  "75c328007375": {
+    "en": "Some hosting providers prohibit cryptocurrency mining.",
+    "text": "Algunos proveedores de alojamiento prohíben la minería de criptomonedas."
+  },
+  "342d4fa7dcfd": {
+    "en": "The miner sends hashes to pools and does not relay anyone else's traffic.",
+    "text": "El minero envía hashes a los pools y no retransmite el tráfico de nadie más."
+  },
+  "d673694451d2": {
+    "en": "The miner is open source and the image pins a signed upstream release.",
+    "text": "El minero es de código abierto y la imagen fija una versión oficial firmada del proyecto original."
+  },
+  "752cbb728aac": {
+    "en": "You can mine with a public Monero address without identifying yourself by name.",
+    "text": "Puedes minar con una dirección pública de Monero sin identificarte con tu nombre."
+  },
+  "cf51d7338455": {
+    "en": "We checked the miner's documentation and pool configuration. The selected pool handles payouts, and we have no confirmed payout for this setup.",
+    "text": "Revisamos la documentación del minero y la configuración del pool. Los cobros los gestiona el pool elegido, y no tenemos ningún cobro confirmado con esta configuración."
+  },
+  "4c48f121676e": {
+    "en": "The pool sets its payout threshold and any payout fee.",
+    "text": "El pool fija su umbral de pago y cualquier comisión de pago."
+  },
+  "df669edfdb86": {
+    "en": "We checked XMRig's pool documentation. Enforcement and forfeiture depend on the pool you choose.",
+    "text": "Revisamos la documentación de pools de XMRig. Las sanciones y la pérdida de fondos dependen del pool que elijas."
+  },
+  "b916d4207e0b": {
+    "en": "CashPilot can run the miner on an owned machine. Check hosting terms before using a VPS.",
+    "text": "CashPilotClub puede ejecutar el minero en una máquina propia. Revisa las condiciones del alojamiento antes de usar un VPS."
+  },
+  "971114fe3b62": {
+    "en": "The miner submits shares to pools over outbound connections.",
+    "text": "El minero envía shares a los pools a través de conexiones salientes."
+  },
+  "057fec1ab9f3": {
+    "en": "The source is public. The pool sees your payout address, worker name and IP address.",
+    "text": "El código fuente es público. El pool ve tu dirección de cobro, el nombre del worker y tu dirección IP."
+  },
+  "0b56d1b3135f": {
+    "en": "MoneroOcean and SupportXMR let workers connect with a public Monero address.",
+    "text": "MoneroOcean y SupportXMR permiten que los workers se conecten con una dirección pública de Monero."
+  },
+  "ee8cf27815da": {
+    "en": "XMRig lists direct and community contact channels. We checked the upstream issue tracker but did not establish a consistent response pattern.",
+    "text": "XMRig indica canales de contacto directos y de la comunidad. Revisamos el gestor de incidencias del proyecto original, pero no establecimos un patrón de respuesta coherente."
+  },
+  "c85a62410ebc": {
+    "en": "Hashrate and electricity prices vary by hardware and location.",
+    "text": "La tasa de hash y el precio de la electricidad varían según el hardware y la ubicación."
+  },
+  "929db52287f9": {
+    "en": "We checked XMRig's public release history and developer listing. We could not verify a legal entity behind the project.",
+    "text": "Revisamos el historial público de versiones de XMRig y su ficha de desarrollador. No pudimos verificar ninguna entidad jurídica detrás del proyecto."
+  },
+  "a888ebb3ae9b": {
+    "en": "Monero address",
+    "text": "Dirección de Monero"
+  },
+  "f13024272c38": {
+    "en": "Pool",
+    "text": "Pool"
+  },
+  "73f1a739a9a5": {
+    "en": "Worker name",
+    "text": "Nombre del worker"
+  },
+  "be64e751afbf": {
+    "en": "Max CPU threads (%)",
+    "text": "Máximo de hilos de CPU (%)"
+  },
+  "bbfb4f45c178": {
+    "en": "RandomX mode",
+    "text": "Modo RandomX"
+  }
+}

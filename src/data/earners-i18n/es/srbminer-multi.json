@@ -1,0 +1,142 @@
+{
+  "21ebe0c11493": {
+    "en": "Mine Pearl and other GPU coins on an NVIDIA GPU",
+    "text": "Mina Pearl y otras monedas de GPU con una GPU NVIDIA"
+  },
+  "a32202ef76d4": {
+    "en": "Mine Pearl, Zano or Ravencoin with one NVIDIA GPU. CashPilot downloads the official SRBMiner-Multi release at first start and checks its SHA-256. Your chosen pool pays your public payout address. SRBMiner-Multi keeps 2% of hashing time on Pearl and 0.85% on the other two. Electricity can cost more than the coins you earn.",
+    "text": "Mina Pearl, Zano o Ravencoin con una GPU NVIDIA. CashPilotClub descarga la versión oficial de SRBMiner-Multi en el primer arranque y comprueba su SHA-256. El pool que elijas paga a tu dirección de cobro pública. SRBMiner-Multi se queda con el 2 % del tiempo de hash en Pearl y con el 0,85 % en las otras dos. La electricidad puede costar más que las monedas que ganes."
+  },
+  "b04a12f6483e": {
+    "en": "compute",
+    "text": "computación"
+  },
+  "110e9ac94486": {
+    "en": "No. The miner sends work to the pool you choose.",
+    "text": "No. El minero envía trabajo al pool que elijas."
+  },
+  "a6331cbbb4b5": {
+    "en": "Your payout address, worker name and IP address go to the pool. The first start downloads the miner from GitHub.",
+    "text": "Tu dirección de cobro, el nombre del worker y la dirección IP llegan al pool. El primer arranque descarga el minero desde GitHub."
+  },
+  "6e2ea365730d": {
+    "en": "Some networks and DNS resolvers block mining pool connections.",
+    "text": "Algunas redes y resolutores DNS bloquean las conexiones a pools de minería."
+  },
+  "5669141a44b8": {
+    "en": "Most pools identify you by your public payout address.",
+    "text": "La mayoría de los pools te identifican por tu dirección de cobro pública."
+  },
+  "4b77c18046d5": {
+    "en": "1 PRL (HeroMiners)",
+    "text": "1 PRL (HeroMiners)"
+  },
+  "6c6d28b5c7e0": {
+    "en": "When the pool threshold is reached",
+    "text": "Cuando se alcanza el umbral del pool"
+  },
+  "97ce03b75cdb": {
+    "en": "Linux amd64, an NVIDIA GPU and the NVIDIA Container Toolkit",
+    "text": "Linux amd64, una GPU NVIDIA y el NVIDIA Container Toolkit"
+  },
+  "8896f33e3cc8": {
+    "en": "This machine reports a hosting connection. Check your provider's terms before mining. Some providers, including Hetzner Cloud, prohibit it. Check your actual power costs before relying on a profit estimate.",
+    "text": "Esta máquina informa de una conexión de alojamiento. Revisa las condiciones de tu proveedor antes de minar. Algunos proveedores, como Hetzner Cloud, lo prohíben. Comprueba tu coste real de electricidad antes de fiarte de una estimación de beneficio."
+  },
+  "2472255145fc": {
+    "en": "The miner keeps 2% of hashing time on Pearl and 0.85% on Zano and Ravencoin.",
+    "text": "El minero se queda con el 2 % del tiempo de hash en Pearl y con el 0,85 % en Zano y Ravencoin."
+  },
+  "b2aef0ab418e": {
+    "en": "The miner is closed source, so nobody outside its developer can audit what it runs.",
+    "text": "El minero es de código cerrado, así que nadie ajeno a su desarrollador puede auditar lo que ejecuta."
+  },
+  "5a93bbb42b19": {
+    "en": "The GPU's electricity can cost more than the coins earned, and Pearl's price moves fast.",
+    "text": "La electricidad de la GPU puede costar más que las monedas ganadas, y el precio de Pearl cambia rápido."
+  },
+  "1fa00359afec": {
+    "en": "The developer lists Discord and BitcoinTalk as its support channels.",
+    "text": "El desarrollador indica Discord y BitcoinTalk como sus canales de soporte."
+  },
+  "fc8868b017ba": {
+    "en": "The licence does not address containers. It limits mining to systems you are authorized to use.",
+    "text": "La licencia no trata los contenedores. Limita la minería a sistemas que tengas autorización para usar."
+  },
+  "148c3c69025e": {
+    "en": "The miner sends work to the pool and does not relay anyone else's traffic.",
+    "text": "El minero envía trabajo al pool y no retransmite tráfico de nadie más."
+  },
+  "1844ccbbc00a": {
+    "en": "You can mine Pearl on HeroMiners with a public address and no account.",
+    "text": "Puedes minar Pearl en HeroMiners con una dirección pública y sin cuenta."
+  },
+  "dedebe02d212": {
+    "en": "We checked the miner's documentation and the HeroMiners Pearl pool guide. We have no verified payout for this setup.",
+    "text": "Revisamos la documentación del minero y la guía del pool de Pearl de HeroMiners. No tenemos ningún cobro verificado con esta configuración."
+  },
+  "5815f80e5da6": {
+    "en": "The pool sets its payout threshold and fee. The miner keeps a share of hashing time.",
+    "text": "El pool fija su umbral de cobro y su comisión. El minero se queda con una parte del tiempo de hash."
+  },
+  "5be292a767f0": {
+    "en": "We checked the miner's licence and the Pearl pool guide. The pool handles payments and we did not verify a pattern of balance forfeiture.",
+    "text": "Revisamos la licencia del minero y la guía del pool de Pearl. El pool gestiona los pagos y no verificamos ningún patrón de pérdida de saldo."
+  },
+  "514055ea49d4": {
+    "en": "CashPilot runs the upstream miner release in its own container. The miner licence leaves container use unaddressed.",
+    "text": "CashPilotClub ejecuta la versión original del minero en su propio contenedor. La licencia del minero no trata el uso de contenedores."
+  },
+  "b35e797a36e9": {
+    "en": "The miner submits work to the pool over an outbound connection.",
+    "text": "El minero envía el trabajo al pool mediante una conexión saliente."
+  },
+  "d1fa3fb835d9": {
+    "en": "The miner is closed source. The pool sees your payout address, worker name and IP address.",
+    "text": "El minero es de código cerrado. El pool ve tu dirección de cobro, el nombre del worker y la dirección IP."
+  },
+  "6773d78c243b": {
+    "en": "HeroMiners lets a miner connect with a public Pearl address.",
+    "text": "HeroMiners permite que un minero se conecte con una dirección pública de Pearl."
+  },
+  "bc53512161da": {
+    "en": "The developer directs users to its Discord and BitcoinTalk thread.",
+    "text": "El desarrollador remite a los usuarios a su Discord y a su hilo de BitcoinTalk."
+  },
+  "4fca43d346be": {
+    "en": "Pearl is a new coin. Its price, difficulty and your power price decide the result.",
+    "text": "Pearl es una moneda nueva. Su precio, la dificultad y el precio de tu electricidad deciden el resultado."
+  },
+  "4edad109d98d": {
+    "en": "The upstream project has a public release history, but we could not verify a legal entity behind it.",
+    "text": "El proyecto original tiene un historial público de versiones, pero no pudimos verificar que haya una entidad jurídica detrás."
+  },
+  "a611868d7f79": {
+    "en": "Payout address",
+    "text": "Dirección de cobro"
+  },
+  "2a587f09956a": {
+    "en": "Your public Pearl address (prl1...). For Zano or Ravencoin, enter that coin's address and a pool for it.",
+    "text": "Tu dirección pública de Pearl (prl1...). Para Zano o Ravencoin, introduce la dirección de esa moneda y un pool para ella."
+  },
+  "73f1a739a9a5": {
+    "en": "Worker name",
+    "text": "Nombre del worker"
+  },
+  "d704d8af25be": {
+    "en": "Algorithm",
+    "text": "Algoritmo"
+  },
+  "31c8ee0aa660": {
+    "en": "pearlhash for Pearl, progpow_zano for Zano, kawpow for Ravencoin.",
+    "text": "pearlhash para Pearl, progpow_zano para Zano, kawpow para Ravencoin."
+  },
+  "ab1c82ce8afb": {
+    "en": "Pool (host:port)",
+    "text": "Pool (host:puerto)"
+  },
+  "4e0bd161c5ae": {
+    "en": "Encrypt the pool connection (TLS)",
+    "text": "Cifrar la conexión con el pool (TLS)"
+  }
+}

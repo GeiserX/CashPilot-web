@@ -2,15 +2,16 @@
 import Base from "../../layouts/Base.astro";
 import PaidLinks from "../../components/PaidLinks.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
-import { docs } from "../../lib/links";
+import { docsFor } from "../../lib/links";
 import type { ShopId } from "../../lib/shops";
 
 export const getStaticPaths = () => localeParams();
 const t = useT(localeFromPath(Astro.params.locale));
+const docs = docsFor(t.locale.code);
 
 // Alphabetical order is enforced by PaidLinks; a commission never changes it.
-const wallets: ShopId[] = ["bitbox", "ledger", "trezor"];
-const privacyTools: ShopId[] = ["proton"];
+const wallets: ShopId[] = ["bitbox", "keystone", "ledger", "safepal", "trezor"];
+const privacyTools: ShopId[] = ["adguardvpn", "proton"];
 ---
 <Base t={t} route="/secure-setup/" title={t("secureSetup.metaTitle")} description={t("secureSetup.description")}>
   <section class="page-hero">

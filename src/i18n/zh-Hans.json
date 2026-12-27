@@ -11,7 +11,8 @@
     "github": "GitHub",
     "download": "下载",
     "main": "主导航",
-    "stars": "星标"
+    "stars": "星标",
+    "security": "安全"
   },
   "lang": {
     "label": "语言",
@@ -88,6 +89,7 @@
     "categories": {
       "title": "{count} 个服务，分为 {groups} 类",
       "count": "{count} 个服务",
+      "countOne": "{count} 个服务",
       "bandwidth": {
         "name": "带宽共享",
         "text": "把你用不完的网络带宽分享给数据和代理公司。"
@@ -106,7 +108,7 @@
       },
       "mining": {
         "name": "挖矿",
-        "text": "用 CPU 或 GPU 挖矿，并查看你网络中的 ASIC 矿机。目前为测试版。"
+        "text": "用 CPU 或 GPU 挖矿，并查看你网络中的 ASIC 矿机。"
       },
       "sensors": {
         "name": "传感器",
@@ -120,21 +122,20 @@
     "tour": {
       "demo": {
         "title": "首次运行演示",
-        "lead": "使用演示数据展示全新 CashPilotClub 安装的无声视频。",
-        "transcript": "阅读操作步骤",
+        "lead": "使用演示数据展示全新 CashPilotClub 安装的视频。",
         "steps": {
           "welcome": "安装后打开 CashPilotClub，启动欢迎向导。",
           "account": "使用服务器日志中的一次性设置令牌创建所有者账户。",
-          "providers": "查看可选的服务商注册选项，然后继续。",
           "services": "打开“添加服务”，选择要设置的类别。"
         }
       },
       "title": "界面一览",
       "lead": "应用的真实界面，使用演示数据。选择一个界面即可查看完整内容。",
+      "screenHint": "横向滚动可查看整个屏幕。选择图片可打开原尺寸文件。",
       "fleet": {
         "title": "设备总览",
         "text": "每台设备、它的系统，以及最后一次上报的时间。停止上报的设备会变成红色。",
-        "alt": "设备总览页面：五台设备及其系统、版本和各自最后一次上报的时间。其中一台设备离线。"
+        "alt": "“设备总览”页面：三台设备，以及每台的系统、版本、最近一次上报时间和安全层。"
       },
       "catalog": {
         "title": "服务目录",
@@ -195,7 +196,7 @@
       },
       "stop": {
         "title": "随时停止任何服务",
-        "text": "点一下就能停止或删除一个服务。还有一份指南教你如何彻底删除 CashPilotClub。"
+        "text": "点一下就能停止或删除一个服务。还有一份<a href=\"{uninstallUrl}\">指南</a>教你如何彻底删除 CashPilotClub。"
       },
       "ratings": "每个服务商都按同样的十个问题获得 A 到 F 的评级，每个回答都附有来源链接。",
       "ratingsLink": "查看服务商评级"
@@ -272,7 +273,6 @@
         "gplReadme": "有 GPL-3.0 文件，但 README 禁止修改版",
         "estimates": "否，仅有估算",
         "claimed": "声称支持，代码不公开",
-        "betaMining": "是，挖矿为测试版",
         "lanReachable": "否，你的网络仍可被访问",
         "partly": "部分",
         "igmGuard": "是，自 3.0.0-beta.10 起的新安装",
@@ -367,7 +367,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "服务器"
+        "hint": "服务器或 Raspberry Pi"
       }
     },
     "runtime": "各个服务运行在容器中。应用支持 Docker 或 Podman，如果没有安装 Docker，它的设置向导会帮你安装。",
@@ -391,7 +391,7 @@
       "type": "Zip 文件",
       "arch": "Apple 芯片（M1 及更新机型）。",
       "minimum": "需要 macOS 12 Monterey 或更高版本。",
-      "requires": "已通过 Apple 签名和公证。解压后打开 cashpilot-desktop.app。",
+      "requires": "使用作者的 Apple Developer ID 签名，并经 Apple 公证。解压后打开 cashpilot-desktop.app。",
       "intel": "使用 Intel Mac？桌面应用没有 Intel 版本。请改为<a href=\"{dockerUrl}\">用 Docker 运行服务器版</a>。",
       "verify": "在“终端”中："
     },
@@ -415,7 +415,16 @@
       "what": "Android 应用会监控你手机上的赚钱应用，并把它们的状态上报给你的 CashPilotClub 服务器或桌面应用。它需要其中之一来接收上报。",
       "qr": "用手机扫码下载 APK。",
       "qrAlt": "Android APK 下载链接的二维码",
-      "stores": "未上架 Google Play。F-Droid：即将上架。"
+      "stores": "F-Droid：即将上架。",
+      "test": {
+        "title": "帮我们在 Google Play 上测试",
+        "lead": "我们需要你的帮助。只有 12 人连续 14 天参与测试后，Google 才允许我们发布这款应用。三个步骤请使用同一个 Google 账号，也就是你在 Play 商店使用的账号。",
+        "step1": "加入<a href=\"{group}\">测试者群组</a>。",
+        "step2": "打开<a href=\"{test}\">测试页面</a>，成为测试者。",
+        "step3": "从 <a href=\"{store}\">Google Play</a> 安装应用。完成第 1 步和第 2 步后，此链接才能打开。",
+        "stay": "请至少参与测试 14 天，期间不要卸载应用。遇到问题请在 <a href=\"{issues}\">GitHub Issues</a> 中反馈。",
+        "differs": "Google Play 版会作为独立应用安装，可与 GitHub 版并存。它监控 10 款赚钱应用，GitHub 版监控 19 款。"
+      }
     },
     "docker": {
       "metaTitle": "用 Docker 自行部署 CashPilotClub",
@@ -425,6 +434,7 @@
       "step1": "下载 compose 文件并启动 CashPilotClub：",
       "step2": "显示设置令牌：",
       "step3": "打开 {url} 并输入令牌。设置向导会完成剩下的步骤。",
+      "headless": "在没有屏幕的服务器或 Pi 上，仪表盘只在那台机器本机上监听。请先在你自己的电脑上运行 {cmd}，具体见<a href=\"{url}\">指南</a>。请将 {host} 替换为你的 SSH 用户名和服务器地址。",
       "viewSource": "下载 compose 文件，运行前先读一遍",
       "images": "compose 文件固定使用镜像 {ui} 和 {worker}。",
       "guide": "完整指南：快速入门"
@@ -463,6 +473,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "在 64 位 Raspberry Pi OS 上运行上面的 Docker 命令。",
+          "prereq": "请先按照<a href=\"{url}\">前提条件</a>安装 Docker 及其 Compose 插件。",
           "skills": "会基本的终端操作",
           "tools": "一台装有 Docker 的 Pi 3、4 或 5"
         },
@@ -470,7 +481,7 @@
           "title": "多台设备",
           "text": "运行一个仪表盘，并在每台设备上运行一个 worker。每项数据都按设备分别显示。",
           "skills": "了解 Docker Compose 和你的家庭网络",
-          "tools": "两台或更多装有 Docker 的设备"
+          "tools": "一台装有 Docker 的设备运行仪表盘，其他每台设备装 Docker 或桌面应用"
         }
       }
     },
@@ -508,7 +519,8 @@
         "title": "Home Assistant 集成",
         "text": "在 Home Assistant 中显示你的 CashPilotClub 收益和服务。"
       }
-    }
+    },
+    "signingPolicy": "哪些版本经过签名、如何签名，见<a href=\"{policyUrl}\">代码签名政策</a>。"
   },
   "hardware": {
     "title": "适合 CashPilotClub 的硬件",
@@ -544,7 +556,7 @@
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect 是一款在 Deeper Network 上赚取收益的路由器。你需要先花大约 $200 到 $500 购买设备。CashPilotClub 不运行也不读取它。CashPilotClub 目录预计它每月收益为 {low} 到 {high}，以 {token} 支付，这种代币的价格可能下跌。奖励还取决于一个增长缓慢的信用分。它可能永远无法回本。"
+        "text": "Deeper Connect 是一款在 Deeper Network 上赚取收益的路由器。你需要先花大约 $200 到 $500 购买设备。CashPilotClub 不运行也不读取它。收益以 {token} 支付，这种代币的价格可能下跌。奖励还取决于一个增长缓慢的信用分。它可能永远无法回本。"
       },
       "devices": {
         "title": "用于其他网络的设备",
@@ -555,7 +567,7 @@
     "deeperDisclosure": "如果你通过此链接购买，Deeper 会向本项目支付佣金。这不会提高你的价格。",
     "how": {
       "title": "我们如何选择商店链接",
-      "p1": "每个商店链接都指向商店自己的页面，各商店按字母顺序排列。当本项目与某个商店有联盟代码时，其链接会标注“付费链接”，旁边还会附上一个不带该代码的直接链接。两者打开的是同一个页面。指向 CashPilotClub 目录中服务的链接（例如 Deeper Network）始终带有本项目的推荐码。佣金不会改变你的价格、排列顺序或本页的内容。"
+      "p1": "每个商店链接都指向商店自己的页面，各商店按字母顺序排列。当本项目与某个商店有联盟代码时，其链接会带上该代码，并标注“付费链接”。指向 CashPilotClub 目录中服务的链接（例如 Deeper Network）始终带有本项目的推荐码。佣金不会改变你的价格、排列顺序或本页的内容。"
     }
   },
   "vps": {
@@ -597,7 +609,7 @@
     },
     "how": {
       "title": "我们如何选择主机商链接",
-      "p1": "每个主机商链接都指向该主机商自己的页面。排列顺序依据计费方式和价格，如表格所示。如果项目与某个主机商有联盟推广码，其链接会标注“付费链接”，旁边还会附上不含该推广码的直接链接。佣金不会改变你的价格、排列顺序或本页内容。"
+      "p1": "每个主机商链接都指向该主机商自己的页面。排列顺序依据计费方式和价格，如表格所示。如果项目与某个主机商有联盟推广码，其链接会带上该推广码，并标注“付费链接”。佣金不会改变你的价格、排列顺序或本页内容。"
     }
   },
   "cashOut": {
@@ -645,7 +657,7 @@
     },
     "how": {
       "title": "我们如何选择交易平台链接",
-      "p1": "每个交易平台都链接到其自己的网站，并按字母顺序排列。如果项目与某个交易平台有联盟推广码，其链接会标注“付费链接”，旁边还会附上不含该推广码的直接链接。佣金不会改变列出哪些交易平台、排列顺序或本页内容。"
+      "p1": "每个交易平台都链接到其自己的网站，并按字母顺序排列。如果项目与某个交易平台有联盟推广码，其链接会带上该推广码，并标注“付费链接”。佣金不会改变列出哪些交易平台、排列顺序或本页内容。"
     }
   },
   "referrals": {
@@ -766,7 +778,8 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot 现已更名为 CashPilotClub。",
-    "botnet": "这是僵尸网络吗？"
+    "botnet": "这是僵尸网络吗？",
+    "security": "安全"
   },
   "categories": {
     "bandwidth": "带宽共享",
@@ -787,7 +800,6 @@
   },
   "paid": {
     "label": "付费链接",
-    "direct": "直接链接",
     "amazonNotice": "作为亚马逊联盟成员，我从符合条件的购买中赚取收入。",
     "packetstreamNotice": "如果你通过此链接注册 PacketStream，我会获得佣金。这不会提高你的价格。"
   },
@@ -818,16 +830,16 @@
     },
     "how": {
       "title": "我们如何选择链接",
-      "p1": "工具和硬件钱包按字母顺序排列。如果本项目与某个供应商有联盟推广代码，其链接会标注“付费链接”，旁边还会附上不含该代码的直接链接。佣金不会改变你支付的价格、排列顺序或本页内容。"
+      "p1": "工具和硬件钱包按字母顺序排列。如果本项目与某个供应商有联盟推广代码，其链接会带上该代码，并标注“付费链接”。佣金不会改变你支付的价格、排列顺序或本页内容。"
     }
   },
   "pulse": {
     "title": "提供商动态",
     "metaTitle": "提供商动态：还在付款吗？",
-    "description": "CashPilotClub 目录中每个在线提供商的付款验证状态、付款资产和审核日期。",
-    "lead": "某个提供商还在付款吗？本页显示 CashPilotClub 目录中的付款验证状态、付款资产类型和审核日期。这里不公布任何私人收益数据或金额。",
+    "description": "CashPilotClub 目录中每个在线提供商的付款评级、项目注明日期的收款、付款资产和审核日期。",
+    "lead": "某个提供商还在付款吗？本页显示 CashPilotClub 目录中每个提供商的付款评级、项目是否有来自它的注明日期的收款、付款资产类型和审核日期。这里不公布任何私人收益数据或金额。",
     "scope": {
-      "projectPayout": "向 CashPilotClub 付款已验证，表示项目已确认至少收到过该服务商的一笔付款。",
+      "projectPayout": "“向 CashPilotClub 付款”是单独的一列。“已收到”表示项目已公布经确认的收款日期。“无注明日期的收款”表示没有列出这样的日期，即使项目报告过自动结算。付款评级可能基于用户报告，因此即使没有注明日期的收款，服务商也可能显示“付款能到账”。",
       "title": "此表显示的内容",
       "p1": "每行显示目录中的付款评级、付款资产或方式，以及最近审核日期。收入因国家和网络连接而异，此处不会列出所谓的典型收入。",
       "p2": "状态结论遵循已公布的<a href=\"{ratingsUrl}\">评级方法</a>。有最近的付款确认或未收到的付款要报告？请在 <a href=\"{discussionsUrl}\">GitHub Discussions</a> 中分享。"
@@ -836,20 +848,20 @@
       "label": "付款状态摘要"
     },
     "status": {
-      "good": "已验证付款",
+      "good": "付款能到账",
       "fair": "有延迟报告",
       "poor": "有问题报告",
       "unknown": "未验证"
     },
     "projectPayout": {
       "verified": "已收到",
-      "unconfirmed": "暂无记录"
+      "unconfirmed": "无注明日期的收款"
     },
     "table": {
       "projectPayout": "向 CashPilotClub 付款",
-      "caption": "CashPilotClub 在线提供商的付款验证状态",
+      "caption": "CashPilotClub 在线提供商的付款评级和项目注明日期的收款",
       "provider": "提供商",
-      "status": "付款状态",
+      "status": "付款评级",
       "asset": "付款资产 / 方式",
       "checked": "最近审核",
       "links": "链接",
@@ -891,7 +903,7 @@
     },
     "how": {
       "title": "我们如何选择提供商链接",
-      "p1": "代理提供商按字母顺序排列。如果本项目与某个提供商有推广联盟代码，其链接会标注“付费链接”，旁边还会附上不含该代码的直接链接。佣金不会改变你支付的价格、排列顺序或本页内容。"
+      "p1": "代理提供商按字母顺序排列。如果本项目与某个提供商有推广联盟代码，其链接会带上该代码，并标注“付费链接”。佣金不会改变你支付的价格、排列顺序或本页内容。"
     }
   },
   "botnet": {
@@ -956,12 +968,404 @@
         "fence": "保持隔离墙开启。对于升级而来的安装，请在机群页面开启它。",
         "separate": "在没有任何私人数据的机器上运行这些应用，切勿在工作网络中运行。",
         "watch": "留意你的网络连接。如果你的 IP 被列入黑名单，或你的网络服务商提出投诉，请停止带宽类应用。",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "请在仪表板中逐个停止应用。<code>docker compose down</code> 只会停止 CashPilotClub 本身，它部署的应用仍会继续运行。"
       }
     },
     "report": {
       "title": "发现问题？",
       "p1": "如果你在 CashPilotClub 中发现安全问题，请通过 <a href=\"{advisoryUrl}\">GitHub 安全公告</a>私下报告。如有疑问，请使用 <a href=\"{discussionsUrl}\">GitHub Discussions</a>。"
+    }
+  },
+  "security": {
+    "metaTitle": "安全",
+    "description": "CashPilotClub 如何隔离、加固并按摘要固定第三方收益应用，又如何为自有镜像签名——附代码、测试、如实说明的局限以及同行对比。",
+    "hero": {
+      "pill": "围栏隔离、摘要固定、签名可验且开源",
+      "title": "收益应用来自陌生人的闭源软件。CashPilotClub 按恶意程序的方式运行它们。",
+      "lead": "GPL-3.0 开源。下方每一项默认控制都链接到保证其成立的代码与测试。"
+    },
+    "demo": {
+      "title": "同一个恶意容器，两种环境",
+      "lead": "一个无害的探针容器会模仿恶意收益应用的行为。看看它在 CashPilotClub 默认设置和典型部署环境下分别能触及什么。",
+      "rerun": "亲自运行"
+    },
+    "defaults": {
+      "title": "首次启动即开启的防护",
+      "lead": "全新 Docker Compose 安装无需任何修改即启用下方全部控制项。每张卡片都链接到执行该控制的代码和测试。",
+      "howWeTest": "测试方式",
+      "lastVerified": "最近验证 {date}",
+      "socket_proxy": {
+        "title": "套接字代理与禁止特权模式",
+        "body": "在 Docker Compose 安装中，worker 从不接触原始 Docker 套接字。在 3.7.x 中，按摘要固定的 sockguard 代理会过滤每次 API 调用。它会拒绝特权容器、宿主机的 PID、IPC、user 和 cgroup 命名空间，以及不在精确列表中的宿主机目录。",
+        "scope": "范围：Docker Compose（以及使用代理模板的全新 Unraid 安装）。不含 TrueNAS、Cosmos、CasaOS PR，也不含代理模板出现之前的 Unraid 安装。",
+        "test": "CI 会对照目录检查每个 compose 文件的代理策略，并证明每项策略检查都确实可能失败。worker API 测试会确认特权部署配置收到 403。",
+        "extra": "worker API 拒绝特权容器",
+        "applies": "Docker Compose 及全新 Unraid 安装"
+      },
+      "lan_fence": {
+        "title": "全新安装默认开启局域网围栏",
+        "body": "全新安装会将收益应用与您的局域网、tailnet 和云元数据隔离开来。防火墙表（nftables；缺少 nft 时使用 iptables）会丢弃发往 RFC1918、CGNAT/tailnet、链路本地元数据以及宿主机本身的流量。",
+        "scope": "范围：新的 Docker 安装。升级后的安装若其应用位于 Docker 默认网桥上，在你于“机群”页面开启隔离之前一直没有围栏。当时处于停止状态的应用，在你重新部署之前一直没有围栏。Podman 和非 Docker 应用没有围栏。",
+        "test": "您可直接从控制面板自行测试围栏。自动化测试会检查防火墙规则集和全新安装模式选择。",
+        "extra": "从控制面板自行测试围栏",
+        "applies": "全新 Docker 安装"
+      },
+      "min_capabilities": {
+        "title": "最小权限与容器加固",
+        "body": "每个收益应用都会丢弃除目录条目所需之外的全部 Linux 能力，禁止获取新特权，并施加进程数上限。",
+        "scope": "范围：对所有已部署的收益容器始终开启，无关闭开关。",
+        "test": "worker 测试断言部署时会设置 cap_drop ALL、no-new-privileges、privileged=False 和 pids 上限，并且无法让部署函数启用特权模式。",
+        "applies": "每个已部署的收益应用"
+      },
+      "digest_pinning": {
+        "title": "镜像按摘要固定",
+        "body": "目录中每个可部署的收益应用镜像都按 sha256 摘要固定，因此任何人都无法替换标签背后的构建。",
+        "scope": "范围：目录镜像。您自行添加的自定义镜像会接受加固，但不会由我们按摘要固定。",
+        "test": "若目录中任何活跃或测试版镜像缺少 @sha256 摘要，CI 将直接失败。",
+        "applies": "每个目录镜像"
+      },
+      "encrypted_logins": {
+        "title": "登录凭据在本地磁盘加密",
+        "body": "服务商凭据在界面数据库中通过 Fernet 静态加密存储。您可以使用 CASHPILOT_ENCRYPTION_KEY_FILE 将密钥移出数据目录。",
+        "scope": "范围：存储在磁盘上的凭据。通过 CASHPILOT_EARNER_SECRETS=file 可选择让受支持的目录服务的密码不出现在 docker inspect 中，而自定义服务始终把密码保留在容器环境变量里。",
+        "test": "测试验证密钥持久化、私有文件权限、外部密钥优先级以及密钥不匹配时拒绝启动。",
+        "applies": "每条已保存的登录凭据"
+      },
+      "ports": "Docker Compose 中控制面板默认监听回环地址。Unraid 会发布 8080、8081 和 8443 端口。",
+      "on": "默认开启",
+      "ci": "CI 强制检查",
+      "details": "范围、测试与代码"
+    },
+    "layers": {
+      "title": "可按需叠加的防护层",
+      "lead": "按需在关键位置增加第二道边界：围绕主机、每个收益应用、其网络流量或您的登录凭据。每一层都是可选的。",
+      "gvisor": {
+        "title": "gVisor（每个收益应用独立用户态内核）",
+        "body": "让收益应用运行在 gVisor 自带的用户态内核上，其系统调用在触及宿主机内核之前会先经过 gVisor。机群页面提供一条安装命令和一条卸载命令，并会验证其是否正常工作。随后您可按收益应用单独启用，或设为该 worker 的默认选项。",
+        "cost": "相同流量下 CPU 约为 6×，吞吐量接近标准运行时",
+        "scope": "仅支持 Linux 上的 Docker，不支持 Unraid 或 Docker Desktop。Mysterium、GPU 矿工以及经由代理转发的副本仍使用标准运行时。",
+        "link": "阅读 gVisor 指南",
+        "closes": "收益应用攻击您的宿主机内核",
+        "effort": "一条命令，再按收益应用选择"
+      },
+      "vm": {
+        "title": "Secure VM（每台电脑一台虚拟机）",
+        "body": "在同一台电脑的虚拟机中运行收益应用。这些应用拥有独立的客户机内核，并与您的局域网、宿主机和 tailnet 保持围栏隔离。在 Linux 上，安装、检查和移除各只需一条命令。",
+        "cost": "Linux：单个收益应用占用 580 至 810 MB 内存（最高 2 GB），磁盘约 1.7 GB",
+        "scope": "范围：支持 KVM 的 x86_64 Linux，或在搭载 Apple 芯片的 Mac 上通过 CashPilotClub Desktop 使用 macOS 26 或更高版本。Mac 虚拟机用于仅提供桌面版的收益应用，需要 6 GB 内存和最多 80 GB 磁盘。",
+        "link": "阅读 Secure VM 指南",
+        "closes": "内核漏洞利用触及宿主机",
+        "effort": "Linux 上一条命令"
+      },
+      "closes": "防范对象",
+      "effort": "投入精力",
+      "cost": "开销",
+      "badges": {
+        "network": "网络",
+        "host": "宿主机",
+        "kernel": "内核",
+        "traffic": "流量",
+        "secrets": "机密信息"
+      },
+      "tiers": {
+        "machine": {
+          "title": "围绕主机",
+          "text": "限制收益应用万一逃逸后所能发现的范围。"
+        },
+        "earner": {
+          "title": "围绕收益应用",
+          "text": "在收益应用与宿主机内核之间再加一层独立内核。"
+        },
+        "access": {
+          "title": "围绕流量与访问",
+          "text": "让陌生人的流量远离您的 IP，并保护登录凭据私密安全。"
+        }
+      },
+      "vlan": {
+        "title": "VLAN 或访客网络",
+        "closes": "逃逸的收益应用触及您的 NAS、路由器或其他设备",
+        "body": "将运行收益应用的主机放入独立 VLAN 或路由器的访客网络，并配置规则禁止其访问您的私网网段与路由器管理页面。该规则由路由器执行，因此即使收益应用逃出容器，或容器直接使用宿主机网络，隔离依然有效。",
+        "effort": "在路由器上添加一条规则",
+        "cost": "不占用 CPU 或内存",
+        "scope": "Storj、Sia 和 Mysterium 仍可正常工作：将它们的端口转发指向新网段即可。如果控制面板运行在别处，只放行控制面板与 worker 之间的流量。若该主机已加入您的 tailnet，也请在 tailnet 中加以限制。测试方法是从该主机尝试打开您的 NAS：正常情况下应无法连通。",
+        "link": "配置独立网络"
+      },
+      "machine": {
+        "title": "专用主机、虚拟机或 LXC",
+        "closes": "容器逃逸后直接落脚在您的文件、照片和密码旁边",
+        "body": "在不含其他数据的迷你主机或单板计算机上运行收益应用，或在 Proxmox、Unraid 等 KVM 宿主机的虚拟机中运行，远离您的 NAS 和个人文件。即便收益应用逃逸，落脚的也是一台没有任何私人数据的机器。",
+        "effort": "一台闲置机器或新建虚拟机",
+        "cost": "硬件费用，或虚拟机所需内存",
+        "scope": "条件允许时优先选择虚拟机而非 LXC：虚拟机拥有独立内核，而 LXC 容器共享宿主机内核。",
+        "link": "为什么独立机器更有帮助"
+      },
+      "proxy": {
+        "title": "住宅代理与 DNS 过滤",
+        "closes": "陌生人的流量通过您的家庭 IP 发出",
+        "body": "让收益应用通过您选定的住宅代理或 VPN 转发流量，并为每个代理设置流量上限。部署时指定线路，收益应用便绝不会从您自己的 IP 启动。若隧道中断，其流量也会随之停止。",
+        "effort": "为每个收益应用选择线路",
+        "cost": "您的代理套餐费用",
+        "scope": "部分收益应用无法通过代理运行，也有部分服务商禁止使用代理：部署表单会说明原因。使用代理的收益应用通过代理或 VPN 解析域名，因此您家中的 DNS 过滤器永远看不到这些查询。如需监控或过滤直连收益应用的域名查询，请让路由器将收益主机的 53 端口转发到 Pi-hole 或 AdGuard Home，因为处于围栏内的收益应用自身无法访问您局域网内的解析器。使用加密 DNS 的应用会绕过此过滤。",
+        "link": "通过代理转发收益应用流量"
+      },
+      "access": {
+        "title": "私密控制面板与机密信息",
+        "closes": "复制的备份或 docker inspect 输出泄露您的登录凭据",
+        "body": "将控制面板保持在回环地址上，或置于 Tailscale、WireGuard 等 VPN 之后，切勿转发其端口。使用 CASHPILOT_ENCRYPTION_KEY_FILE 将加密密钥移出数据目录，并设置 CASHPILOT_EARNER_SECRETS=file 以避免受支持的收益应用的密码出现在 docker inspect 中。",
+        "effort": "两项设置加一次重新部署",
+        "cost": "免费",
+        "scope": "请自行备份移出的密钥，因为任何人都无法替您恢复。机密信息设置适用于受支持的目录服务。无法以这种方式启动的收益应用仍以明文保存密码，自定义服务则始终如此。重新部署后，请用 docker inspect 检查。",
+        "link": "保持控制面板私密",
+        "linkKey": "移出加密密钥",
+        "linkSecrets": "将密码移出 Docker 环境"
+      }
+    },
+    "never": {
+      "title": "我们绝不会做的事",
+      "lead": "我们不会逾越的六条底线。",
+      "telemetry": {
+        "title": "无遥测",
+        "text": "无统计分析，不收集使用数据。每日版本检查不发送任何标识符，设置 CASHPILOT_UPDATE_CHECK=off 即可停用。控制面板仍会从 Google Fonts 加载字体。"
+      },
+      "fee": {
+        "title": "无抽成",
+        "text": "免费 GPL-3.0 软件。CashPilotClub 不额外收费，挖矿收益只进入您的钱包。我们唯一的收入来自推荐链接，且每个推荐链接都有标注。"
+      },
+      "keyServer": {
+        "title": "无密钥服务器",
+        "text": "我们绝不会在受我们控制的服务器上保存您的加密密钥、口令或钱包助记词。"
+      },
+      "keyRecovery": {
+        "title": "无密钥找回",
+        "text": "如果你丢失了密钥，我们无法解密你的数据。请备份 /data/.fernet_key、CASHPILOT_ENCRYPTION_KEY_FILE 指定的文件，或 CASHPILOT_ENCRYPTION_KEY 的值。"
+      },
+      "multiAccount": {
+        "title": "无多账号规避工具",
+        "text": "我们绝不提供用于规避服务商单户账号限制的工具。"
+      },
+      "paidRatings": {
+        "title": "无付费评级",
+        "text": "评分来自公开问题及其来源。评级中没有用于填写分数、赞助商或推荐位的字段，因此任何人都无法花钱买到。"
+      },
+      "link": "查看每条底线在代码中的执行位置"
+    },
+    "verify": {
+      "title": "验证我们",
+      "lead": "我们已签名的镜像附带 Sigstore 签名、SBOM 和构建来源证明。运行前请核验摘要。",
+      "cosignTitle": "使用 cosign 验证签名",
+      "cosignText": "先将标签解析为摘要，再对照我们的 GitHub Actions 构建工作流验证该摘要。",
+      "signedScope": "已签名镜像：drumsergio/cashpilot、cashpilot-worker、cashpilot-tunnel、cashpilot-xmrig、cashpilot-earnapp、cashpilot-anyone、cashpilot-krig 和 cashpilot-srbminer-multi。开始签名之前发布的标签没有签名。drumsergio/cashpilot-teneo-beacon 尚未签名。",
+      "sbomTitle": "检查 SBOM 与构建来源",
+      "sbomText": "每个已签名镜像还随附 SPDX 软件物料清单和构建来源证明。",
+      "guideLink": "在 SECURITY.md 中查看完整验证说明",
+      "badgesTitle": "公开安全检查",
+      "scorecardLabel": "OpenSSF Scorecard",
+      "scorecardValue": "实时评分",
+      "bestPracticesLabel": "OpenSSF Best Practices",
+      "bestPracticesStatus": "进行中",
+      "challengeTitle": "寻找绕过方法",
+      "challengeText": "发现了绕过局域网围栏、套接字代理策略或 worker API 的方法？请私下报告。对于有效报告，我们会在安全公告和 SECURITY.md 中致谢署名。",
+      "challengeLink": "报告方式（见 SECURITY.md）",
+      "signedSummary": "哪些镜像已签名"
+    },
+    "limits": {
+      "title": "威胁模型以及如何补齐每处缺口",
+      "lead": "没有绝对无懈可击的配置。以下是默认状态下仍敞开的风险面，以及能够关闭或缩小该风险面的防护层。",
+      "link": "阅读完整威胁模型",
+      "nestedPaths": {
+        "text": "如果一个允许的挂载路径位于另一个路径内部（包括 CASHPILOT_COMPOSE_DIR），套接字代理不构成完整的 root 边界。请将列出的宿主机路径分开。",
+        "title": "嵌套的宿主机目录",
+        "fix": "保持默认，不设置 CASHPILOT_PROXY_BIND_MOUNTS 和 CASHPILOT_COMPOSE_DIR。这样代理就不会允许绑定任何宿主机目录。"
+      },
+      "rawSocket": {
+        "text": "在 3.7.x 中，每次运行 docker compose up 时，只运行一次即退出的 cashpilot-migrate 容器都会以 root 身份、在无网络的情况下持有原始 Docker 套接字。未使用代理的安装（TrueNAS、Cosmos，以及在代理模板出现之前设置的 Unraid worker）会把原始套接字交给 worker。",
+        "title": "原始 Docker 套接字",
+        "fix": "使用 Docker Compose 安装或当前的 Unraid 模板：两者均内置代理。在 TrueNAS 或 Cosmos 上，请在独立 VLAN 中的虚拟机里运行 Compose 安装。"
+      },
+      "compromisedWorker": {
+        "text": "被攻破的 worker 能控制自身的收益应用。它还可以启动带 NET_ADMIN 的宿主机网络容器，让某个收益应用脱离围栏。代理允许这样做，因为局域网围栏助手需要相同的权限。",
+        "title": "被攻破的 worker",
+        "fix": "将控制面板运行在没有 worker 的机器上，并将收益主机放入独立 VLAN。"
+      },
+      "gap": "默认仍敞开的部分",
+      "fix": "如何补齐",
+      "sharedKernel": {
+        "title": "共享内核",
+        "text": "收益应用默认共享宿主机内核，因此一旦某个应用利用了内核漏洞，就能触及宿主机。",
+        "fix": "在 gVisor 下或 Secure VM 中运行它们。VLAN 可限制剩余的可触及范围。"
+      },
+      "provider": {
+        "title": "您的 IP 地址",
+        "text": "每个服务商都能看到其租用的流量和 IP，且其客户的流量会从您的地址发出。",
+        "fix": "让收益应用通过带流量上限的代理运行，并跳过您无法接受其条款的服务商。"
+      },
+      "hostRoot": {
+        "title": "宿主机上的 root",
+        "text": "宿主机上的 root 可以读取一切。这里的任何控制都无法防范已经拥有 root 权限的人。",
+        "fix": "为收益应用分配专用机器或虚拟机，并将管理员访问权限仅留给自己。"
+      }
+    },
+    "compare": {
+      "title": "与其他项目对比",
+      "lead": "我们检查的四个同类项目中，没有一个按摘要固定其应用镜像，也没有一个为其发布内容签名。",
+      "igmCredit": "公允地说：income-generator (IGM) 已于 2026-12-04 在提交 {commit} 中加入了局域网防护和 sockguard 套接字代理。",
+      "colControl": "控制项",
+      "fullLink": "阅读带文件链接的完整并排对比",
+      "rows": {
+        "socket": {
+          "cp": "3.7.x 中按摘要固定的 sockguard 过滤 worker 的每一次调用",
+          "m4b": "Watchtower 持有原始套接字",
+          "igm": "开启 Guard（新安装默认）：sockguard 2.4.6（标签，无摘要）在内部网络上经明文 TCP 2375 通信。关闭 Guard：Watchtower 持有原始套接字",
+          "ii": "最多 4 个 docker:cli 重启助手（浏览器类应用、Proxylite）和 Watchtower :nightly（默认关闭）持有原始套接字",
+          "cf": "监听所有网卡的 Portainer CE :latest + 2 个 Watchtower"
+        },
+        "hardening": {
+          "label": "收益应用加固",
+          "cp": "除目录授予的能力外全部丢弃、no-new-privileges 及进程数上限",
+          "m4b": "非特权应用启用 no-new-privileges",
+          "igm": "应用服务无加固",
+          "ii": "仅 NetYield（cap_drop ALL、no-new-privileges、只读）；Ebesucher 以 seccomp=unconfined 运行"
+        },
+        "lan": {
+          "label": "局域网隔离",
+          "cp": "全新 Docker 安装默认开启 nftables 围栏",
+          "m4b": "独立网桥子网（不阻断局域网）",
+          "igm": "IGM Guard：新安装默认开启；已在运行 IGM 应用的安装在您手动开启前保持关闭"
+        },
+        "pinning": {
+          "label": "应用镜像固定",
+          "cp": "每个可部署的目录镜像",
+          "m4b": "全部 15 个均为 :latest",
+          "igm": "大多无标签（:latest）",
+          "ii": "大多为 :latest",
+          "cf": ":latest 或无标签（EarnApp 为 :lite）"
+        },
+        "signing": {
+          "label": "签名 / SBOM / 来源证明",
+          "cp": "Sigstore 签名、SBOM 与构建来源证明",
+          "igm": "安装程序校验同一次发布中的 SHA256SUMS 文件"
+        },
+        "reporting": {
+          "label": "私密漏洞报告",
+          "cp": "7 个活跃仓库及 security.txt",
+          "m4b": "SECURITY.md 要求联系开发者"
+        }
+      },
+      "partial": "部分",
+      "notesTitle": "关于我们这一列的说明",
+      "notes": {
+        "socket": "Docker Compose 及全新 Unraid 安装。在 3.7.x 中，只运行一次的 cashpilot-migrate 容器在每次 compose up 时以 root 身份持有原始套接字。代理模板出现之前的 TrueNAS 和 Unraid worker 仍会获得原始套接字。",
+        "lan": "升级后的安装可在机群页面开启围栏。",
+        "signing": "开始签名之后发布的自有镜像。更早的标签和 teneo-beacon 未签名。"
+      }
+    },
+    "report": {
+      "title": "报告安全问题",
+      "lead": "请勿就安全漏洞公开提交 issue。请使用 security.txt 中列出的私密渠道。",
+      "advisoryLabel": "CashPilotClub 安全公告（首选）",
+      "siteAdvisoryLabel": "网站安全公告",
+      "emailLabel": "电子邮件",
+      "policyLabel": "政策与 RFC 9116 文件"
+    },
+    "glance": {
+      "label": "一目了然",
+      "pins": {
+        "title": "按摘要固定目录",
+        "text": "每个可部署镜像"
+      },
+      "proxy": {
+        "title": "Docker 套接字代理",
+        "text": "Compose 安装默认开启"
+      },
+      "fence": {
+        "title": "nftables 局域网围栏",
+        "text": "全新 Docker 安装默认开启"
+      },
+      "signed": {
+        "title": "签名镜像 + SBOM",
+        "text": "Sigstore，附构建来源证明"
+      },
+      "privacy": {
+        "title": "无遥测",
+        "text": "GPL-3.0，逐行可读"
+      }
+    },
+    "nav": {
+      "label": "本页内容",
+      "paths": "攻击路径",
+      "defaults": "默认防护",
+      "layers": "附加防护层",
+      "verify": "验证",
+      "compare": "对比",
+      "limits": "威胁模型"
+    },
+    "paths": {
+      "title": "每条攻击路径止步于何处",
+      "lead": "顺着恶意收益应用从容器内部向外的每一步尝试来看。每条路径都会一直推进，直到被某一防护层拦下。",
+      "modeLabel": "选择部署方式",
+      "modes": {
+        "plain": {
+          "name": "原生 Docker",
+          "text": "Docker 自身默认配置、:latest 镜像，以及持有原始 Docker 套接字的管理程序。"
+        },
+        "defaults": {
+          "name": "CashPilotClub 默认设置",
+          "text": "未经修改的全新 Docker Compose 安装。"
+        },
+        "added": {
+          "name": "默认设置 + 附加层",
+          "text": "同样的安装，再加上 gVisor 或 Secure VM，并将主机放入独立 VLAN。"
+        }
+      },
+      "count": "已拦截 {count} / {total} 条路径",
+      "start": "收益应用容器",
+      "optional": "附加层",
+      "layers": {
+        "pin": "镜像固定",
+        "caps": "能力裁剪",
+        "proxy": "套接字代理",
+        "fence": "局域网围栏",
+        "kernel": "gVisor 或虚拟机",
+        "vlan": "VLAN"
+      },
+      "stopped": "已拦截：{layer}",
+      "reaches": "可穿透：{target}",
+      "rows": {
+        "swap": {
+          "label": "替换标签背后的镜像",
+          "target": "新构建被运行"
+        },
+        "caps": {
+          "label": "动用多余的内核权限",
+          "target": "Docker 默认能力集"
+        },
+        "root": {
+          "label": "劫持管理程序并向 Docker 索取 root",
+          "target": "宿主机 root"
+        },
+        "lan": {
+          "label": "扫描您的 NAS、路由器和智能家居",
+          "target": "您的局域网"
+        },
+        "host": {
+          "label": "访问主机自身开放的服务",
+          "target": "宿主机"
+        },
+        "tailnet": {
+          "label": "触及您的 tailnet 或云元数据",
+          "target": "若存在则两者皆可"
+        },
+        "kernel": {
+          "label": "利用内核漏洞",
+          "target": "宿主机内核"
+        },
+        "spread": {
+          "label": "逃逸后横向移动至其他设备",
+          "target": "您的局域网"
+        }
+      },
+      "note": "此图展示每条路径上分别由哪一层把守，但并非绝对保证。任何一层都可能存在漏洞，因此需要层层叠加。此图以目录镜像为前提。"
     }
   }
 }

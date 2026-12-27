@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/images/banner.svg" alt="cashpilot.club" width="100%">
+  <img src="docs/images/banner.svg" alt="CashPilotClub: every earner, every box, one view" width="100%">
 </p>
 
-<h1 align="center">cashpilot.club</h1>
+<h1 align="center">CashPilotClub website</h1>
 
 <p align="center">
   <a href="https://github.com/GeiserX/CashPilot-web/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/GeiserX/CashPilot-web/pages.yml?style=flat-square&label=deploy" alt="Deploy"></a>
@@ -27,9 +27,13 @@ bun run preview        # serve dist/ the way GitHub Pages does
 
 The build reads live data from GitHub and Docker Hub: the service catalog, star counts, Docker pulls, release versions, file sizes and checksums. Set `GITHUB_TOKEN` to avoid the API rate limit. Locally, any part it cannot fetch comes from `src/data/snapshot.json`, so the build also works offline. In CI (`CI` set) a part that cannot be fetched fails the build, so the last good deploy stays live. `CASHPILOT_OFFLINE=1` skips the network. `bun run data:snapshot` refreshes the snapshot.
 
-Provider Pulse reads `src/data/project-payouts.json` for firsthand payout confirmations. Add a provider’s catalog slug to this array only after the project verifies that it received a payout from that provider. Store only slugs here and keep receipts in the private records. Catalog ratings and community reports are separate from this list.
+Provider Pulse marks a provider as having paid the project when the project's published payout record (`docs/research/our-payouts.md` in GeiserX/CashPilot) has a confirmed receipt date for it. The build reads that page with the catalog, so record a new receipt there, not here. A receipt that names no catalog service fails the build. Catalog ratings and community reports are separate from this list.
 
-Download buttons point at the release tags pinned in `src/data/pins.json`, so the version, sizes and checksums on the page always match the file. `.github/workflows/bump-pins.yml` checks every hour for new CashPilot, Desktop and Android releases. When one is out and every file the site links for it answers HTTP 200, it opens a PR that moves the pin. A release with a missing file is not pinned, and the run fails with the file named. `bun scripts/bump-pins.ts --dry-run` runs the same check locally.
+Every download button links one exact release tag, so the version, sizes and checksums on the page always match the file.
+
+The Android button follows new releases by itself. Each build, at least once a day, takes the newest stable CashPilot-android release that has `app-release.apk` attached. If GitHub gives no usable answer, the build uses the Android tag in `src/data/pins.json`, so that tag is only the fallback and may be older.
+
+The Desktop button uses the tag pinned in `src/data/pins.json`. `.github/workflows/bump-pins.yml` checks every hour for new CashPilot, Desktop and Android releases. When one is out and every file the site links for it answers HTTP 200, it opens a PR that moves the pin. A release with a missing file is not pinned, and the run fails with the file named. The `desktop` entry names its repo too, and a release of that repo with no `CashPilot-Desktop-*` file (a server-only release) is never the Desktop pin. `bun scripts/bump-pins.ts --dry-run` runs the same check locally.
 
 ### Checks
 
@@ -63,7 +67,7 @@ Service strings from the catalog (the bonus and the minimum payout) are translat
 | `src/assets/shots/` | Product screenshots, cropped by `scripts/prepare-images.ts` |
 | `public/` | `CNAME`, favicon, link preview image (`scripts/make-og.ts`), first-run video and poster (`media/`) |
 
-To recapture the first-run walkthrough, run `uv run python scripts/ui_demo_seed.py /tmp/cashpilot-tour --serve 8100` in a CashPilot server checkout. Record the first-run instance at `http://127.0.0.1:8101/onboarding` at 1280 × 800 in dark mode. Use the demo account details and mask the setup token. Capture the welcome screen for the WebP poster and export the recording as a silent H.264 MP4 with the playback metadata at the start of the file.
+To recapture the first-run walkthrough, run `bun scripts/record-onboarding.ts --cashpilot-dir ../CashPilot`. The script starts a throwaway demo instance via `uv run python scripts/ui_demo_seed.py`, records `http://127.0.0.1:8101/onboarding` at 1280 × 800 (2× scale) in dark mode with the demo account and a masked setup token, captures the welcome screen as `public/media/onboarding-poster.webp`, and downscales the recording to a silent H.264 MP4 (`public/media/onboarding.mp4`) with `+faststart`. You can also point it at an already running instance with `--url` and `--token`.
 
 ## Deploy
 

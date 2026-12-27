@@ -1,0 +1,74 @@
+{
+  "fe3c9f266aaf": {
+    "en": "Decentralized GPU network for AI - NVIDIA GPU required",
+    "text": "Red de GPU descentralizada para IA: requiere una GPU NVIDIA"
+  },
+  "4759650248e8": {
+    "en": "io.net is a decentralized GPU network for AI/ML workloads. Aggregates idle GPUs from consumers and data centers. Requires NVIDIA GPU with 8GB+ VRAM for meaningful earnings. Container-based deployments supported.",
+    "text": "io.net es una red de GPU descentralizada para cargas de trabajo de IA y aprendizaje automático (AI/ML). Reúne GPU ociosas de particulares y de centros de datos. Requiere una GPU NVIDIA con 8GB+ de VRAM para obtener ganancias significativas. Admite despliegues basados en contenedores."
+  },
+  "75743e03bad2": {
+    "en": "Epoch-based",
+    "text": "Por épocas"
+  },
+  "177f8e83c339": {
+    "en": "Supplier rewards were paid from token emissions regardless of paid jobs, and GPU owners report sitting idle most of the time.",
+    "text": "Las recompensas a los proveedores se pagaban con la emisión de tokens, hubiera o no trabajos pagados, y los dueños de GPU cuentan que pasan inactivas la mayor parte del tiempo."
+  },
+  "dfc046680d1d": {
+    "en": "Rewards are in the IO token and the payout model changed in 2026 to a dollar-pegged engine.",
+    "text": "Las recompensas se pagan en el token IO, y el modelo de cobro cambió en 2026 a un motor vinculado al dólar."
+  },
+  "570b7951f0b2": {
+    "en": "In April 2024 about 1.8 million fake GPUs tried to join through a leaked authentication token, and the CEO later stepped down before the token launch.",
+    "text": "En abril de 2024, alrededor de 1,8 millones de GPU falsas intentaron unirse mediante un token de autenticación filtrado, y el CEO dimitió después, antes del lanzamiento del token."
+  },
+  "141dab16b371": {
+    "en": "io.net says customers run AI and machine-learning workloads. We found no description of how it screens customers.",
+    "text": "io.net dice que sus clientes ejecutan cargas de trabajo de IA y aprendizaje automático. No encontramos ninguna descripción de cómo filtra a los clientes."
+  },
+  "291036b9ee74": {
+    "en": "io.net requires its containers to run separately from other Docker projects.",
+    "text": "io.net exige que sus contenedores se ejecuten separados de otros proyectos de Docker."
+  },
+  "4454fcb55557": {
+    "en": "The rewards guide describes withdrawals. We found too few matching reports to verify whether suppliers are paid on time.",
+    "text": "La guía de recompensas describe las retiradas. Encontramos muy pocos informes coincidentes para verificar si los proveedores cobran a tiempo."
+  },
+  "92ed9dfa01ca": {
+    "en": "Paid in IO token, payout model changed in 2026",
+    "text": "Pago en el token IO; el modelo de cobro cambió en 2026"
+  },
+  "0d4788519ce3": {
+    "en": "The support centre lists reasons workers can be blocked. We did not verify how blocks affect rewards already earned.",
+    "text": "El centro de soporte enumera motivos por los que se pueden bloquear workers. No verificamos cómo afectan los bloqueos a las recompensas ya ganadas."
+  },
+  "8a50d5140021": {
+    "en": "CashPilot does not run io.net. Operators install the IO Worker launcher.",
+    "text": "CashPilotClub no ejecuta io.net. Los operadores instalan el lanzador IO Worker."
+  },
+  "bccd1e8be9ec": {
+    "en": "io.net describes customers and workloads. We found no published explanation of how it checks customers.",
+    "text": "io.net describe a sus clientes y sus cargas de trabajo. No encontramos ninguna explicación publicada de cómo comprueba a los clientes."
+  },
+  "7ee2f0549d73": {
+    "en": "Not reviewed.",
+    "text": "No revisado."
+  },
+  "ee137bc9e787": {
+    "en": "io.net lists the wallet requirements. We did not verify which identity checks apply to worker payouts.",
+    "text": "io.net enumera los requisitos de la cartera. No verificamos qué comprobaciones de identidad se aplican a los cobros de los workers."
+  },
+  "0a99ead3f72c": {
+    "en": "io.net accepts worker support tickets. We did not find enough reports to verify response times.",
+    "text": "io.net acepta tickets de soporte de los workers. No encontramos suficientes informes para verificar los tiempos de respuesta."
+  },
+  "3f25707a092c": {
+    "en": "Rewards came from emissions, GPUs sit idle most of the time",
+    "text": "Las recompensas salían de la emisión; las GPU pasan inactivas casi todo el tiempo"
+  },
+  "afdbb82902ad": {
+    "en": "About 1.8 million fake GPUs in April 2024, CEO stepped down",
+    "text": "Unos 1,8 millones de GPU falsas en abril de 2024; el CEO dimitió"
+  }
+}

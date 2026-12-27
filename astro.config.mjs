@@ -1,5 +1,5 @@
 // @ts-check
-import { readdirSync } from "node:fs";
+import { mkdirSync, readdirSync, writeFileSync } from "node:fs";
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import { LOCALES } from "./src/i18n/locales.ts";
@@ -9,6 +9,18 @@ const built = new Set(readdirSync(new URL("./src/i18n/", import.meta.url)).map((
 const sitemapLocales = Object.fromEntries(
   LOCALES.filter((l) => built.has(l.code)).map((l) => [l.path || "en", l.code]),
 );
+
+// Records whether dist/ was built offline from snapshot.json (kept under git-ignored .astro/, never shipped in dist/).
+const recordBuildSource = {
+  name: "record-build-source",
+  hooks: {
+    "astro:build:done": () => {
+      const dir = new URL("./.astro/", import.meta.url);
+      mkdirSync(dir, { recursive: true });
+      writeFileSync(new URL("build-source.json", dir), JSON.stringify({ offline: process.env.CASHPILOT_OFFLINE === "1" }) + "\n");
+    },
+  },
+};
 
 export default defineConfig({
   site: "https://cashpilot.club",
@@ -20,9 +32,12 @@ export default defineConfig({
   },
   devToolbar: { enabled: false },
   integrations: [
+    recordBuildSource,
     sitemap({
-      // /en/... and /zh-cn/... only redirect, and the 404 page is not a page to list.
-      filter: (page) => !/^\/(en|zh-cn)\//.test(new URL(page).pathname) && !/\/404\/?$/.test(page),
+      // /en/... and /zh-cn/... only redirect, the 404 page is not a page to list,
+      // and the /screens/<key>/ pages (noindex) only show a home page screenshot whole.
+      filter: (page) =>
+        !/^\/(en|zh-cn)\//.test(new URL(page).pathname) && !/\/404\/?$/.test(page) && !/\/screens\//.test(new URL(page).pathname),
       i18n: { defaultLocale: "en", locales: sitemapLocales },
     }),
   ],

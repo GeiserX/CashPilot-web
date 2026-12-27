@@ -1,0 +1,51 @@
+---
+// The recorded hostile-earner run ("Same hostile container, two setups").
+// It renders nothing until `videoSrc` names a real clip: never show a stub.
+import type { Translator } from "../i18n";
+
+export interface Props {
+  t: Translator;
+  videoSrc?: string;
+  posterSrc?: string;
+  rerunUrl?: string;
+}
+
+const { t, videoSrc, posterSrc, rerunUrl } = Astro.props;
+---
+{
+  videoSrc && (
+    <section id="demo" class="sec-demo" aria-labelledby="h-demo">
+      <h2 id="h-demo">{t("security.demo.title")}</h2>
+      <p class="sec-demo__lead">{t("security.demo.lead")}</p>
+      <video controls preload="metadata" poster={posterSrc} width="960" height="540">
+        <source src={videoSrc} type="video/mp4" />
+      </video>
+      {rerunUrl && (
+        <p>
+          <a href={rerunUrl}>{t("security.demo.rerun")}</a>
+        </p>
+      )}
+    </section>
+  )
+}
+
+<style>
+  .sec-demo {
+    display: grid;
+    gap: 1rem;
+  }
+  .sec-demo h2 {
+    font-size: clamp(1.6rem, 3.1vw, 2.2rem);
+  }
+  .sec-demo__lead {
+    color: var(--muted);
+    max-width: 46rem;
+  }
+  .sec-demo video {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg);
+  }
+</style>

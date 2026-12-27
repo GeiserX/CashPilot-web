@@ -1,6 +1,7 @@
 /* CashPilot site styles. Dark only. One accent: the rose of the CashPilot
    wordmark (#fb7185). Contrast on --bg: --text 17:1, --muted 8.4:1,
-   --faint 5.0:1, --accent 7.6:1. */
+   --faint 5.0:1, --accent 7.6:1. The security page adds two state colours:
+   --ok for a control that holds and --warn for one that only partly does. */
 
 :root {
   color-scheme: dark;
@@ -18,6 +19,10 @@
   --accent-ink: #22070f;
   --accent-soft: rgb(251 113 133 / 0.12);
   --accent-line: rgb(251 113 133 / 0.35);
+  --ok: #6ee7b7;
+  --ok-soft: rgb(110 231 183 / 0.1);
+  --ok-line: rgb(110 231 183 / 0.38);
+  --warn: #f3c677;
 
   --font-brand: "Onest Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-system: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic",

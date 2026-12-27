@@ -11,7 +11,8 @@
     "github": "GitHub",
     "download": "Tải về",
     "main": "Chính",
-    "stars": "sao"
+    "stars": "sao",
+    "security": "Bảo mật"
   },
   "lang": {
     "label": "Ngôn ngữ",
@@ -88,6 +89,7 @@
     "categories": {
       "title": "{count} dịch vụ trong {groups} nhóm",
       "count": "{count} dịch vụ",
+      "countOne": "{count} dịch vụ",
       "bandwidth": {
         "name": "Chia sẻ băng thông",
         "text": "Chia sẻ băng thông internet bạn không dùng đến cho các công ty dữ liệu và proxy."
@@ -106,7 +108,7 @@
       },
       "mining": {
         "name": "Đào coin",
-        "text": "Đào bằng CPU hoặc GPU của bạn, và xem các máy đào ASIC trong mạng của bạn. Đang ở giai đoạn beta."
+        "text": "Đào bằng CPU hoặc GPU của bạn, và xem các máy đào ASIC trong mạng của bạn."
       },
       "sensors": {
         "name": "Cảm biến",
@@ -120,21 +122,20 @@
     "tour": {
       "demo": {
         "title": "Hướng dẫn lần chạy đầu",
-        "lead": "Video không có âm thanh minh họa bản cài đặt CashPilotClub mới bằng dữ liệu mẫu.",
-        "transcript": "Đọc hướng dẫn",
+        "lead": "Video minh họa bản cài đặt CashPilotClub mới bằng dữ liệu mẫu.",
         "steps": {
           "welcome": "Mở CashPilotClub sau khi cài đặt và khởi động trình hướng dẫn chào mừng.",
           "account": "Tạo tài khoản chủ sở hữu bằng mã thiết lập dùng một lần trong nhật ký máy chủ.",
-          "providers": "Xem các lựa chọn đăng ký nhà cung cấp rồi tiếp tục.",
           "services": "Mở Thêm dịch vụ và chọn các danh mục muốn thiết lập."
         }
       },
       "title": "Xem bên trong",
       "lead": "Màn hình thật từ các ứng dụng, với dữ liệu mẫu. Chọn một màn hình để xem đầy đủ.",
+      "screenHint": "Cuộn sang ngang để xem toàn bộ màn hình. Chọn hình ảnh để mở tệp ở kích thước đầy đủ.",
       "fleet": {
         "title": "Fleet",
         "text": "Mọi máy, hệ điều hành của nó, và lần báo cáo gần nhất. Máy nào ngừng báo cáo sẽ chuyển sang màu đỏ.",
-        "alt": "Trang Fleet: năm máy với hệ điều hành, phiên bản và thời điểm mỗi máy báo cáo lần cuối. Một máy đang ngoại tuyến."
+        "alt": "Trang Fleet: ba máy với hệ điều hành, phiên bản, lần báo cáo gần nhất và các lớp bảo mật của từng máy."
       },
       "catalog": {
         "title": "Danh mục",
@@ -195,7 +196,7 @@
       },
       "stop": {
         "title": "Dừng bất cứ thứ gì, bất cứ lúc nào",
-        "text": "Chỉ một cú nhấp là dừng hoặc gỡ được một dịch vụ. Có hướng dẫn cách gỡ CashPilotClub hoàn toàn."
+        "text": "Chỉ một cú nhấp là dừng hoặc gỡ được một dịch vụ. Có <a href=\"{uninstallUrl}\">hướng dẫn</a> cách gỡ CashPilotClub hoàn toàn."
       },
       "ratings": "Mỗi nhà cung cấp được chấm điểm từ A đến F theo cùng mười câu hỏi, và mỗi câu trả lời đều dẫn tới nguồn của nó.",
       "ratingsLink": "Xem điểm của các nhà cung cấp"
@@ -272,7 +273,6 @@
         "gplReadme": "Có tệp GPL-3.0, README cấm bản sao có sửa đổi",
         "estimates": "Không, chỉ ước tính",
         "claimed": "Có (theo tuyên bố), mã nguồn đóng",
-        "betaMining": "Có, đào coin đang beta",
         "lanReachable": "Không, vẫn truy cập được mạng của bạn",
         "partly": "Một phần",
         "igmGuard": "Có, trên bản cài mới từ 3.0.0-beta.10",
@@ -367,7 +367,7 @@
       },
       "docker": {
         "name": "Docker",
-        "hint": "Máy chủ"
+        "hint": "Máy chủ hoặc Raspberry Pi"
       }
     },
     "runtime": "Các dịch vụ chạy trong container. Ứng dụng dùng được với Docker hoặc Podman, và trình hướng dẫn cài đặt sẽ giúp bạn cài Docker nếu máy chưa có.",
@@ -391,7 +391,7 @@
       "type": "Tệp zip",
       "arch": "Apple silicon (M1 trở lên).",
       "minimum": "Cần macOS 12 Monterey trở lên.",
-      "requires": "Được Apple ký và công chứng (notarized). Giải nén rồi mở cashpilot-desktop.app.",
+      "requires": "Được ký bằng Apple Developer ID của tác giả và được Apple công chứng. Giải nén rồi mở cashpilot-desktop.app.",
       "intel": "Dùng Mac Intel? Ứng dụng máy tính không có bản cho Intel. Thay vào đó, hãy <a href=\"{dockerUrl}\">chạy máy chủ bằng Docker</a>.",
       "verify": "Trong Terminal:"
     },
@@ -415,7 +415,16 @@
       "what": "Ứng dụng Android theo dõi các ứng dụng kiếm tiền trên điện thoại và báo trạng thái của chúng về máy chủ CashPilotClub hoặc ứng dụng máy tính của bạn. Ứng dụng cần có một trong hai để gửi báo cáo về.",
       "qr": "Quét bằng điện thoại để tải APK.",
       "qrAlt": "Mã QR cho liên kết tải APK Android",
-      "stores": "Không có trên Google Play. F-Droid: sắp có."
+      "stores": "F-Droid: sắp có.",
+      "test": {
+        "title": "Giúp thử nghiệm trên Google Play",
+        "lead": "Chúng tôi cần bạn giúp. Google chỉ cho phép phát hành ứng dụng sau khi có 12 người tham gia thử nghiệm trong 14 ngày liên tiếp. Hãy dùng cùng một tài khoản Google cho cả ba bước, là tài khoản bạn dùng trong Play Store.",
+        "step1": "Tham gia <a href=\"{group}\">nhóm người thử nghiệm</a>.",
+        "step2": "Mở <a href=\"{test}\">trang thử nghiệm</a> và đăng ký làm người thử nghiệm.",
+        "step3": "Cài ứng dụng từ <a href=\"{store}\">Google Play</a>. Liên kết này chỉ hoạt động sau bước 1 và 2.",
+        "stay": "Vui lòng tiếp tục tham gia và giữ ứng dụng trên máy ít nhất 14 ngày. Báo lỗi tại <a href=\"{issues}\">GitHub Issues</a>.",
+        "differs": "Phiên bản Google Play được cài song song với phiên bản GitHub như một ứng dụng riêng. Phiên bản này theo dõi 10 ứng dụng kiếm tiền; phiên bản GitHub theo dõi 19."
+      }
     },
     "docker": {
       "metaTitle": "Tự triển khai CashPilotClub với Docker",
@@ -425,6 +434,7 @@
       "step1": "Tải tệp compose và khởi chạy CashPilotClub:",
       "step2": "Hiển thị mã thiết lập (token):",
       "step3": "Mở {url} và nhập mã. Trình hướng dẫn cài đặt sẽ lo phần còn lại.",
+      "headless": "Trên máy chủ hoặc Pi không có màn hình, bảng điều khiển chỉ lắng nghe trên chính máy đó. Trước tiên hãy chạy {cmd} trên máy tính của bạn, như <a href=\"{url}\">hướng dẫn</a> chỉ ra. Thay {host} bằng tên người dùng SSH và địa chỉ máy chủ của bạn.",
       "viewSource": "Tải tệp compose về để đọc trước khi chạy",
       "images": "Tệp compose cố định các image {ui} và {worker}.",
       "guide": "Hướng dẫn đầy đủ: Bắt đầu"
@@ -463,6 +473,7 @@
         "pi": {
           "title": "Raspberry Pi",
           "text": "Trên Raspberry Pi OS 64-bit, hãy chạy các lệnh Docker ở trên.",
+          "prereq": "Trước tiên hãy cài Docker cùng plugin Compose, như phần <a href=\"{url}\">yêu cầu trước</a> mô tả.",
           "skills": "Biết dùng terminal cơ bản",
           "tools": "Một Pi 3, 4 hoặc 5 có Docker"
         },
@@ -470,7 +481,7 @@
           "title": "Nhiều máy",
           "text": "Chạy một bảng điều khiển và một worker trên mỗi máy. Mọi số liệu đều hiển thị theo từng máy.",
           "skills": "Docker Compose và mạng gia đình của bạn",
-          "tools": "Hai máy trở lên có Docker"
+          "tools": "Một máy có Docker cho bảng điều khiển, và Docker hoặc ứng dụng máy tính trên mỗi máy còn lại"
         }
       }
     },
@@ -508,7 +519,8 @@
         "title": "Tích hợp Home Assistant",
         "text": "Hiển thị thu nhập và dịch vụ CashPilotClub của bạn trong Home Assistant."
       }
-    }
+    },
+    "signingPolicy": "<a href=\"{policyUrl}\">Chính sách ký mã</a> cho biết bản dựng nào được ký và ký như thế nào."
   },
   "hardware": {
     "title": "Phần cứng cho CashPilotClub",
@@ -544,7 +556,7 @@
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect là một bộ định tuyến kiếm tiền trên Deeper Network. Bạn phải mua thiết bị trước, với giá khoảng $200 đến $500. CashPilotClub không chạy hay đọc dữ liệu từ nó. Danh mục CashPilotClub dự kiến nó kiếm được {low} đến {high} mỗi tháng, trả bằng {token}, một token có thể giảm giá. Phần thưởng còn phụ thuộc vào điểm tín dụng tăng chậm. Thiết bị có thể không bao giờ tự hoàn vốn."
+        "text": "Deeper Connect là một bộ định tuyến kiếm tiền trên Deeper Network. Bạn phải mua thiết bị trước, với giá khoảng $200 đến $500. CashPilotClub không chạy hay đọc dữ liệu từ nó. Thiết bị được trả bằng {token}, một token có thể giảm giá. Phần thưởng còn phụ thuộc vào điểm tín dụng tăng chậm. Thiết bị có thể không bao giờ tự hoàn vốn."
       },
       "devices": {
         "title": "Thiết bị cho các mạng khác",
@@ -555,7 +567,7 @@
     "deeperDisclosure": "Nếu bạn mua qua liên kết này, Deeper sẽ trả hoa hồng cho dự án. Điều đó không làm tăng giá bạn phải trả.",
     "how": {
       "title": "Cách chúng tôi chọn liên kết cửa hàng",
-      "p1": "Mỗi liên kết cửa hàng dẫn đến trang riêng của cửa hàng đó, và các cửa hàng được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một cửa hàng, liên kết đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Cả hai đều mở cùng một trang. Liên kết đến một dịch vụ trong danh mục CashPilotClub, chẳng hạn Deeper Network, luôn kèm mã giới thiệu của dự án. Hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
+      "p1": "Mỗi liên kết cửa hàng dẫn đến trang riêng của cửa hàng đó, và các cửa hàng được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một cửa hàng, liên kết đó chứa mã này và ghi \"Liên kết trả phí\". Liên kết đến một dịch vụ trong danh mục CashPilotClub, chẳng hạn Deeper Network, luôn kèm mã giới thiệu của dự án. Hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
     }
   },
   "vps": {
@@ -597,7 +609,7 @@
     },
     "how": {
       "title": "Cách chúng tôi chọn liên kết nhà cung cấp hosting",
-      "p1": "Mỗi liên kết dẫn đến trang riêng của nhà cung cấp hosting đó. Thứ tự dựa trên cách tính phí và giá, như bảng đã nêu. Khi dự án có mã affiliate với một nhà cung cấp hosting, liên kết đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Hoa hồng không thay đổi giá bạn trả, thứ tự hay nội dung của trang này."
+      "p1": "Mỗi liên kết dẫn đến trang riêng của nhà cung cấp hosting đó. Thứ tự dựa trên cách tính phí và giá, như bảng đã nêu. Khi dự án có mã affiliate với một nhà cung cấp hosting, liên kết đó chứa mã này và ghi \"Liên kết trả phí\". Hoa hồng không thay đổi giá bạn trả, thứ tự hay nội dung của trang này."
     }
   },
   "cashOut": {
@@ -645,7 +657,7 @@
     },
     "how": {
       "title": "Cách chúng tôi chọn liên kết sàn giao dịch",
-      "p1": "Mỗi sàn đều liên kết đến trang riêng của mình, và các sàn được hiển thị theo thứ tự bảng chữ cái. Khi dự án có mã affiliate với một sàn, liên kết của sàn đó ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Hoa hồng không thay đổi việc sàn nào được liệt kê, thứ tự hay nội dung của trang này."
+      "p1": "Mỗi sàn đều liên kết đến trang riêng của mình, và các sàn được hiển thị theo thứ tự bảng chữ cái. Khi dự án có mã affiliate với một sàn, liên kết của sàn đó chứa mã này và ghi \"Liên kết trả phí\". Hoa hồng không thay đổi việc sàn nào được liệt kê, thứ tự hay nội dung của trang này."
     }
   },
   "referrals": {
@@ -766,7 +778,8 @@
     "discussions": "GitHub Discussions",
     "discord": "Discord",
     "renamed": "CashPilot nay đã đổi tên thành CashPilotClub.",
-    "botnet": "Đây có phải là botnet không?"
+    "botnet": "Đây có phải là botnet không?",
+    "security": "Bảo mật"
   },
   "categories": {
     "bandwidth": "Chia sẻ băng thông",
@@ -787,7 +800,6 @@
   },
   "paid": {
     "label": "Liên kết trả phí",
-    "direct": "liên kết trực tiếp",
     "amazonNotice": "Là thành viên Amazon Associate, tôi kiếm tiền từ các giao dịch mua đủ điều kiện.",
     "packetstreamNotice": "Tôi nhận hoa hồng nếu bạn đăng ký PacketStream qua liên kết này. Giá của bạn không tăng."
   },
@@ -818,16 +830,16 @@
     },
     "how": {
       "title": "Cách chúng tôi chọn liên kết",
-      "p1": "Công cụ và ví phần cứng được xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một nhà bán, liên kết đó ghi \"Liên kết trả phí\", và một liên kết trực tiếp không có mã nằm ngay bên cạnh. Hoa hồng không thay đổi giá bạn trả, thứ tự hay nội dung của trang này."
+      "p1": "Công cụ và ví phần cứng được xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một nhà bán, liên kết đó chứa mã này và ghi \"Liên kết trả phí\". Hoa hồng không thay đổi giá bạn trả, thứ tự hay nội dung của trang này."
     }
   },
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: còn trả tiền không?",
-    "description": "Trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá của mọi nhà cung cấp đang hoạt động trong danh mục CashPilotClub.",
-    "lead": "Nhà cung cấp còn trả tiền không? Trang này hiển thị trạng thái xác minh thanh toán, loại tài sản thanh toán và ngày đánh giá từ danh mục CashPilotClub. Không công bố số liệu thu nhập riêng tư hay số tiền đô la nào ở đây.",
+    "description": "Đánh giá thanh toán, biên nhận ghi ngày của dự án, loại tài sản thanh toán và ngày đánh giá của mọi nhà cung cấp đang hoạt động trong danh mục CashPilotClub.",
+    "lead": "Nhà cung cấp còn trả tiền không? Trang này hiển thị đánh giá thanh toán của từng nhà cung cấp trong danh mục CashPilotClub, việc dự án có biên nhận ghi ngày từ nhà cung cấp đó hay không, loại tài sản thanh toán và ngày đánh giá. Không công bố số liệu thu nhập riêng tư hay số tiền đô la nào ở đây.",
     "scope": {
-      "projectPayout": "Khoản thanh toán đã xác minh cho CashPilotClub nghĩa là dự án đã xác nhận nhận được ít nhất một khoản thanh toán từ nhà cung cấp.",
+      "projectPayout": "“Khoản thanh toán cho CashPilotClub” là một cột riêng. “Đã nhận” nghĩa là dự án đã công bố ngày nhận tiền được xác nhận. “Chưa có biên nhận ghi ngày” nghĩa là không có ngày như vậy được liệt kê, kể cả khi dự án đã báo cáo các khoản quyết toán tự động. Đánh giá thanh toán có thể dựa trên báo cáo của người dùng, nên một nhà cung cấp có thể hiển thị “Có nhận được tiền” dù chưa có biên nhận ghi ngày.",
       "title": "Bảng này hiển thị gì",
       "p1": "Mỗi hàng hiển thị đánh giá thanh toán trong danh mục, tài sản hoặc phương thức thanh toán và ngày xem xét gần nhất. Thu nhập thay đổi đáng kể theo quốc gia và kết nối, nên không được nêu như mức điển hình.",
       "p2": "Kết luận trạng thái tuân theo <a href=\"{ratingsUrl}\">phương pháp xếp hạng</a> đã công bố. Bạn có xác nhận thanh toán gần đây hoặc một khoản thanh toán bị lỡ cần báo cáo? Hãy chia sẻ trong <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -836,20 +848,20 @@
       "label": "Tóm tắt trạng thái thanh toán"
     },
     "status": {
-      "good": "Đã xác minh có trả tiền",
+      "good": "Có nhận được tiền",
       "fair": "Có báo cáo chậm trễ",
       "poor": "Có báo cáo sự cố",
       "unknown": "Chưa xác minh"
     },
     "projectPayout": {
       "verified": "Đã nhận",
-      "unconfirmed": "Chưa có ghi nhận"
+      "unconfirmed": "Chưa có biên nhận ghi ngày"
     },
     "table": {
       "projectPayout": "Khoản thanh toán cho CashPilotClub",
-      "caption": "Trạng thái xác minh thanh toán của các nhà cung cấp CashPilotClub đang hoạt động",
+      "caption": "Đánh giá thanh toán và biên nhận ghi ngày của dự án cho các nhà cung cấp CashPilotClub đang hoạt động",
       "provider": "Nhà cung cấp",
-      "status": "Trạng thái thanh toán",
+      "status": "Đánh giá thanh toán",
       "asset": "Tài sản / phương thức thanh toán",
       "checked": "Lần xem xét gần nhất",
       "links": "Liên kết",
@@ -891,7 +903,7 @@
     },
     "how": {
       "title": "Cách chúng tôi chọn liên kết nhà cung cấp",
-      "p1": "Các nhà cung cấp proxy được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một nhà cung cấp, liên kết đó sẽ ghi \"Liên kết trả phí\", và bên cạnh có một liên kết trực tiếp không kèm mã. Khoản hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
+      "p1": "Các nhà cung cấp proxy được sắp xếp theo thứ tự bảng chữ cái. Khi dự án có mã liên kết tiếp thị với một nhà cung cấp, liên kết đó chứa mã này và ghi \"Liên kết trả phí\". Khoản hoa hồng không làm thay đổi giá bạn trả, thứ tự sắp xếp hay nội dung của trang này."
     }
   },
   "botnet": {
@@ -956,12 +968,404 @@
         "fence": "Luôn bật hàng rào. Với bản cài được nâng cấp, hãy bật nó từ trang đội máy.",
         "separate": "Chạy các ứng dụng trên một máy không chứa gì riêng tư, và không bao giờ chạy trên mạng công việc.",
         "watch": "Theo dõi kết nối của bạn. Nếu IP của bạn bị đưa vào danh sách chặn hoặc nhà mạng của bạn phàn nàn, hãy dừng các ứng dụng băng thông.",
+        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
         "stop": "Dừng từng ứng dụng từ bảng điều khiển. <code>docker compose down</code> chỉ dừng chính CashPilotClub, còn các ứng dụng mà nó đã triển khai vẫn tiếp tục chạy."
       }
     },
     "report": {
       "title": "Phát hiện sự cố?",
       "p1": "Nếu bạn phát hiện lỗi bảo mật trong CashPilotClub, hãy báo cáo riêng tư qua <a href=\"{advisoryUrl}\">GitHub security advisory</a>. Nếu có câu hỏi, hãy dùng <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+    }
+  },
+  "security": {
+    "metaTitle": "Bảo mật",
+    "description": "Cách CashPilotClub rào chắn, tăng cường và ghim digest các ứng dụng kiếm tiền bên thứ ba, đồng thời ký image của chính mình — kèm mã nguồn, kiểm thử, giới hạn trung thực và so sánh với các giải pháp khác.",
+    "hero": {
+      "pill": "Rào mạng, ghim digest, có chữ ký và mã nguồn mở",
+      "title": "Ứng dụng kiếm tiền là phần mềm mã nguồn đóng từ người lạ. CashPilotClub chạy chúng như thể chúng độc hại.",
+      "lead": "Mã nguồn mở, GPL-3.0. Mỗi biện pháp mặc định bên dưới đều liên kết tới mã nguồn và bài kiểm thử giữ cho nó luôn đúng."
+    },
+    "demo": {
+      "title": "Cùng một container độc hại, hai cấu hình",
+      "lead": "Một container thăm dò vô hại hành động như một ứng dụng kiếm tiền độc hại. Xem nó chạm tới được những gì dưới mặc định của CashPilotClub và trong một hệ thống thông thường.",
+      "rerun": "Tự chạy thử"
+    },
+    "defaults": {
+      "title": "Những gì được bật ngay từ lần chạy đầu",
+      "lead": "Mọi biện pháp kiểm soát dưới đây đều hoạt động trên bản cài đặt Docker Compose mới mà không cần chỉnh sửa. Mỗi thẻ liên kết tới mã nguồn và bài kiểm thử thực thi nó.",
+      "howWeTest": "Cách chúng tôi kiểm thử",
+      "lastVerified": "Xác minh lần cuối {date}",
+      "socket_proxy": {
+        "title": "Proxy socket và không có chế độ đặc quyền",
+        "body": "Trong bản cài Docker Compose, worker không bao giờ chạm vào Docker socket thô. Trong 3.7.x, một proxy sockguard được ghim theo digest lọc mọi lệnh gọi API. Nó từ chối container đặc quyền, các namespace PID, IPC, user và cgroup của máy chủ, cùng các thư mục máy chủ nằm ngoài một danh sách cố định.",
+        "scope": "Phạm vi: Docker Compose (và các bản cài Unraid mới dùng mẫu proxy). Không áp dụng cho TrueNAS, Cosmos, PR CasaOS và các bản cài Unraid được thiết lập trước khi có mẫu proxy.",
+        "test": "CI kiểm tra chính sách proxy của từng tệp compose với danh mục và chứng minh mỗi bước kiểm tra chính sách đều có thể thất bại. Kiểm thử worker API xác nhận cấu hình triển khai đặc quyền nhận về 403.",
+        "extra": "Worker API từ chối container đặc quyền",
+        "applies": "Bản cài Docker Compose và Unraid mới"
+      },
+      "lan_fence": {
+        "title": "Rào chắn LAN trên bản cài mới",
+        "body": "Các bản cài mới cô lập ứng dụng kiếm tiền khỏi mạng LAN, tailnet và siêu dữ liệu đám mây của bạn. Một bảng tường lửa (nftables, hoặc iptables nếu không có nft) chặn RFC1918, CGNAT/tailnet, siêu dữ liệu link-local và chính máy chủ.",
+        "scope": "Phạm vi: các bản cài Docker mới. Bản cài đã nâng cấp có ứng dụng nằm trên bridge mặc định của Docker vẫn chưa có hàng rào cho đến khi bạn bật cô lập từ trang Đội máy. Ứng dụng đang dừng vào lúc đó vẫn chưa có hàng rào cho đến khi bạn triển khai lại. Podman và ứng dụng ngoài Docker không có hàng rào.",
+        "test": "Tự kiểm tra rào chắn từ bảng điều khiển. Các bài kiểm thử tự động kiểm tra bộ quy tắc tường lửa và việc chọn chế độ khi cài mới.",
+        "extra": "Tự kiểm tra rào chắn từ bảng điều khiển",
+        "applies": "Các bản cài Docker mới"
+      },
+      "min_capabilities": {
+        "title": "Quyền hạn tối thiểu và tăng cường bảo mật",
+        "body": "Mọi ứng dụng kiếm tiền đều bị tước toàn bộ capability Linux ngoại trừ những gì mục danh mục yêu cầu, không được nâng đặc quyền và bị giới hạn số tiến trình.",
+        "scope": "Phạm vi: luôn bật cho mọi container ứng dụng kiếm tiền được triển khai, không có nút tắt.",
+        "test": "Các bài kiểm thử worker xác nhận mỗi lần triển khai đều đặt cap_drop ALL, no-new-privileges, privileged=False và giới hạn pids, và hàm triển khai không thể bị yêu cầu chạy chế độ đặc quyền.",
+        "applies": "Mọi ứng dụng kiếm tiền được triển khai"
+      },
+      "digest_pinning": {
+        "title": "Image được ghim theo digest",
+        "body": "Mọi image ứng dụng kiếm tiền có thể triển khai trong danh mục đều được ghim theo digest sha256 của nó, nên không ai có thể đánh tráo bản dựng đằng sau một tag.",
+        "scope": "Phạm vi: image trong danh mục. Image tùy chỉnh bạn tự thêm được tăng cường bảo mật nhưng không do chúng tôi ghim digest.",
+        "test": "CI sẽ thất bại nếu bất kỳ image đang hoạt động hoặc beta nào trong danh mục thiếu digest @sha256.",
+        "applies": "Mọi image trong danh mục"
+      },
+      "encrypted_logins": {
+        "title": "Thông tin đăng nhập được mã hóa trên ổ đĩa",
+        "body": "Thông tin xác thực nhà cung cấp được mã hóa khi lưu trữ bằng Fernet trong cơ sở dữ liệu giao diện. Bạn có thể chuyển khóa ra ngoài thư mục dữ liệu bằng CASHPILOT_ENCRYPTION_KEY_FILE.",
+        "scope": "Phạm vi: thông tin đăng nhập lưu trên đĩa. Giữ mật khẩu ứng dụng ngoài docker inspect là tùy chọn qua CASHPILOT_EARNER_SECRETS=file cho các dịch vụ trong danh mục được hỗ trợ, và các dịch vụ tùy chỉnh luôn giữ mật khẩu của chúng trong môi trường container.",
+        "test": "Các bài kiểm thử xác minh tính bền vững của khóa, quyền tệp riêng tư, độ ưu tiên khóa ngoài và từ chối khởi động khi khóa không khớp.",
+        "applies": "Mọi thông tin đăng nhập đã lưu"
+      },
+      "ports": "Bảng điều khiển mặc định chạy trên loopback trong Docker Compose. Unraid mở cổng 8080, 8081 và 8443.",
+      "on": "Mặc định bật",
+      "ci": "CI kiểm soát",
+      "details": "Phạm vi, kiểm thử và mã nguồn"
+    },
+    "layers": {
+      "title": "Các lớp bạn có thể thêm",
+      "lead": "Thêm một ranh giới thứ hai ở nơi bạn muốn: quanh máy tính, từng ứng dụng kiếm tiền, lưu lượng của nó hoặc thông tin đăng nhập của bạn. Mọi lớp đều tùy chọn.",
+      "gvisor": {
+        "title": "gVisor (nhân không gian người dùng cho từng ứng dụng)",
+        "body": "Chạy một ứng dụng kiếm tiền trên nhân không gian người dùng riêng của gVisor, nên các lời gọi hệ thống của nó đi qua gVisor trước khi tới nhân máy chủ của bạn. Trang Đội máy cung cấp cho bạn một lệnh để cài đặt và một lệnh để gỡ bỏ, đồng thời kiểm tra xem nó có hoạt động không. Sau đó bạn chọn nó cho từng ứng dụng kiếm tiền hoặc làm mặc định của worker.",
+        "cost": "Khoảng 6× CPU cho cùng lưu lượng, thông lượng gần với tiêu chuẩn",
+        "scope": "Chỉ hỗ trợ Docker trên Linux. Không hỗ trợ trên Unraid hoặc Docker Desktop. Mysterium, các trình đào GPU và các bản sao định tuyến qua proxy vẫn chạy trên runtime tiêu chuẩn.",
+        "link": "Đọc hướng dẫn gVisor",
+        "closes": "việc một ứng dụng kiếm tiền tấn công nhân máy chủ của bạn",
+        "effort": "Một lệnh, rồi chọn cho từng ứng dụng kiếm tiền"
+      },
+      "vm": {
+        "title": "Secure VM (một máy ảo cho mỗi máy tính)",
+        "body": "Chạy các ứng dụng kiếm tiền bên trong máy ảo trên cùng máy tính. Chúng có nhân khách riêng và vẫn được rào chắn khỏi mạng LAN, máy chủ và tailnet của bạn. Trên Linux, mỗi thao tác cài đặt, kiểm tra và gỡ bỏ chỉ cần một lệnh.",
+        "cost": "Trên Linux: 580 đến 810 MB RAM với một ứng dụng kiếm tiền (tối đa 2 GB), và khoảng 1,7 GB ổ đĩa",
+        "scope": "Phạm vi: Linux x86_64 có KVM, hoặc macOS 26 trở lên trên máy Mac dùng chip Apple trong CashPilotClub Desktop. Máy ảo trên Mac dành cho các ứng dụng kiếm tiền chỉ có bản máy tính, cần 6 GB RAM và tối đa 80 GB ổ đĩa.",
+        "link": "Đọc hướng dẫn Secure VM",
+        "closes": "việc khai thác lỗi nhân chạm tới máy chủ",
+        "effort": "Một lệnh trên Linux"
+      },
+      "closes": "Bảo vệ trước",
+      "effort": "Công sức",
+      "cost": "Chi phí",
+      "badges": {
+        "network": "Mạng",
+        "host": "Máy chủ",
+        "kernel": "Nhân",
+        "traffic": "Lưu lượng",
+        "secrets": "Bí mật"
+      },
+      "tiers": {
+        "machine": {
+          "title": "Quanh máy tính",
+          "text": "Giới hạn những gì một ứng dụng kiếm tiền tìm thấy nếu nó thoát ra được."
+        },
+        "earner": {
+          "title": "Quanh ứng dụng kiếm tiền",
+          "text": "Đặt thêm một nhân khác giữa ứng dụng kiếm tiền và nhân máy chủ của bạn."
+        },
+        "access": {
+          "title": "Quanh lưu lượng và quyền truy cập",
+          "text": "Giữ lưu lượng của người lạ khỏi IP của bạn và giữ thông tin đăng nhập của bạn riêng tư."
+        }
+      },
+      "vlan": {
+        "title": "VLAN hoặc mạng khách",
+        "closes": "việc một ứng dụng kiếm tiền thoát ra ngoài chạm tới NAS, bộ định tuyến hoặc các thiết bị khác của bạn",
+        "body": "Đặt máy chạy ứng dụng kiếm tiền trên VLAN riêng hoặc mạng khách của bộ định tuyến, kèm quy tắc chặn nó truy cập các dải mạng riêng và trang quản trị bộ định tuyến. Bộ định tuyến thực thi quy tắc này, nên nó vẫn có hiệu lực kể cả khi một ứng dụng kiếm tiền thoát khỏi container hoặc một container dùng mạng của máy chủ.",
+        "effort": "Một quy tắc trên bộ định tuyến của bạn",
+        "cost": "Không tốn CPU hay RAM",
+        "scope": "Storj, Sia và Mysterium vẫn hoạt động: hãy trỏ chuyển tiếp cổng của chúng vào phân đoạn mạng mới. Nếu bảng điều khiển chạy ở nơi khác, chỉ cho phép lưu lượng giữa nó và worker. Nếu máy nằm trong tailnet của bạn, hãy giới hạn nó ở đó nữa. Để kiểm tra, hãy mở NAS từ máy đó: kết nối phải thất bại.",
+        "link": "Thiết lập mạng tách biệt"
+      },
+      "machine": {
+        "title": "Máy riêng, VM hoặc LXC",
+        "closes": "việc thoát container rơi ngay cạnh tệp, ảnh và mật khẩu của bạn",
+        "body": "Chạy ứng dụng kiếm tiền trên một mini PC hoặc máy tính bo mạch đơn không chứa gì khác, hoặc trong một máy ảo trên Proxmox, Unraid hay máy chủ KVM khác, tách khỏi NAS và tệp cá nhân của bạn. Một ứng dụng kiếm tiền thoát ra ngoài sẽ rơi vào chiếc máy không có gì của bạn trên đó.",
+        "effort": "Một máy dự phòng hoặc VM mới",
+        "cost": "Phần cứng, hoặc RAM cho VM",
+        "scope": "Ưu tiên VM hơn LXC khi bạn có thể: VM có nhân riêng, còn container LXC dùng chung nhân với máy chủ.",
+        "link": "Vì sao máy tách biệt có ích"
+      },
+      "proxy": {
+        "title": "Proxy dân cư và lọc DNS",
+        "closes": "việc lưu lượng của người lạ đi ra qua IP gia đình của bạn",
+        "body": "Định tuyến ứng dụng kiếm tiền qua proxy dân cư hoặc VPN bạn chọn, kèm giới hạn dữ liệu cho từng proxy. Chọn tuyến khi bạn triển khai, và ứng dụng kiếm tiền sẽ không bao giờ khởi chạy từ IP của chính bạn. Nếu đường hầm dừng, lưu lượng của nó cũng dừng theo.",
+        "effort": "Một tuyến cho mỗi ứng dụng kiếm tiền",
+        "cost": "Gói proxy của bạn",
+        "scope": "Một số ứng dụng kiếm tiền không thể chạy qua proxy, và một số nhà cung cấp cấm việc đó: biểu mẫu triển khai sẽ nêu lý do. Ứng dụng kiếm tiền dùng proxy phân giải tên qua proxy hoặc VPN, nên bộ lọc DNS ở nhà bạn không bao giờ thấy chúng. Để theo dõi hoặc lọc các truy vấn DNS của các ứng dụng kết nối trực tiếp, hãy cấu hình bộ định tuyến chuyển cổng 53 từ máy kiếm tiền sang Pi-hole hoặc AdGuard Home, vì các ứng dụng kiếm tiền bị rào chắn không thể tự kết nối tới máy phân giải trên mạng LAN của bạn. Ứng dụng dùng DNS mã hóa sẽ đi vòng qua bộ lọc này.",
+        "link": "Định tuyến ứng dụng kiếm tiền qua proxy"
+      },
+      "access": {
+        "title": "Bảng điều khiển riêng tư và bí mật",
+        "closes": "việc bản sao lưu bị chép hoặc đầu ra docker inspect làm lộ thông tin đăng nhập của bạn",
+        "body": "Giữ bảng điều khiển trên loopback hoặc sau một VPN như Tailscale hay WireGuard, và không bao giờ mở cổng cho nó. Di chuyển khóa mã hóa ra ngoài thư mục dữ liệu bằng CASHPILOT_ENCRYPTION_KEY_FILE, và đặt CASHPILOT_EARNER_SECRETS=file để giữ mật khẩu của các ứng dụng kiếm tiền được hỗ trợ ngoài docker inspect.",
+        "effort": "Hai thiết lập và triển khai lại",
+        "cost": "Miễn phí",
+        "scope": "Hãy tự sao lưu khóa đã di chuyển, vì không ai có thể khôi phục nó giúp bạn. Thiết lập bí mật áp dụng cho các dịch vụ trong danh mục được hỗ trợ. Ứng dụng không thể khởi động theo cách đó sẽ giữ mật khẩu ở dạng văn bản thuần, và dịch vụ tùy chỉnh luôn như vậy. Sau khi triển khai lại, hãy kiểm tra bằng docker inspect.",
+        "link": "Giữ bảng điều khiển riêng tư",
+        "linkKey": "Di chuyển khóa mã hóa",
+        "linkSecrets": "Giữ mật khẩu ngoài Docker"
+      }
+    },
+    "never": {
+      "title": "Những điều chúng tôi không bao giờ làm",
+      "lead": "Sáu giới hạn chúng tôi không vượt qua.",
+      "telemetry": {
+        "title": "Không thu thập dữ liệu đo từ xa",
+        "text": "Không phân tích, không thu thập dữ liệu sử dụng. Bước kiểm tra phiên bản hằng ngày không gửi định danh nào, và CASHPILOT_UPDATE_CHECK=off sẽ tắt nó. Bảng điều khiển vẫn tải phông chữ từ Google Fonts."
+      },
+      "fee": {
+        "title": "Không thu phí",
+        "text": "Phần mềm miễn phí GPL-3.0. CashPilotClub không thu thêm phí và chỉ đào về ví của bạn. Nguồn thu duy nhất của chúng tôi là liên kết giới thiệu, và mỗi liên kết đều được đánh dấu."
+      },
+      "keyServer": {
+        "title": "Không máy chủ lưu khóa",
+        "text": "Chúng tôi không bao giờ lưu khóa mã hóa, cụm mật khẩu hay hạt giống ví của bạn trên máy chủ do chúng tôi kiểm soát."
+      },
+      "keyRecovery": {
+        "title": "Không khôi phục khóa",
+        "text": "Nếu bạn mất khóa, chúng tôi không thể giải mã dữ liệu của bạn. Hãy sao lưu /data/.fernet_key, tệp được nêu trong CASHPILOT_ENCRYPTION_KEY_FILE, hoặc giá trị của CASHPILOT_ENCRYPTION_KEY."
+      },
+      "multiAccount": {
+        "title": "Không công cụ đa tài khoản",
+        "text": "Chúng tôi không bao giờ phát hành công cụ nhằm lách giới hạn tài khoản mỗi hộ gia đình của nhà cung cấp."
+      },
+      "paidRatings": {
+        "title": "Không xếp hạng trả tiền",
+        "text": "Điểm đánh giá đến từ các câu hỏi công khai và nguồn của chúng. Một bản đánh giá không có trường nào cho điểm, nhà tài trợ hay vị trí nổi bật, nên không ai có thể trả tiền để có những thứ đó."
+      },
+      "link": "Xem mỗi giới hạn được thực thi ở đâu trong mã nguồn"
+    },
+    "verify": {
+      "title": "Xác minh chúng tôi",
+      "lead": "Các image đã ký của chúng tôi mang chữ ký Sigstore, SBOM và chứng thực nguồn gốc bản dựng. Hãy kiểm tra digest trước khi chạy.",
+      "cosignTitle": "Xác minh chữ ký bằng cosign",
+      "cosignText": "Phân giải thẻ thành digest một lần, sau đó xác minh digest đó với quy trình dựng GitHub Actions của chúng tôi.",
+      "signedScope": "Các image đã ký: drumsergio/cashpilot, cashpilot-worker, cashpilot-tunnel, cashpilot-xmrig, cashpilot-earnapp, cashpilot-anyone, cashpilot-krig và cashpilot-srbminer-multi. Các tag phát hành trước khi bắt đầu ký thì không được ký. drumsergio/cashpilot-teneo-beacon chưa được ký.",
+      "sbomTitle": "Kiểm tra SBOM và nguồn gốc bản dựng",
+      "sbomText": "Mỗi image đã ký cũng đi kèm danh mục thành phần phần mềm SPDX và chứng thực nguồn gốc bản dựng.",
+      "guideLink": "Hướng dẫn xác minh đầy đủ trong SECURITY.md",
+      "badgesTitle": "Kiểm tra bảo mật công khai",
+      "scorecardLabel": "OpenSSF Scorecard",
+      "scorecardValue": "Điểm trực tiếp",
+      "bestPracticesLabel": "OpenSSF Best Practices",
+      "bestPracticesStatus": "Đang tiến hành",
+      "challengeTitle": "Tìm cách vượt rào",
+      "challengeText": "Bạn tìm ra cách vượt qua rào chắn LAN, chính sách proxy socket hoặc worker API? Hãy báo cáo riêng cho chúng tôi. Báo cáo hợp lệ sẽ được ghi công trong khuyến cáo bảo mật và trong SECURITY.md.",
+      "challengeLink": "Cách báo cáo, trong SECURITY.md",
+      "signedSummary": "Những image nào được ký"
+    },
+    "limits": {
+      "title": "Mô hình mối đe dọa, và cách khép từng khoảng hở",
+      "lead": "Không có cấu hình nào miễn nhiễm hoàn toàn. Đây là những gì vẫn mở theo mặc định, và lớp giúp khép lại hoặc thu hẹp nó.",
+      "link": "Đọc toàn bộ mô hình mối đe dọa",
+      "nestedPaths": {
+        "text": "Proxy socket không phải ranh giới root hoàn toàn nếu một đường dẫn bind được phép nằm bên trong đường dẫn khác (bao gồm CASHPILOT_COMPOSE_DIR). Hãy giữ các đường dẫn máy chủ tách biệt.",
+        "title": "Thư mục máy chủ lồng nhau",
+        "fix": "Để CASHPILOT_PROXY_BIND_MOUNTS và CASHPILOT_COMPOSE_DIR chưa được đặt, đúng như mặc định. Khi đó proxy không cho phép gắn bất kỳ thư mục máy chủ nào."
+      },
+      "rawSocket": {
+        "text": "Trong 3.7.x, container cashpilot-migrate chạy một lần rồi thoát giữ Docker socket thô, với quyền root và không có mạng, mỗi khi docker compose up chạy. Các bản cài không có proxy (TrueNAS, Cosmos và các worker Unraid được thiết lập trước khi có mẫu proxy) trao socket thô cho worker.",
+        "title": "Docker socket thô",
+        "fix": "Dùng bản cài Docker Compose hoặc mẫu Unraid hiện tại: cả hai đều đi kèm proxy. Trên TrueNAS hoặc Cosmos, hãy chạy bản cài Compose trong một VM trên VLAN riêng."
+      },
+      "compromisedWorker": {
+        "text": "Worker bị xâm nhập kiểm soát các ứng dụng kiếm tiền của chính nó. Nó cũng có thể khởi chạy một container dùng mạng máy chủ với NET_ADMIN và đưa một ứng dụng kiếm tiền ra khỏi rào chắn. Proxy cho phép điều này vì trình trợ giúp rào chắn LAN cần đúng các quyền đó.",
+        "title": "Worker bị xâm nhập",
+        "fix": "Chạy bảng điều khiển trên một máy không có worker, và đặt máy kiếm tiền trên VLAN riêng."
+      },
+      "gap": "Những gì vẫn mở",
+      "fix": "Cách khép lại",
+      "sharedKernel": {
+        "title": "Nhân dùng chung",
+        "text": "Các ứng dụng kiếm tiền mặc định dùng chung nhân máy chủ, nên lỗi nhân mà một ứng dụng khai thác sẽ chạm tới máy chủ.",
+        "fix": "Chạy chúng dưới gVisor hoặc trong Secure VM. Một mạng VLAN giúp giới hạn những gì còn lại có thể tiếp cận."
+      },
+      "provider": {
+        "title": "Địa chỉ IP của bạn",
+        "text": "Mỗi nhà cung cấp thấy lưu lượng và IP mà họ thuê, và lưu lượng của khách hàng họ đi ra từ địa chỉ của bạn.",
+        "fix": "Định tuyến ứng dụng kiếm tiền qua proxy có giới hạn dữ liệu, và bỏ qua mọi nhà cung cấp có điều khoản bạn không chấp nhận."
+      },
+      "hostRoot": {
+        "title": "Root trên máy chủ",
+        "text": "Quyền root trên máy chủ có thể đọc mọi thứ. Không biện pháp nào ở đây bảo vệ trước người đã có quyền root.",
+        "fix": "Dành cho ứng dụng kiếm tiền một máy hoặc VM riêng, và giữ quyền quản trị máy đó cho riêng bạn."
+      }
+    },
+    "compare": {
+      "title": "So sánh với các giải pháp khác",
+      "lead": "Không đối thủ nào trong bốn đối thủ chúng tôi kiểm tra ghim image ứng dụng theo digest hay ký những gì họ phát hành.",
+      "igmCredit": "Ghi nhận xứng đáng: income-generator (IGM) đã thêm lớp bảo vệ LAN và proxy socket sockguard vào ngày 2026-12-04, trong commit {commit}.",
+      "colControl": "Biện pháp",
+      "fullLink": "Đọc bảng so sánh đầy đủ kèm liên kết tệp",
+      "rows": {
+        "socket": {
+          "cp": "sockguard, được ghim theo digest trong 3.7.x, lọc mọi lệnh gọi mà worker thực hiện",
+          "m4b": "Watchtower giữ socket thô",
+          "igm": "Bật Guard (mặc định cho bản cài mới): sockguard 2.4.6 (tag, không digest) trên mạng nội bộ qua TCP 2375 không mã hóa. Tắt Guard: Watchtower giữ socket thô",
+          "ii": "Tối đa 4 trình trợ giúp khởi động lại docker:cli (ứng dụng trình duyệt, Proxylite) và Watchtower :nightly (tắt theo mặc định) giữ socket thô",
+          "cf": "Portainer CE :latest trên mọi giao diện + 2 Watchtower"
+        },
+        "hardening": {
+          "label": "Tăng cường bảo mật ứng dụng",
+          "cp": "Bỏ mọi capability trừ những gì danh mục cấp, no-new-privileges và giới hạn số tiến trình",
+          "m4b": "no-new-privileges cho ứng dụng không đặc quyền",
+          "igm": "Không có trên dịch vụ ứng dụng",
+          "ii": "Chỉ NetYield (cap_drop ALL, no-new-privileges, chỉ đọc); Ebesucher chạy với seccomp=unconfined"
+        },
+        "lan": {
+          "label": "Cô lập LAN",
+          "cp": "Rào chắn nftables bật sẵn cho bản cài Docker mới",
+          "m4b": "Mạng con bridge riêng (không chặn LAN)",
+          "igm": "IGM Guard: bật cho bản cài mới; bản cài đã chạy ứng dụng IGM sẽ để tắt cho đến khi bạn bật"
+        },
+        "pinning": {
+          "label": "Ghim image ứng dụng",
+          "cp": "Mọi image có thể triển khai trong danh mục",
+          "m4b": "Cả 15 đều dùng :latest",
+          "igm": "Phần lớn không gắn thẻ (:latest)",
+          "ii": "Phần lớn :latest",
+          "cf": ":latest hoặc không gắn thẻ (EarnApp :lite)"
+        },
+        "signing": {
+          "label": "Chữ ký / SBOM / nguồn gốc",
+          "cp": "Chữ ký Sigstore, SBOM và nguồn gốc bản dựng",
+          "igm": "Trình cài đặt kiểm tra tệp SHA256SUMS từ cùng bản phát hành"
+        },
+        "reporting": {
+          "label": "Báo cáo lỗ hổng riêng tư",
+          "cp": "7 kho đang hoạt động, cộng thêm security.txt",
+          "m4b": "Một tệp SECURITY.md đề nghị bạn liên hệ nhà phát triển"
+        }
+      },
+      "partial": "Một phần",
+      "notesTitle": "Ghi chú về cột của chúng tôi",
+      "notes": {
+        "socket": "Các bản cài Docker Compose và Unraid mới. Trong 3.7.x, container cashpilot-migrate chạy một lần giữ socket thô với quyền root ở mỗi lần compose up. Worker TrueNAS và worker Unraid có từ trước mẫu proxy vẫn nhận socket thô.",
+        "lan": "Bản cài đã nâng cấp bật rào chắn từ trang Đội máy.",
+        "signing": "Các image của chúng tôi phát hành từ khi bắt đầu ký. Các tag trước đó và teneo-beacon không được ký."
+      }
+    },
+    "report": {
+      "title": "Báo cáo sự cố",
+      "lead": "Vui lòng không mở issue công khai cho lỗ hổng bảo mật. Hãy sử dụng các kênh riêng tư trong security.txt.",
+      "advisoryLabel": "Khuyến cáo bảo mật CashPilotClub (ưu tiên)",
+      "siteAdvisoryLabel": "Khuyến cáo bảo mật trang web",
+      "emailLabel": "Email",
+      "policyLabel": "Chính sách và tệp RFC 9116"
+    },
+    "glance": {
+      "label": "Tổng quan nhanh",
+      "pins": {
+        "title": "Danh mục ghim digest",
+        "text": "Mọi image có thể triển khai"
+      },
+      "proxy": {
+        "title": "Proxy Docker socket",
+        "text": "Bật trong bản cài Compose"
+      },
+      "fence": {
+        "title": "Rào chắn LAN nftables",
+        "text": "Bật cho bản cài Docker mới"
+      },
+      "signed": {
+        "title": "Image đã ký + SBOM",
+        "text": "Sigstore, kèm nguồn gốc"
+      },
+      "privacy": {
+        "title": "Không gửi telemetry",
+        "text": "GPL-3.0, đọc từng dòng mã"
+      }
+    },
+    "nav": {
+      "label": "Trên trang này",
+      "paths": "Đường tấn công",
+      "defaults": "Mặc định",
+      "layers": "Lớp bổ sung",
+      "verify": "Xác minh",
+      "compare": "So sánh",
+      "limits": "Mô hình mối đe dọa"
+    },
+    "paths": {
+      "title": "Nơi mỗi đường tấn công dừng lại",
+      "lead": "Theo dõi những gì một ứng dụng kiếm tiền độc hại có thể thử, từ bên trong container hướng ra ngoài. Mỗi đường chạy tiếp cho đến khi một lớp chặn nó lại.",
+      "modeLabel": "Chọn cấu hình",
+      "modes": {
+        "plain": {
+          "name": "Docker thuần",
+          "text": "Thiết lập gốc của Docker, một image :latest và trình quản lý giữ Docker socket thô."
+        },
+        "defaults": {
+          "name": "Mặc định CashPilotClub",
+          "text": "Một bản cài Docker Compose mới không thay đổi gì."
+        },
+        "added": {
+          "name": "Mặc định + lớp bổ sung",
+          "text": "Cùng bản cài đó, thêm gVisor hoặc Secure VM, và đặt máy trên VLAN riêng."
+        }
+      },
+      "count": "Đã chặn {count} trên {total} đường",
+      "start": "Container kiếm tiền",
+      "optional": "Bổ sung",
+      "layers": {
+        "pin": "Image đã ghim",
+        "caps": "Đã bỏ capability",
+        "proxy": "Proxy socket",
+        "fence": "Rào chắn LAN",
+        "kernel": "gVisor hoặc VM",
+        "vlan": "VLAN"
+      },
+      "stopped": "Đã chặn: {layer}",
+      "reaches": "Lọt qua: {target}",
+      "rows": {
+        "swap": {
+          "label": "Đánh tráo image đằng sau tag của nó",
+          "target": "bản dựng mới chạy"
+        },
+        "caps": {
+          "label": "Dùng thêm đặc quyền nhân",
+          "target": "bộ mặc định của Docker"
+        },
+        "root": {
+          "label": "Chiếm quyền trình quản lý và xin quyền root từ Docker",
+          "target": "root trên máy chủ"
+        },
+        "lan": {
+          "label": "Quét NAS, bộ định tuyến và thiết bị nhà thông minh của bạn",
+          "target": "mạng LAN của bạn"
+        },
+        "host": {
+          "label": "Mở các dịch vụ ngay trên chính máy đó",
+          "target": "máy chủ"
+        },
+        "tailnet": {
+          "label": "Chạm tới tailnet hoặc siêu dữ liệu đám mây của bạn",
+          "target": "cả hai, nếu có"
+        },
+        "kernel": {
+          "label": "Khai thác lỗ hổng trong nhân",
+          "target": "nhân của máy chủ"
+        },
+        "spread": {
+          "label": "Thoát khỏi container rồi di chuyển sang thiết bị khác",
+          "target": "mạng LAN của bạn"
+        }
+      },
+      "note": "Sơ đồ cho thấy lớp nào đứng chắn trên từng đường. Đây không phải lời bảo đảm: bất kỳ lớp nào cũng có thể có lỗi, đó là lý do chúng được xếp chồng lên nhau. Sơ đồ giả định sử dụng image trong danh mục."
     }
   }
 }

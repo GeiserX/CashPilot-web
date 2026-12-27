@@ -1,0 +1,1 @@
+- Update the homepage walkthrough and poster to show CashPilotClub and the new Providers step during setup.

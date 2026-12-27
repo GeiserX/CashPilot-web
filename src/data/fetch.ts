@@ -5,6 +5,9 @@ import { createHash } from "node:crypto";
 import { parse as parseYaml } from "yaml";
 import pins from "./pins.json";
 import { LOCALES, DEFAULT_LOCALE } from "../i18n/locales";
+import { toEarnerDetail, type EarnerDetail } from "../lib/earner-detail";
+import { COMPOSE_SUM_LINE, composeSumsUrl, desktopRelease, files, releaseFile } from "../lib/links";
+import { PAYOUTS_DOC, projectPayoutSlugs } from "../lib/project-payouts";
 
 export const OWNER = "GeiserX";
 export const REPOS = {
@@ -37,9 +40,6 @@ export interface Service {
   devicesPerIp: number | null;
   /** The catalog's note on the requirements, such as a lower datacenter rate. */
   note?: string | null;
-  /** The catalog's expected earnings per month, in USD (earnings.monthly_low/high). */
-  earningsLow?: number | null;
-  earningsHigh?: number | null;
   /** The currency the service pays in (payment.currency), such as DPR. */
   payCurrency?: string | null;
   /** Non-monetary payout verification verdict from rating.verdicts.payout_record. */
@@ -50,6 +50,29 @@ export interface Service {
   minimumPayout: string | null;
   docker: boolean;
   platforms: string[];
+  /** Everything a provider page at /earners/<slug>/ shows (src/lib/earner-detail.ts). */
+  detail: EarnerDetail;
+}
+
+/** The published grading method, services/_ratings.yml in GeiserX/CashPilot. */
+export interface RatingRules {
+  criteria: { key: string; title: string }[];
+  points: Record<string, number>;
+  bands: { grade: string; min_percent: number }[];
+  caps: { key: string; max_grade: string; min_unknown?: number }[];
+}
+
+/**
+ * Where CashPilot Desktop's Secure VM may run a service, read from the Desktop
+ * repo (catalog-overlay/append and internal/linuxvm/allow/allow.go). The site
+ * only shows it; it never decides it.
+ */
+export interface SecureVm {
+  linux: boolean;
+  macos: boolean;
+  windows: boolean;
+  /** "terms" or "unsigned": never in any Secure VM. */
+  refused: string | null;
 }
 
 export interface Asset {
@@ -86,6 +109,14 @@ export interface SiteData {
   images: { ui: string; worker: string };
   /** Whether the docs page "For AI agents" is published yet. */
   agentsDoc: boolean;
+  /** The grading method the provider pages compute each letter from. */
+  ratingRules: RatingRules;
+  /** Slugs with a live balance collector: the keys of COLLECTOR_MAP in CashPilot's app/collectors/__init__.py. */
+  collectors: string[];
+  /** Secure VM placement per slug, from CashPilot Desktop. A slug not listed is never offered there. */
+  secureVm: Record<string, SecureVm>;
+  /** Slugs of the providers that paid the project: the confirmed receipts in CashPilot's docs/research/our-payouts.md. */
+  projectPayouts: string[];
 }
 
 const TIMEOUT_MS = 20_000;
@@ -101,10 +132,10 @@ function ghHeaders(): Record<string, string> {
   return h;
 }
 
-async function get(url: string, headers: Record<string, string> = {}, tries = 3): Promise<Response> {
+async function get(url: string, headers: Record<string, string> = {}, tries = 3, method = "GET"): Promise<Response> {
   for (let i = 1; ; i++) {
     try {
-      const res = await fetch(url, { headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
+      const res = await fetch(url, { method, headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
       if (res.ok) return res;
       if (res.status < 500 || i >= tries) throw new Error(`${res.status} ${res.statusText} for ${url}`);
     } catch (e) {
@@ -169,9 +200,6 @@ export function toService(d: any): Service {
     gpu: req.gpu === true,
     devicesPerIp: num(req.devices_per_ip),
     note: str(req.note),
-    // Only a USD range is comparable with a price in dollars.
-    earningsLow: d.earnings?.currency === "USD" ? num(d.earnings.monthly_low) : null,
-    earningsHigh: d.earnings?.currency === "USD" ? num(d.earnings.monthly_high) : null,
     payCurrency: str(pay.currency),
     payoutRecord,
     ratingReviewedOn: str(rating.reviewed_on),
@@ -179,6 +207,7 @@ export function toService(d: any): Service {
     minimumPayout: str(pay.minimum_payout),
     docker: Boolean(d.docker?.image),
     platforms: Array.isArray(d.platforms) ? d.platforms.map(String) : [],
+    detail: toEarnerDetail(d),
   };
 }
 
@@ -234,19 +263,101 @@ export async function fetchCatalog(): Promise<{ services: Service[]; catalogI18n
   return { services, catalogI18n };
 }
 
+/** The grading method. A file without criteria, bands or points fails, so no page shows a letter from half a method. */
+export async function fetchRatingRules(): Promise<RatingRules> {
+  const d: any = parseYaml(await raw(REPOS.web, "main", "services/_ratings.yml"));
+  const criteria = Array.isArray(d?.criteria) ? d.criteria.map((c: any) => ({ key: String(c.key), title: String(c.title) })) : [];
+  if (!criteria.length || !Array.isArray(d.bands) || !d.points) throw new Error("services/_ratings.yml has no criteria, bands or points");
+  return { criteria, points: d.points, bands: d.bands, caps: Array.isArray(d.caps) ? d.caps : [] };
+}
+
 /**
- * A release by tag, or the latest one. Desktop and Android are read at the
- * tag pinned in pins.json, so their download links change only through a PR
- * (scripts/bump-pins.ts checks every linked file first). The web release
- * follows the latest release, see fetchWebRelease.
+ * The slugs CashPilot reads a balance for: the keys of COLLECTOR_MAP. The
+ * catalog's collector.type says how a collector would read, not that one is
+ * wired, so the map in the code is the only true count.
  */
-async function fetchRelease(repo: string, tag?: string): Promise<Release> {
-  const r = await gh(`repos/${OWNER}/${repo}/releases/${tag ? `tags/${tag}` : "latest"}`);
-  return {
-    tag: r.tag_name,
-    publishedAt: r.published_at,
-    assets: (r.assets ?? []).map((a: any) => ({ name: a.name, size: a.size })),
-  };
+export async function fetchCollectors(): Promise<string[]> {
+  const src = await raw(REPOS.web, "main", "app/collectors/__init__.py");
+  const body = src.match(/^COLLECTOR_MAP[^=\n]*=\s*\{([\s\S]*?)^\}/m)?.[1];
+  const slugs = body ? [...body.matchAll(/^\s*"([a-z0-9-]+)"\s*:/gm)].map((m) => m[1]!) : [];
+  if (slugs.length < 5) throw new Error(`COLLECTOR_MAP not found or nearly empty in app/collectors/__init__.py (${slugs.length} keys)`);
+  return slugs;
+}
+
+/** Secure VM placement from CashPilot Desktop: its catalog overlay (macOS, Windows, refused) and its Linux allowlist. */
+export async function fetchSecureVm(): Promise<Record<string, SecureVm>> {
+  const repo = REPOS.desktop;
+  const tree = await gh(`repos/${OWNER}/${repo}/git/trees/main?recursive=1`);
+  const paths: string[] = tree.tree
+    .map((t: any) => t.path as string)
+    .filter((p: string) => /^catalog-overlay\/append\/[^_/][^/]*\/[^/]+\.ya?ml$/.test(p));
+  const out: Record<string, SecureVm> = {};
+  const entry = (slug: string) => (out[slug] ??= { linux: false, macos: false, windows: false, refused: null });
+  await pool(paths, 6, async (p) => {
+    const guest = (parseYaml(await raw(repo, "main", p)) as any)?.guest;
+    if (!guest || typeof guest !== "object") return;
+    const slug = p.split("/").pop()!.replace(/\.ya?ml$/, "");
+    const e = entry(slug);
+    if (guest.macos) e.macos = true;
+    if (guest.windows) e.windows = true;
+    if (typeof guest.refused === "string") e.refused = guest.refused;
+  });
+  const allow = await raw(repo, "main", "internal/linuxvm/allow/allow.go");
+  const body = allow.match(/var Slugs = \[\]string\{([^}]*)\}/)?.[1];
+  if (!body) throw new Error("var Slugs not found in CashPilot-Desktop internal/linuxvm/allow/allow.go");
+  for (const m of body.matchAll(/"([a-z0-9-]+)"/g)) entry(m[1]!).linux = true;
+  return out;
+}
+
+/**
+ * A release by tag, or the latest one. Desktop is read at the tag pinned in
+ * pins.json, so its download links change only through a PR
+ * (scripts/bump-pins.ts checks every linked file first). The web and Android
+ * releases follow new releases, see fetchWebRelease and fetchAndroidRelease.
+ */
+async function fetchRelease(repoSlug: string, tag?: string): Promise<Release> {
+  return toRelease(await gh(`repos/${repoSlug}/releases/${tag ? `tags/${tag}` : "latest"}`));
+}
+
+const toRelease = (r: any): Release => ({
+  tag: r.tag_name,
+  publishedAt: r.published_at,
+  assets: (r.assets ?? []).map((a: any) => ({ name: a.name, size: a.size })),
+});
+
+/** Whether a release holds the APK the download button links, fully uploaded. */
+const hasApk = (r: any) => Array.isArray(r?.assets) && r.assets.some((a: any) => a?.name === files.apk && a.state === "uploaded" && a.size > 0);
+
+/**
+ * The Android release the site offers: the newest published stable release that
+ * holds the APK, if the APK's public URL answers. Each Pages build reads it
+ * again, so the page follows new releases by itself. When GitHub gives no usable answer, it is the tag pinned
+ * in pins.json, whose APK scripts/bump-pins.ts checked. This never fails: the
+ * link needs only the tag, and without the asset list the page leaves out the
+ * file size.
+ */
+export async function fetchAndroidRelease(log: (m: string) => void = console.warn): Promise<Release> {
+  const slug = `${OWNER}/${REPOS.android}`;
+  try {
+    const list = await gh(`repos/${slug}/releases?per_page=100`);
+    if (!Array.isArray(list)) throw new Error("the release list is not a list");
+    const newest = list
+      .filter((r) => r?.draft === false && r.prerelease === false && /^v\d+\.\d+\.\d+$/.test(r.tag_name) && Date.parse(r.published_at) > 0 && hasApk(r))
+      .sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at))[0];
+    if (!newest) throw new Error(`no stable release holds ${files.apk}`);
+    // The page links this exact URL, so it has to answer before it is published.
+    await get(releaseFile(slug, newest.tag_name, files.apk), {}, 3, "HEAD");
+    return toRelease(newest);
+  } catch (e) {
+    log(`[data] release android: ${(e as Error).message}; using the pinned ${pins.android}`);
+  }
+  try {
+    const pinned = await gh(`repos/${slug}/releases/tags/${pins.android}`);
+    if (pinned?.tag_name === pins.android && hasApk(pinned)) return toRelease(pinned);
+  } catch {
+    // Only the file size is lost.
+  }
+  return { tag: pins.android, publishedAt: "", assets: [] };
 }
 
 async function fetchPulls(image: string): Promise<number> {
@@ -268,19 +379,48 @@ export function parseSha256Sums(text: string): Record<string, string> {
 export const COMPOSE_ASSET = "docker-compose.yml";
 
 /**
- * The web release the Docker install uses: the latest CashPilot release when
- * it publishes the compose file as an asset, else the tag pinned in pins.json.
- * Each Pages build reads it again, so the page follows new releases by itself.
- * The release workflow pins the images in the asset, not in the tag's tree
- * (the tree at a tag still names the previous series), so the page reads the
- * asset and never the tree.
+ * Why the Docker card's install command would refuse this compose file, or an
+ * empty list when it starts. The command keeps every SHA256SUMS line that
+ * matches COMPOSE_SUM_LINE and checks the file against each one, so each such
+ * line must exist and hold the file's own hash.
  */
-async function fetchWebRelease(): Promise<Release> {
-  const latest = await fetchRelease(REPOS.web);
-  if (latest.assets.some((a) => a.name === COMPOSE_ASSET)) return latest;
-  const pinned = await fetchRelease(REPOS.web, pins.web);
+export function composeSumProblems(tag: string, compose: string, sums: string): string[] {
+  const want = new RegExp(COMPOSE_SUM_LINE);
+  const lines = sums.split("\n").filter((l) => want.test(l));
+  if (!lines.length) return [`SHA256SUMS of ${tag} has no docker-compose.yml line in the form the install command checks`];
+  const hash = createHash("sha256").update(compose).digest("hex");
+  return lines.some((l) => l.slice(0, 64) !== hash) ? [`docker-compose.yml of ${tag} does not match its SHA256SUMS line (file hash ${hash})`] : [];
+}
+
+/** The compose asset of a web release, read only when SHA256SUMS approves its bytes. */
+async function verifiedCompose(tag: string): Promise<string> {
+  const [compose, sums] = await Promise.all([get(composeAssetUrl(tag)).then((r) => r.text()), get(composeSumsUrl(tag)).then((r) => r.text())]);
+  const problems = composeSumProblems(tag, compose, sums);
+  if (problems.length) throw new Error(problems.join("; "));
+  return compose;
+}
+
+/**
+ * The web release the Docker install uses, with its verified compose file: the
+ * latest CashPilot release when it publishes the compose file and SHA256SUMS
+ * approves it, else the tag pinned in pins.json (scripts/bump-pins.ts ran the
+ * same check before pinning it). Each Pages build reads it again, so the page
+ * follows new releases by itself. The release workflow pins the images in the
+ * asset, not in the tag's tree (the tree at a tag still names the previous
+ * series), so the page reads the asset and never the tree.
+ */
+export async function fetchWebRelease(log: (m: string) => void = console.warn): Promise<{ release: Release; compose: string }> {
+  const latest = await fetchRelease(`${OWNER}/${REPOS.web}`);
+  if (latest.assets.some((a) => a.name === COMPOSE_ASSET)) {
+    try {
+      return { release: latest, compose: await verifiedCompose(latest.tag) };
+    } catch (e) {
+      log(`[data] release web ${latest.tag}: ${(e as Error).message}; using the pinned ${pins.web}`);
+    }
+  }
+  const pinned = await fetchRelease(`${OWNER}/${REPOS.web}`, pins.web);
   if (!pinned.assets.some((a) => a.name === COMPOSE_ASSET)) throw new Error(`${pins.web} has no ${COMPOSE_ASSET} asset`);
-  return pinned;
+  return { release: pinned, compose: await verifiedCompose(pinned.tag) };
 }
 
 /**
@@ -289,8 +429,7 @@ async function fetchWebRelease(): Promise<Release> {
  * series (v3.6.0 must pull :3.6 or :3.6.x), so the page can never label one
  * version and install another.
  */
-async function fetchImages(tag: string): Promise<{ ui: string; worker: string }> {
-  const compose = await (await get(composeAssetUrl(tag))).text();
+export function composeImages(tag: string, compose: string): { ui: string; worker: string } {
   const ui = compose.match(/image:\s*(drumsergio\/cashpilot:[^\s"']+)/)?.[1];
   const worker = compose.match(/image:\s*(drumsergio\/cashpilot-worker:[^\s"']+)/)?.[1];
   if (!ui || !worker) throw new Error(`image tags not found in the ${COMPOSE_ASSET} of ${tag}`);
@@ -329,7 +468,7 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     }
   };
 
-  const [catalog, starsList, pullsUi, pullsWorker, web, desktop, android, mcp] = await Promise.all([
+  const [catalog, starsList, pullsUi, pullsWorker, webRelease, desktop, android, mcp, ratingRules, collectors, secureVm] = await Promise.all([
     attempt("catalog", fetchCatalog),
     attempt("stars", async () =>
       Object.fromEntries(
@@ -340,20 +479,27 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     ),
     attempt("pulls ui", () => fetchPulls("drumsergio/cashpilot")),
     attempt("pulls worker", () => fetchPulls("drumsergio/cashpilot-worker")),
-    attempt("release web", fetchWebRelease),
-    attempt("release desktop", () => fetchRelease(REPOS.desktop, pins.desktop)),
-    attempt("release android", () => fetchRelease(REPOS.android, pins.android)),
-    attempt("release mcp", () => fetchRelease(REPOS.mcp)),
+    attempt("release web", () => fetchWebRelease(log)),
+    attempt("release desktop", () => fetchRelease(desktopRelease.repo, desktopRelease.tag)),
+    fetchAndroidRelease(log),
+    attempt("release mcp", () => fetchRelease(`${OWNER}/${REPOS.mcp}`)),
+    attempt("rating rules", fetchRatingRules),
+    attempt("collectors", fetchCollectors),
+    attempt("secure vm", fetchSecureVm),
   ]);
+  const web = webRelease?.release;
   // The checksums of the exact release whose sizes we show, not of "latest".
   const sums = desktop
     ? await attempt("desktop SHA256SUMS", async () =>
         parseSha256Sums(
-          await (await get(`https://github.com/${OWNER}/${REPOS.desktop}/releases/download/${desktop.tag}/SHA256SUMS`)).text(),
+          await (await get(releaseFile(desktopRelease.repo, desktop.tag, files.sums))).text(),
         ),
       )
     : undefined;
-  const images = web ? await attempt("compose images", () => fetchImages(web.tag)) : undefined;
+  const images = webRelease ? await attempt("compose images", async () => composeImages(webRelease.release.tag, webRelease.compose)) : undefined;
+  // A network failure can use the local snapshot. An invalid published record must stop the build.
+  const record = catalog ? await attempt("project payouts", () => raw(REPOS.web, "main", PAYOUTS_DOC)) : undefined;
+  const projectPayouts = catalog && record !== undefined ? projectPayoutSlugs(record, catalog.services) : undefined;
   // A 404 means "not published yet", which is an answer, not a failure.
   const agentsDoc = await attempt("docs for-ai-agents", async () => {
     const res = await fetch(AGENTS_DOC_URL, { method: "HEAD", signal: AbortSignal.timeout(TIMEOUT_MS) });
@@ -376,5 +522,9 @@ export async function fetchLive(log: (m: string) => void = console.warn): Promis
     out.images = images;
   }
   if (agentsDoc !== undefined) out.agentsDoc = agentsDoc;
+  if (ratingRules) out.ratingRules = ratingRules;
+  if (collectors) out.collectors = collectors;
+  if (secureVm) out.secureVm = secureVm;
+  if (projectPayouts) out.projectPayouts = projectPayouts;
   return out;
 }

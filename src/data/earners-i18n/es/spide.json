@@ -1,0 +1,102 @@
+{
+  "d991c5cf3130": {
+    "en": "Bandwidth sharing - machine ID based",
+    "text": "Compartir ancho de banda: basado en el ID de máquina"
+  },
+  "6958d8b17561": {
+    "en": "Spide is a bandwidth-sharing service that lets you monetize unused internet bandwidth. Uses an optional machine ID for device tracking. Available through community Docker images from the income-generator project.",
+    "text": "Spide es un servicio para compartir ancho de banda que te permite monetizar el ancho de banda de internet que no usas. Usa un ID de máquina opcional para identificar el dispositivo. Disponible mediante imágenes de Docker de la comunidad del proyecto income-generator."
+  },
+  "4879e9c95387": {
+    "en": "$5",
+    "text": "$5"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "ed267fc12fb2": {
+    "en": "$5 sign-up bonus",
+    "text": "$5 de bono de registro"
+  },
+  "20f95ea262c7": {
+    "en": "Traffic through one public IP is split between the devices sharing it, so a second device on the same connection adds nothing.",
+    "text": "El tráfico de una misma IP pública se reparte entre los dispositivos que la comparten, así que un segundo dispositivo en la misma conexión no aporta nada."
+  },
+  "dca3017f048f": {
+    "en": "Spide can cancel accrued earnings if it believes account details are inaccurate or incomplete.",
+    "text": "Spide puede anular las ganancias acumuladas si cree que los datos de la cuenta son inexactos o incompletos."
+  },
+  "97624ab8758e": {
+    "en": "Spide’s terms identify the operator only as Spide.network.",
+    "text": "Las condiciones de Spide identifican al operador solo como Spide.network."
+  },
+  "dd88a607f49c": {
+    "en": "Spide’s terms prohibit using its app on servers or with VPNs or proxies.",
+    "text": "Las condiciones de Spide prohíben usar su aplicación en servidores o con VPN o proxies."
+  },
+  "cc9807b2f54c": {
+    "en": "Spide can close an account and cancel accrued earnings if it believes the account details are inaccurate or incomplete.",
+    "text": "Spide puede cerrar una cuenta y anular las ganancias acumuladas si cree que los datos de la cuenta son inexactos o incompletos."
+  },
+  "a7de9ad4e930": {
+    "en": "Spide names uses such as market research and brand protection. Its terms do not explain how it vets those buyers.",
+    "text": "Spide menciona usos como los estudios de mercado y la protección de marca. Sus condiciones no explican cómo verifica a esos compradores."
+  },
+  "52f88c887dee": {
+    "en": "Spide collects your device model, approximate location, charging state, and app usage analytics.",
+    "text": "Spide recopila el modelo de tu dispositivo, la ubicación aproximada, el estado de carga y analíticas de uso de la aplicación."
+  },
+  "008103c5731f": {
+    "en": "Spide and its payment processors can ask for more personal information when you cash out.",
+    "text": "Spide y sus procesadores de pago pueden pedir más datos personales cuando cobras."
+  },
+  "ca7bb32ed2e6": {
+    "en": "We checked Spide’s terms and Trustpilot. We found no confirmed payout and no pattern of missing payments.",
+    "text": "Revisamos las condiciones de Spide y Trustpilot. No encontramos ningún cobro confirmado ni ningún patrón de pagos no recibidos."
+  },
+  "c1163c566fd4": {
+    "en": "The terms let Spide cancel earned funds. Its published payout methods differ between pages.",
+    "text": "Las condiciones permiten a Spide anular los fondos ganados. Los métodos de cobro que publica no coinciden de una página a otra."
+  },
+  "2a6bb048ff27": {
+    "en": "The terms allow account closure and loss of earnings for disputed account details.",
+    "text": "Las condiciones permiten cerrar la cuenta y perder las ganancias si se ponen en duda los datos de la cuenta."
+  },
+  "be3c9fe37682": {
+    "en": "CashPilot does not run Spide. You use Spide’s own app.",
+    "text": "CashPilotClub no ejecuta Spide. Usas la propia aplicación de Spide."
+  },
+  "25daa208c2b1": {
+    "en": "The terms describe buyer uses such as market research and brand protection. We found no details on screening.",
+    "text": "Las condiciones describen usos de los compradores como los estudios de mercado y la protección de marca. No encontramos detalles sobre cómo los evalúa."
+  },
+  "bbadd127ac42": {
+    "en": "Spide’s privacy policy lists device, location, and usage data.",
+    "text": "La política de privacidad de Spide incluye datos del dispositivo, de ubicación y de uso."
+  },
+  "fc29aef37fa2": {
+    "en": "Cash-out checks vary by payment method.",
+    "text": "Las verificaciones al cobrar varían según el método de pago."
+  },
+  "7eac8b6cb9dd": {
+    "en": "We checked public reviews and found too little evidence of how Spide handles support requests.",
+    "text": "Revisamos las reseñas públicas y encontramos muy pocas pruebas de cómo gestiona Spide las solicitudes de soporte."
+  },
+  "5c6336acc6ae": {
+    "en": "Spide shows an earnings calculator. We found too little measured or reported earnings data to assess it.",
+    "text": "Spide muestra una calculadora de ganancias. Encontramos muy pocos datos de ganancias medidos o comunicados para valorarla."
+  },
+  "5e746163a607": {
+    "en": "Spide publishes a brand name and legal jurisdiction but no named legal entity.",
+    "text": "Spide publica una marca y una jurisdicción legal, pero ninguna entidad jurídica con nombre."
+  },
+  "ef6727e4053f": {
+    "en": "Machine ID",
+    "text": "ID de máquina"
+  },
+  "748bd7895b01": {
+    "en": "Machine ID for existing device already registered (auto-generated if empty)",
+    "text": "ID de máquina de un dispositivo ya registrado (se genera automáticamente si se deja vacío)"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "7c899dc1ba2d": {
+    "en": "Bandwidth sharing - UUID per device, works on VPS",
+    "text": "Compartir ancho de banda: un UUID por dispositivo, funciona en VPS"
+  },
+  "9a7721961efe": {
+    "en": "ProxyRack's Peer program lets you earn by sharing your bandwidth as part of their proxy network. Each device requires a unique 64-character hex UUID and optionally an API key to auto-register the device. Works on both residential and VPS/datacenter connections. Dashboard is behind Cloudflare, which may require manual browser-based API key retrieval.",
+    "text": "El programa Peer de ProxyRack te permite ganar dinero compartiendo tu ancho de banda como parte de su red de proxies. Cada dispositivo necesita un UUID hexadecimal único de 64 caracteres y, opcionalmente, una clave de API para registrar el dispositivo automáticamente. Funciona tanto en conexiones residenciales como en VPS o centros de datos. El panel está detrás de Cloudflare, por lo que puede que tengas que obtener la clave de API a mano desde el navegador."
+  },
+  "1f67972ce8b9": {
+    "en": "$20",
+    "text": "$20"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "7825f1f0ee9e": {
+    "en": "Proxyrack documents a 500-device limit per ACCOUNT and no per-IP limit. Datacentre IPs are accepted but reclassified to a lower rate.",
+    "text": "Proxyrack documenta un límite de 500 dispositivos por CUENTA y ningún límite por IP. Acepta IP de centro de datos, pero las reclasifica a una tarifa más baja."
+  },
+  "222ab7771103": {
+    "en": "ProxyRack can withhold accrued Peer Program earnings if you break its device-limit or single-account rules.",
+    "text": "ProxyRack puede retener las ganancias acumuladas del Peer Program si incumples sus normas de límite de dispositivos o de cuenta única."
+  },
+  "72de83fdde0e": {
+    "en": "ProxyRack's help centre says removing a device takes that device's earnings off your account, and they come back only if the same device is added again.",
+    "text": "El centro de ayuda de ProxyRack dice que al eliminar un dispositivo se retiran de tu cuenta las ganancias de ese dispositivo, y solo vuelven si se añade otra vez el mismo dispositivo."
+  },
+  "a63ac7619621": {
+    "en": "ProxyRack can suspend or end a Peer Program account and keep accrued earnings for device-limit or account-rule violations.",
+    "text": "ProxyRack puede suspender o cerrar una cuenta del Peer Program y quedarse con las ganancias acumuladas por incumplir el límite de dispositivos o las normas de la cuenta."
+  },
+  "7ba9641968ab": {
+    "en": "ProxyRack pays through Tremendous.",
+    "text": "ProxyRack paga a través de Tremendous."
+  },
+  "a3ed25a2a27e": {
+    "en": "Tremendous requires PayPal account verification for PayPal payouts in India.",
+    "text": "Tremendous exige verificar la cuenta de PayPal para los cobros por PayPal en la India."
+  },
+  "278541f81053": {
+    "en": "ProxyRack publishes its own Docker image, proxyrack/pop, and accepts datacentre IPs at a lower rate.",
+    "text": "ProxyRack publica su propia imagen de Docker, proxyrack/pop, y acepta IP de centro de datos con una tarifa más baja."
+  },
+  "3a3eaeecca33": {
+    "en": "ProxyRack markets residential connections for web scraping, search analysis and ad verification.",
+    "text": "ProxyRack comercializa conexiones residenciales para extracción de datos web (web scraping), análisis de buscadores y verificación de anuncios."
+  },
+  "cd050b8af3cb": {
+    "en": "ProxyRack says it verifies customer identities and monitors for misuse. It forbids trying stolen login details.",
+    "text": "ProxyRack dice que verifica la identidad de sus clientes y vigila los usos indebidos. Prohíbe probar credenciales de acceso robadas."
+  },
+  "85ff5174c48d": {
+    "en": "ProxyRack’s terms name Secure Privacy Group Limited as the company behind the service.",
+    "text": "Las condiciones de ProxyRack nombran a Secure Privacy Group Limited como la empresa que está detrás del servicio."
+  },
+  "473ccf850af5": {
+    "en": "ProxyRack says it has run proxy networks since 2014.",
+    "text": "ProxyRack dice que opera redes de proxies desde 2014."
+  },
+  "96e152f392dd": {
+    "en": "We checked the Peer help, peer-specific reviews and a GitHub payout thread. One peer reported a late payout. Reports about the proxy sales business do not establish the Peer Program’s payout record.",
+    "text": "Revisamos la ayuda de Peer, opiniones específicas de usuarios de Peer y un hilo de GitHub sobre cobros. Un usuario de Peer informó de un cobro con retraso. Los informes sobre el negocio de venta de proxies no permiten establecer el historial de cobros del Peer Program."
+  },
+  "d020a5a9a447": {
+    "en": "Peer Program rules let ProxyRack keep accrued earnings for device-limit or account-rule violations.",
+    "text": "Las normas del Peer Program permiten a ProxyRack quedarse con las ganancias acumuladas por incumplir el límite de dispositivos o las normas de la cuenta."
+  },
+  "26c80ba61646": {
+    "en": "ProxyRack can suspend or terminate a Peer Program account and keep accrued earnings for policy violations.",
+    "text": "ProxyRack puede suspender o cerrar una cuenta del Peer Program y quedarse con las ganancias acumuladas por incumplir sus políticas."
+  },
+  "59fcaa0c6930": {
+    "en": "Own Docker image, proxyrack/pop, datacentre IPs accepted",
+    "text": "Imagen de Docker propia, proxyrack/pop; acepta IP de centro de datos"
+  },
+  "eeb9cf882e08": {
+    "en": "ProxyRack describes buyer uses, identity checks and restrictions on abusive traffic.",
+    "text": "ProxyRack describe los usos de los compradores, las comprobaciones de identidad y las restricciones al tráfico abusivo."
+  },
+  "8644767ae214": {
+    "en": "We checked the website privacy policy and the Peer help. The policy covers the website, and the help does not list what data the Peer client collects.",
+    "text": "Revisamos la política de privacidad del sitio web y la ayuda de Peer. La política cubre el sitio web, y la ayuda no enumera qué datos recoge el cliente Peer."
+  },
+  "510726288973": {
+    "en": "Tremendous fulfills Peer Program payouts. Its PayPal option in India requires account verification.",
+    "text": "Tremendous gestiona los cobros del Peer Program. Su opción de PayPal en la India exige verificar la cuenta."
+  },
+  "172958fa9a8e": {
+    "en": "We checked Peer reviews and a GitHub payout discussion. We found too few independent reports of replies or unanswered tickets.",
+    "text": "Revisamos opiniones de usuarios de Peer y una conversación de GitHub sobre cobros. Encontramos muy pocos informes independientes de respuestas o de tickets sin contestar."
+  },
+  "0f068bd953c1": {
+    "en": "The Peer help publishes per-gigabyte rates and says demand varies. We found no typical earnings for a home connection.",
+    "text": "La ayuda de Peer publica tarifas por gigabyte y dice que la demanda varía. No encontramos ganancias típicas para una conexión doméstica."
+  },
+  "6e106f8296ba": {
+    "en": "Secure Privacy Group Limited runs ProxyRack, which dates its proxy service to 2014.",
+    "text": "Secure Privacy Group Limited gestiona ProxyRack, que data su servicio de proxies en 2014."
+  },
+  "dff993a2511b": {
+    "en": "Device UUID",
+    "text": "UUID del dispositivo"
+  },
+  "5de5d7264318": {
+    "en": "Unique 64-character hex ID per device. Generate with: cat /dev/urandom | tr -dc 'a-f0-9' | fold -w 64 | head -n 1",
+    "text": "ID hexadecimal único de 64 caracteres por dispositivo. Genéralo con: cat /dev/urandom | tr -dc 'a-f0-9' | fold -w 64 | head -n 1"
+  },
+  "23189d55f697": {
+    "en": "API Key",
+    "text": "Clave de API"
+  },
+  "96df71a6ca26": {
+    "en": "Log in at <a href=\"https://peer.proxyrack.com\">peer.proxyrack.com</a> → API Key is shown on the main dashboard page (auto-registers device if provided). Need an account? Sign up with <a href=\"https://peer.proxyrack.com/ref/mpwiok3xlaxeycnn5znqlg7ipjeutxyxr6xl7vmn\">peer.proxyrack.com/ref/mpwiok3xlaxeycnn5znqlg7ipjeutxyxr6xl7vmn</a>",
+    "text": "Inicia sesión en <a href=\"https://peer.proxyrack.com\">peer.proxyrack.com</a> → la clave de API aparece en la página principal del panel (si la indicas, registra el dispositivo automáticamente). ¿Necesitas una cuenta? Regístrate con <a href=\"https://peer.proxyrack.com/ref/mpwiok3xlaxeycnn5znqlg7ipjeutxyxr6xl7vmn\">peer.proxyrack.com/ref/mpwiok3xlaxeycnn5znqlg7ipjeutxyxr6xl7vmn</a>"
+  },
+  "155106be1173": {
+    "en": "Device name",
+    "text": "Nombre del dispositivo"
+  },
+  "df01af60b81c": {
+    "en": "Friendly name for the device in dashboard",
+    "text": "Nombre descriptivo del dispositivo en el panel"
+  }
+}

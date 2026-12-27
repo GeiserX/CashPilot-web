@@ -1,0 +1,86 @@
+{
+  "8a2d46191a56": {
+    "en": "DePIN internet sharing - crypto payout, browser extension primary",
+    "text": "Compartir internet DePIN: cobro en cripto, la extensión del navegador es la vía principal"
+  },
+  "87f57e419c60": {
+    "en": "Uprock is a DePIN (Decentralized Physical Infrastructure Network) platform that lets you earn cryptocurrency by sharing your internet connection. Part of the broader Web3 ecosystem. Community Docker images available but no official image. Browser extension is the primary interface.",
+    "text": "Uprock es una plataforma DePIN (red descentralizada de infraestructura física) que te permite ganar criptomonedas compartiendo tu conexión a internet. Forma parte del ecosistema Web3 en general. Hay imágenes de Docker de la comunidad, pero no una imagen oficial. La extensión del navegador es la interfaz principal."
+  },
+  "3a851670634a": {
+    "en": "250 UPT",
+    "text": "250 UPT"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "73d4e14c0225": {
+    "en": "UpRock bars servers and virtual machines from earning the app’s residential base rate.",
+    "text": "UpRock impide que los servidores y las máquinas virtuales ganen la tarifa base residencial de la app."
+  },
+  "0e76003a78e8": {
+    "en": "UpRock's help centre says withdrawals are UPT tokens to a Solana wallet, with a 250 UPT minimum.",
+    "text": "El centro de ayuda de UpRock dice que las retiradas son tokens UPT a una cartera de Solana, con un mínimo de 250 UPT."
+  },
+  "40d4b90a6fcf": {
+    "en": "UpRock’s privacy policy covers usage logs, device identifiers and precise location depending on settings.",
+    "text": "La política de privacidad de UpRock abarca registros de uso, identificadores del dispositivo y la ubicación precisa, según la configuración."
+  },
+  "f53dc54b6bf2": {
+    "en": "UpRock says the app’s base rate can be low and varies with the device’s location and connection.",
+    "text": "UpRock dice que la tarifa base de la app puede ser baja y varía según la ubicación y la conexión del dispositivo."
+  },
+  "57caac631ecc": {
+    "en": "UpRock identifies business customers that use spare bandwidth for monitoring and web data collection.",
+    "text": "UpRock identifica a clientes empresariales que usan el ancho de banda sobrante para monitorización y recogida de datos web."
+  },
+  "45afad0bc024": {
+    "en": "UpRock says it can verify customers and ask them to prove their right to scrape data.",
+    "text": "UpRock dice que puede verificar a los clientes y pedirles que demuestren su derecho a extraer datos."
+  },
+  "1e5fc9e37448": {
+    "en": "UpRock’s acceptable use policy bars abusive traffic and lists uses it can investigate.",
+    "text": "La política de uso aceptable de UpRock prohíbe el tráfico abusivo y enumera usos que puede investigar."
+  },
+  "d3ada04df3c6": {
+    "en": "We checked UpRock’s withdrawal guide and public reports. We found no consistent evidence of current payout timing.",
+    "text": "Revisamos la guía de retiradas de UpRock e informes públicos. No encontramos pruebas coherentes sobre los plazos de cobro actuales."
+  },
+  "776b6de26fa1": {
+    "en": "UPT tokens to a Solana wallet only, 250 UPT minimum",
+    "text": "Tokens UPT solo a una cartera de Solana, mínimo de 250 UPT"
+  },
+  "4a7318be5659": {
+    "en": "UpRock describes when it can suspend accounts. We could not verify what happens to unpaid earnings after a ban.",
+    "text": "UpRock describe cuándo puede suspender cuentas. No pudimos verificar qué pasa con las ganancias no cobradas tras un bloqueo."
+  },
+  "da0cd72d2248": {
+    "en": "CashPilot does not run UpRock’s residential app. UpRock also offers a separate headless client for servers.",
+    "text": "CashPilotClub no ejecuta la app residencial de UpRock. UpRock también ofrece un cliente headless aparte para servidores."
+  },
+  "94067ea78d3f": {
+    "en": "UpRock names business customers and tells them how it checks some requests.",
+    "text": "UpRock nombra a clientes empresariales y les explica cómo comprueba algunas solicitudes."
+  },
+  "ef71baa3abbc": {
+    "en": "The privacy policy lists activity logs, device details and location.",
+    "text": "La política de privacidad enumera registros de actividad, detalles del dispositivo y la ubicación."
+  },
+  "5bccaeb44ba9": {
+    "en": "The withdrawal guide describes a wallet, authenticator and confirmation code. It gives no general policy on document checks.",
+    "text": "La guía de retiradas describe una cartera, un autenticador y un código de confirmación. No da ninguna política general sobre comprobación de documentos."
+  },
+  "840ba816aa5d": {
+    "en": "We checked the help centre and app reviews. We found no pattern of response times.",
+    "text": "Revisamos el centro de ayuda y las reseñas de la app. No encontramos ningún patrón en los tiempos de respuesta."
+  },
+  "c052b6227ee7": {
+    "en": "The base rate depends on geography and connection quality. The UPT token is traded.",
+    "text": "La tarifa base depende de la zona geográfica y de la calidad de la conexión. El token UPT cotiza en el mercado."
+  },
+  "f510b60c27f2": {
+    "en": "UpRock names Desert Core SRL in its terms. We could verify the token’s 2024 launch but not when that company began running the app.",
+    "text": "UpRock nombra a Desert Core SRL en sus condiciones. Pudimos verificar el lanzamiento del token en 2024, pero no desde cuándo esa empresa gestiona la app."
+  }
+}

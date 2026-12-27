@@ -1,0 +1,98 @@
+{
+  "25e7184f582e": {
+    "en": "Bandwidth sharing - 15% lifetime referral, works on VPS",
+    "text": "Compartir ancho de banda: 15 % de comisión de referido de por vida, funciona en VPS"
+  },
+  "fa7903982ce7": {
+    "en": "ProxyLite monetizes your internet traffic by sharing bandwidth with verified organizations. Works on both residential and VPS/datacenter connections. Simple setup requiring only a user ID from the dashboard. Offers a generous 15% lifetime referral commission.",
+    "text": "ProxyLite monetiza tu tráfico de internet compartiendo ancho de banda con organizaciones verificadas. Funciona tanto en conexiones residenciales como de VPS o centro de datos. Configuración sencilla: solo hace falta un ID de usuario del panel. Ofrece una generosa comisión de referido del 15 % de por vida."
+  },
+  "4879e9c95387": {
+    "en": "$5",
+    "text": "$5"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "619e1ac2a174": {
+    "en": "ProxyLite’s app agreement lets it keep dashboard funds if it ends the agreement over a violation of the agreement or Russian law.",
+    "text": "El acuerdo de la aplicación de ProxyLite le permite quedarse con los fondos del panel si pone fin al acuerdo por una infracción del propio acuerdo o de la legislación rusa."
+  },
+  "cd74c43eaef6": {
+    "en": "ProxyLite’s app agreement allows it to block accounts without explanation and keep dashboard funds if it ends the agreement over a violation.",
+    "text": "El acuerdo de la aplicación de ProxyLite le permite bloquear cuentas sin dar explicaciones y quedarse con los fondos del panel si pone fin al acuerdo por una infracción."
+  },
+  "e33b94316168": {
+    "en": "ProxyLite says companies use the network for surveys. It does not say how it checks those companies.",
+    "text": "ProxyLite dice que las empresas usan la red para encuestas. No dice cómo comprueba a esas empresas."
+  },
+  "32918ee7c807": {
+    "en": "ProxyLite’s mobile app policy allows it to collect traffic logs, device identifiers and account details such as date of birth.",
+    "text": "La política de la aplicación móvil de ProxyLite le permite recopilar registros de tráfico, identificadores del dispositivo y datos de la cuenta, como la fecha de nacimiento."
+  },
+  "62a28acac77c": {
+    "en": "A $5 minimum, by crypto or PayPal.",
+    "text": "Un mínimo de $5, en criptomonedas o por PayPal."
+  },
+  "0d8c6faf88af": {
+    "en": "ProxyLite publishes a Docker image, proxylite/proxyservice, and accepts datacentre connections at a lower rate.",
+    "text": "ProxyLite publica una imagen de Docker, proxylite/proxyservice, y acepta conexiones de centro de datos con una tarifa más baja."
+  },
+  "242b312dfc38": {
+    "en": "ProxyLite names registered sole proprietor Ilya Petrov as its operator. The terms date to 2022.",
+    "text": "ProxyLite indica como operador a Ilya Petrov, empresario individual registrado. Las condiciones datan de 2022."
+  },
+  "7faf2830e26d": {
+    "en": "ProxyLite’s website dates the service to 2021.",
+    "text": "El sitio web de ProxyLite sitúa el inicio del servicio en 2021."
+  },
+  "83add0726a46": {
+    "en": "We checked ProxyLite’s payout FAQ, user agreement and public reports. The published processing times differ, and we found no repeated confirmation of actual payouts.",
+    "text": "Revisamos las FAQ de cobros de ProxyLite, su acuerdo de usuario y los testimonios públicos. Los plazos de procesamiento publicados no coinciden, y no encontramos confirmaciones repetidas de cobros reales."
+  },
+  "42142867e0ef": {
+    "en": "The published app agreement allows forfeiture of dashboard funds when ProxyLite ends the agreement over a violation.",
+    "text": "El acuerdo de la aplicación publicado permite la pérdida de los fondos del panel cuando ProxyLite pone fin al acuerdo por una infracción."
+  },
+  "4e30c5d6d45b": {
+    "en": "The app agreement allows ProxyLite to block an account and keep its funds if it terminates the agreement for a violation.",
+    "text": "El acuerdo de la aplicación permite a ProxyLite bloquear una cuenta y quedarse con sus fondos si rescinde el acuerdo por una infracción."
+  },
+  "ab95e4204335": {
+    "en": "Own Docker image, accepts datacentre connections",
+    "text": "Imagen de Docker propia, acepta conexiones de centro de datos"
+  },
+  "a07a2a7b0ea4": {
+    "en": "ProxyLite says partners use the connection for surveys. It does not explain how it screens partners. One third-party installer warns of spam traffic. We could not corroborate that warning.",
+    "text": "ProxyLite dice que sus socios usan la conexión para encuestas. No explica cómo evalúa a los socios. Un instalador de terceros advierte de tráfico de spam. No pudimos corroborar esa advertencia."
+  },
+  "2a04a51128c8": {
+    "en": "ProxyLite’s mobile privacy policy lists device identifiers, traffic and account data.",
+    "text": "La política de privacidad móvil de ProxyLite incluye identificadores del dispositivo, datos de tráfico y datos de la cuenta."
+  },
+  "3fd17e66a6db": {
+    "en": "We checked ProxyLite’s payout FAQ and privacy policy. They do not establish the checks required for the currently available withdrawal methods.",
+    "text": "Revisamos las FAQ de cobros y la política de privacidad de ProxyLite. No dejan claro qué verificaciones se exigen para los métodos de retirada disponibles actualmente."
+  },
+  "d89de7d11da7": {
+    "en": "The FAQ points to a VK group for help. We found too few public replies or user reports to judge whether support answers.",
+    "text": "Las FAQ remiten a un grupo de VK para pedir ayuda. Encontramos muy pocas respuestas públicas o testimonios de usuarios para valorar si el soporte responde."
+  },
+  "0a5d9bb7bf2c": {
+    "en": "ProxyLite says earnings vary by location and demand. We did not find a measured range for home connections.",
+    "text": "ProxyLite dice que las ganancias varían según la ubicación y la demanda. No encontramos un rango medido para conexiones domésticas."
+  },
+  "6da984661004": {
+    "en": "ProxyLite names a registered sole proprietor and has published that name since at least 2022.",
+    "text": "ProxyLite nombra a un empresario individual registrado y publica ese nombre desde al menos 2022."
+  },
+  "7967e089a7b9": {
+    "en": "User ID",
+    "text": "ID de usuario"
+  },
+  "e6a7e1aa42c4": {
+    "en": "Log in at <a href=\"https://lk.proxylite.ru\">lk.proxylite.ru</a> → your User ID is shown on the main dashboard page next to your email. Need an account? Sign up with <a href=\"https://proxylite.ru/?r=KMUPRZIZ\">proxylite.ru/?r=KMUPRZIZ</a>",
+    "text": "Inicia sesión en <a href=\"https://lk.proxylite.ru\">lk.proxylite.ru</a> → tu ID de usuario aparece en la página principal del panel, junto a tu correo electrónico. ¿No tienes cuenta? Regístrate en <a href=\"https://proxylite.ru/?r=KMUPRZIZ\">proxylite.ru/?r=KMUPRZIZ</a>"
+  }
+}

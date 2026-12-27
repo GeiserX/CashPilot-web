@@ -1,0 +1,146 @@
+{
+  "071f817595d7": {
+    "en": "Bandwidth sharing - Windows + Android only",
+    "text": "Compartir ancho de banda: solo Windows y Android"
+  },
+  "5bdff56a0864": {
+    "en": "Bytelixir lets you earn passive income by sharing unused internet bandwidth. Supports Windows and Android only — the official FAQ states no Linux or Docker client is planned, iOS is unsupported, and macOS is not offered. Earnings depend heavily on location. Web dashboard at dash.bytelixir.com for tracking. No Docker image available.",
+    "text": "Bytelixir te permite obtener ingresos pasivos compartiendo el ancho de banda de internet que no usas. Solo es compatible con Windows y Android: las FAQ oficiales indican que no está previsto ningún cliente para Linux ni Docker, iOS no es compatible y macOS no se ofrece. Las ganancias dependen mucho de la ubicación. Panel web en dash.bytelixir.com para el seguimiento. No hay imagen de Docker disponible."
+  },
+  "e5ef205f49f9": {
+    "en": "Bandwidth. Bytelixir sells your unused residential internet bandwidth through its proxy network.",
+    "text": "Ancho de banda. Bytelixir vende el ancho de banda residencial de internet que no usas a través de su red de proxies."
+  },
+  "8999a2fae5f6": {
+    "en": "Yes. Buyers route traffic through your IP address. Bytelixir does not publish a list of its buyers, but its ethical use policy says each buyer must show a government ID, its business registration and its intended use before it gets access.",
+    "text": "Sí. Los compradores enrutan tráfico a través de tu dirección IP. Bytelixir no publica una lista de sus compradores, pero su política de uso ético indica que cada comprador debe presentar un documento de identidad oficial, su registro mercantil y el uso que pretende darle antes de obtener acceso."
+  },
+  "ff865a587075": {
+    "en": "Your account login, IP address, and traffic volume. Withdrawals require a verified phone number. Withdrawals above $50 also require identity verification. The Windows and Android clients are closed source.",
+    "text": "Los datos de acceso de tu cuenta, tu dirección IP y tu volumen de tráfico. Las retiradas requieren un número de teléfono verificado. Las retiradas de más de $50 también requieren verificación de identidad. Los clientes de Windows y Android son de código cerrado."
+  },
+  "d4e8bf34d870": {
+    "en": "Real on home connections. Third-party proxy traffic exits under your residential IP, which many consumer ISP contracts prohibit.",
+    "text": "Real en conexiones domésticas. El tráfico de proxy de terceros sale con tu IP residencial, algo que prohíben muchos contratos de proveedores de internet (ISP) para particulares."
+  },
+  "2effb961db76": {
+    "en": "unknown - Bytelixir does not publish a per-account or per-IP device limit on a publicly accessible terms page; supports Windows and Android only (no Docker or Linux client).",
+    "text": "desconocido: Bytelixir no publica un límite de dispositivos por cuenta ni por IP en ninguna página de condiciones de acceso público; solo es compatible con Windows y Android (sin cliente para Docker ni Linux)."
+  },
+  "4879e9c95387": {
+    "en": "$5",
+    "text": "$5"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "0fc234cbd148": {
+    "en": "$1 greeting bonus",
+    "text": "$1 de bono de bienvenida"
+  },
+  "c1e04af05619": {
+    "en": "The app license prohibits installation on hosting services, including home servers.",
+    "text": "La licencia de la aplicación prohíbe instalarla en servicios de alojamiento, incluidos los servidores domésticos."
+  },
+  "1ac4b7392d77": {
+    "en": "The FAQ describes Windows server installs, which conflicts with the app license.",
+    "text": "Las FAQ describen instalaciones en servidores Windows, lo que contradice la licencia de la aplicación."
+  },
+  "d63d0b15c13d": {
+    "en": "Crypto only, and the minimum depends on the coin, from $5 for USDT to $250 for Bitcoin.",
+    "text": "Solo en criptomonedas, y el mínimo depende de la moneda: desde $5 en USDT hasta $250 en Bitcoin."
+  },
+  "25cb8c1ecd8b": {
+    "en": "The app license allows ByteLixir to delete an account and its earned credits if it reasonably believes the rules were breached.",
+    "text": "La licencia de la aplicación permite a ByteLixir eliminar una cuenta y los créditos obtenidos si cree razonablemente que se han incumplido las normas."
+  },
+  "0fbb0c4173da": {
+    "en": "ByteLixir keeps login history and traffic records for two years after account closure.",
+    "text": "ByteLixir conserva el historial de inicios de sesión y los registros de tráfico durante dos años tras el cierre de la cuenta."
+  },
+  "50289c9e6b20": {
+    "en": "ByteLixir verifies a mobile phone number for every withdrawal and requires identity checks for larger withdrawals.",
+    "text": "ByteLixir verifica un número de teléfono móvil en cada retirada y exige comprobaciones de identidad en las retiradas más grandes."
+  },
+  "d749ad18c33e": {
+    "en": "ByteLixir reports modest monthly earnings per device. Local demand can leave an online device earning nothing.",
+    "text": "ByteLixir declara ganancias mensuales modestas por dispositivo. La demanda local puede hacer que un dispositivo conectado no gane nada."
+  },
+  "f6549d497533": {
+    "en": "Our November USDC payout arrived in about four minutes.",
+    "text": "Nuestro cobro de noviembre en USDC llegó en unos cuatro minutos."
+  },
+  "aef79970428e": {
+    "en": "ByteLixir lists approved uses such as market research and checks business registration and intended use before granting access.",
+    "text": "ByteLixir enumera usos aprobados, como los estudios de mercado, y comprueba el registro mercantil y el uso previsto antes de conceder el acceso."
+  },
+  "631fa8bba260": {
+    "en": "ByteLixir names BTLX as its operator in Singapore.",
+    "text": "ByteLixir indica que su operador es BTLX, en Singapur."
+  },
+  "3f7eeaad71d7": {
+    "en": "ByteLixir documented its live Android and Windows earning app in April 2023.",
+    "text": "ByteLixir documentó en abril de 2023 su aplicación de ingresos para Android y Windows, ya en funcionamiento."
+  },
+  "1701dc1d2161": {
+    "en": "Crypto only, minimum $5 (USDT) to $250 (Bitcoin)",
+    "text": "Solo en criptomonedas, mínimo de $5 (USDT) a $250 (Bitcoin)"
+  },
+  "240d74f098a6": {
+    "en": "The app license lets ByteLixir delete an account and its credits for rule violations.",
+    "text": "La licencia de la aplicación permite a ByteLixir eliminar una cuenta y sus créditos por incumplir las normas."
+  },
+  "fd9e7911c23d": {
+    "en": "CashPilot tracks earnings. You set up the ByteLixir app yourself. The FAQ describes server installs. The app license prohibits them.",
+    "text": "CashPilotClub hace el seguimiento de las ganancias. La aplicación de ByteLixir la instalas tú. Las FAQ describen instalaciones en servidores. La licencia de la aplicación las prohíbe."
+  },
+  "e565308346fb": {
+    "en": "ByteLixir lists allowed uses and verifies businesses before access.",
+    "text": "ByteLixir enumera los usos permitidos y verifica a las empresas antes de darles acceso."
+  },
+  "c02d298f930f": {
+    "en": "The closed-source app has a privacy policy that covers usage and verification records.",
+    "text": "La aplicación, de código cerrado, tiene una política de privacidad que cubre los registros de uso y de verificación."
+  },
+  "76f41fb0c28f": {
+    "en": "Every withdrawal requires phone verification. Larger withdrawals also require identity verification.",
+    "text": "Cada retirada requiere verificación por teléfono. Las retiradas más grandes también requieren verificación de identidad."
+  },
+  "a0fa8fbdbfbe": {
+    "en": "Bytelixir replies to negative Trustpilot reviews, typically within a day, but that is not a ticket answer; we have no ticket of our own and found no reports about tickets either way.",
+    "text": "Bytelixir responde a las reseñas negativas en Trustpilot, normalmente en un día, pero eso no es una respuesta a un ticket de soporte; no tenemos ningún ticket propio y no encontramos testimonios sobre los tickets ni en un sentido ni en otro."
+  },
+  "17238fa7728f": {
+    "en": "Earnings depend on local demand, and the app can be online with no paid traffic.",
+    "text": "Las ganancias dependen de la demanda local, y la aplicación puede estar conectada sin recibir tráfico de pago."
+  },
+  "2c59b287fc90": {
+    "en": "The policy names Singapore-based BTLX. The service dates to 2023.",
+    "text": "La política nombra a BTLX, con sede en Singapur. El servicio data de 2023."
+  },
+  "63d68f7e128e": {
+    "en": "Session Cookie",
+    "text": "Cookie de sesión"
+  },
+  "e555d739498a": {
+    "en": "Log in at <a href=\"https://dash.bytelixir.com\">dash.bytelixir.com</a>, press F12 → Application → expand <b>Cookies</b> in the left sidebar → click the sub-item <code>https://dash.bytelixir.com</code> → in the cookie list on the right, find <code>bytelixir_session</code> → copy its Value (a long JWT starting with eyJ)",
+    "text": "Inicia sesión en <a href=\"https://dash.bytelixir.com\">dash.bytelixir.com</a>, pulsa F12 → Application → despliega <b>Cookies</b> en la barra lateral izquierda → haz clic en el subelemento <code>https://dash.bytelixir.com</code> → en la lista de cookies de la derecha, busca <code>bytelixir_session</code> → copia su Value (un JWT largo que empieza por eyJ)"
+  },
+  "12b9a9c2a4eb": {
+    "en": "Remember Web Cookie",
+    "text": "Cookie Remember Web"
+  },
+  "af3d0da7126a": {
+    "en": "Same location (Cookies → <code>https://dash.bytelixir.com</code>) → find the cookie named <code>remember_web_...</code> → copy its Value (optional, extends session lifetime)",
+    "text": "Mismo lugar (Cookies → <code>https://dash.bytelixir.com</code>) → busca la cookie llamada <code>remember_web_...</code> → copia su Value (opcional, alarga la duración de la sesión)"
+  },
+  "a40b4091608e": {
+    "en": "XSRF Token",
+    "text": "Token XSRF"
+  },
+  "e638c59de75d": {
+    "en": "Same location → find <code>XSRF-TOKEN</code> → copy its Value (optional)",
+    "text": "Mismo lugar → busca <code>XSRF-TOKEN</code> → copia su Value (opcional)"
+  }
+}

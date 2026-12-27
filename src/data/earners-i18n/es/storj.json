@@ -1,0 +1,174 @@
+{
+  "c68d5964b002": {
+    "en": "Decentralized storage node - $1.35/TB stored + $1/TB egress",
+    "text": "Nodo de almacenamiento descentralizado: $1.35/TB almacenado + $1/TB de salida"
+  },
+  "d16084a98b7d": {
+    "en": "Storj is a decentralized cloud storage network where you earn by renting out your unused disk space. Run the storage node via Docker and get paid $1.35/TB stored per month plus $1/TB egress (rates since 1 September 2026). Payouts are monthly in USDC, a US-dollar stablecoin, on Ethereum mainnet to a wallet you control, once the balance clears a fee-based minimum (STORJ token until the September 2026 payout). Requires at least 550GB of available disk space and a stable internet connection. No account or signup needed -- nodes are permissionless since mid-2025. CAUTION (October 2026): Storj Labs filed for Chapter 11 on 26 July 2026 (US Bankruptcy Court, Northern District of West Virginia, case 5:26-bk-00512) to restructure legacy debt. The network keeps running and Storj keeps paying active nodes, but node earnings from before the filing are frozen until the court rules on them. The STORJ token is down about 98% from its 2021 peak. Binance delisted it on 3 September 2026, and Coinbase suspended trading in it on 28 September 2026. A new node withholds part of its earnings during its first nine months and fills only as customer demand allows, so starting one now ties a long payback to a company in restructuring that could still wind down.",
+    "text": "Storj es una red descentralizada de almacenamiento en la nube en la que ganas alquilando el espacio de disco que no usas. Ejecutas el nodo de almacenamiento con Docker y cobras $1.35/TB almacenado al mes más $1/TB de tráfico de salida (tarifas vigentes desde el 1 de septiembre de 2026). Los cobros son mensuales en USDC, una stablecoin ligada al dólar estadounidense, en la red principal de Ethereum, a una cartera que tú controlas, una vez que el saldo supera un mínimo basado en las comisiones (en token STORJ hasta el cobro de septiembre de 2026). Requiere al menos 550 GB de espacio libre en disco y una conexión a internet estable. No hace falta cuenta ni registro: los nodos no requieren permiso desde mediados de 2025. ATENCIÓN (octubre de 2026): Storj Labs se acogió al Capítulo 11 (Chapter 11) el 26 de julio de 2026 (Tribunal de Quiebras de EE. UU., Distrito Norte de Virginia Occidental, caso 5:26-bk-00512) para reestructurar su deuda heredada. La red sigue funcionando y Storj sigue pagando a los nodos activos, pero las ganancias de los nodos anteriores a la solicitud quedan congeladas hasta que el tribunal se pronuncie sobre ellas. El token STORJ ha caído alrededor de un 98 % desde su máximo de 2021. Binance lo retiró de cotización el 3 de septiembre de 2026, y Coinbase suspendió su negociación el 28 de septiembre de 2026. Un nodo nuevo retiene parte de sus ganancias durante sus primeros nueve meses y solo se llena a medida que lo permite la demanda de los clientes, así que poner uno en marcha ahora ata una recuperación larga de la inversión a una empresa en reestructuración que aún podría liquidarse."
+  },
+  "feb277d10fc3": {
+    "en": "Disk space and the bandwidth to serve it.",
+    "text": "Espacio en disco y el ancho de banda para servirlo."
+  },
+  "717aab4d790c": {
+    "en": "No. You store encrypted, erasure-coded fragments of customer data. Other people do not route their own traffic through your IP.",
+    "text": "No. Almacenas fragmentos cifrados, con codificación de borrado (erasure coding), de los datos de los clientes. Otras personas no enrutan su propio tráfico a través de tu IP."
+  },
+  "866fddd1e24e": {
+    "en": "Node identity, your wallet address, the email address the node requires for operator notifications, and your IP and port, which must be reachable for the node to serve data.",
+    "text": "La identidad del nodo, tu dirección de cartera, la dirección de correo electrónico que el nodo exige para las notificaciones al operador, y tu IP y puerto, que deben ser accesibles para que el nodo sirva datos."
+  },
+  "8ea3292ea827": {
+    "en": "Mainly a data-cap question rather than a liability one: a node serves and ingests customer data continuously, which is real sustained traffic on your line. Unlike a proxy or a relay, though, it is not anonymised third-party traffic attributed to you as its origin, so it does not attract the abuse complaints those do.",
+    "text": "Es sobre todo una cuestión de límite de datos y no de responsabilidad: un nodo sirve y recibe datos de los clientes de forma continua, lo que supone tráfico real y sostenido en tu línea. Sin embargo, a diferencia de un proxy o un relé, no es tráfico anonimizado de terceros que se te atribuya como origen, así que no atrae las denuncias por abuso que atraen esos servicios."
+  },
+  "180904f7a748": {
+    "en": "Storj's Node Operator Terms prohibit running more than one storage node behind the same public IP address.",
+    "text": "Las condiciones para operadores de nodos de Storj (Node Operator Terms) prohíben ejecutar más de un nodo de almacenamiento detrás de la misma dirección IP pública."
+  },
+  "2c1a9cb591de": {
+    "en": "4x the Ethereum transaction fee, smaller unpaid earnings roll over",
+    "text": "4 veces la comisión de transacción de Ethereum; las ganancias pendientes inferiores pasan al mes siguiente"
+  },
+  "9b11f6b707d2": {
+    "en": "Monthly",
+    "text": "Mensual"
+  },
+  "04fcb6c34704": {
+    "en": "Storj treats nodes on the same public /24 subnet as one node for incoming data.",
+    "text": "Storj trata los nodos de la misma subred pública /24 como un solo nodo a efectos de los datos entrantes."
+  },
+  "8734bf31a0cf": {
+    "en": "Before first run, initialize the storage node config: docker run --rm -e SETUP=\"true\" --user $(id -u):$(id -g) --mount type=bind,source=\"<IDENTITY_DIR>\",destination=/app/identity --mount type=bind,source=\"<STORAGE_DIR>\",destination=/app/config --name storagenode storjlabs/storagenode:latest",
+    "text": "Antes del primer arranque, inicializa la configuración del nodo de almacenamiento: docker run --rm -e SETUP=\"true\" --user $(id -u):$(id -g) --mount type=bind,source=\"<IDENTITY_DIR>\",destination=/app/identity --mount type=bind,source=\"<STORAGE_DIR>\",destination=/app/config --name storagenode storjlabs/storagenode:latest"
+  },
+  "64be355f8a0c": {
+    "en": "CoinDesk reported on 27 July 2026 that Storj Labs had filed for Chapter 11 bankruptcy protection.",
+    "text": "CoinDesk informó el 27 de julio de 2026 de que Storj Labs se había acogido a la protección por quiebra del Capítulo 11 (Chapter 11)."
+  },
+  "73c15c028e81": {
+    "en": "A new node has 75%, then 50%, then 25% of its earnings held in its first nine months; half comes back in month 16 and the rest only on a graceful exit.",
+    "text": "A un nodo nuevo se le retiene el 75 %, luego el 50 % y luego el 25 % de sus ganancias durante sus primeros nueve meses; la mitad se devuelve en el mes 16 y el resto solo con una salida ordenada (graceful exit)."
+  },
+  "7dec7f83c580": {
+    "en": "Customers store encrypted file fragments and nobody routes traffic through your IP, but we did not find where Storj says who the customers are or how they are checked.",
+    "text": "Los clientes almacenan fragmentos de archivo cifrados y nadie enruta tráfico a través de tu IP, pero no encontramos dónde dice Storj quiénes son los clientes ni cómo se les verifica."
+  },
+  "5b8fe41b6c5a": {
+    "en": "Disqualified nodes forfeit their held fees.",
+    "text": "Los nodos descalificados pierden las comisiones retenidas."
+  },
+  "d4ba8fe295cf": {
+    "en": "Some node operators must submit a W-8 tax form before receiving payouts.",
+    "text": "Algunos operadores de nodos deben presentar un formulario fiscal W-8 antes de recibir cobros."
+  },
+  "fefe8f188200": {
+    "en": "Storj said in November that July operator payments were still held pending a bankruptcy court decision.",
+    "text": "Storj dijo en noviembre que los pagos a operadores de julio seguían retenidos a la espera de una decisión del tribunal de quiebras."
+  },
+  "ab0b5ec5afea": {
+    "en": "Storj's operator terms allow only one node per public internet address.",
+    "text": "Las condiciones para operadores de Storj solo permiten un nodo por dirección pública de internet."
+  },
+  "4f72f917d7ad": {
+    "en": "The storage node software is open source under the AGPL-3.0.",
+    "text": "El software del nodo de almacenamiento es de código abierto bajo la AGPL-3.0."
+  },
+  "4446ff097b44": {
+    "en": "Storj publishes its own Docker image, storjlabs/storagenode.",
+    "text": "Storj publica su propia imagen de Docker, storjlabs/storagenode."
+  },
+  "ebaa97a32f46": {
+    "en": "Storj confirmed it completed the September 2026 payout using USDC.",
+    "text": "Storj confirmó que completó el cobro de septiembre de 2026 en USDC."
+  },
+  "5b84e6c4f7cb": {
+    "en": "Storj reported completing September payouts. July operator payments remained on hold in November.",
+    "text": "Storj informó de que había completado los cobros de septiembre. Los pagos a operadores de julio seguían retenidos en noviembre."
+  },
+  "5f64683f7fcf": {
+    "en": "75%, 50%, 25% held over nine months, half back in month 16",
+    "text": "Retención del 75 %, 50 % y 25 % durante nueve meses; la mitad se devuelve en el mes 16"
+  },
+  "35ed86852916": {
+    "en": "Disqualified nodes forfeit the held portion of their fees.",
+    "text": "Los nodos descalificados pierden la parte retenida de sus comisiones."
+  },
+  "e7bfb78d313f": {
+    "en": "Storj publishes a Docker image. Its operator terms allow one node per public internet address.",
+    "text": "Storj publica una imagen de Docker. Sus condiciones para operadores permiten un nodo por dirección pública de internet."
+  },
+  "567ca413272c": {
+    "en": "Encrypted fragments, no IP routing, customers not described",
+    "text": "Fragmentos cifrados, sin enrutamiento por tu IP, clientes no descritos"
+  },
+  "8608a6c15050": {
+    "en": "Open-source node software (AGPL-3.0)",
+    "text": "Software de nodo de código abierto (AGPL-3.0)"
+  },
+  "8853cdc4800d": {
+    "en": "Storj can require tax documentation before paying some node operators.",
+    "text": "Storj puede exigir documentación fiscal antes de pagar a algunos operadores de nodos."
+  },
+  "a1d7e240216c": {
+    "en": "We checked Storj's node support portal and forum. The provider offers direct tickets, but we could not verify typical reply times.",
+    "text": "Revisamos el portal de soporte para nodos y el foro de Storj. El proveedor ofrece tickets directos, pero no pudimos verificar los tiempos de respuesta habituales."
+  },
+  "2a71c20bbfcc": {
+    "en": "We checked published storage rates and node forum discussions. We could not verify typical earnings for a new home node.",
+    "text": "Revisamos las tarifas de almacenamiento publicadas y los debates del foro de nodos. No pudimos verificar las ganancias habituales de un nodo doméstico nuevo."
+  },
+  "05be3c001521": {
+    "en": "Storj Labs filed for Chapter 11 in July 2026",
+    "text": "Storj Labs se acogió al Capítulo 11 (Chapter 11) en julio de 2026"
+  },
+  "5c498d0d2aff": {
+    "en": "Wallet address",
+    "text": "Dirección de cartera"
+  },
+  "5301b6030345": {
+    "en": "Ethereum wallet address for USDC payouts (e.g. 0x1234...abcd). Must be self-custodial (MetaMask, Ledger, etc.) -- never use an exchange address",
+    "text": "Dirección de cartera de Ethereum para los cobros en USDC (p. ej., 0x1234...abcd). Debe ser de autocustodia (MetaMask, Ledger, etc.); no uses nunca la dirección de un exchange"
+  },
+  "969ccbd3cf63": {
+    "en": "Email",
+    "text": "Correo electrónico"
+  },
+  "7ff1fa835a7b": {
+    "en": "Email address for operator notifications",
+    "text": "Dirección de correo electrónico para las notificaciones al operador"
+  },
+  "bf3e83d766cb": {
+    "en": "External address",
+    "text": "Dirección externa"
+  },
+  "408df4211220": {
+    "en": "DDNS hostname with port (e.g. mynode.ddns.net:28967) -- strongly preferred over a literal IP, which strands the node the day your ISP silently re-provisions it. Port 28967 must be forwarded (TCP+UDP)",
+    "text": "Nombre de host DDNS con puerto (p. ej., mynode.ddns.net:28967); muy preferible a una IP literal, que deja el nodo inaccesible el día en que tu proveedor de internet (ISP) te la cambie sin avisar. El puerto 28967 debe estar redirigido (TCP+UDP)"
+  },
+  "c1b56c2a43dc": {
+    "en": "Storage allocation",
+    "text": "Espacio asignado"
+  },
+  "9cb4ccc405fd": {
+    "en": "Maximum disk space to allocate (e.g. 2TB). Use spinning disks (HDD), not SSD",
+    "text": "Espacio máximo en disco que asignar (p. ej., 2TB). Usa discos mecánicos (HDD), no SSD"
+  },
+  "529f308c099f": {
+    "en": "Identity directory",
+    "text": "Directorio de identidad"
+  },
+  "160329f11576": {
+    "en": "Host path where identity files are stored (must contain ca.cert, ca.key, identity.cert, identity.key)",
+    "text": "Ruta del anfitrión donde se guardan los archivos de identidad (debe contener ca.cert, ca.key, identity.cert e identity.key)"
+  },
+  "e5e630e5c8d5": {
+    "en": "Storage directory",
+    "text": "Directorio de almacenamiento"
+  },
+  "71bbe07a51d1": {
+    "en": "Host path on a spinning disk (HDD) for Storj data storage. Needs at least 550GB free",
+    "text": "Ruta del anfitrión en un disco mecánico (HDD) para los datos de Storj. Necesita al menos 550 GB libres"
+  }
+}

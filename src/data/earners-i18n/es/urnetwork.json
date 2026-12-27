@@ -1,0 +1,106 @@
+{
+  "ee8666358a75": {
+    "en": "Decentralized VPN/bandwidth - email+password auth, JWT session in volume",
+    "text": "VPN/ancho de banda descentralizado: autenticación con correo y contraseña, sesión JWT en el volumen"
+  },
+  "eb7b735c9613": {
+    "en": "URnetwork is a decentralized VPN and bandwidth-sharing network. You earn by providing bandwidth as a community provider. The provider binary authenticates itself with your account email and password (its auth-provide subcommand) and stores the resulting session JWT in the data volume. Official Docker image from BringYour, Inc.",
+    "text": "URnetwork es una red descentralizada de VPN y de compartir ancho de banda. Ganas aportando ancho de banda como proveedor de la comunidad. El binario del proveedor se autentica con el correo electrónico y la contraseña de tu cuenta (su subcomando auth-provide) y guarda el JWT de sesión resultante en el volumen de datos. Imagen oficial de Docker de BringYour, Inc."
+  },
+  "75743e03bad2": {
+    "en": "Epoch-based",
+    "text": "Por épocas"
+  },
+  "f1440c6a5706": {
+    "en": "3 GiB a day of free UR data once you use at least 10 MiB through the app on each of two separate days within 90 days of joining. Otherwise, the referral ends.",
+    "text": "3 GiB al día de datos de UR gratuitos una vez que uses al menos 10 MiB a través de la app en cada uno de dos días distintos dentro de los 90 días posteriores a registrarte. Si no, el referido termina."
+  },
+  "117e18fed61e": {
+    "en": "URnetwork was formerly BringYour; its archived whitepaper carries the old name.",
+    "text": "URnetwork se llamaba antes BringYour; su whitepaper archivado lleva el nombre antiguo."
+  },
+  "d4b2bf51dd04": {
+    "en": "URnetwork settles current provider rewards in a Bittensor token. Receiving it requires a Bittensor wallet.",
+    "text": "URnetwork liquida las recompensas actuales de los proveedores en un token de Bittensor. Para recibirlo hace falta una cartera de Bittensor."
+  },
+  "17eb6af86d9e": {
+    "en": "URnetwork identifies who can use the connection and describes traffic filters. It does not describe vetting users before granting access.",
+    "text": "URnetwork identifica quién puede usar la conexión y describe filtros de tráfico. No describe ningún examen de los usuarios antes de darles acceso."
+  },
+  "c4d03ce2f3f7": {
+    "en": "URnetwork publishes the source code of its provider client.",
+    "text": "URnetwork publica el código fuente de su cliente de proveedor."
+  },
+  "ded39ac96493": {
+    "en": "URnetwork publishes its own Docker image, bringyour/community-provider, and works on VPS and residential connections.",
+    "text": "URnetwork publica su propia imagen de Docker, bringyour/community-provider, y funciona en conexiones VPS y residenciales."
+  },
+  "0810fa9d3a2e": {
+    "en": "A claim needs only a Bittensor wallet you control.",
+    "text": "Para reclamar solo hace falta una cartera de Bittensor que controles."
+  },
+  "6e7944424afe": {
+    "en": "Settlement v2 credits do not expire. URnetwork pays the network fee when it claims on your behalf.",
+    "text": "Los créditos de settlement v2 no caducan. URnetwork paga la comisión de red cuando reclama en tu nombre."
+  },
+  "3d9a5e23b7a9": {
+    "en": "URnetwork pays the network fee when it claims settlement v2 rewards on your behalf.",
+    "text": "URnetwork paga la comisión de red cuando reclama en tu nombre las recompensas de settlement v2."
+  },
+  "80e8ffbc7cf9": {
+    "en": "We checked the current Bittensor settlement documentation and public payout discussions. The reports we found describe the old USDC system, and we found no repeated payout reports for settlement v2.",
+    "text": "Revisamos la documentación actual de liquidación en Bittensor y conversaciones públicas sobre cobros. Las opiniones que encontramos describen el antiguo sistema en USDC, y no encontramos opiniones repetidas de cobros con settlement v2."
+  },
+  "5e4edd3ae1a1": {
+    "en": "Provider rewards are crypto only. Settlement v2 credit does not expire, and URnetwork can pay the claim fee.",
+    "text": "Las recompensas de proveedor son solo en cripto. El crédito de settlement v2 no caduca, y URnetwork puede pagar la comisión de reclamación."
+  },
+  "1cd95a3e30fa": {
+    "en": "We checked URnetwork’s account terms and payout documentation. We found no rule or repeated reports on how a ban affects provider rewards.",
+    "text": "Revisamos las condiciones de cuenta y la documentación de cobros de URnetwork. No encontramos ninguna norma ni opiniones repetidas sobre cómo afecta un bloqueo a las recompensas de proveedor."
+  },
+  "33a95233d0f0": {
+    "en": "Own Docker image, works on VPS and residential connections",
+    "text": "Imagen de Docker propia, funciona en conexiones VPS y residenciales"
+  },
+  "4296d9e3bcd0": {
+    "en": "The network carries traffic for members and documents exit filtering. We did not find how it vets users before they join.",
+    "text": "La red transporta tráfico de sus miembros y documenta el filtrado de salida. No encontramos cómo examina a los usuarios antes de que se unan."
+  },
+  "d3a8f600954a": {
+    "en": "Provider client source code is published",
+    "text": "El código fuente del cliente de proveedor está publicado"
+  },
+  "b489ec96e379": {
+    "en": "A claim needs only a Bittensor wallet you control",
+    "text": "Para reclamar solo hace falta una cartera de Bittensor que controles"
+  },
+  "e17b1d4c7431": {
+    "en": "URnetwork replied to our payout-page question. We checked its help documentation and public discussions but found too few other reports to judge its response record.",
+    "text": "URnetwork respondió a nuestra pregunta sobre la página de cobros. Revisamos su documentación de ayuda y conversaciones públicas, pero encontramos muy pocas opiniones más para valorar su historial de respuestas."
+  },
+  "144048b67d8b": {
+    "en": "SN25α has a quoted market price. We checked the settlement documentation and subnet market data but found no typical earnings for one home connection.",
+    "text": "SN25α tiene un precio de mercado cotizado. Revisamos la documentación de liquidación y los datos de mercado de la subred, pero no encontramos ganancias típicas para una conexión doméstica."
+  },
+  "6ee7b90fbb70": {
+    "en": "Formerly BringYour, the whitepaper carries the old name",
+    "text": "Antes BringYour; el whitepaper lleva el nombre antiguo"
+  },
+  "969ccbd3cf63": {
+    "en": "Email",
+    "text": "Correo electrónico"
+  },
+  "d3842d2e50db": {
+    "en": "Your URnetwork account email (the login you use at <a href=\"https://ur.io\" target=\"_blank\">ur.io</a>). Accounts created via Google/Apple sign-in need a password set first. Need an account? Sign up with <a href=\"https://ur.io/c?bonus=1Q3G19\" target=\"_blank\">ur.io/c?bonus=1Q3G19</a>",
+    "text": "El correo electrónico de tu cuenta de URnetwork (con el que inicias sesión en <a href=\"https://ur.io\" target=\"_blank\">ur.io</a>). Las cuentas creadas con el inicio de sesión de Google/Apple necesitan antes establecer una contraseña. ¿No tienes cuenta? Regístrate en <a href=\"https://ur.io/c?bonus=1Q3G19\" target=\"_blank\">ur.io/c?bonus=1Q3G19</a>"
+  },
+  "e7cf3ef4f17c": {
+    "en": "Password",
+    "text": "Contraseña"
+  },
+  "e8c9783f68ce": {
+    "en": "Your URnetwork account password (no spaces). Used by the provider's auth-provide login; the session then persists in the data volume.",
+    "text": "La contraseña de tu cuenta de URnetwork (sin espacios). La usa el inicio de sesión auth-provide del proveedor; después, la sesión se conserva en el volumen de datos."
+  }
+}

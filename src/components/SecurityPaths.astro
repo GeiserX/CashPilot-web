@@ -1,0 +1,540 @@
+---
+// The attack-path map on /security/. Each row is something a hostile earner
+// could try. Its line runs from the earner's container outward and ends at the
+// layer that stops it, or runs through to its target. Three radio buttons pick
+// the setup and CSS does the rest, so the map works without JavaScript. The
+// lines are decoration: every row also says its outcome in words.
+//
+// Sources in GeiserX/CashPilot: docs/threat-model.md (threats 3 to 5),
+// docs/security-layers.md and docs/isolation.md. "defaults" is a new Docker
+// Compose install with a catalog image.
+import Icon from "./Icon.astro";
+import type { Translator } from "../i18n";
+
+interface Props {
+  t: Translator;
+}
+const { t } = Astro.props;
+
+const layers = [
+  { key: "pin", icon: "box", addOn: false },
+  { key: "caps", icon: "lock", addOn: false },
+  { key: "proxy", icon: "filter", addOn: false },
+  { key: "fence", icon: "shield", addOn: false },
+  { key: "kernel", icon: "chip", addOn: true },
+  { key: "vlan", icon: "router", addOn: true },
+] as const;
+type LayerKey = (typeof layers)[number]["key"];
+
+const modes = ["plain", "defaults", "added"] as const;
+type Mode = (typeof modes)[number];
+
+/** The layer that stops each path. Add-on layers count only in the "added" setup, and none counts in plain Docker. */
+const rows: { key: string; layer: LayerKey }[] = [
+  { key: "swap", layer: "pin" },
+  { key: "caps", layer: "caps" },
+  { key: "root", layer: "proxy" },
+  { key: "lan", layer: "fence" },
+  { key: "host", layer: "fence" },
+  { key: "tailnet", layer: "fence" },
+  { key: "kernel", layer: "kernel" },
+  { key: "spread", layer: "vlan" },
+];
+
+const indexOf = (key: LayerKey) => layers.findIndex((l) => l.key === key);
+const stops = (mode: Mode, key: LayerKey) => mode === "added" || (mode === "defaults" && !layers[indexOf(key)]!.addOn);
+/** Where a stopped line ends: the middle of its layer's column. */
+const stopAt = (key: LayerKey) => `${(((indexOf(key) + 0.5) / layers.length) * 100).toFixed(3)}%`;
+const countFor = (mode: Mode) => rows.filter((r) => stops(mode, r.layer)).length;
+---
+<div class="paths">
+  <div class="paths__top">
+    <fieldset class="paths__modes">
+      <legend class="visually-hidden">{t("security.paths.modeLabel")}</legend>
+      {
+        modes.map((m) => (
+          <label class="paths__mode">
+            <input class="visually-hidden" type="radio" name="paths-mode" id={`paths-${m}`} value={m} checked={m === "defaults"} />
+            <span>{t(`security.paths.modes.${m}.name`)}</span>
+          </label>
+        ))
+      }
+    </fieldset>
+    {
+      modes.map((m) => (
+        <div class="paths__summary" data-mode={m}>
+          <p class="paths__count num">{t("security.paths.count", { count: t.num(countFor(m)), total: t.num(rows.length) })}</p>
+          <p class="paths__setup">{t(`security.paths.modes.${m}.text`)}</p>
+        </div>
+      ))
+    }
+  </div>
+
+  <div class="paths__map">
+    <div class="paths__head" aria-hidden="true">
+      <span class="paths__start"><Icon name="box" />{t("security.paths.start")}</span>
+      <span class="paths__layers">
+        {
+          layers.map((l) => (
+            <span class:list={["paths__layer", { "is-addon": l.addOn }]}>
+              <Icon name={l.icon} />
+              <span class="paths__layer-name">{t(`security.paths.layers.${l.key}`)}</span>
+              <span class="paths__layer-tag">{t(l.addOn ? "security.paths.optional" : "security.defaults.on")}</span>
+            </span>
+          ))
+        }
+      </span>
+    </div>
+    <ul class="paths__rows">
+      {
+        rows.map((r) => (
+          <li class:list={["path", { "path--open": !stops("defaults", r.layer) }]} style={`--stop: ${stopAt(r.layer)}`}>
+            <span class="path__label">{t(`security.paths.rows.${r.key}.label`)}</span>
+            <span class="path__track" aria-hidden="true">
+              {layers.map((l) => <span class:list={["path__wall", { "is-addon": l.addOn, "is-stop": l.key === r.layer }]} />)}
+              <span class="path__line" />
+              <span class="path__end">
+                <Icon name="check" class="path__check" />
+                <Icon name="arrow" class="path__arrow" />
+              </span>
+            </span>
+            {modes.map((m) => {
+              const stopped = stops(m, r.layer);
+              return (
+                <span class:list={["path__result", stopped ? "is-stopped" : "is-through"]} data-mode={m}>
+                  {stopped
+                    ? t("security.paths.stopped", { layer: t(`security.paths.layers.${r.layer}`) })
+                    : t("security.paths.reaches", { target: t(`security.paths.rows.${r.key}.target`) })}
+                </span>
+              );
+            })}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+  <p class="paths__note">{t("security.paths.note")}</p>
+</div>
+
+<style>
+  /* --end is where the lines end, --walls and --addons say which layers are up.
+     The base rules draw the defaults, so a browser without :has() shows those. */
+  .paths {
+    --label-col: 17.5rem;
+    --result-col: 13.5rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+    overflow: hidden;
+  }
+
+  /* The setup switch and its result */
+  .paths__top {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 1rem 2rem;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface-2);
+  }
+  .paths__modes {
+    margin: 0;
+    padding: 0.25rem;
+    min-width: 0;
+    display: flex;
+    gap: 0.25rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    background: var(--bg);
+  }
+  .paths__mode {
+    position: relative;
+    display: flex;
+    cursor: pointer;
+  }
+  .paths__mode span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    color: var(--muted);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .paths__mode:hover span {
+    color: var(--text);
+  }
+  .paths__mode input:checked + span {
+    background: var(--text);
+    color: var(--bg);
+  }
+  .paths__mode input:focus-visible + span {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .paths__summary {
+    display: none;
+  }
+  .paths__summary[data-mode="defaults"] {
+    display: block;
+  }
+  .paths__count {
+    font-size: 1.375rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+    color: var(--ok);
+  }
+  .paths__summary[data-mode="plain"] .paths__count {
+    color: var(--accent);
+  }
+  .paths__setup {
+    margin-top: 0.2rem;
+    color: var(--muted);
+    font-size: 0.9375rem;
+    line-height: 1.45;
+  }
+
+  /* The map */
+  .paths__map {
+    padding: 1.25rem 1.5rem 0.75rem;
+  }
+  .paths__head,
+  .path {
+    display: grid;
+    grid-template-columns: var(--label-col) minmax(0, 1fr) var(--result-col);
+    column-gap: 1.25rem;
+    align-items: center;
+  }
+  .paths__head {
+    align-items: end;
+    padding-bottom: 0.6rem;
+  }
+  .paths__start {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--accent);
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+  .paths__start :global(.icon) {
+    flex: none;
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+  /* The arrow at the end of a line that runs through needs this room. */
+  .paths__layers,
+  .path__track {
+    margin-inline-end: 0.75rem;
+  }
+  /* Icons, names and tags each share one row across the six columns. */
+  .paths__layers {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-rows: repeat(3, auto);
+    row-gap: 0.3rem;
+  }
+  .paths__layer {
+    grid-row: span 3;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: subgrid;
+    justify-items: center;
+    align-items: center;
+    padding-inline: 0.2rem;
+    text-align: center;
+    color: var(--text);
+    line-height: 1.2;
+  }
+  .paths__layer :global(.icon) {
+    width: 1.35rem;
+    height: 1.35rem;
+    color: var(--ok);
+  }
+  .paths__layer-name {
+    max-width: 100%;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+  .paths__layer-tag {
+    max-width: 100%;
+    color: var(--faint);
+    font-size: 0.75rem;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+  .paths__layer.is-addon :global(.icon) {
+    color: var(--faint);
+  }
+  .paths__layer.is-addon .paths__layer-name {
+    color: var(--muted);
+  }
+
+  .paths__rows {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .path {
+    min-height: 3rem;
+    --end: var(--stop);
+  }
+  .path--open {
+    --end: 100%;
+  }
+  .path + .path .path__label,
+  .path + .path .path__result {
+    border-top: 1px solid var(--border);
+  }
+  .path__label,
+  .path__result {
+    align-self: stretch;
+    align-items: center;
+    padding-block: 0.6rem;
+    font-size: 0.9375rem;
+    line-height: 1.35;
+  }
+  .path__label {
+    display: flex;
+    font-weight: 500;
+  }
+  .path__result {
+    display: none;
+    font-size: 0.875rem;
+  }
+  .path__result[data-mode="defaults"] {
+    display: flex;
+  }
+  .path__result.is-stopped {
+    color: var(--ok);
+  }
+  .path__result.is-through {
+    color: var(--accent);
+  }
+  .path__track {
+    position: relative;
+    align-self: stretch;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .path__wall {
+    justify-self: center;
+    width: 3px;
+    background: var(--ok-line);
+  }
+  .path:first-child .path__wall {
+    border-start-start-radius: 3px;
+    border-start-end-radius: 3px;
+  }
+  .path:last-child .path__wall {
+    border-end-start-radius: 3px;
+    border-end-end-radius: 3px;
+  }
+  .path__wall.is-addon {
+    background: repeating-linear-gradient(to bottom, var(--border-strong) 0 4px, transparent 4px 8px);
+  }
+  .path__line {
+    position: absolute;
+    inset-block-start: calc(50% - 1px);
+    inset-inline-start: 0;
+    width: var(--end);
+    height: 2px;
+    background: linear-gradient(to right, var(--accent-line), var(--accent));
+  }
+  :global([dir="rtl"]) .path__line {
+    background: linear-gradient(to left, var(--accent-line), var(--accent));
+  }
+  .path__end {
+    position: absolute;
+    inset-block-start: calc(50% - 0.7rem);
+    inset-inline-start: calc(var(--end) - 0.7rem);
+    display: grid;
+    place-items: center;
+    width: 1.4rem;
+    height: 1.4rem;
+    border-radius: 50%;
+    background: var(--ok);
+    color: #04150e;
+    box-shadow: 0 0 0 4px var(--surface);
+  }
+  .path__end :global(.icon) {
+    width: 0.95rem;
+    height: 0.95rem;
+    stroke-width: 2.6;
+  }
+  .path__end :global(.path__arrow),
+  .path--open .path__end :global(.path__check) {
+    display: none;
+  }
+  .path--open .path__end :global(.path__arrow) {
+    display: block;
+  }
+  :global([dir="rtl"]) .path__end :global(.path__arrow) {
+    transform: scaleX(-1);
+  }
+  .path--open .path__end {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  /* Plain Docker: no layer is up, and every line runs through. */
+  .paths:has(#paths-plain:checked) {
+    .path {
+      --end: 100%;
+    }
+    .path__wall {
+      background: repeating-linear-gradient(to bottom, var(--border-strong) 0 4px, transparent 4px 8px);
+    }
+    .paths__layer :global(.icon) {
+      color: var(--faint);
+    }
+    .paths__layer-name {
+      color: var(--muted);
+    }
+    .paths__layer-tag {
+      visibility: hidden;
+    }
+    .path__end {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .path__end :global(.path__check) {
+      display: none;
+    }
+    .path__end :global(.path__arrow) {
+      display: block;
+    }
+  }
+  /* Defaults and add-ons: every layer is up. */
+  .paths:has(#paths-added:checked) {
+    .path {
+      --end: var(--stop);
+    }
+    .path__wall {
+      background: var(--ok-line);
+    }
+    .paths__layer :global(.icon) {
+      color: var(--ok);
+    }
+    .paths__layer-name {
+      color: var(--text);
+    }
+    .path__end {
+      background: var(--ok);
+      color: #04150e;
+    }
+    .path__end :global(.path__check) {
+      display: block;
+    }
+    .path__end :global(.path__arrow) {
+      display: none;
+    }
+  }
+  .paths:has(#paths-plain:checked) [data-mode]:not([data-mode="plain"]),
+  .paths:has(#paths-added:checked) [data-mode]:not([data-mode="added"]) {
+    display: none;
+  }
+  .paths:has(#paths-plain:checked) .paths__summary[data-mode="plain"],
+  .paths:has(#paths-added:checked) .paths__summary[data-mode="added"] {
+    display: block;
+  }
+  .paths:has(#paths-plain:checked) .path__result[data-mode="plain"],
+  .paths:has(#paths-added:checked) .path__result[data-mode="added"] {
+    display: flex;
+  }
+
+  .paths__note {
+    padding: 0.9rem 1.5rem 1.1rem;
+    border-top: 1px solid var(--border);
+    color: var(--faint);
+    font-size: 0.875rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .path__line {
+      transition: width 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .path__end {
+      transition: inset-inline-start 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+  }
+
+  @media (max-width: 1180px) {
+    .paths {
+      --label-col: 13.5rem;
+      --result-col: 10.5rem;
+    }
+    .paths__layer-tag {
+      display: none;
+    }
+  }
+  @media (max-width: 1040px) {
+    .paths__top {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .paths__modes {
+      justify-self: start;
+    }
+  }
+
+  /* Phone: each path becomes its words, its line, then its outcome. */
+  @media (max-width: 760px) {
+    .paths__top {
+      padding: 1rem;
+    }
+    .paths__modes {
+      justify-self: stretch;
+      flex-direction: column;
+      border-radius: var(--radius-sm);
+    }
+    .paths__mode span {
+      flex: 1;
+      border-radius: 6px;
+    }
+    .paths__map {
+      padding: 1rem 1rem 0.25rem;
+    }
+    .paths__head {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 0.75rem;
+    }
+    .paths__layer {
+      padding-inline: 0;
+    }
+    .paths__layer-name {
+      font-size: 0.6875rem;
+      letter-spacing: -0.02em;
+    }
+    .path {
+      grid-template-columns: minmax(0, 1fr);
+      padding-block: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+    .path .path__label,
+    .path .path__result,
+    .path + .path .path__label,
+    .path + .path .path__result {
+      border-top: 0;
+      padding-block: 0;
+    }
+    .path__track {
+      height: 2.1rem;
+      margin-block: 0.35rem 0.25rem;
+      margin-inline-end: 0.7rem;
+    }
+    .path .path__wall {
+      border-radius: 3px;
+    }
+    .paths__note {
+      padding-inline: 1rem;
+    }
+  }
+</style>

@@ -4,7 +4,7 @@ import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import LangSuggest from "../components/LangSuggest.astro";
-import { AVAILABLE, DEFAULT_LOCALE, localizedPath, type Translator } from "../i18n";
+import { AVAILABLE, DEFAULT_LOCALE, localizedPath, type Locale, type Translator } from "../i18n";
 import { redirectScript } from "../lib/lang-redirect";
 import { SITE, feeds, social } from "../lib/links";
 import { getData } from "../data";
@@ -18,8 +18,10 @@ interface Props {
   /** Set on pages that exist only in English, such as the 404 page. */
   noAlternates?: boolean;
   noindex?: boolean;
+  /** The locales this page exists in, when not all of them (the earner pages exist in English and Spanish). */
+  locales?: Locale[];
 }
-const { t, route, title, description, noAlternates = false, noindex = false } = Astro.props;
+const { t, route, title, description, noAlternates = false, noindex = false, locales = AVAILABLE } = Astro.props;
 const { locale } = t;
 const data = await getData();
 const canonical = new URL(localizedPath(locale, route), SITE).href;
@@ -32,7 +34,7 @@ const ogImage = new URL("/og.png", SITE).href;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {/* English pages send a first-time visitor to their language before painting. */}
-    {locale.code === DEFAULT_LOCALE && !noAlternates && <script is:inline set:html={redirectScript()} />}
+    {locale.code === DEFAULT_LOCALE && !noAlternates && <script is:inline set:html={redirectScript(locales)} />}
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta name="color-scheme" content="dark" />
@@ -44,7 +46,7 @@ const ogImage = new URL("/og.png", SITE).href;
     {!noindex && <link rel="canonical" href={canonical} />}
     {
       !noAlternates &&
-        AVAILABLE.map((l) => <link rel="alternate" hreflang={l.code} href={new URL(localizedPath(l, route), SITE).href} />)
+        locales.map((l) => <link rel="alternate" hreflang={l.code} href={new URL(localizedPath(l, route), SITE).href} />)
     }
     {!noAlternates && <link rel="alternate" hreflang="x-default" href={new URL(route, SITE).href} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -60,7 +62,7 @@ const ogImage = new URL("/og.png", SITE).href;
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={t("meta.ogImageAlt")} />
     <meta property="og:locale" content={locale.ogLocale} />
-    {!noAlternates && AVAILABLE.filter((l) => l.code !== locale.code).map((l) => <meta property="og:locale:alternate" content={l.ogLocale} />)}
+    {!noAlternates && locales.filter((l) => l.code !== locale.code).map((l) => <meta property="og:locale:alternate" content={l.ogLocale} />)}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content={social.xHandle} />
     <script is:inline defer src="https://umami.geiser.cloud/script.js" data-website-id="5038894d-03c2-4006-8e8f-ea63b96e7109" data-domains="cashpilot.club" data-exclude-search="true" data-exclude-hash="true"></script>
@@ -68,8 +70,8 @@ const ogImage = new URL("/og.png", SITE).href;
   </head>
   <body>
     <a class="skip-link" href="#main">{t("nav.skip")}</a>
-    <Header t={t} route={route} stars={data.stars.web} />
-    <LangSuggest t={t} route={route} />
+    <Header t={t} route={route} stars={data.stars.web} locales={locales} />
+    <LangSuggest t={t} route={route} locales={locales} />
     <main id="main" tabindex="-1">
       <slot />
     </main>

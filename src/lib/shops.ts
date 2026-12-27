@@ -1,18 +1,24 @@
 // Shops and hosts that the site links to, so a visitor can buy what a page
 // describes.
 //
-// Every entry renders a plain link to the shop's own page (`plain`). The
-// affiliates lane fills `url` once the project has an affiliate code with the
-// shop, and nothing else changes: the paid link then shows with a "Paid link"
-// label, the plain link stays beside it, and the shop is also listed on
+// An entry without a code renders a plain link to the shop's own page
+// (`plain`). The affiliates lane fills `url` once the project has an affiliate
+// code with the shop: from then on only the paid link shows, with a "Paid
+// link" label, never the plain link beside it, and the shop is also listed on
 // /referrals/, under "Shops". Pages list shops in alphabetical order. A
 // commission never changes the order or the words around a link.
 export interface Shop {
   name: string;
-  /** The shop's own page, with no affiliate code. */
+  /** The shop's own page, with no affiliate code. Shown only while `url` is null. */
   plain: string;
   /** The affiliate link, or null while the project has no code with this shop. */
   url: string | null;
+  /**
+   * Bare HTTPS affiliate redirect endpoint (e.g. a WHMCS `aff.php` endpoint on
+   * a billing subdomain) when the shop's programme cannot attach its code to
+   * `plain`. The build validates that `url` matches this exact origin + path.
+   */
+  redirectEndpoint?: string;
   /**
    * Puts the code in `url` on another page of the same shop, so a deeper link
    * (a search for the device) and its paid link open the same page. A shop
@@ -48,6 +54,13 @@ export const shops = {
     url: null,
     onPage: withParam("tag"),
     notice: "paid.amazonNotice",
+  },
+  // Bitaxe.de: Bitaxe and NerdQaxe miners, coolers and spares, shipped from
+  // the EU. Affiliate code cashpilot (active since 2026-12-10).
+  bitaxede: {
+    name: "Bitaxe.de",
+    plain: "https://bitaxe.de/",
+    url: "https://bitaxe.de/?ref=cashpilot",
   },
   // Crypship: GEODNET, Wingbits and other network devices. https://crypship.io/affiliate/
   crypship: { name: "Crypship", plain: "https://crypship.io/", url: null },
@@ -89,7 +102,14 @@ export const shops = {
     url: "https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB",
   },
   netcup: { name: "netcup", plain: "https://www.netcup.com/en/server/vps", url: null },
-  racknerd: { name: "RackNerd", plain: "https://www.racknerd.com/kvm-vps", url: null },
+  // RackNerd WHMCS affiliate link (aff=22927): sets the affiliate cookie on
+  // my.racknerd.com and redirects to racknerd.com.
+  racknerd: {
+    name: "RackNerd",
+    plain: "https://www.racknerd.com/kvm-vps",
+    url: "https://my.racknerd.com/aff.php?aff=22927",
+    redirectEndpoint: "https://my.racknerd.com/aff.php",
+  },
   // Vultr referral (cashpilot-referrals docs/growth-2026-12/signups-2026-12-09.md):
   // the new customer gets Vultr's referral credit to try it, and the project earns
   // a referral reward under Vultr's terms. Brand account info@cashpilot.club,
@@ -117,10 +137,20 @@ export const shops = {
   okx: { name: "OKX", plain: "https://www.okx.com/", url: null, ...exchange },
   // Hardware wallets and privacy tools for /secure-setup/.
   // Never cross-link these from individual earner pages.
+  adguardvpn: {
+    name: "AdGuard VPN",
+    plain: "https://adguard-vpn.com/",
+    url: "https://adguard-vpn.com/?aid=138805",
+  },
   bitbox: {
     name: "BitBox",
     plain: "https://bitbox.swiss/",
     url: "https://bitbox.swiss/?ref=zqjjajhn",
+  },
+  keystone: {
+    name: "Keystone",
+    plain: "https://keyst.one/",
+    url: "https://keyst.one/?rfsn=9448743.9f89a3",
   },
   ledger: {
     name: "Ledger",
@@ -128,6 +158,11 @@ export const shops = {
     url: "https://shop.ledger.com/?r=338845272f7e",
   },
   proton: { name: "Proton", plain: "https://proton.me/", url: null },
+  safepal: {
+    name: "SafePal",
+    plain: "https://www.safepal.com/store/s1",
+    url: "https://www.safepal.com/store/s1?ref=yznhnwz",
+  },
   trezor: { name: "Trezor", plain: "https://trezor.io/", url: null },
   // Crypto tax tools for /cash-out/: after a sale, the visitor reports it.
   // Koinly gives the user no discount, and its terms ban paid ads and coupon
@@ -181,17 +216,24 @@ export interface ShopLink {
   plain?: string;
 }
 
-// A paid link must open the same page as the plain link beside it. A shop
-// with onPage is checked where a page links deeper; every other paid link must
-// keep its plain link's origin and path, so the build fails here otherwise.
+// A paid link must open the same page as the plain link it replaces, unless
+// the shop declares an explicit bare HTTPS `redirectEndpoint` for a dedicated
+// affiliate redirector (such as WHMCS `aff.php`). Every paid link must match
+// its target's exact origin and path, so the build fails here otherwise.
 // This also covers the /referrals/ list.
 const samePage = (a: string, b: string) => {
   const [x, y] = [new URL(a), new URL(b)];
   return x.origin === y.origin && x.pathname === y.pathname;
 };
 for (const [id, shop] of Object.entries(shops) as [string, Shop][]) {
-  if (shop.url && !samePage(shop.url, shop.plain))
-    throw new Error(`shops.ts: ${id}'s url opens another page than its plain link ${shop.plain}`);
+  if (shop.redirectEndpoint) {
+    const ep = new URL(shop.redirectEndpoint);
+    if (ep.protocol !== "https:" || ep.search || ep.hash)
+      throw new Error(`shops.ts: ${id}'s redirectEndpoint must be a bare HTTPS URL without query or hash`);
+  }
+  const expected = shop.redirectEndpoint ?? shop.plain;
+  if (shop.url && !samePage(shop.url, expected))
+    throw new Error(`shops.ts: ${id}'s url opens another page than ${expected}`);
 }
 
 /**

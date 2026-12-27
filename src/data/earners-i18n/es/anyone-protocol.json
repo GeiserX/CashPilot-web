@@ -1,0 +1,114 @@
+{
+  "08395b97ce31": {
+    "en": "Decentralized onion routing - incentivized Tor relay nodes",
+    "text": "Enrutamiento cebolla descentralizado: nodos relay de Tor con incentivos"
+  },
+  "224facda1bca": {
+    "en": "Anyone Protocol (formerly ATOR) is a decentralized onion-routing privacy network. Node operators run relay nodes and earn ANYONE tokens for bandwidth contributed. Think \"incentivized Tor.\" CashPilot runs it from its own image, built from the project's signed Debian package, for amd64 and arm64. Configuration is file-based via an anonrc file mounted into the container (Nickname, ContactInfo, ORPort, etc.). A relay earns nothing until 100 ANYONE is locked for it for at least 180 days, and rewards are claimed by signing in your wallet. The relay also lists your public IP in the network's relay directory, which may hurt the IP reputation residential bandwidth apps pay for.",
+    "text": "Anyone Protocol (antes ATOR) es una red de privacidad descentralizada de enrutamiento cebolla. Los operadores de nodos ejecutan nodos relay y ganan tokens ANYONE por el ancho de banda que aportan. Es, en la práctica, «Tor con incentivos». CashPilotClub lo ejecuta desde su propia imagen, construida a partir del paquete Debian firmado del proyecto, para amd64 y arm64. La configuración se hace con un archivo anonrc montado en el contenedor (Nickname, ContactInfo, ORPort, etc.). Un relay no gana nada hasta que se bloquean 100 ANYONE para él durante al menos 180 días, y las recompensas se reclaman firmando en tu cartera. El relay también publica tu IP pública en el directorio de relays de la red, lo que puede perjudicar la reputación de IP por la que pagan los servicios de ancho de banda residencial."
+  },
+  "87745f627646": {
+    "en": "Bandwidth, as a relay in the Anyone network (a Tor fork).",
+    "text": "Ancho de banda, como relay de la red Anyone (un fork de Tor)."
+  },
+  "2f0ad3858a2b": {
+    "en": "Yes. It relays other people's traffic. Whether your IP is the final hop depends on whether the relay is configured as an exit.",
+    "text": "Sí. Retransmite el tráfico de otras personas. Que tu IP sea el último salto depende de si el relay está configurado como nodo de salida."
+  },
+  "df790fb50263": {
+    "en": "The relay's public identity key, your IP and port, and uptime statistics, all published to the network directory by design. If you set ContactInfo in your anonrc it is published there too and is permanently, publicly indexed — it is usually an email address, so leave it empty unless you want it public.",
+    "text": "La clave de identidad pública del relay, tu IP y puerto, y estadísticas de tiempo en línea, todo publicado en el directorio de la red por diseño. Si defines ContactInfo en tu anonrc, también se publica ahí y queda indexado de forma pública y permanente. Suele ser una dirección de correo electrónico, así que déjalo vacío salvo que quieras que sea pública."
+  },
+  "d459ba0e209d": {
+    "en": "Real. Relay traffic is attributed to your connection. Exit relays in particular attract abuse complaints; many consumer ISPs prohibit them.",
+    "text": "Real. El tráfico del relay se atribuye a tu conexión. Los relays de salida, en particular, atraen denuncias por abuso; muchos ISP domésticos los prohíben."
+  },
+  "291f7428f6a2": {
+    "en": "There is no account to sign up for, so there is nothing to limit per account. To earn you still need an Ethereum wallet with 100 ANYONE locked for each relay for at least 180 days, and CashPilot needs the relay fingerprints to read the rewards. The project does not publish a per-IP relay limit, and the catalog does not declare one.",
+    "text": "No hay ninguna cuenta que crear, así que no hay nada que limitar por cuenta. Para ganar sigues necesitando una cartera de Ethereum con 100 ANYONE bloqueados por cada relay durante al menos 180 días, y CashPilotClub necesita las huellas (fingerprints) de los relays para leer las recompensas. El proyecto no publica un límite de relays por IP y el catálogo no declara ninguno."
+  },
+  "75743e03bad2": {
+    "en": "Epoch-based",
+    "text": "Por épocas"
+  },
+  "28f5fad0e47d": {
+    "en": "A relay earns nothing unless 100 ANYONE is locked for it for at least 180 days, and each reward claim is signed in your wallet.",
+    "text": "Un relay no gana nada salvo que se bloqueen 100 ANYONE para él durante al menos 180 días, y cada reclamación de recompensas se firma en tu cartera."
+  },
+  "4627257ae65e": {
+    "en": "It relays other people's traffic by design, with no vetting of who they are; exit relays attract abuse complaints.",
+    "text": "Retransmite el tráfico de otras personas por diseño, sin comprobar quiénes son; los relays de salida atraen denuncias por abuso."
+  },
+  "f94aa966362b": {
+    "en": "The project rebranded from ATOR to Anyone in 2024.",
+    "text": "El proyecto cambió su nombre de ATOR a Anyone en 2024."
+  },
+  "85679d272f42": {
+    "en": "Anyone distributed a second catch-up airdrop for relay rewards.",
+    "text": "Anyone repartió un segundo airdrop de compensación por recompensas de relays."
+  },
+  "af7f32dd92fb": {
+    "en": "Anyone later reported a backlog of reward claims after redeploying its dashboard.",
+    "text": "Más tarde, Anyone informó de un retraso acumulado en las reclamaciones de recompensas tras volver a desplegar su panel."
+  },
+  "adb751a90cda": {
+    "en": "The relay's identity, IP and uptime are published to the network directory, and any ContactInfo you set is public for good.",
+    "text": "La identidad, la IP y el tiempo en línea del relay se publican en el directorio de la red, y cualquier ContactInfo que definas queda público para siempre."
+  },
+  "7a5284c217e4": {
+    "en": "There is no account to sign up for. A relay needs only a wallet, with no identity check.",
+    "text": "No hay ninguna cuenta que crear. Un relay solo necesita una cartera, sin comprobación de identidad."
+  },
+  "0574b7d829b6": {
+    "en": "The relay software is a published fork of Tor, under Tor's licence.",
+    "text": "El software del relay es un fork publicado de Tor, bajo la licencia de Tor."
+  },
+  "2e36c9093df6": {
+    "en": "CashPilot builds its own image from Anyone's published relay software, which needs no account.",
+    "text": "CashPilotClub construye su propia imagen a partir del software de relay publicado por Anyone, que no necesita cuenta."
+  },
+  "01c79e657711": {
+    "en": "The terms name the Foundation for Anyone as the operator.",
+    "text": "Las condiciones nombran a la Foundation for Anyone como operador."
+  },
+  "ebfcbf699399": {
+    "en": "Anyone reported distributing delayed relay rewards. It later reported a separate claim backlog.",
+    "text": "Anyone informó de que repartía recompensas de relays atrasadas. Más tarde informó de un retraso acumulado distinto en las reclamaciones."
+  },
+  "1b6a93302a07": {
+    "en": "Earns nothing without 100 ANYONE locked for 180 days",
+    "text": "No gana nada sin 100 ANYONE bloqueados durante 180 días"
+  },
+  "e9bd81b836b0": {
+    "en": "The protocol uses relay identities. We found too little evidence about what happens to earned rewards if a relay is removed.",
+    "text": "El protocolo usa identidades de relay. Encontramos muy pocas pruebas sobre qué pasa con las recompensas ganadas si se retira un relay."
+  },
+  "13f9ed7231b3": {
+    "en": "CashPilot builds its own image from published relay software",
+    "text": "CashPilotClub construye su propia imagen a partir del software de relay publicado"
+  },
+  "7e87226874b2": {
+    "en": "Relays other people's traffic unvetted, exits draw abuse",
+    "text": "Retransmite tráfico ajeno sin comprobarlo; los nodos de salida atraen abusos"
+  },
+  "bcaf4861276d": {
+    "en": "Open-source fork of Tor, under Tor's licence",
+    "text": "Fork de código abierto de Tor, bajo la licencia de Tor"
+  },
+  "5e07480e2eeb": {
+    "en": "No account to sign up for, only a wallet",
+    "text": "No hay cuenta que crear, solo una cartera"
+  },
+  "1fdd49d1d122": {
+    "en": "Anyone lists Discord, Telegram, and email tickets. We found too little evidence on how quickly they are answered.",
+    "text": "Anyone ofrece Discord, Telegram y tickets por correo electrónico. Encontramos muy pocas pruebas sobre lo rápido que responden."
+  },
+  "05592fcfecf7": {
+    "en": "Anyone documents how it calculates relay rewards. We found no comparable reports of one home relay’s earnings.",
+    "text": "Anyone documenta cómo calcula las recompensas de los relays. No encontramos informes comparables de lo que gana un relay doméstico."
+  },
+  "8af89254863d": {
+    "en": "The Foundation for Anyone operates the protocol. The project rebranded from ATOR in 2024.",
+    "text": "La Foundation for Anyone opera el protocolo. El proyecto cambió su nombre de ATOR en 2024."
+  }
+}

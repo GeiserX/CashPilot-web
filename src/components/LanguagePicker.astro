@@ -2,16 +2,18 @@
 // A plain <details> menu of links: it works without JavaScript. site.ts closes
 // it on Escape or an outside click and stores the choice in localStorage.
 import Icon from "./Icon.astro";
-import { AVAILABLE, localizedPath, type Translator } from "../i18n";
+import { AVAILABLE, localizedPath, type Locale, type Translator } from "../i18n";
 
 interface Props {
   t: Translator;
   route: string;
+  /** The locales this page exists in, when not all of them (the earner pages). */
+  locales?: Locale[];
 }
-const { t, route } = Astro.props;
+const { t, route, locales = AVAILABLE } = Astro.props;
 const current = t.locale;
 // With one language there is nothing to pick, so the picker is not shown.
-const show = AVAILABLE.length > 1;
+const show = locales.length > 1;
 ---
 {show && (
 <details class="lang" data-lang-picker>
@@ -24,7 +26,7 @@ const show = AVAILABLE.length > 1;
   <div class="lang__menu" role="group" aria-label={t("lang.label")}>
     <ul>
       {
-        AVAILABLE.map((l) => (
+        locales.map((l) => (
           <li>
             <a
               href={localizedPath(l, route)}

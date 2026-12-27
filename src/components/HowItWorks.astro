@@ -38,7 +38,7 @@ const allName = t("home.categories.all.name", { count: t.num(total) });
         <li class="index__row">
           <span class="index__icon"><Icon name={categoryIcon[c.key]!} /></span>
           <span class="index__name">{t(`home.categories.${c.key}.name`)}</span>
-          <span class="index__count num">{t("home.categories.count", { count: t.num(c.count) })}</span>
+          <span class="index__count num">{t.plural("home.categories.count", c.count)}</span>
           <span class="index__text">{t(`home.categories.${c.key}.text`)}</span>
         </li>
       ))}

@@ -10,12 +10,12 @@
 //   match, stays here.
 // - Bots, visitors without JavaScript and browsers that block storage get
 //   English: no storage means no redirect, so nobody can loop.
-import { AVAILABLE, DEFAULT_LOCALE } from "../i18n";
+import { AVAILABLE, DEFAULT_LOCALE, type Locale } from "../i18n";
 import { LANG_ALIASES, SEEN_KEY, STORE_KEY } from "./lang-keys";
 
-export function redirectScript(): string {
-  // [code, path] for every built locale; English has the empty path.
-  const locales = AVAILABLE.map((l) => [l.code, l.path]);
+export function redirectScript(only: Locale[] = AVAILABLE): string {
+  // [code, path] for every locale this page exists in; English has the empty path.
+  const locales = only.map((l) => [l.code, l.path]);
   return `(function(){try{
 var L=${JSON.stringify(locales)},A=${JSON.stringify(LANG_ALIASES)},K=${JSON.stringify(STORE_KEY)},S=${JSON.stringify(SEEN_KEY)},s=localStorage;
 function best(prefs){for(var i=0;i<prefs.length;i++){var p=String(prefs[i]).toLowerCase(),b=p.split("-")[0];b=A[b]||b;

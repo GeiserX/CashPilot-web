@@ -1,0 +1,138 @@
+{
+  "f214ea4900eb": {
+    "en": "Not verified yet. Bandwidth sharing - fixed per-GB rate, USDT payouts",
+    "text": "Aún sin verificar. Compartir ancho de banda: tarifa fija por GB, cobros en USDT"
+  },
+  "a565068769e3": {
+    "en": "Not verified yet: we have found no independent proof that IdlePay pays out, the company is young (its domain dates from May 2025), and it also sells proxies and an app SDK. CashPilot runs only the bandwidth client. IdlePay pays a fixed rate per GB for the bandwidth your connection carries: $0.10/GB on a home connection and $0.05/GB on a datacenter or VPS address. The official Docker image links itself to your account with an enrollment key and keeps its sign-in on a volume. Only one connection per public IP earns across the whole account. Payouts are in USDT from $10, and each one is reviewed and sent by hand.",
+    "text": "Aún sin verificar: no hemos encontrado ninguna prueba independiente de que IdlePay pague, la empresa es joven (su dominio data de mayo de 2025) y también vende proxies y un SDK para apps. CashPilotClub solo ejecuta el cliente de ancho de banda. IdlePay paga una tarifa fija por GB por el ancho de banda que transporta tu conexión: $0.10/GB en una conexión doméstica y $0.05/GB en una dirección de centro de datos o VPS. La imagen oficial de Docker se vincula a tu cuenta con una clave de registro y guarda su sesión en un volumen. Solo una conexión por IP pública genera ingresos en toda la cuenta. Los cobros son en USDT a partir de $10, y cada uno se revisa y se envía a mano."
+  },
+  "d4508c4f98e1": {
+    "en": "Bandwidth, routed for IdlePay's business customers. IdlePay also sells static and rotating proxies and an SDK for app developers; CashPilot runs only the bandwidth client.",
+    "text": "Ancho de banda, enrutado para los clientes empresariales de IdlePay. IdlePay también vende proxies estáticos y rotativos y un SDK para desarrolladores de apps; CashPilotClub solo ejecuta el cliente de ancho de banda."
+  },
+  "ff5e150aa16b": {
+    "en": "Yes. IdlePay's business customers route traffic through your connection, and websites see it as coming from your IP.",
+    "text": "Sí. Los clientes empresariales de IdlePay enrutan tráfico a través de tu conexión, y los sitios web lo ven como procedente de tu IP."
+  },
+  "188c3dfcfdbd": {
+    "en": "Device name, operating system, app version, and each connection's public IP with approximate location and network operator. For traffic: bytes, times, and each connection's destination host and port. IdlePay says it does not record the contents.",
+    "text": "Nombre del dispositivo, sistema operativo, versión de la app y la IP pública de cada conexión con su ubicación aproximada y su operador de red. Del tráfico: bytes, horas y el host y puerto de destino de cada conexión. IdlePay dice que no registra el contenido."
+  },
+  "40c7c4904cbe": {
+    "en": "Real. Customer traffic exits under your IP, so websites may show you CAPTCHAs or block your address, and your ISP may send abuse complaints. IdlePay blocks your local network, private ranges and outgoing mail ports.",
+    "text": "Real. El tráfico de los clientes sale con tu IP, así que los sitios web pueden mostrarte CAPTCHA o bloquear tu dirección, y tu proveedor de internet (ISP) puede enviarte quejas por abuso. IdlePay bloquea tu red local, los rangos privados y los puertos de correo saliente."
+  },
+  "c4c37f3f9029": {
+    "en": "One account per person, no self-referrals. No limit on devices per account, but only one connection per public IP earns. Proxies, VPNs and rented IPs may need a Letter of Authorization from the IP owner.",
+    "text": "Una cuenta por persona, sin autorreferidos. Sin límite de dispositivos por cuenta, pero solo una conexión por IP pública genera ingresos. Los proxies, las VPN y las IP alquiladas pueden necesitar una carta de autorización (Letter of Authorization) del propietario de la IP."
+  },
+  "a5e5e8d362fb": {
+    "en": "$10",
+    "text": "$10"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "b6b6374e2363": {
+    "en": "Nothing extra; the bonus never reduces what the referee earns",
+    "text": "Nada adicional; la bonificación nunca reduce lo que gana el referido"
+  },
+  "9eca7f46cada": {
+    "en": "IdlePay accepts datacenter and VPS addresses at $0.05/GB, half the home rate, and with less traffic. Its rules forbid passing a datacenter address off as a home one.",
+    "text": "IdlePay acepta direcciones de centro de datos y VPS a $0.05/GB, la mitad de la tarifa doméstica, y con menos tráfico. Sus normas prohíben hacer pasar una dirección de centro de datos por una doméstica."
+  },
+  "e6d2717a9588": {
+    "en": "Create an enrollment key under Devices in the IdlePay dashboard. Each box needs its own volume: copying a volume to another machine makes the same device token appear from two IPs, which IdlePay flags as a cloned token.",
+    "text": "Crea una clave de registro en Devices, en el panel de IdlePay. Cada máquina necesita su propio volumen: copiar un volumen a otra máquina hace que el mismo token de dispositivo aparezca desde dos IP, algo que IdlePay marca como token clonado."
+  },
+  "01df005a6e15": {
+    "en": "IdlePay pays only in USDT. The typical TRC-20 fee takes 30% of the $10 minimum withdrawal.",
+    "text": "IdlePay solo paga en USDT. La comisión habitual de TRC-20 se lleva el 30 % de la retirada mínima de $10."
+  },
+  "6fe001aa5593": {
+    "en": "IdlePay reviews each payout manually. Confirming a new payout address pauses withdrawals for 48 hours.",
+    "text": "IdlePay revisa cada cobro a mano. Confirmar una nueva dirección de cobro pausa las retiradas durante 48 horas."
+  },
+  "fd36efe82cfc": {
+    "en": "The terms let IdlePay close the account and forfeit its earnings when identity documents or a Letter of Authorization are false, and reverse earnings it judges were produced in breach.",
+    "text": "Las condiciones permiten a IdlePay cerrar la cuenta y dar por perdidas sus ganancias cuando los documentos de identidad o una carta de autorización son falsos, y anular las ganancias que considere obtenidas incumpliendo las condiciones."
+  },
+  "7a69cfcfb91b": {
+    "en": "The terms let IdlePay ask for a government ID, a selfie or liveness check and proof of address at any time, for example before a withdrawal once lifetime payouts pass a threshold, and pause withdrawals until it is done.",
+    "text": "Las condiciones permiten a IdlePay pedir en cualquier momento un documento de identidad oficial, un selfie o una prueba de vida y un justificante de domicilio, por ejemplo antes de una retirada cuando los cobros acumulados superan un umbral, y pausar las retiradas hasta que se complete."
+  },
+  "1a47e4b01ff9": {
+    "en": "The Bandwidth Sharing Agreement names the kinds of customers (web data collection, price and ad verification, testing) and says they are vetted, but does not list them or say how they are checked.",
+    "text": "El acuerdo de compartición de ancho de banda (Bandwidth Sharing Agreement) nombra los tipos de clientes (recopilación de datos web, verificación de precios y anuncios, pruebas) y dice que se les examina, pero no los enumera ni explica cómo se les comprueba."
+  },
+  "dd3614085e07": {
+    "en": "The client is published as binaries only, and the privacy policy says IdlePay records each connection's destination host and port, bytes and times.",
+    "text": "El cliente se publica solo como binarios, y la política de privacidad dice que IdlePay registra el host y el puerto de destino, los bytes y las horas de cada conexión."
+  },
+  "9eb2f5d2348f": {
+    "en": "The current IdlePay domain was registered in May 2025.",
+    "text": "El dominio actual de IdlePay se registró en mayo de 2025."
+  },
+  "a72623dde137": {
+    "en": "IdlePay publishes its own multi-arch Docker image with fixed version tags, and its rules say datacenter addresses are welcome at their own rate.",
+    "text": "IdlePay publica su propia imagen de Docker multiarquitectura con etiquetas de versión fijas, y sus normas dicen que las direcciones de centro de datos son bienvenidas con su propia tarifa."
+  },
+  "9e59b413c0ad": {
+    "en": "The sharing agreement says your local network, private address ranges, the host itself and outgoing mail ports are always blocked, on IdlePay's servers and again in the app.",
+    "text": "El acuerdo de compartición dice que tu red local, los rangos de direcciones privadas, el propio host y los puertos de correo saliente están siempre bloqueados, en los servidores de IdlePay y de nuevo en la app."
+  },
+  "210af6bbc5a2": {
+    "en": "IdlePay’s terms identify its operator as IdlePay LLC, a Wyoming company.",
+    "text": "Las condiciones de IdlePay identifican a su operador como IdlePay LLC, una empresa de Wyoming."
+  },
+  "a91754d1919e": {
+    "en": "We checked IdlePay’s payout docs and looked for user reports. We found no independently verified payout.",
+    "text": "Revisamos la documentación de cobros de IdlePay y buscamos opiniones de usuarios. No encontramos ningún cobro verificado de forma independiente."
+  },
+  "a1bdd350d8f5": {
+    "en": "IdlePay pays in USDT. Its processor deducts a fee that varies by network.",
+    "text": "IdlePay paga en USDT. Su procesador de pagos descuenta una comisión que varía según la red."
+  },
+  "e4bf1554ea6f": {
+    "en": "The terms let IdlePay keep the balance in some breaches",
+    "text": "Las condiciones permiten a IdlePay quedarse con el saldo en algunos incumplimientos"
+  },
+  "2e12f71958b5": {
+    "en": "Official Docker image, datacenter addresses accepted",
+    "text": "Imagen oficial de Docker, acepta direcciones de centro de datos"
+  },
+  "db852ab6ce83": {
+    "en": "Names the uses, not how customers are vetted",
+    "text": "Nombra los usos, no cómo se examina a los clientes"
+  },
+  "825cb6940e0a": {
+    "en": "Closed-source client, destination metadata collected",
+    "text": "Cliente de código cerrado, recoge metadatos de destino"
+  },
+  "e7149e137cf3": {
+    "en": "ID and selfie may be asked at any time",
+    "text": "Puede pedir documento de identidad y selfie en cualquier momento"
+  },
+  "fc997062b8c7": {
+    "en": "IdlePay provides tickets in its dashboard. We found no pattern of ticket outcomes.",
+    "text": "IdlePay ofrece tickets de soporte en su panel. No encontramos un patrón en cómo se resuelven."
+  },
+  "f5d38eece269": {
+    "en": "IdlePay publishes per-GB rates. We found no measured earnings from one home connection to compare.",
+    "text": "IdlePay publica tarifas por GB. No encontramos ganancias medidas de una conexión doméstica con las que comparar."
+  },
+  "dd845107672f": {
+    "en": "The current terms name IdlePay LLC. Its domain was registered in May 2025.",
+    "text": "Las condiciones actuales nombran a IdlePay LLC. Su dominio se registró en mayo de 2025."
+  },
+  "bcc21e9832c3": {
+    "en": "Enrollment key",
+    "text": "Clave de registro"
+  },
+  "a6c0d28b15f2": {
+    "en": "Sign in at <a href=\"https://app.idlepay.io/devices\">app.idlepay.io/devices</a> (confirm your email first), fill in <b>Enrollment keys</b> and click Create. The key starts with <code>ipk_</code> and is shown only once. One key can link several machines; each container uses one of its uses. The key is read only on the first start, and the sign-in stays on the volume after that. Need an account? Sign up with <a href=\"https://idlepay.io/?ref=5896D60E\">idlepay.io/?ref=5896D60E</a>",
+    "text": "Inicia sesión en <a href=\"https://app.idlepay.io/devices\">app.idlepay.io/devices</a> (confirma antes tu correo electrónico), rellena <b>Enrollment keys</b> y haz clic en Create. La clave empieza por <code>ipk_</code> y solo se muestra una vez. Una clave puede vincular varias máquinas; cada contenedor consume uno de sus usos. La clave solo se lee en el primer arranque, y después la sesión queda guardada en el volumen. ¿No tienes cuenta? Regístrate en <a href=\"https://idlepay.io/?ref=5896D60E\">idlepay.io/?ref=5896D60E</a>"
+  }
+}

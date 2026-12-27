@@ -1,0 +1,118 @@
+{
+  "7fb9a12a78b2": {
+    "en": "Bitcoin mining pool, tracked by your payout address",
+    "text": "Pool de minería de Bitcoin, con seguimiento por tu dirección de cobro"
+  },
+  "9b4fc5d37830": {
+    "en": "OCEAN is a Bitcoin mining pool with no account: your miner logs in with your Bitcoin address as its username, and the pool pays that address. CashPilot does not run a miner here. It reads the unpaid balance OCEAN holds for your address, so you see what your ASIC (a Bitaxe, an Antminer) has earned next to your other income. The unpaid balance is earned but not received: OCEAN pays it on-chain once it passes the payout threshold.",
+    "text": "OCEAN es un pool de minería de Bitcoin sin cuenta: tu minero inicia sesión con tu dirección de Bitcoin como nombre de usuario, y el pool paga a esa dirección. Aquí CashPilotClub no ejecuta ningún minero. Lee el saldo pendiente de pago que OCEAN guarda para tu dirección, para que veas lo que ha ganado tu ASIC (un Bitaxe, un Antminer) junto al resto de tus ingresos. El saldo pendiente está ganado pero no recibido: OCEAN lo paga en la cadena cuando supera el umbral de cobro."
+  },
+  "b04a12f6483e": {
+    "en": "compute",
+    "text": "computación"
+  },
+  "7239118f749a": {
+    "en": "No. Your miner sends hashes to the pool; nobody routes traffic through your connection.",
+    "text": "No. Tu minero envía hashes al pool; nadie enruta tráfico a través de tu conexión."
+  },
+  "22282404721c": {
+    "en": "Your Bitcoin address, the worker names you choose, your hashrate and your miner's IP address as the pool sees it.",
+    "text": "Tu dirección de Bitcoin, los nombres de worker que elijas, tu tasa de hash y la dirección IP de tu minero tal como la ve el pool."
+  },
+  "7bf5f9f6b028": {
+    "en": "A miner keeps one connection open to the pool and uses little bandwidth. The cost to watch is electricity, not your ISP.",
+    "text": "Un minero mantiene una conexión abierta con el pool y usa poco ancho de banda. El coste que hay que vigilar es la electricidad, no tu ISP."
+  },
+  "e3c8fd5863c1": {
+    "en": "There is no account. The address is the identity, and anyone can read its stats on ocean.xyz.",
+    "text": "No hay cuenta. La dirección es la identidad, y cualquiera puede leer sus estadísticas en ocean.xyz."
+  },
+  "882384c2d99e": {
+    "en": "0.01048576 BTC",
+    "text": "0.01048576 BTC"
+  },
+  "8e74f0cc80ec": {
+    "en": "When a block pays your balance past the threshold",
+    "text": "Cuando un bloque lleva tu saldo por encima del umbral"
+  },
+  "e2e956c27e48": {
+    "en": "Needs a Bitcoin ASIC miner (a Bitaxe, an Antminer) pointed at mine.ocean.xyz:3334",
+    "text": "Necesita un minero ASIC de Bitcoin (un Bitaxe, un Antminer) apuntando a mine.ocean.xyz:3334"
+  },
+  "9c9981f2fbd5": {
+    "en": "Paid in Bitcoin only, and nothing is paid on-chain until your balance reaches 0.01048576 BTC.",
+    "text": "Paga solo en Bitcoin, y no se paga nada en la cadena hasta que tu saldo llega a 0.01048576 BTC."
+  },
+  "497f4f1ec62e": {
+    "en": "A 2% pool fee, or 1% when you build your own block templates with DATUM.",
+    "text": "Una comisión del pool del 2 %, o del 1 % si construyes tus propias plantillas de bloque con DATUM."
+  },
+  "8f20ac4ff5ed": {
+    "en": "OCEAN can withhold expected rewards tied to conduct that led it to terminate a miner’s access.",
+    "text": "OCEAN puede retener las recompensas esperadas vinculadas a una conducta que le llevó a cortar el acceso de un minero."
+  },
+  "9c38fedd98cb": {
+    "en": "Bitcoin Ocean, LLC launched OCEAN in 2023 as the successor to the earlier Eligius pool.",
+    "text": "Bitcoin Ocean, LLC lanzó OCEAN en 2023 como sucesor del antiguo pool Eligius."
+  },
+  "38c4a7764846": {
+    "en": "No account and no identity check. OCEAN asks only for the Bitcoin address it pays.",
+    "text": "Sin cuenta y sin comprobación de identidad. OCEAN solo pide la dirección de Bitcoin a la que paga."
+  },
+  "6f702adae85e": {
+    "en": "OCEAN documents running its DATUM Gateway in Docker. The gateway still needs a Bitcoin node and separate mining hardware.",
+    "text": "OCEAN documenta cómo ejecutar su DATUM Gateway en Docker. La pasarela sigue necesitando un nodo de Bitcoin y hardware de minería aparte."
+  },
+  "0f651fca1b0d": {
+    "en": "OCEAN pools miners’ work to find Bitcoin blocks. Its technical documentation explains how valid shares count toward rewards.",
+    "text": "OCEAN agrupa el trabajo de los mineros para encontrar bloques de Bitcoin. Su documentación técnica explica cómo cuentan los shares válidos para las recompensas."
+  },
+  "bfb0828eaae4": {
+    "en": "OCEAN publishes its DATUM Gateway source.",
+    "text": "OCEAN publica el código fuente de su DATUM Gateway."
+  },
+  "b6e69e53382b": {
+    "en": "OCEAN’s terms list the connection and mining records it collects. They say it uses no external analytics provider that independently retains this activity.",
+    "text": "Las condiciones de OCEAN enumeran los registros de conexión y de minería que recoge. Dicen que no usa ningún proveedor de analítica externo que conserve esta actividad por su cuenta."
+  },
+  "22a54d0f8a2c": {
+    "en": "OCEAN’s published payment rules and public block data do not establish whether miners routinely get paid on time.",
+    "text": "Las normas de pago publicadas por OCEAN y los datos públicos de bloques no permiten establecer si los mineros cobran a tiempo de forma habitual."
+  },
+  "a02f006f9c3b": {
+    "en": "Bitcoin only, a 2% fee, and 0.01048576 BTC before an on-chain payout. Lightning payouts are opt-in.",
+    "text": "Solo Bitcoin, una comisión del 2 % y 0.01048576 BTC antes de un pago en la cadena. Los pagos por Lightning son opcionales y hay que activarlos."
+  },
+  "79d369f07ddd": {
+    "en": "The pool uses payout addresses and reserves a right to redistribute rewards tied to a termination reason.",
+    "text": "El pool usa direcciones de cobro y se reserva el derecho de redistribuir recompensas vinculadas a un motivo de expulsión."
+  },
+  "57c2c14f3a38": {
+    "en": "CashPilot reads OCEAN balances. You run the miner yourself.",
+    "text": "CashPilotClub lee los saldos de OCEAN. El minero lo ejecutas tú."
+  },
+  "a913c7ef706b": {
+    "en": "OCEAN lists prohibited uses in its terms and documents how it accepts and counts work.",
+    "text": "OCEAN enumera usos prohibidos en sus condiciones y documenta cómo acepta y cuenta el trabajo."
+  },
+  "66723341c510": {
+    "en": "The gateway is open source. The pool describes mining and connection logs in its terms.",
+    "text": "La pasarela es de código abierto. El pool describe los registros de minería y de conexión en sus condiciones."
+  },
+  "cb04b4ca42e1": {
+    "en": "OCEAN needs only the Bitcoin address it pays. There is no account.",
+    "text": "OCEAN solo necesita la dirección de Bitcoin a la que paga. No hay cuenta."
+  },
+  "f97f6ee11c66": {
+    "en": "OCEAN lists a direct contact address. We found no matching reports about ticket responses and did not open a ticket.",
+    "text": "OCEAN ofrece una dirección de contacto directa. No encontramos informes coincidentes sobre respuestas a tickets y no abrimos ninguno."
+  },
+  "a679573c95f3": {
+    "en": "The pool documents how it weights submitted work. We found no comparison of an earnings projection with an observed payout at the same hashrate.",
+    "text": "El pool documenta cómo pondera el trabajo enviado. No encontramos ninguna comparación entre una proyección de ganancias y un cobro observado con la misma tasa de hash."
+  },
+  "fe284b123832": {
+    "en": "OCEAN has a named operator and succeeded Eligius, which operated from 2011 to 2017.",
+    "text": "OCEAN tiene un operador identificado y sucedió a Eligius, que funcionó de 2011 a 2017."
+  }
+}

@@ -5,6 +5,8 @@ import snapshot from "./snapshot.json";
 import { fetchLive, type SiteData, type Service } from "./fetch";
 import { CATEGORY_ORDER } from "../lib/catalog";
 import { checkTypedCodes } from "../lib/typed-codes";
+import { checkEarners } from "../lib/earners";
+import { typicalEarningsInSummaries } from "../lib/earner-text";
 
 export type { SiteData, Service };
 
@@ -35,8 +37,12 @@ function check(data: SiteData): SiteData {
   const known = new Set<string>(CATEGORY_ORDER);
   const unknown = [...new Set(data.services.filter((s) => !known.has(s.category)).map((s) => `${s.slug} (${s.category})`))];
   if (unknown.length) throw new Error(`[data] unknown catalog categories, add them to CATEGORY_ORDER in src/lib/catalog.ts: ${unknown.join(", ")}`);
+  const claims = typicalEarningsInSummaries(data.services);
+  if (claims.length) throw new Error(`[data] a catalog short_description states an earnings figure as typical (AGENTS.md); drop it in GeiserX/CashPilot services/: ${claims.join("; ")}`);
   const typed = checkTypedCodes(data.services);
   if (typed.length) throw new Error(`[data] typed codes in src/lib/typed-codes.ts no longer match the catalog: ${typed.join("; ")}`);
+  const earners = checkEarners(data);
+  if (earners.length) throw new Error(`[data] live earners that cannot make a full /earners/ page, fix them in the catalog: ${earners.join("; ")}`);
   return data;
 }
 

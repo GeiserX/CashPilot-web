@@ -1,0 +1,162 @@
+{
+  "c0542c471f29": {
+    "en": "Bandwidth sharing - most established platform",
+    "text": "Compartir ancho de banda: la plataforma más consolidada"
+  },
+  "862e6aca9e01": {
+    "en": "Share your unused internet bandwidth and earn passive income. Honeygain routes web intelligence, content delivery, and market research traffic through your connection. One of the most established bandwidth-sharing platforms with 12M+ users and over 1M payouts completed.",
+    "text": "Comparte el ancho de banda de internet que no usas y obtén ingresos pasivos. Honeygain enruta por tu conexión tráfico de inteligencia web, distribución de contenidos y estudios de mercado. Es una de las plataformas para compartir ancho de banda más consolidadas, con más de 12 millones de usuarios y más de 1 millón de cobros realizados."
+  },
+  "471315c8b509": {
+    "en": "Bandwidth. Honeygain routes web intelligence, content delivery, and market research traffic for business clients through your connection.",
+    "text": "Ancho de banda. Honeygain enruta por tu conexión tráfico de inteligencia web, distribución de contenidos y estudios de mercado para clientes empresariales."
+  },
+  "a897c70407fd": {
+    "en": "Yes. Honeygain's business clients route traffic through your IP address, and you cannot see which client uses your connection.",
+    "text": "Sí. Los clientes empresariales de Honeygain enrutan tráfico a través de tu dirección IP, y no puedes ver qué cliente usa tu conexión."
+  },
+  "6a3d9752e61c": {
+    "en": "Your account email, device name, IP address, and connection metadata. PayPal payouts via Tipalti also require your name, address, date of birth, and SMS phone verification; the client is closed source.",
+    "text": "El correo de tu cuenta, el nombre del dispositivo, tu dirección IP y metadatos de la conexión. Los cobros por PayPal a través de Tipalti también requieren tu nombre, dirección, fecha de nacimiento y verificación del teléfono por SMS; el cliente es de código cerrado."
+  },
+  "09f6ddbb3738": {
+    "en": "Real on home connections. Third-party web-scraping and proxy traffic exits from your IP, which many consumer ISP contracts prohibit and can trigger abuse notices or IP reputation blocks.",
+    "text": "Real en conexiones domésticas. El tráfico de terceros de extracción de datos web (web scraping) y de proxy sale desde tu IP, algo que prohíben muchos contratos de proveedores de internet (ISP) para particulares y que puede provocar avisos de abuso o bloqueos por reputación de la IP."
+  },
+  "4609ae0651d9": {
+    "en": "Max 10 devices per account and 1 device per residential IP. VPNs, proxies, and datacenter IPs are prohibited and can lead to account suspension; earnings not cashed out within 24 months or after 6 months of inactivity can expire.",
+    "text": "Máximo de 10 dispositivos por cuenta y 1 dispositivo por IP residencial. Las VPN, los proxies y las IP de centro de datos están prohibidos y pueden llevar a la suspensión de la cuenta; las ganancias no cobradas en 24 meses o tras 6 meses de inactividad pueden caducar."
+  },
+  "1f67972ce8b9": {
+    "en": "$20",
+    "text": "$20"
+  },
+  "be820103712e": {
+    "en": "On request",
+    "text": "Bajo petición"
+  },
+  "9ee5d2215305": {
+    "en": "$3 sign-up bonus with this link",
+    "text": "$3 de bono de registro con este enlace"
+  },
+  "de362cb2d239": {
+    "en": "The terms let Honeygain write off earnings that reached the $20 threshold and were not paid out within 24 months, and treat earnings as expired after six months without use.",
+    "text": "Las condiciones permiten a Honeygain anular las ganancias que alcanzaron el umbral de $20 y no se cobraron en 24 meses, y dar por caducadas las ganancias tras seis meses sin uso."
+  },
+  "bb6affb086a6": {
+    "en": "The minimum is $20, and PayPal payouts go through Tipalti, which charges $2.02 per payment.",
+    "text": "El mínimo es de $20, y los cobros por PayPal pasan por Tipalti, que cobra $2.02 por pago."
+  },
+  "d3b629e06af3": {
+    "en": "The terms let Honeygain suspend an account and withhold or write off earnings it considers accumulated under false pretenses.",
+    "text": "Las condiciones permiten a Honeygain suspender una cuenta y retener o anular las ganancias que considere acumuladas con falsos pretextos."
+  },
+  "10ee30dd6977": {
+    "en": "Before the first PayPal payout, Tipalti makes you confirm a mobile number by SMS and give your name, address and date of birth.",
+    "text": "Antes del primer cobro por PayPal, Tipalti te hace confirmar un número de móvil por SMS e indicar tu nombre, dirección y fecha de nacimiento."
+  },
+  "634fb331e65b": {
+    "en": "Honeygain's own replies to low-earnings reviews say earnings depend on network demand and location; reviewers report taking a very long time to reach the $20 minimum.",
+    "text": "Las propias respuestas de Honeygain a las reseñas sobre ganancias bajas dicen que las ganancias dependen de la demanda de la red y de la ubicación; hay reseñas que cuentan que tardaron muchísimo en llegar al mínimo de $20."
+  },
+  "2b42a2a6d254": {
+    "en": "The privacy policy lists device details, approximate location, when the app was last seen and usage analytics.",
+    "text": "La política de privacidad incluye detalles del dispositivo, la ubicación aproximada, la última vez que se vio activa la aplicación y analíticas de uso."
+  },
+  "92551ae26d49": {
+    "en": "The help centre warns that support replies take four to five business days during high demand.",
+    "text": "El centro de ayuda advierte de que las respuestas del soporte tardan de cuatro a cinco días hábiles en periodos de alta demanda."
+  },
+  "ea44bd3c855c": {
+    "en": "Honeygain publishes its own Docker image, honeygain/honeygain.",
+    "text": "Honeygain publica su propia imagen de Docker, honeygain/honeygain."
+  },
+  "579a169fcf35": {
+    "en": "The terms name the operator, Honeygain UAB, registered in Vilnius, Lithuania.",
+    "text": "Las condiciones nombran al operador, Honeygain UAB, registrado en Vilna (Lituania)."
+  },
+  "a3bfbdb33f54": {
+    "en": "Honeygain's press page says it was founded in 2019.",
+    "text": "La página de prensa de Honeygain dice que se fundó en 2019."
+  },
+  "c6277ccfded4": {
+    "en": "Both of our PayPal payouts arrived in about one day through Tipalti.",
+    "text": "Nuestros dos cobros por PayPal llegaron en aproximadamente un día a través de Tipalti."
+  },
+  "3391403c3820": {
+    "en": "Honeygain says PayPal payouts usually take two to three business days after Tipalti registration.",
+    "text": "Honeygain dice que los cobros por PayPal suelen tardar de dos a tres días hábiles tras el registro en Tipalti."
+  },
+  "cfcc414dc223": {
+    "en": "Honeygain's terms name market research, brand protection and web analytics companies as buyers.",
+    "text": "Las condiciones de Honeygain citan como compradores a empresas de estudios de mercado, protección de marca y analítica web."
+  },
+  "25754dd4a31f": {
+    "en": "Honeygain says it asks businesses how they will use the traffic before granting access. It requires lawful use.",
+    "text": "Honeygain dice que pregunta a las empresas cómo usarán el tráfico antes de concederles acceso. Exige un uso legal."
+  },
+  "6108852ff3e4": {
+    "en": "Our two PayPal payouts arrived in about a day each.",
+    "text": "Nuestros dos cobros por PayPal llegaron en aproximadamente un día cada uno."
+  },
+  "7f34a423debd": {
+    "en": "Unpaid earnings can be written off after 24 months",
+    "text": "Las ganancias no cobradas pueden anularse tras 24 meses"
+  },
+  "98c067c77eab": {
+    "en": "Can suspend accounts and withhold or write off earnings",
+    "text": "Puede suspender cuentas y retener o anular ganancias"
+  },
+  "ba6f1251ea00": {
+    "en": "Own Docker image, honeygain/honeygain",
+    "text": "Imagen de Docker propia, honeygain/honeygain"
+  },
+  "3a2f315bb9df": {
+    "en": "Honeygain names buyer categories and says it screens business clients before giving access.",
+    "text": "Honeygain indica categorías de compradores y dice que evalúa a los clientes empresariales antes de darles acceso."
+  },
+  "6b6aa0c95d4a": {
+    "en": "The privacy policy covers device telemetry and app analytics.",
+    "text": "La política de privacidad cubre la telemetría del dispositivo y las analíticas de la aplicación."
+  },
+  "15be1fa1f7b2": {
+    "en": "Tipalti needs SMS, name, address and date of birth before PayPal",
+    "text": "Tipalti pide SMS, nombre, dirección y fecha de nacimiento antes de PayPal"
+  },
+  "a3ea1d634d60": {
+    "en": "Honeygain's help centre warns of a several-business-day reply time.",
+    "text": "El centro de ayuda de Honeygain advierte de un plazo de respuesta de varios días hábiles."
+  },
+  "70a36091c2eb": {
+    "en": "Earnings depend on demand and location, slow to reach $20",
+    "text": "Las ganancias dependen de la demanda y la ubicación; se tarda en llegar a $20"
+  },
+  "eb8150d63234": {
+    "en": "Run by Honeygain UAB (Lithuania), founded 2019",
+    "text": "Gestionado por Honeygain UAB (Lituania), fundado en 2019"
+  },
+  "969ccbd3cf63": {
+    "en": "Email",
+    "text": "Correo electrónico"
+  },
+  "482869cea18f": {
+    "en": "Your Honeygain account email",
+    "text": "El correo electrónico de tu cuenta de Honeygain"
+  },
+  "e7cf3ef4f17c": {
+    "en": "Password",
+    "text": "Contraseña"
+  },
+  "f3ba1584b384": {
+    "en": "Your Honeygain account password",
+    "text": "La contraseña de tu cuenta de Honeygain"
+  },
+  "155106be1173": {
+    "en": "Device name",
+    "text": "Nombre del dispositivo"
+  },
+  "a3ba173cae35": {
+    "en": "Name shown in your Honeygain dashboard",
+    "text": "Nombre que se muestra en tu panel de Honeygain"
+  }
+}

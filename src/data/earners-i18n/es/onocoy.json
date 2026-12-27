@@ -1,0 +1,134 @@
+{
+  "26beb097e35f": {
+    "en": "GNSS reference station sensor - outbound NTRIP, earns ONO tokens",
+    "text": "Sensor de estación de referencia GNSS: NTRIP saliente, gana tokens ONO"
+  },
+  "1060ecce1302": {
+    "en": "onocoy is a decentralized GNSS (Global Navigation Satellite System) reference station network that pays ONO tokens for high-quality RTK correction-data streams. Runs an outbound-only NTRIP client in Docker connected to your own USB/ACM GNSS receiver via opt-in serial device passthrough (no privileged mode). Requires dedicated GNSS hardware (~EUR 150-300) and a clear-sky antenna installation.",
+    "text": "onocoy es una red descentralizada de estaciones de referencia GNSS (Sistema Global de Navegación por Satélite) que paga tokens ONO por flujos de datos de corrección RTK de alta calidad. Ejecuta en Docker un cliente NTRIP solo de salida conectado a tu propio receptor GNSS USB/ACM mediante el paso opcional de un dispositivo serie (sin modo privilegiado). Requiere hardware GNSS dedicado (~EUR 150-300) y una antena instalada con el cielo despejado."
+  },
+  "95df3d1e34f0": {
+    "en": "GNSS correction data. Your receiver's satellite observations stream to onocoy, which offers RTK corrections for uses such as surveying, construction and precision agriculture.",
+    "text": "Datos de corrección GNSS. Las observaciones de satélite de tu receptor se envían a onocoy, que ofrece correcciones RTK para usos como la topografía, la construcción y la agricultura de precisión."
+  },
+  "6749462ea54c": {
+    "en": "No. The container sends one outbound NTRIP stream from your receiver to onocoy's caster; nobody else's traffic goes through your IP.",
+    "text": "No. El contenedor envía un único flujo NTRIP saliente desde tu receptor al caster de onocoy; el tráfico de nadie más pasa por tu IP."
+  },
+  "ee466ea96b04": {
+    "en": "Your onocoy account, the station mountpoint, your IP address, the Solana wallet you claim to, and the receiver's raw GNSS observations, which reveal the antenna's precise location.",
+    "text": "Tu cuenta de onocoy, el punto de montaje (mountpoint) de la estación, tu dirección IP, la cartera de Solana en la que reclamas y las observaciones GNSS en bruto del receptor, que revelan la ubicación precisa de la antena."
+  },
+  "3002d233116f": {
+    "en": "Low. One steady outbound NTRIP stream and no inbound ports.",
+    "text": "Bajo. Un único flujo NTRIP saliente y constante, sin puertos de entrada."
+  },
+  "3496570acaa7": {
+    "en": "Register the station in the onocoy console. Stations below 80% uptime earn nothing, and fraudulent correction streams lead to an account ban and the loss of unclaimed rewards.",
+    "text": "Registra la estación en la consola de onocoy. Las estaciones por debajo del 80 % de tiempo en línea no ganan nada, y los flujos de corrección fraudulentos conllevan el bloqueo de la cuenta y la pérdida de las recompensas no reclamadas."
+  },
+  "9162b0d16b40": {
+    "en": "Periodic claim",
+    "text": "Reclamación periódica"
+  },
+  "d3902c5ffffd": {
+    "en": "Station rewards are claimed as ONO through a connected Solana wallet.",
+    "text": "Las recompensas de la estación se reclaman en ONO mediante una cartera de Solana conectada."
+  },
+  "2c2067879d44": {
+    "en": "onocoy says it bans accounts and forfeits unclaimed rewards for fraudulent correction streams.",
+    "text": "onocoy dice que bloquea las cuentas y retira las recompensas no reclamadas en caso de flujos de corrección fraudulentos."
+  },
+  "c1439d89b333": {
+    "en": "onocoy lists construction, precision agriculture, and surveying as uses for its correction data. Its service announcement does not explain buyer vetting.",
+    "text": "onocoy enumera la construcción, la agricultura de precisión y la topografía como usos de sus datos de corrección. Su anuncio del servicio no explica cómo se filtra a los compradores."
+  },
+  "9fa319919779": {
+    "en": "Base rewards depend on signal quality, uptime, and the density of nearby stations.",
+    "text": "Las recompensas base dependen de la calidad de la señal, del tiempo en línea y de la densidad de estaciones cercanas."
+  },
+  "d3e3c18bb762": {
+    "en": "The provider requires streams to meet its technical specifications. Its data-provision terms do not discuss containers.",
+    "text": "El proveedor exige que los flujos cumplan sus especificaciones técnicas. Sus condiciones de aportación de datos no hablan de contenedores."
+  },
+  "b141ae8912fc": {
+    "en": "The RTKLIB wrapper used by CashPilot publishes its Dockerfile and scripts for forwarding receiver data.",
+    "text": "El envoltorio de RTKLIB que usa CashPilotClub publica su Dockerfile y sus scripts para reenviar los datos del receptor."
+  },
+  "a62172b6135e": {
+    "en": "The onocoy Association was founded in Switzerland in 2021.",
+    "text": "La Asociación onocoy se fundó en Suiza en 2021."
+  },
+  "4c8fff4b5d5a": {
+    "en": "We checked the claim guide and public on-chain reporting. We found no pattern of timely or delayed payouts for individual stations.",
+    "text": "Revisamos la guía de reclamación y los registros públicos en cadena. No encontramos un patrón de cobros puntuales ni retrasados para estaciones individuales."
+  },
+  "3939f1ab36a8": {
+    "en": "Claims are paid in ONO to a Solana wallet.",
+    "text": "Las reclamaciones se pagan en ONO a una cartera de Solana."
+  },
+  "b93aec406ad8": {
+    "en": "Fraudulent correction streams can cost the operator their unclaimed rewards.",
+    "text": "Los flujos de corrección fraudulentos pueden costarle al operador sus recompensas no reclamadas."
+  },
+  "a189430879f3": {
+    "en": "onocoy specifies how to send data and leaves container use unaddressed.",
+    "text": "onocoy especifica cómo enviar los datos y no trata el uso de contenedores."
+  },
+  "98860cb35706": {
+    "en": "onocoy describes the users of its data in broad categories.",
+    "text": "onocoy describe a los usuarios de sus datos en categorías amplias."
+  },
+  "89609a21eb55": {
+    "en": "The client scripts and Dockerfile are public.",
+    "text": "Los scripts del cliente y el Dockerfile son públicos."
+  },
+  "20a0796aef28": {
+    "en": "The reward guide requires a wallet and a validated station. We did not find a payout identity-check policy.",
+    "text": "La guía de recompensas exige una cartera y una estación validada. No encontramos ninguna política de comprobación de identidad para los cobros."
+  },
+  "119b70a367b5": {
+    "en": "The documentation lists a support contact. We found no evidence of response times.",
+    "text": "La documentación indica un contacto de soporte. No encontramos pruebas sobre los tiempos de respuesta."
+  },
+  "d6c5a20c5daa": {
+    "en": "Uptime, signal quality, and station density affect rewards.",
+    "text": "El tiempo en línea, la calidad de la señal y la densidad de estaciones influyen en las recompensas."
+  },
+  "f49c5899ba35": {
+    "en": "The Swiss association dates to 2021.",
+    "text": "La asociación suiza data de 2021."
+  },
+  "821b86e764c9": {
+    "en": "GNSS Receiver Serial Device",
+    "text": "Dispositivo serie del receptor GNSS"
+  },
+  "8d64988b052f": {
+    "en": "Host serial device for your GNSS receiver (e.g. /dev/ttyACM0 or /dev/ttyUSB0). Passed through without privileged mode.",
+    "text": "Dispositivo serie del anfitrión para tu receptor GNSS (p. ej., /dev/ttyACM0 o /dev/ttyUSB0). Se pasa al contenedor sin modo privilegiado."
+  },
+  "74fe18315a45": {
+    "en": "Receiver baud rate",
+    "text": "Velocidad en baudios del receptor"
+  },
+  "332096529418": {
+    "en": "Serial speed of the receiver. A receiver on native USB ignores it; one behind a USB serial adapter needs its own rate, often 115200 or 921600.",
+    "text": "Velocidad serie del receptor. Un receptor con USB nativo la ignora; uno conectado a través de un adaptador USB-serie necesita su propia velocidad, a menudo 115200 o 921600."
+  },
+  "bb9df90d9d2e": {
+    "en": "Mountpoint username",
+    "text": "Usuario del punto de montaje"
+  },
+  "940331a2db16": {
+    "en": "The username of your station's NTRIP credentials in the onocoy console",
+    "text": "El nombre de usuario de las credenciales NTRIP de tu estación en la consola de onocoy"
+  },
+  "f1e858fae059": {
+    "en": "Mountpoint password",
+    "text": "Contraseña del punto de montaje"
+  },
+  "29e2567360e7": {
+    "en": "The password of your station's NTRIP credentials in the onocoy console",
+    "text": "La contraseña de las credenciales NTRIP de tu estación en la consola de onocoy"
+  }
+}

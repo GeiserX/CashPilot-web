@@ -1,0 +1,102 @@
+{
+  "9a19622426b4": {
+    "en": "Ethereum Classic mining pool, tracked by your payout address",
+    "text": "Pool de minería de Ethereum Classic, con seguimiento por tu dirección de cobro"
+  },
+  "cac07fa63faa": {
+    "en": "Track the unpaid Ethereum Classic balance 2Miners holds for your public ETC payout address. Run your own miner and point it at the pool. CashPilot reads the balance and asks you to confirm payouts when the balance drops.",
+    "text": "Haz seguimiento del saldo no pagado de Ethereum Classic que 2Miners guarda para tu dirección pública de cobro de ETC. Ejecuta tu propio minero y apúntalo al pool. CashPilotClub lee el saldo y te pide que confirmes los cobros cuando el saldo baja."
+  },
+  "b04a12f6483e": {
+    "en": "compute",
+    "text": "computación"
+  },
+  "2e13888ee2d6": {
+    "en": "No. Your miner sends mining work to the pool.",
+    "text": "No. Tu minero envía trabajo de minería al pool."
+  },
+  "1bae14e78937": {
+    "en": "The pool uses your payout address, your chosen worker names, and your miner's IP address.",
+    "text": "El pool usa tu dirección de cobro, los nombres de worker que elijas y la dirección IP de tu minero."
+  },
+  "d2a40ebb0088": {
+    "en": "Anyone can view stats by payout address. The pool asks for worker IP confirmation to change the threshold.",
+    "text": "Cualquiera puede ver las estadísticas por dirección de cobro. El pool pide confirmar la IP de un worker para cambiar el umbral."
+  },
+  "81237ec07067": {
+    "en": "0.1 ETC (adjustable)",
+    "text": "0.1 ETC (ajustable)"
+  },
+  "0db320b4148d": {
+    "en": "The pool checks your payout threshold every two hours",
+    "text": "El pool comprueba tu umbral de cobro cada dos horas"
+  },
+  "259f94834811": {
+    "en": "Needs an ETCHash miner pointed at 2Miners",
+    "text": "Necesita un minero ETCHash apuntando a 2Miners"
+  },
+  "b47e2ed1a2ed": {
+    "en": "The pool charges a 1% fee and holds payouts until your threshold is reached.",
+    "text": "El pool cobra una comisión del 1 % y retiene los cobros hasta que alcanzas tu umbral."
+  },
+  "1cecc8236af4": {
+    "en": "The pool may keep unpaid rewards after 90 days without significant mining.",
+    "text": "El pool puede quedarse con las recompensas no pagadas tras 90 días sin minería significativa."
+  },
+  "172798af3de7": {
+    "en": "The pool explains how it turns submitted work into block rewards. It gives little detail on the checks applied to individual shares.",
+    "text": "El pool explica cómo convierte el trabajo enviado en recompensas de bloque. Da pocos detalles sobre las comprobaciones que aplica a cada share."
+  },
+  "e3b55182a5b8": {
+    "en": "The pool collects mining and browser activity. Its privacy policy allows third-party analytics.",
+    "text": "El pool recopila actividad de minería y de navegación. Su política de privacidad permite analítica de terceros."
+  },
+  "34c9a7d6aecb": {
+    "en": "The pool terms do not address running mining software in a container.",
+    "text": "Las condiciones del pool no tratan la ejecución de software de minería en un contenedor."
+  },
+  "ddf49b1ead74": {
+    "en": "Mining and payouts use a wallet address. The pool requires no registration, phone number, or identity document.",
+    "text": "La minería y los cobros usan una dirección de cartera. El pool no exige registro, número de teléfono ni documento de identidad."
+  },
+  "bc3f5606698f": {
+    "en": "The ETC FAQ describes automatic payouts. We found too few specific, recent ETC receipt or failure reports to grade actual payouts.",
+    "text": "Las preguntas frecuentes (FAQ) de ETC describen cobros automáticos. Encontramos muy pocos informes concretos y recientes de cobros recibidos o fallidos de ETC para valorar los cobros reales."
+  },
+  "1f2bab29cd07": {
+    "en": "The ETC pool applies a threshold. Its terms let it keep inactive miners’ unpaid rewards.",
+    "text": "El pool de ETC aplica un umbral. Sus condiciones le permiten quedarse con las recompensas no pagadas de los mineros inactivos."
+  },
+  "0ca0baa7b8ce": {
+    "en": "The pool terms cover inactive balances. Recent reviews did not show a repeated pattern of ETC miners blocked at cash-out with their rewards kept.",
+    "text": "Las condiciones del pool tratan los saldos inactivos. Las opiniones recientes no mostraron un patrón repetido de mineros de ETC bloqueados al cobrar y con sus recompensas retenidas."
+  },
+  "e32add810432": {
+    "en": "You run your own miner. The pool’s ETC setup guide supports rented hashpower.",
+    "text": "Ejecutas tu propio minero. La guía de configuración de ETC del pool admite potencia de hash alquilada."
+  },
+  "34ce9bb36098": {
+    "en": "The pool uses mining shares to find Ethereum Classic blocks and allocate block rewards.",
+    "text": "El pool usa las shares de minería para encontrar bloques de Ethereum Classic y repartir las recompensas de bloque."
+  },
+  "9d18e585025a": {
+    "en": "The privacy statement lists mining data, browser logs, and analytics services.",
+    "text": "La declaración de privacidad incluye datos de minería, registros del navegador y servicios de analítica."
+  },
+  "2eb7b711870a": {
+    "en": "The pool identifies miners and processes payouts by wallet address.",
+    "text": "El pool identifica a los mineros y procesa los cobros por dirección de cartera."
+  },
+  "b74a1eddfedd": {
+    "en": "The terms list chat and the FAQ links to tickets. Recent public reports did not establish response times.",
+    "text": "Las condiciones mencionan un chat y las FAQ enlazan a tickets. Los informes públicos recientes no permitieron establecer los tiempos de respuesta."
+  },
+  "bc1804c1d63e": {
+    "en": "We checked the ETC FAQ and setup guide. We found no comparable measured earnings with a stated hashrate and electricity cost.",
+    "text": "Revisamos las FAQ de ETC y la guía de configuración. No encontramos ganancias medidas comparables con una tasa de hash y un coste de electricidad indicados."
+  },
+  "eaab17bb2284": {
+    "en": "The pool’s About page and terms identify the 2Miners brand but do not name the legal entity that runs it.",
+    "text": "La página About (Acerca de) y las condiciones del pool identifican la marca 2Miners, pero no nombran a la entidad jurídica que lo gestiona."
+  }
+}

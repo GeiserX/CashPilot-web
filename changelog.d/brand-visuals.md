@@ -1,0 +1,1 @@
+- Show the CashPilotClub name in the Desktop and Android screenshots, the README banner and the social preview.
