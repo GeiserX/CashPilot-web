@@ -968,7 +968,7 @@
         "fence": "Laat de afscherming aan. Zet haar bij een bijgewerkte installatie aan via de vlootpagina.",
         "separate": "Draai de apps op een machine zonder iets privés erop, en nooit op een werknetwerk.",
         "watch": "Houd je verbinding in de gaten. Als je IP-adres op blokkeerlijsten belandt of je internetprovider klaagt, stop dan de bandbreedte-apps.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "Bandbreedte-apps kunnen je verbinding vertragen, omdat ze een deel van je upload en download gebruiken. Het antwoord op <a href=\"{slowUrl}\">Wordt mijn internet er trager van?</a> laat zien hoe je ziet wat het meest gebruikt en hoe je dat stopt.",
         "stop": "Stop elke app via het dashboard. <code>docker compose down</code> stopt alleen CashPilotClub zelf, en de apps die het heeft uitgerold blijven draaien."
       }
     },

@@ -968,7 +968,7 @@
         "fence": "أبقِ الحاجز مفعّلًا. وفي التثبيت المُرقّى، فعّله من صفحة الأسطول.",
         "separate": "شغّل التطبيقات على آلة لا تحتوي على أي بيانات خاصة، ولا تشغّلها أبدًا على شبكة عمل.",
         "watch": "راقب اتصالك. إذا أُدرج عنوان IP الخاص بك في قوائم الحظر أو اشتكى مزوّد خدمة الإنترنت لديك، فأوقف تطبيقات عرض النطاق.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "قد تبطّئ تطبيقات عرض النطاق اتصالك، لأنها تستخدم جزءاً من سرعة الرفع والتنزيل لديك. توضّح الإجابة عن <a href=\"{slowUrl}\">هل سيبطئ الإنترنت لدي؟</a> كيفية معرفة الأكثر استهلاكاً وإيقافه.",
         "stop": "أوقف كل تطبيق من لوحة التحكم. يوقف الأمر <code>docker compose down</code> تطبيق CashPilotClub نفسه فقط، وتظل التطبيقات التي نشرها قيد التشغيل."
       }
     },

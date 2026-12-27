@@ -968,7 +968,7 @@
         "fence": "Nie wyłączaj bariery. W instalacji po aktualizacji włącz ją na stronie floty.",
         "separate": "Uruchamiaj aplikacje na maszynie, na której nie masz nic prywatnego, i nigdy w sieci firmowej.",
         "watch": "Obserwuj swoje połączenie. Jeśli twój IP trafi na czarne listy albo twój dostawca internetu zgłosi zastrzeżenia, zatrzymaj aplikacje z kategorii przepustowość.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "Aplikacje z kategorii przepustowość mogą spowolnić twoje połączenie, ponieważ korzystają z części twojego wysyłania i pobierania. Odpowiedź na pytanie <a href=\"{slowUrl}\">Czy to spowolni mój internet?</a> pokazuje, jak sprawdzić, co zużywa najwięcej, i jak to zatrzymać.",
         "stop": "Zatrzymuj każdą aplikację z panelu. <code>docker compose down</code> zatrzymuje tylko sam CashPilotClub, a wdrożone przez niego aplikacje dalej działają."
       }
     },

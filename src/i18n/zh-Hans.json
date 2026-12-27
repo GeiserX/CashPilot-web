@@ -968,7 +968,7 @@
         "fence": "保持隔离墙开启。对于升级而来的安装，请在机群页面开启它。",
         "separate": "在没有任何私人数据的机器上运行这些应用，切勿在工作网络中运行。",
         "watch": "留意你的网络连接。如果你的 IP 被列入黑名单，或你的网络服务商提出投诉，请停止带宽类应用。",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "带宽类应用可能会拖慢你的网络速度，因为它们会占用你的一部分上传和下载带宽。<a href=\"{slowUrl}\">它会拖慢我的网速吗？</a> 的回答说明了如何查看占用最多的应用并将其停止。",
         "stop": "请在仪表板中逐个停止应用。<code>docker compose down</code> 只会停止 CashPilotClub 本身，它部署的应用仍会继续运行。"
       }
     },

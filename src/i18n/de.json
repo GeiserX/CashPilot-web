@@ -968,7 +968,7 @@
         "fence": "Lass die Sperre eingeschaltet. Bei einer aktualisierten Installation schaltest du sie auf der Flotten-Seite ein.",
         "separate": "Lass die Apps auf einem Rechner laufen, auf dem nichts Privates liegt, und niemals in einem Firmennetzwerk.",
         "watch": "Behalte deine Verbindung im Blick. Wenn deine IP auf Sperrlisten landet oder dein Internetanbieter sich beschwert, stoppe die Bandbreiten-Apps.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "Bandbreiten-Apps können deine Verbindung verlangsamen, weil sie einen Teil deines Uploads und Downloads nutzen. Die Antwort auf <a href=\"{slowUrl}\">Wird mein Internet dadurch langsamer?</a> zeigt, wie du siehst, was am meisten verbraucht, und es stoppst.",
         "stop": "Stoppe jede App einzeln im Dashboard. <code>docker compose down</code> stoppt nur CashPilotClub selbst, die davon bereitgestellten Apps laufen weiter."
       }
     },

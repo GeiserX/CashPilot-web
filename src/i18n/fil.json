@@ -968,7 +968,7 @@
         "fence": "Panatilihing naka-on ang bakod. Sa na-upgrade na install, i-on ito mula sa page ng fleet.",
         "separate": "Patakbuhin ang mga app sa makinang walang anumang pribadong laman, at huwag kailanman sa network ng trabaho.",
         "watch": "Bantayan ang iyong koneksyon. Kapag napunta ang IP mo sa mga blocklist o nagreklamo ang internet provider mo, ihinto ang mga bandwidth app.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "Maaaring pabagalin ng mga bandwidth app ang iyong koneksyon, dahil gumagamit ang mga ito ng bahagi ng iyong upload at download. Ipinapakita sa sagot sa <a href=\"{slowUrl}\">Babagal ba ang internet ko?</a> kung paano makita kung ano ang pinakamaraming kumokonsumo at ihinto ito.",
         "stop": "Ihinto ang bawat app mula sa dashboard. Ang <code>docker compose down</code> ay humihinto lang sa CashPilotClub mismo, at patuloy na tatakbo ang mga app na na-deploy nito."
       }
     },

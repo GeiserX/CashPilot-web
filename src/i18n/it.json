@@ -968,7 +968,7 @@
         "fence": "Tieni attiva la barriera. In un'installazione aggiornata, attivala dalla pagina della flotta.",
         "separate": "Esegui le app su una macchina senza nulla di privato, mai su una rete di lavoro.",
         "watch": "Tieni d'occhio la tua connessione. Se il tuo IP finisce nelle blocklist o il tuo fornitore di connessione si lamenta, ferma le app di banda.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "Le app di banda possono rallentare la tua connessione, perché usano parte del tuo upload e download. La risposta a <a href=\"{slowUrl}\">Rallenterà la mia connessione internet?</a> mostra come vedere cosa consuma di più e fermarlo.",
         "stop": "Ferma ogni app dalla dashboard. <code>docker compose down</code> ferma solo CashPilotClub stesso, e le app che ha distribuito continuano a funzionare."
       }
     },

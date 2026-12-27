@@ -968,7 +968,7 @@
         "fence": "フェンスは有効のままにしてください。アップグレードしたインストールでは、フリートのページから有効にしてください。",
         "separate": "アプリは個人的なデータを置いていないマシンで実行し、職場のネットワークでは絶対に実行しないでください。",
         "watch": "接続状況に注意してください。IP がブロックリストに載ったり、契約しているインターネットプロバイダーから苦情が来たりした場合は、帯域系アプリを停止してください。",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "帯域系アプリはアップロードとダウンロードの一部を使うため、接続が遅くなることがあります。<a href=\"{slowUrl}\">インターネットが遅くなりますか？</a> の回答では、最も多く使っているアプリを確認して停止する方法を説明しています。",
         "stop": "各アプリはダッシュボードから停止してください。<code>docker compose down</code> で停止するのは CashPilotClub 本体だけで、CashPilotClub がデプロイしたアプリは動き続けます。"
       }
     },

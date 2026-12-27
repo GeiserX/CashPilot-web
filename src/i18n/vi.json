@@ -968,7 +968,7 @@
         "fence": "Luôn bật hàng rào. Với bản cài được nâng cấp, hãy bật nó từ trang đội máy.",
         "separate": "Chạy các ứng dụng trên một máy không chứa gì riêng tư, và không bao giờ chạy trên mạng công việc.",
         "watch": "Theo dõi kết nối của bạn. Nếu IP của bạn bị đưa vào danh sách chặn hoặc nhà mạng của bạn phàn nàn, hãy dừng các ứng dụng băng thông.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "Các ứng dụng băng thông có thể làm chậm kết nối của bạn vì chúng sử dụng một phần lưu lượng tải lên và tải xuống của bạn. Câu trả lời cho <a href=\"{slowUrl}\">CashPilotClub có làm chậm internet của tôi không?</a> chỉ cách xem ứng dụng nào dùng nhiều nhất và dừng nó lại.",
         "stop": "Dừng từng ứng dụng từ bảng điều khiển. <code>docker compose down</code> chỉ dừng chính CashPilotClub, còn các ứng dụng mà nó đã triển khai vẫn tiếp tục chạy."
       }
     },

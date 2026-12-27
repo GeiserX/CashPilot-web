@@ -968,7 +968,7 @@
         "fence": "Bariyeri açık tutun. Yükseltilmiş bir kurulumda bariyeri filo sayfasından açın.",
         "separate": "Uygulamaları özel hiçbir şey bulunmayan bir makinede çalıştırın, asla bir iş ağında çalıştırmayın.",
         "watch": "Bağlantınızı izleyin. IP'niz engel listelerine girerse veya internet sağlayıcınız şikâyet ederse bant genişliği uygulamalarını durdurun.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "Bant genişliği uygulamaları yükleme ve indirme hızınızın bir kısmını kullandığı için bağlantınızı yavaşlatabilir. <a href=\"{slowUrl}\">İnternetimi yavaşlatır mı?</a> sorusunun yanıtı, en çok neyin kullandığını nasıl göreceğinizi ve nasıl durduracağınızı gösterir.",
         "stop": "Her uygulamayı panodan durdurun. <code>docker compose down</code> yalnızca CashPilotClub uygulamasının kendisini durdurur; onun dağıttığı uygulamalar çalışmaya devam eder."
       }
     },

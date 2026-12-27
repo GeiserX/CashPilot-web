@@ -968,7 +968,7 @@
         "fence": "Biarkan pagar tetap aktif. Pada instalasi hasil upgrade, aktifkan pagar dari halaman armada.",
         "separate": "Jalankan aplikasi di mesin yang tidak berisi data pribadi apa pun, dan jangan pernah di jaringan kantor.",
         "watch": "Pantau koneksi Anda. Jika IP Anda masuk daftar blokir atau penyedia internet Anda mengeluh, hentikan aplikasi bandwidth.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "Aplikasi bandwidth dapat memperlambat koneksi Anda, karena menggunakan sebagian kapasitas unggah dan unduh Anda. Jawaban atas <a href=\"{slowUrl}\">Apakah internet saya akan jadi lambat?</a> menjelaskan cara melihat apa yang paling banyak memakai bandwidth dan menghentikannya.",
         "stop": "Hentikan setiap aplikasi dari dasbor. <code>docker compose down</code> hanya menghentikan CashPilotClub itu sendiri, sedangkan aplikasi yang diterapkannya tetap berjalan."
       }
     },

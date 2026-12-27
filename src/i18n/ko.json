@@ -968,7 +968,7 @@
         "fence": "차단벽을 켜 두십시오. 업그레이드한 설치에서는 플릿 페이지에서 차단벽을 켜십시오.",
         "separate": "앱은 개인 정보가 없는 머신에서 실행하고, 업무용 네트워크에서는 절대 실행하지 마십시오.",
         "watch": "인터넷 연결을 주시하십시오. IP가 차단 목록에 오르거나 인터넷 제공업체에서 문제를 제기하면 대역폭 앱을 중지하십시오.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "대역폭 앱은 업로드와 다운로드의 일부를 사용하므로 연결이 느려질 수 있습니다. <a href=\"{slowUrl}\">인터넷이 느려지나요?</a>에 대한 답변에서 가장 많이 사용하는 항목을 확인하고 중지하는 방법을 볼 수 있습니다.",
         "stop": "각 앱은 대시보드에서 중지하십시오. <code>docker compose down</code>은 CashPilotClub 자체만 중지하며, CashPilotClub이 배포한 앱은 계속 실행됩니다."
       }
     },

@@ -968,7 +968,7 @@
         "fence": "Laissez la barrière activée. Sur une installation mise à niveau, activez-la depuis la page du parc.",
         "separate": "Faites tourner les apps sur une machine qui ne contient rien de privé, jamais sur un réseau professionnel.",
         "watch": "Surveillez votre connexion. Si votre IP se retrouve sur des listes de blocage ou si votre fournisseur d'accès se plaint, arrêtez les apps de bande passante.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "Les apps de bande passante peuvent ralentir votre connexion, car elles utilisent une partie de votre débit montant et descendant. La réponse à <a href=\"{slowUrl}\">Est-ce que ça va ralentir ma connexion internet ?</a> explique comment voir ce qui consomme le plus et l’arrêter.",
         "stop": "Arrêtez chaque app depuis le tableau de bord. <code>docker compose down</code> n'arrête que CashPilotClub lui-même, et les apps qu'il a déployées continuent de tourner."
       }
     },

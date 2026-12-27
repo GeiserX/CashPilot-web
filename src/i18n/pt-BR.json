@@ -968,7 +968,7 @@
         "fence": "Mantenha a barreira ativada. Em uma instalação atualizada, ative-a na página da frota.",
         "separate": "Rode os apps em uma máquina sem nada privado nela, nunca em uma rede de trabalho.",
         "watch": "Fique de olho na sua conexão. Se o seu IP entrar em listas de bloqueio ou o seu provedor de internet reclamar, pare os apps de largura de banda.",
-        "speed": "Bandwidth apps can slow your connection, because they use some of your upload and download. The answer to <a href=\"{slowUrl}\">Will it slow down my internet?</a> shows how to see what uses the most and stop it.",
+        "speed": "Os apps de largura de banda podem deixar sua conexão mais lenta, porque usam parte do seu upload e download. A resposta a <a href=\"{slowUrl}\">Ele vai deixar minha internet lenta?</a> mostra como ver o que mais consome e como parar.",
         "stop": "Pare cada app pelo painel. <code>docker compose down</code> para apenas o próprio CashPilotClub, e os apps que ele implantou continuam rodando."
       }
     },
