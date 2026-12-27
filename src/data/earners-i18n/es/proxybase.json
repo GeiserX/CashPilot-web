@@ -91,9 +91,9 @@
     "en": "Access Token",
     "text": "Token de acceso"
   },
-  "3571c2e99729": {
-    "en": "Log in at <a href=\"https://peer.proxybase.org/dashboard/login?referral=nXzS3c6iTO\">peer.proxybase.org/dashboard</a> → copy your Access Token (shown in the Docker command on the setup page)",
-    "text": "Inicia sesión en <a href=\"https://peer.proxybase.org/dashboard/login?referral=nXzS3c6iTO\">peer.proxybase.org/dashboard</a> → copia tu Access Token (aparece en el comando de Docker de la página de configuración)"
+  "52c25f326a14": {
+    "en": "Sign in to your ProxyBase dashboard → copy your Access Token (shown in the Docker command on the setup page)",
+    "text": "Inicia sesión en tu panel de ProxyBase → copia tu Access Token (aparece en el comando de Docker de la página de configuración)"
   },
   "6415f86bc24f": {
     "en": "Device Name",

@@ -10,8 +10,8 @@ const t = useT(localeFromPath(Astro.params.locale));
 const docs = docsFor(t.locale.code);
 
 // Alphabetical order is enforced by PaidLinks; a commission never changes it.
-const wallets: ShopId[] = ["bitbox", "ledger", "trezor"];
-const privacyTools: ShopId[] = ["proton"];
+const wallets: ShopId[] = ["bitbox", "keystone", "ledger", "safepal", "trezor"];
+const privacyTools: ShopId[] = ["adguardvpn", "proton"];
 ---
 <Base t={t} route="/secure-setup/" title={t("secureSetup.metaTitle")} description={t("secureSetup.description")}>
   <section class="page-hero">
