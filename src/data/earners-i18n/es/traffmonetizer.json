@@ -127,9 +127,9 @@
     "en": "Token",
     "text": "Token"
   },
-  "94912e2bae8a": {
-    "en": "Log in at <a href=\"https://app.traffmonetizer.io/sign-in?aff=2111758\">app.traffmonetizer.io</a>, press F12 → Application → Local Storage → click <code>https://app.traffmonetizer.io</code> → copy the <code>authToken</code> value (about 54 characters, digits, a <code>|</code>, then letters and digits)",
-    "text": "Inicia sesión en <a href=\"https://app.traffmonetizer.io/sign-in?aff=2111758\">app.traffmonetizer.io</a>, pulsa F12 → Application → Local Storage → haz clic en <code>https://app.traffmonetizer.io</code> → copia el valor de <code>authToken</code> (unos 54 caracteres: dígitos, un <code>|</code> y luego letras y dígitos)"
+  "d334a8b208cc": {
+    "en": "Sign in to your Traffmonetizer dashboard, press F12 → Application → Local Storage → click the Traffmonetizer site entry → copy the <code>authToken</code> value (about 54 characters, digits, a <code>|</code>, then letters and digits)",
+    "text": "Inicia sesión en tu panel de Traffmonetizer, pulsa F12 → Application → Local Storage → haz clic en la entrada del sitio de Traffmonetizer → copia el valor de <code>authToken</code> (unos 54 caracteres: dígitos, un <code>|</code> y luego letras y dígitos)"
   },
   "155106be1173": {
     "en": "Device name",
