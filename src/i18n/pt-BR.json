@@ -371,6 +371,7 @@
       }
     },
     "runtime": "Os serviços rodam em contêineres. O app funciona com Docker ou Podman, e o assistente de configuração ajuda você a instalar o Docker se ele não estiver instalado.",
+    "desktopLimits": "Você usa a Secure VM, comandos do seu servidor, serviços por um proxy ou backups dos dados de um serviço? <a href=\"{limitsUrl}\">A versão {version} ainda não tem esses recursos</a>. Por enquanto, continue na <a href=\"{oldUrl}\">versão 2.3.0</a>.",
     "windows": {
       "metaTitle": "Baixar o CashPilotClub para Windows",
       "title": "CashPilotClub Desktop para Windows",
@@ -378,7 +379,7 @@
       "installerType": "Instalador (.exe)",
       "portable": "Versão portátil",
       "portableType": "App portátil (.exe), sem instalação",
-      "arch": "64 bits (x64). A maioria dos PCs é de 64 bits.",
+      "arch": "64 bits. A maioria dos PCs precisa dos arquivos x64. PCs com processador Arm, como o Snapdragon, precisam dos arquivos Arm64.",
       "requires": "Exige Windows 10 22H2, ou Windows 11 23H2 ou mais recente.",
       "warnTitle": "O Windows ou o seu antivírus deu um aviso?",
       "warnText": "O app para Windows ainda não tem assinatura de código, então o SmartScreen pode mostrar \"O Windows protegeu o computador\". Clique em Mais informações e depois em Executar assim mesmo. Para conferir se você tem o arquivo que publicamos, compare o checksum SHA-256 dele com a lista abaixo.",
@@ -389,10 +390,9 @@
       "title": "CashPilotClub Desktop para macOS",
       "button": "Baixar para Mac",
       "type": "Arquivo zip",
-      "arch": "Apple silicon (M1 e mais recentes).",
+      "arch": "Apple silicon (M1 e mais recentes) ou Intel.",
       "minimum": "Exige macOS 12 Monterey ou mais recente.",
       "requires": "Assinado com o Apple Developer ID do autor e notarizado pela Apple. Descompacte e abra cashpilot-desktop.app.",
-      "intel": "Mac com Intel? Não existe versão para Intel do app para desktop. <a href=\"{dockerUrl}\">Rode o servidor com Docker</a> em vez disso.",
       "verify": "No Terminal:"
     },
     "linux": {
@@ -400,7 +400,7 @@
       "title": "CashPilotClub Desktop para Linux",
       "button": "Baixar para Linux",
       "type": "Arquivo tar.gz",
-      "arch": "x86_64 (PC de 64 bits).",
+      "arch": "x86_64 (a maioria dos PCs) ou Arm64.",
       "minimum": "Exige glibc 2.34 ou mais recente: Ubuntu 22.04, Debian 12 ou mais recentes.",
       "requires": "Exige GTK 3 e WebKitGTK 4.1. Extraia o arquivo e rode o CashPilotClub Desktop.",
       "server": "Vai configurar um servidor ou um Raspberry Pi? <a href=\"{dockerUrl}\">Use o Docker</a>.",
@@ -1053,7 +1053,7 @@
         "title": "Secure VM (uma VM por computador)",
         "body": "Roda os earners dentro de uma máquina virtual no mesmo computador. Eles recebem um kernel convidado separado e continuam isolados da sua LAN, do host e da sua tailnet. No Linux, há um comando para instalar, um para verificar e um para remover.",
         "cost": "No Linux: 580 a 810 MB de RAM com um earner (no máximo 2 GB) e cerca de 1,7 GB de disco",
-        "scope": "Escopo: Linux x86_64 com KVM, ou macOS 26 ou mais recente em um Mac com chip da Apple, no CashPilotClub Desktop. A VM do Mac é para earners que só existem como app de desktop e precisa de 6 GB de RAM e até 80 GB de disco.",
+        "scope": "Escopo: Linux x86_64 com KVM, ou macOS 26 ou mais recente em um Mac com chip da Apple, no CashPilotClub Desktop 2.3.0. A VM do Mac é para earners que só existem como app de desktop e precisa de 6 GB de RAM e até 80 GB de disco.",
         "link": "Ler o guia da Secure VM",
         "closes": "Um exploit de kernel que alcança o host",
         "effort": "Um comando no Linux"

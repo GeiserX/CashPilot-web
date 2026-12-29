@@ -371,6 +371,7 @@
       }
     },
     "runtime": "서비스는 컨테이너에서 실행됩니다. 앱은 Docker나 Podman으로 작동하며, Docker가 없으면 설정 마법사가 설치를 도와줍니다.",
+    "desktopLimits": "Secure VM, 서버에서 보내는 명령, 프록시를 통한 서비스 또는 서비스 데이터 백업을 사용하시나요? <a href=\"{limitsUrl}\">버전 {version}에는 아직 없습니다</a>. 당분간 <a href=\"{oldUrl}\">버전 2.3.0</a>을 계속 사용하세요.",
     "windows": {
       "metaTitle": "Windows용 CashPilotClub 다운로드",
       "title": "Windows용 CashPilotClub Desktop",
@@ -378,7 +379,7 @@
       "installerType": "설치 프로그램 (.exe)",
       "portable": "포터블 버전",
       "portableType": "포터블 앱 (.exe), 설치 불필요",
-      "arch": "64비트 (x64). 대부분의 PC는 64비트입니다.",
+      "arch": "64비트. 대부분의 PC에는 x64 파일이 필요합니다. Snapdragon 같은 Arm 프로세서를 쓰는 PC에는 Arm64 파일이 필요합니다.",
       "requires": "Windows 10 22H2, 또는 Windows 11 23H2 이상이 필요합니다.",
       "warnTitle": "Windows나 백신 프로그램이 경고하나요?",
       "warnText": "Windows 앱은 아직 코드 서명이 되어 있지 않아서, SmartScreen이 \"Windows의 PC 보호\"를 표시할 수 있습니다. \"추가 정보\"를 누른 다음 \"실행\"을 누르세요. 저희가 게시한 파일인지 확인하려면, 파일의 SHA-256 체크섬을 아래 목록과 비교하세요.",
@@ -389,10 +390,9 @@
       "title": "macOS용 CashPilotClub Desktop",
       "button": "Mac용 다운로드",
       "type": "Zip 파일",
-      "arch": "Apple 실리콘 (M1 이상).",
+      "arch": "Apple 실리콘 (M1 이상) 또는 Intel.",
       "minimum": "macOS 12 Monterey 이상이 필요합니다.",
       "requires": "작성자의 Apple Developer ID로 서명되었고 Apple의 공증을 받았습니다. 압축을 풀고 cashpilot-desktop.app을 여세요.",
-      "intel": "Intel Mac인가요? 데스크톱 앱은 Intel용 빌드가 없습니다. 대신 <a href=\"{dockerUrl}\">Docker로 서버를 실행하세요</a>.",
       "verify": "터미널에서:"
     },
     "linux": {
@@ -400,7 +400,7 @@
       "title": "Linux용 CashPilotClub Desktop",
       "button": "Linux용 다운로드",
       "type": "tar.gz 압축 파일",
-      "arch": "x86_64 (64비트 PC).",
+      "arch": "x86_64 (대부분의 PC) 또는 Arm64.",
       "minimum": "glibc 2.34 이상이 필요합니다: Ubuntu 22.04, Debian 12 또는 그 이후 버전.",
       "requires": "GTK 3과 WebKitGTK 4.1이 필요합니다. 압축을 풀고 CashPilotClub Desktop을 실행하세요.",
       "server": "서버나 Raspberry Pi에 설치하나요? <a href=\"{dockerUrl}\">Docker를 사용하세요</a>.",
@@ -1053,7 +1053,7 @@
         "title": "Secure VM(컴퓨터당 VM 1개)",
         "body": "수익 앱을 같은 컴퓨터의 가상 머신 안에서 실행합니다. 수익 앱은 별도의 게스트 커널을 사용하며 LAN, 호스트, tailnet으로부터 펜스 격리된 상태를 유지합니다. Linux에서는 설치, 확인, 제거를 각각 명령 하나로 수행합니다.",
         "cost": "Linux: 수익 앱 1개 기준 RAM 580~810 MB(최대 2 GB), 디스크 약 1.7 GB",
-        "scope": "범위: KVM이 있는 x86_64 Linux 또는 CashPilotClub Desktop을 사용하는 Apple 칩 탑재 Mac의 macOS 26 이상. Mac VM은 데스크톱 앱으로만 제공되는 수익 앱용이며 RAM 6 GB와 최대 80 GB의 디스크가 필요합니다.",
+        "scope": "범위: KVM이 있는 x86_64 Linux 또는 CashPilotClub Desktop 2.3.0을 사용하는 Apple 칩 탑재 Mac의 macOS 26 이상. Mac VM은 데스크톱 앱으로만 제공되는 수익 앱용이며 RAM 6 GB와 최대 80 GB의 디스크가 필요합니다.",
         "link": "Secure VM 가이드 읽기",
         "closes": "커널 익스플로잇이 호스트에 도달하는 것",
         "effort": "Linux에서 명령 1개"

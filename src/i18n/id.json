@@ -371,6 +371,7 @@
       }
     },
     "runtime": "Layanan berjalan di container. Aplikasi ini bekerja dengan Docker atau Podman, dan wizard penyiapannya membantu Anda memasang Docker jika belum ada.",
+    "desktopLimits": "Anda memakai Secure VM, perintah dari server Anda, layanan melalui proksi, atau cadangan data suatu layanan? <a href=\"{limitsUrl}\">Versi {version} belum memilikinya</a>. Untuk saat ini, tetap gunakan <a href=\"{oldUrl}\">versi 2.3.0</a>.",
     "windows": {
       "metaTitle": "Unduh CashPilotClub untuk Windows",
       "title": "CashPilotClub Desktop untuk Windows",
@@ -378,7 +379,7 @@
       "installerType": "Installer (.exe)",
       "portable": "Versi portabel",
       "portableType": "Aplikasi portabel (.exe), tanpa instalasi",
-      "arch": "64-bit (x64). Sebagian besar PC sudah 64-bit.",
+      "arch": "64-bit. Sebagian besar PC memerlukan file x64. PC dengan prosesor Arm, seperti Snapdragon, memerlukan file Arm64.",
       "requires": "Butuh Windows 10 22H2, atau Windows 11 23H2 atau yang lebih baru.",
       "warnTitle": "Windows atau antivirus Anda memberi peringatan?",
       "warnText": "Aplikasi Windows ini belum ditandatangani secara digital (code-signed), jadi SmartScreen mungkin menampilkan \"Windows protected your PC\". Klik More info, lalu Run anyway. Untuk memastikan file Anda sama dengan yang kami terbitkan, bandingkan checksum SHA-256-nya dengan daftar di bawah.",
@@ -389,10 +390,9 @@
       "title": "CashPilotClub Desktop untuk macOS",
       "button": "Unduh untuk Mac",
       "type": "File zip",
-      "arch": "Apple silicon (M1 dan yang lebih baru).",
+      "arch": "Apple silicon (M1 dan yang lebih baru) atau Intel.",
       "minimum": "Butuh macOS 12 Monterey atau yang lebih baru.",
       "requires": "Ditandatangani dengan Apple Developer ID milik penulis dan dinotarisasi oleh Apple. Ekstrak lalu buka cashpilot-desktop.app.",
-      "intel": "Pakai Mac Intel? Tidak ada build Intel untuk aplikasi desktop. Sebagai gantinya, <a href=\"{dockerUrl}\">jalankan server dengan Docker</a>.",
       "verify": "Di Terminal:"
     },
     "linux": {
@@ -400,7 +400,7 @@
       "title": "CashPilotClub Desktop untuk Linux",
       "button": "Unduh untuk Linux",
       "type": "Arsip tar.gz",
-      "arch": "x86_64 (PC 64-bit).",
+      "arch": "x86_64 (sebagian besar PC) atau Arm64.",
       "minimum": "Butuh glibc 2.34 atau yang lebih baru: Ubuntu 22.04, Debian 12, atau yang lebih baru.",
       "requires": "Butuh GTK 3 dan WebKitGTK 4.1. Ekstrak arsipnya lalu jalankan CashPilotClub Desktop.",
       "server": "Menyiapkan server atau Raspberry Pi? <a href=\"{dockerUrl}\">Gunakan Docker</a>.",
@@ -1053,7 +1053,7 @@
         "title": "Secure VM (satu VM per komputer)",
         "body": "Menjalankan aplikasi penghasil di dalam mesin virtual pada komputer yang sama. Aplikasi itu mendapat kernel tamu terpisah dan tetap terpagar dari LAN, host, dan tailnet Anda. Di Linux, masing-masing satu perintah untuk memasang, memeriksa, dan menghapusnya.",
         "cost": "Di Linux: 580 hingga 810 MB RAM dengan satu aplikasi penghasil (paling banyak 2 GB), dan sekitar 1,7 GB disk",
-        "scope": "Cakupan: Linux x86_64 dengan KVM, atau macOS 26 atau lebih baru di Mac dengan chip Apple di CashPilotClub Desktop. VM di Mac ditujukan untuk aplikasi penghasil yang hanya tersedia sebagai aplikasi desktop dan memerlukan RAM 6 GB serta disk hingga 80 GB.",
+        "scope": "Cakupan: Linux x86_64 dengan KVM, atau macOS 26 atau lebih baru di Mac dengan chip Apple di CashPilotClub Desktop 2.3.0. VM di Mac ditujukan untuk aplikasi penghasil yang hanya tersedia sebagai aplikasi desktop dan memerlukan RAM 6 GB serta disk hingga 80 GB.",
         "link": "Baca panduan Secure VM",
         "closes": "eksploitasi kernel yang menjangkau host",
         "effort": "Satu perintah di Linux"
