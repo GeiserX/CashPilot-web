@@ -32,11 +32,38 @@ export const androidTest = {
 export const files = {
   winInstaller: "CashPilot-Desktop-windows-amd64-setup.exe",
   winPortable: "CashPilot-Desktop-windows-amd64.exe",
+  winArmInstaller: "CashPilot-Desktop-windows-arm64-setup.exe",
+  winArmPortable: "CashPilot-Desktop-windows-arm64.exe",
   mac: "CashPilot-Desktop-darwin-arm64.zip",
+  macIntel: "CashPilot-Desktop-darwin-amd64.zip",
   linux: "CashPilot-Desktop-linux-amd64.tar.gz",
-  sums: "SHA256SUMS",
+  linuxArm: "CashPilot-Desktop-linux-arm64.tar.gz",
+  // The Desktop files share a release with the server, whose own list is SHA256SUMS.
+  sums: "CashPilot-Desktop-SHA256SUMS",
   apk: "app-release.apk",
 } as const;
+
+/** Every Desktop file the download page links to. */
+export const desktopFiles = [
+  files.winInstaller,
+  files.winPortable,
+  files.winArmInstaller,
+  files.winArmPortable,
+  files.mac,
+  files.macIntel,
+  files.linux,
+  files.linuxArm,
+] as const;
+
+/**
+ * Desktop 4 still lacks a few things 2.3.0 has, and the download page says so
+ * for whatever version is pinned. Remove the note, not just the pin, once
+ * UPGRADING.md no longer lists them.
+ */
+export const desktopLimits = {
+  limitsUrl: `${MAIN_REPO}/blob/main/UPGRADING.md#what-the-desktop-app-cannot-do-yet`,
+  oldUrl: `${repo.desktop}/releases/tag/v2.3.0`,
+};
 
 /** Where the Desktop downloads come from: a GitHub repo ("owner/name") and one of its release tags. */
 export interface DesktopPin {
@@ -77,8 +104,12 @@ export function downloadsFor(desktopTag: string, androidTag: string, desktopRepo
   return {
     winInstaller: desktop(files.winInstaller),
     winPortable: desktop(files.winPortable),
+    winArmInstaller: desktop(files.winArmInstaller),
+    winArmPortable: desktop(files.winArmPortable),
     mac: desktop(files.mac),
+    macIntel: desktop(files.macIntel),
     linux: desktop(files.linux),
+    linuxArm: desktop(files.linuxArm),
     sums: desktop(files.sums),
     apk: `${repo.android}/releases/download/${androidTag}/${files.apk}`,
   };

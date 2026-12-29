@@ -371,6 +371,7 @@
       }
     },
     "runtime": "บริการต่างๆ รันในคอนเทนเนอร์ แอปใช้ได้กับ Docker หรือ Podman และตัวช่วยตั้งค่าจะช่วยคุณติดตั้ง Docker หากยังไม่มี",
+    "desktopLimits": "คุณใช้ Secure VM คำสั่งจากเซิร์ฟเวอร์ของคุณ บริการผ่านพร็อกซี หรือการสำรองข้อมูลของบริการอยู่หรือไม่? <a href=\"{limitsUrl}\">เวอร์ชัน {version} ยังไม่มีสิ่งเหล่านี้</a> ตอนนี้ให้ใช้<a href=\"{oldUrl}\">เวอร์ชัน 2.3.0</a> ต่อไปก่อน",
     "windows": {
       "metaTitle": "ดาวน์โหลด CashPilotClub สำหรับ Windows",
       "title": "CashPilotClub Desktop สำหรับ Windows",
@@ -378,7 +379,7 @@
       "installerType": "ตัวติดตั้ง (.exe)",
       "portable": "เวอร์ชันพกพา",
       "portableType": "แอปพกพา (.exe) ไม่ต้องติดตั้ง",
-      "arch": "64 บิต (x64) พีซีส่วนใหญ่เป็น 64 บิต",
+      "arch": "64 บิต พีซีส่วนใหญ่ต้องใช้ไฟล์ x64 ส่วนพีซีที่ใช้โปรเซสเซอร์ Arm เช่น Snapdragon ต้องใช้ไฟล์ Arm64",
       "requires": "ต้องใช้ Windows 10 22H2 หรือ Windows 11 23H2 ขึ้นไป",
       "warnTitle": "Windows หรือโปรแกรมป้องกันไวรัสแจ้งเตือนใช่ไหม?",
       "warnText": "แอป Windows ยังไม่ได้รับการเซ็นโค้ด (code-signed) SmartScreen จึงอาจแสดง \"Windows protected your PC\" ให้คลิก More info แล้วคลิก Run anyway หากต้องการตรวจว่าคุณได้ไฟล์ที่เราเผยแพร่จริง ให้เทียบ checksum SHA-256 ของไฟล์กับรายการด้านล่าง",
@@ -389,10 +390,9 @@
       "title": "CashPilotClub Desktop สำหรับ macOS",
       "button": "ดาวน์โหลดสำหรับ Mac",
       "type": "ไฟล์ zip",
-      "arch": "Apple silicon (M1 ขึ้นไป)",
+      "arch": "Apple silicon (M1 ขึ้นไป) หรือ Intel",
       "minimum": "ต้องใช้ macOS 12 Monterey ขึ้นไป",
       "requires": "ลงนามด้วย Apple Developer ID ของผู้พัฒนาและผ่านการรับรองจาก Apple แตกไฟล์แล้วเปิด cashpilot-desktop.app",
-      "intel": "ใช้ Mac ชิป Intel ใช่ไหม? แอปเดสก์ท็อปไม่มีเวอร์ชันสำหรับ Intel ให้ <a href=\"{dockerUrl}\">รันเซิร์ฟเวอร์ด้วย Docker</a> แทน",
       "verify": "ใน Terminal:"
     },
     "linux": {
@@ -400,7 +400,7 @@
       "title": "CashPilotClub Desktop สำหรับ Linux",
       "button": "ดาวน์โหลดสำหรับ Linux",
       "type": "ไฟล์บีบอัด tar.gz",
-      "arch": "x86_64 (พีซี 64 บิต)",
+      "arch": "x86_64 (พีซีส่วนใหญ่) หรือ Arm64",
       "minimum": "ต้องใช้ glibc 2.34 ขึ้นไป: Ubuntu 22.04, Debian 12 หรือใหม่กว่า",
       "requires": "ต้องใช้ GTK 3 และ WebKitGTK 4.1 แตกไฟล์แล้วรัน CashPilotClub Desktop",
       "server": "กำลังตั้งเซิร์ฟเวอร์หรือ Raspberry Pi ใช่ไหม? <a href=\"{dockerUrl}\">ใช้ Docker</a>",
@@ -1053,7 +1053,7 @@
         "title": "Secure VM (หนึ่ง VM ต่อคอมพิวเตอร์)",
         "body": "รันแอปสร้างรายได้ภายในเครื่องเสมือนบนคอมพิวเตอร์เครื่องเดียวกัน แอปเหล่านี้จะได้เคอร์เนลของเกสต์แยกต่างหาก และยังคงถูกกั้นออกจาก LAN, โฮสต์ และ tailnet ของคุณ บน Linux การติดตั้ง การตรวจสอบ และการถอนออกใช้คำสั่งเดียวต่อขั้นตอน",
         "cost": "บน Linux: RAM 580 ถึง 810 MB เมื่อมีแอปสร้างรายได้หนึ่งตัว (สูงสุด 2 GB) และดิสก์ประมาณ 1.7 GB",
-        "scope": "ขอบเขต: Linux x86_64 ที่มี KVM หรือ macOS 26 ขึ้นไปบน Mac ที่ใช้ชิป Apple ใน CashPilotClub Desktop โดย VM บน Mac มีไว้สำหรับแอปสร้างรายได้ที่มีเฉพาะแบบเดสก์ท็อป และต้องใช้ RAM 6 GB กับดิสก์สูงสุด 80 GB",
+        "scope": "ขอบเขต: Linux x86_64 ที่มี KVM หรือ macOS 26 ขึ้นไปบน Mac ที่ใช้ชิป Apple ใน CashPilotClub Desktop 2.3.0 โดย VM บน Mac มีไว้สำหรับแอปสร้างรายได้ที่มีเฉพาะแบบเดสก์ท็อป และต้องใช้ RAM 6 GB กับดิสก์สูงสุด 80 GB",
         "link": "อ่านคู่มือ Secure VM",
         "closes": "การโจมตีช่องโหว่เคอร์เนลที่เข้าถึงโฮสต์ได้",
         "effort": "คำสั่งเดียวบน Linux"

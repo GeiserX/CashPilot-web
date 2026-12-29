@@ -16,7 +16,7 @@
 // file can be the Desktop pin.
 import { readFileSync, writeFileSync, appendFileSync } from "node:fs";
 import { OWNER, REPOS, composeSumProblems, parseSha256Sums } from "../src/data/fetch";
-import { files, repo, composeUrl, composeView, composeSumsUrl, desktopPin, releaseFile, type DesktopPin } from "../src/lib/links";
+import { desktopFiles, files, repo, composeUrl, composeView, composeSumsUrl, desktopPin, releaseFile, type DesktopPin } from "../src/lib/links";
 
 const PINS = "src/data/pins.json";
 type Pinned = "desktop" | "android" | "web";
@@ -126,9 +126,9 @@ async function text(url: string): Promise<string> {
 export async function linkedUrls(key: Pinned, tag: string, desktopRepo: string): Promise<{ urls: string[]; problems: string[] }> {
   const problems: string[] = [];
   if (key === "desktop") {
-    const names = [files.winInstaller, files.winPortable, files.mac, files.linux];
+    const names = desktopFiles;
     const urls = [...names, files.sums].map((n) => releaseFile(desktopRepo, tag, n));
-    // The download page prints each file's checksum from SHA256SUMS.
+    // The download page prints each file's checksum from this list.
     const listed = parseSha256Sums(await text(releaseFile(desktopRepo, tag, files.sums)));
     for (const n of names) if (!listed[n]) problems.push(`${files.sums} of ${tag} has no line for ${n}`);
     return { urls, problems };

@@ -14274,68 +14274,140 @@
   },
   "releases": {
     "web": {
-      "tag": "v3.7.0",
-      "publishedAt": "2026-12-11T13:52:13Z",
+      "tag": "v4.0.0",
+      "publishedAt": "2026-12-29T16:58:47Z",
       "assets": [
         {
           "name": "attestation.sigstore.json",
-          "size": 11388
+          "size": 11029
         },
         {
-          "name": "docker-compose.fleet.yml",
-          "size": 24073
+          "name": "CashPilot-Desktop-darwin-amd64.zip",
+          "size": 25523680
+        },
+        {
+          "name": "CashPilot-Desktop-darwin-arm64.zip",
+          "size": 23736860
+        },
+        {
+          "name": "CashPilot-Desktop-linux-amd64.tar.gz",
+          "size": 27462402
+        },
+        {
+          "name": "CashPilot-Desktop-linux-arm64.tar.gz",
+          "size": 27512368
+        },
+        {
+          "name": "CashPilot-Desktop-provenance.intoto.jsonl",
+          "size": 12249
+        },
+        {
+          "name": "CashPilot-Desktop-SHA256SUMS",
+          "size": 828
+        },
+        {
+          "name": "CashPilot-Desktop-windows-amd64-setup.exe",
+          "size": 23798582
+        },
+        {
+          "name": "CashPilot-Desktop-windows-amd64.exe",
+          "size": 65155584
+        },
+        {
+          "name": "CashPilot-Desktop-windows-arm64-setup.exe",
+          "size": 22277923
+        },
+        {
+          "name": "CashPilot-Desktop-windows-arm64.exe",
+          "size": 55298560
         },
         {
           "name": "docker-compose.worker.yml",
-          "size": 18954
+          "size": 3454
         },
         {
           "name": "docker-compose.yml",
-          "size": 24368
+          "size": 7163
         },
         {
           "name": "SHA256SUMS",
-          "size": 268
+          "size": 177
         }
       ]
     },
     "desktop": {
-      "tag": "v2.3.0",
-      "publishedAt": "2026-11-29T15:23:16Z",
+      "tag": "v4.0.0",
+      "publishedAt": "2026-12-29T16:58:47Z",
       "assets": [
         {
+          "name": "attestation.sigstore.json",
+          "size": 11029
+        },
+        {
+          "name": "CashPilot-Desktop-darwin-amd64.zip",
+          "size": 25523680
+        },
+        {
           "name": "CashPilot-Desktop-darwin-arm64.zip",
-          "size": 12714633
+          "size": 23736860
         },
         {
           "name": "CashPilot-Desktop-linux-amd64.tar.gz",
-          "size": 13360833
+          "size": 27462402
+        },
+        {
+          "name": "CashPilot-Desktop-linux-arm64.tar.gz",
+          "size": 27512368
+        },
+        {
+          "name": "CashPilot-Desktop-provenance.intoto.jsonl",
+          "size": 12249
+        },
+        {
+          "name": "CashPilot-Desktop-SHA256SUMS",
+          "size": 828
         },
         {
           "name": "CashPilot-Desktop-windows-amd64-setup.exe",
-          "size": 15758673
+          "size": 23798582
         },
         {
           "name": "CashPilot-Desktop-windows-amd64.exe",
-          "size": 38901760
+          "size": 65155584
+        },
+        {
+          "name": "CashPilot-Desktop-windows-arm64-setup.exe",
+          "size": 22277923
+        },
+        {
+          "name": "CashPilot-Desktop-windows-arm64.exe",
+          "size": 55298560
+        },
+        {
+          "name": "docker-compose.worker.yml",
+          "size": 3454
+        },
+        {
+          "name": "docker-compose.yml",
+          "size": 7163
         },
         {
           "name": "SHA256SUMS",
-          "size": 414
+          "size": 177
         }
       ]
     },
     "android": {
-      "tag": "v1.2.0",
-      "publishedAt": "2026-12-13T15:08:47Z",
+      "tag": "v1.4.1",
+      "publishedAt": "2026-12-29T00:48:26Z",
       "assets": [
         {
           "name": "app-release.aab",
-          "size": 11541770
+          "size": 11661180
         },
         {
           "name": "app-release.apk",
-          "size": 14416040
+          "size": 14604545
         }
       ]
     },
@@ -14375,14 +14447,18 @@
     }
   },
   "desktopSha256": {
-    "CashPilot-Desktop-darwin-arm64.zip": "f68233b79f7a51c6fa8a1262cda24aa39f3992e54b929487a634f4c34eb491dd",
-    "CashPilot-Desktop-linux-amd64.tar.gz": "210821388c5ad5d086d6f7da0a11eb06c661e105462f718616eb4c640dff735d",
-    "CashPilot-Desktop-windows-amd64-setup.exe": "b7724d8128ec722a912c14d37dba51b4172dcb9fc03fd57f74385b51b8b73615",
-    "CashPilot-Desktop-windows-amd64.exe": "6a6797e1f35b11761ee8d70fad1354c43d5b39257f240ff7166404733db9a2a1"
+    "CashPilot-Desktop-darwin-amd64.zip": "f0472841c05d187f596ab90206ce2c55ee6e89f670015a6a84c2e283fd480e4d",
+    "CashPilot-Desktop-darwin-arm64.zip": "d26b438b7bf2d0c9d8d9b8107b8135eb35677ff5a29cd2f4687015f66b4b5864",
+    "CashPilot-Desktop-linux-amd64.tar.gz": "8995f2982524fbed5adf15bbbdd2de0366a2172fec692c0f9b5387f65d358de4",
+    "CashPilot-Desktop-linux-arm64.tar.gz": "a199d3e6f6fd1017a545e71378a195801c7fb2b1bf2f40906d6f5dc3379c4f83",
+    "CashPilot-Desktop-windows-amd64-setup.exe": "d46de11d1f972afaa7ec0b49d588f677537bde08384b8d2d11a6f4e2a74c9a95",
+    "CashPilot-Desktop-windows-amd64.exe": "fad432f3652fb0e79b164367662c1743ac1b8e4c17e5bdcfa6c2c2bf305e7424",
+    "CashPilot-Desktop-windows-arm64-setup.exe": "47148283cf6e1e30d7383b904b04668700663620c12b522f59397c3497b5e51e",
+    "CashPilot-Desktop-windows-arm64.exe": "fd33cef1f8c84c60c477ea26c38e0c0248310cef070ce5ed8ce42ffb1231f6fd"
   },
   "images": {
-    "ui": "drumsergio/cashpilot:3.7",
-    "worker": "drumsergio/cashpilot-worker:3.7"
+    "ui": "drumsergio/cashpilot:4.0",
+    "worker": "drumsergio/cashpilot-worker:4.0"
   },
   "agentsDoc": true,
   "ratingRules": {
