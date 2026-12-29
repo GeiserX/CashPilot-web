@@ -11,7 +11,7 @@ import Checksums from "./Checksums.astro";
 import PaidLinks from "./PaidLinks.astro";
 import type { Translator } from "../i18n";
 import { getData } from "../data";
-import { androidTest, downloadsFor, files, docsFor, repo, composeInstall, composeTokenCmd, composeView, sshHost, sshTunnel } from "../lib/links";
+import { androidTest, desktopLimits, downloadsFor, files, docsFor, repo, composeInstall, composeTokenCmd, composeView, sshHost, sshTunnel } from "../lib/links";
 import { formatSize, bareVersion, OSES, type Os } from "../lib/catalog";
 
 
@@ -28,6 +28,7 @@ const desktop = data.releases.desktop;
 const android = data.releases.android;
 const web = data.releases.web;
 const dl = downloadsFor(desktop.tag, android.tag);
+const limits = { ...desktopLimits, version: bareVersion(desktop.tag) };
 const size = (rel: typeof desktop, name: string) => {
   const a = rel.assets.find((x) => x.name === name);
   return a ? formatSize(a.size, loc) : null;
@@ -65,9 +66,9 @@ const verifyCmd: Record<string, (f: string) => string> = {
   linux: (f) => `sha256sum ${f}`,
 };
 const checksumFiles: Record<string, string[]> = {
-  windows: [files.winInstaller, files.winPortable],
-  macos: [files.mac],
-  linux: [files.linux],
+  windows: [files.winInstaller, files.winPortable, files.winArmInstaller, files.winArmPortable],
+  macos: [files.mac, files.macIntel],
+  linux: [files.linux, files.linuxArm],
 };
 ---
 <Base t={t} route={route} title={title} description={t("download.description")}>
@@ -159,18 +160,33 @@ const checksumFiles: Record<string, string[]> = {
                 <div>
                   <a class="btn btn--primary" href={dl.winInstaller}>
                     <Icon name="download" />
-                    {t("download.windows.installer")}
+                    <span>{t("download.windows.installer")}</span>
                   </a>
-                  <p class="file-info">{info(t("download.windows.installerType"), desktop, files.winInstaller)}</p>
+                  <p class="file-info">{info(t("download.windows.installerType"), desktop, files.winInstaller)} · <bdi>x64</bdi></p>
                 </div>
                 <div>
                   <a class="btn btn--ghost" href={dl.winPortable}>
                     <Icon name="download" />
-                    {t("download.windows.portable")}
+                    <span>{t("download.windows.portable")}</span>
                   </a>
-                  <p class="file-info">{info(t("download.windows.portableType"), desktop, files.winPortable)}</p>
+                  <p class="file-info">{info(t("download.windows.portableType"), desktop, files.winPortable)} · <bdi>x64</bdi></p>
+                </div>
+                <div>
+                  <a class="btn btn--ghost" href={dl.winArmInstaller}>
+                    <Icon name="download" />
+                    <span>{t("download.windows.installer")} <bdi>(Arm64)</bdi></span>
+                  </a>
+                  <p class="file-info">{info(t("download.windows.installerType"), desktop, files.winArmInstaller)} · <bdi>Arm64</bdi></p>
+                </div>
+                <div>
+                  <a class="btn btn--ghost" href={dl.winArmPortable}>
+                    <Icon name="download" />
+                    <span>{t("download.windows.portable")} <bdi>(Arm64)</bdi></span>
+                  </a>
+                  <p class="file-info">{info(t("download.windows.portableType"), desktop, files.winArmPortable)} · <bdi>Arm64</bdi></p>
                 </div>
               </div>
+              <p class="limits" set:html={t("download.desktopLimits", limits)} />
               <ul class="reqs">
                 <li>{t("download.windows.arch")}</li>
                 <li>{t("download.windows.requires")}</li>
@@ -201,21 +217,28 @@ const checksumFiles: Record<string, string[]> = {
                 <div>
                   <a class="btn btn--primary" href={dl.mac}>
                     <Icon name="download" />
-                    {t("download.macos.button")}
+                    <span>{t("download.macos.button")} <bdi>(Apple silicon)</bdi></span>
                   </a>
-                  <p class="file-info">{info(t("download.macos.type"), desktop, files.mac)}</p>
+                  <p class="file-info">{info(t("download.macos.type"), desktop, files.mac)} · <bdi>M1+</bdi></p>
+                </div>
+                <div>
+                  <a class="btn btn--ghost" href={dl.macIntel}>
+                    <Icon name="download" />
+                    <span>{t("download.macos.button")} <bdi>(Intel)</bdi></span>
+                  </a>
+                  <p class="file-info">{info(t("download.macos.type"), desktop, files.macIntel)} · <bdi>x86_64</bdi></p>
                 </div>
               </div>
+              <p class="limits" set:html={t("download.desktopLimits", limits)} />
               <ul class="reqs">
                 <li>{t("download.macos.arch")}</li>
                 <li>{t("download.macos.minimum")}</li>
-                <li>{t("download.macos.requires")}</li>
-                <li set:html={t("download.signingPolicy", { policyUrl: docs.signingPolicy })} />
                 <li>{t("download.runtime")}</li>
               </ul>
             </div>
             <aside class="panel__side">
-              <p set:html={t("download.macos.intel", { dockerUrl: t.href("/download/docker/") })} />
+              <p>{t("download.macos.requires")}</p>
+              <p set:html={t("download.signingPolicy", { policyUrl: docs.signingPolicy })} />
             </aside>
             <Checksums t={t} os="macos" files={checksumFiles.macos!} version={bareVersion(desktop.tag)} sums={data.desktopSha256} verify={verifyCmd.macos!} sumsUrl={dl.sums} />
           </section>
@@ -236,11 +259,19 @@ const checksumFiles: Record<string, string[]> = {
                 <div>
                   <a class="btn btn--primary" href={dl.linux}>
                     <Icon name="download" />
-                    {t("download.linux.button")}
+                    <span>{t("download.linux.button")}</span>
                   </a>
-                  <p class="file-info">{info(t("download.linux.type"), desktop, files.linux)}</p>
+                  <p class="file-info">{info(t("download.linux.type"), desktop, files.linux)} · <bdi>x86_64</bdi></p>
+                </div>
+                <div>
+                  <a class="btn btn--ghost" href={dl.linuxArm}>
+                    <Icon name="download" />
+                    <span>{t("download.linux.button")} <bdi>(Arm64)</bdi></span>
+                  </a>
+                  <p class="file-info">{info(t("download.linux.type"), desktop, files.linuxArm)} · <bdi>Arm64</bdi></p>
                 </div>
               </div>
+              <p class="limits" set:html={t("download.desktopLimits", limits)} />
               <ul class="reqs">
                 <li>{t("download.linux.arch")}</li>
                 <li>{t("download.linux.minimum")}</li>
@@ -685,6 +716,16 @@ const checksumFiles: Record<string, string[]> = {
     margin-top: 0.45rem;
     color: var(--faint);
     font-size: 0.8125rem;
+  }
+  .limits {
+    margin-top: 1.4rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--border);
+    border-inline-start: 3px solid #f5b45a;
+    border-radius: var(--radius-sm);
+    background: var(--bg-alt);
+    color: var(--muted);
+    font-size: 0.9688rem;
   }
   .reqs {
     display: grid;

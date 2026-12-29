@@ -372,6 +372,7 @@
       }
     },
     "runtime": "Các dịch vụ chạy trong container. Ứng dụng dùng được với Docker hoặc Podman, và trình hướng dẫn cài đặt sẽ giúp bạn cài Docker nếu máy chưa có.",
+    "desktopLimits": "Bạn có dùng Secure VM, lệnh từ máy chủ của bạn, dịch vụ qua proxy hoặc bản sao lưu dữ liệu của một dịch vụ không? <a href=\"{limitsUrl}\">Phiên bản {version} chưa có những tính năng này</a>. Tạm thời hãy tiếp tục dùng <a href=\"{oldUrl}\">phiên bản 2.3.0</a>.",
     "windows": {
       "metaTitle": "Tải CashPilotClub cho Windows",
       "title": "CashPilotClub Desktop cho Windows",
@@ -379,7 +380,7 @@
       "installerType": "Trình cài đặt (.exe)",
       "portable": "Bản portable",
       "portableType": "Ứng dụng portable (.exe), không cần cài đặt",
-      "arch": "64-bit (x64). Hầu hết máy tính đều là 64-bit.",
+      "arch": "64-bit. Hầu hết máy tính cần các tệp x64. Máy tính dùng bộ xử lý Arm, như Snapdragon, cần các tệp Arm64.",
       "requires": "Cần Windows 10 22H2, hoặc Windows 11 23H2 trở lên.",
       "warnTitle": "Windows hoặc phần mềm diệt virus cảnh báo?",
       "warnText": "Ứng dụng Windows chưa được ký số (code-signed), nên SmartScreen có thể hiện \"Windows protected your PC\". Nhấp More info, rồi Run anyway. Để chắc chắn bạn có đúng tệp chúng tôi phát hành, hãy so sánh mã kiểm tra SHA-256 của nó với danh sách bên dưới.",
@@ -390,10 +391,9 @@
       "title": "CashPilotClub Desktop cho macOS",
       "button": "Tải cho Mac",
       "type": "Tệp zip",
-      "arch": "Apple silicon (M1 trở lên).",
+      "arch": "Apple silicon (M1 trở lên) hoặc Intel.",
       "minimum": "Cần macOS 12 Monterey trở lên.",
       "requires": "Được ký bằng Apple Developer ID của tác giả và được Apple công chứng. Giải nén rồi mở cashpilot-desktop.app.",
-      "intel": "Dùng Mac Intel? Ứng dụng máy tính không có bản cho Intel. Thay vào đó, hãy <a href=\"{dockerUrl}\">chạy máy chủ bằng Docker</a>.",
       "verify": "Trong Terminal:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "CashPilotClub Desktop cho Linux",
       "button": "Tải cho Linux",
       "type": "Tệp nén tar.gz",
-      "arch": "x86_64 (máy tính 64-bit).",
+      "arch": "x86_64 (hầu hết máy tính) hoặc Arm64.",
       "minimum": "Cần glibc 2.34 trở lên: Ubuntu 22.04, Debian 12 hoặc mới hơn.",
       "requires": "Cần GTK 3 và WebKitGTK 4.1. Giải nén tệp rồi chạy CashPilotClub Desktop.",
       "server": "Đang dựng máy chủ hoặc Raspberry Pi? <a href=\"{dockerUrl}\">Hãy dùng Docker</a>.",
@@ -1054,7 +1054,7 @@
         "title": "Secure VM (một máy ảo cho mỗi máy tính)",
         "body": "Chạy các ứng dụng kiếm tiền bên trong máy ảo trên cùng máy tính. Chúng có nhân khách riêng và vẫn được rào chắn khỏi mạng LAN, máy chủ và tailnet của bạn. Trên Linux, mỗi thao tác cài đặt, kiểm tra và gỡ bỏ chỉ cần một lệnh.",
         "cost": "Trên Linux: 580 đến 810 MB RAM với một ứng dụng kiếm tiền (tối đa 2 GB), và khoảng 1,7 GB ổ đĩa",
-        "scope": "Phạm vi: Linux x86_64 có KVM, hoặc macOS 26 trở lên trên máy Mac dùng chip Apple trong CashPilotClub Desktop. Máy ảo trên Mac dành cho các ứng dụng kiếm tiền chỉ có bản máy tính, cần 6 GB RAM và tối đa 80 GB ổ đĩa.",
+        "scope": "Phạm vi: Linux x86_64 có KVM, hoặc macOS 26 trở lên trên máy Mac dùng chip Apple trong CashPilotClub Desktop 2.3.0. Máy ảo trên Mac dành cho các ứng dụng kiếm tiền chỉ có bản máy tính, cần 6 GB RAM và tối đa 80 GB ổ đĩa.",
         "link": "Đọc hướng dẫn Secure VM",
         "closes": "việc khai thác lỗi nhân chạm tới máy chủ",
         "effort": "Một lệnh trên Linux"

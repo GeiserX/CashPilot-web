@@ -372,6 +372,7 @@
       }
     },
     "runtime": "Hizmetler konteynerlerde çalışır. Uygulama Docker veya Podman ile çalışır. Docker yüklü değilse kurulum sihirbazı kurmanıza yardımcı olur.",
+    "desktopLimits": "Secure VM'i, sunucunuzdan gelen komutları, proxy üzerinden çalışan hizmetleri veya bir hizmetin verilerinin yedeklerini mi kullanıyorsunuz? <a href=\"{limitsUrl}\">{version} sürümünde bunlar henüz yok</a>. Şimdilik <a href=\"{oldUrl}\">2.3.0 sürümünde</a> kalın.",
     "windows": {
       "metaTitle": "Windows için CashPilotClub'ı indirin",
       "title": "Windows için CashPilotClub Desktop",
@@ -379,7 +380,7 @@
       "installerType": "Yükleyici (.exe)",
       "portable": "Taşınabilir sürüm",
       "portableType": "Taşınabilir uygulama (.exe), kurulum gerektirmez",
-      "arch": "64 bit (x64). Çoğu bilgisayar 64 bittir.",
+      "arch": "64 bit. Çoğu bilgisayar x64 dosyalarını gerektirir. Snapdragon gibi Arm işlemcili bilgisayarlar Arm64 dosyalarını gerektirir.",
       "requires": "Windows 10 22H2 veya Windows 11 23H2 ya da daha yenisi gerekir.",
       "warnTitle": "Windows veya antivirüs programınız uyarı mı veriyor?",
       "warnText": "Windows uygulaması henüz kod imzalı değil, bu yüzden SmartScreen \"Windows kişisel bilgisayarınızı korudu\" uyarısı gösterebilir. \"Ek bilgi\"ye, ardından \"Yine de çalıştır\"a tıklayın. Yayımladığımız dosyaya sahip olduğunuzu doğrulamak için dosyanın SHA-256 sağlama toplamını aşağıdaki listeyle karşılaştırın.",
@@ -390,10 +391,9 @@
       "title": "macOS için CashPilotClub Desktop",
       "button": "Mac için indir",
       "type": "Zip dosyası",
-      "arch": "Apple silicon (M1 ve sonrası).",
+      "arch": "Apple silicon (M1 ve sonrası) veya Intel.",
       "minimum": "macOS 12 Monterey veya daha yenisi gerekir.",
       "requires": "Yazarın Apple Developer ID'siyle imzalandı ve Apple tarafından onaylandı. Arşivi açın ve cashpilot-desktop.app'i başlatın.",
-      "intel": "Intel işlemcili Mac mi? Masaüstü uygulamasının Intel sürümü yoktur. Bunun yerine <a href=\"{dockerUrl}\">sunucuyu Docker ile çalıştırın</a>.",
       "verify": "Terminal'de:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "Linux için CashPilotClub Desktop",
       "button": "Linux için indir",
       "type": "tar.gz arşivi",
-      "arch": "x86_64 (64 bit PC).",
+      "arch": "x86_64 (çoğu bilgisayar) veya Arm64.",
       "minimum": "glibc 2.34 veya daha yenisi gerekir: Ubuntu 22.04, Debian 12 ya da daha yenisi.",
       "requires": "GTK 3 ve WebKitGTK 4.1 gerekir. Arşivi açın ve CashPilotClub Desktop'ı çalıştırın.",
       "server": "Bir sunucu veya Raspberry Pi mi kuruyorsunuz? <a href=\"{dockerUrl}\">Docker kullanın</a>.",
@@ -1054,7 +1054,7 @@
         "title": "Secure VM (bilgisayar başına bir sanal makine)",
         "body": "Kazanç uygulamalarını aynı bilgisayardaki bir sanal makinenin içinde çalıştırır. Uygulamalar ayrı bir konuk çekirdeği alır ve yerel ağınızdan, ana makineden ve tailnet'inizden çitle ayrılmış kalır. Linux'ta kurma, denetleme ve kaldırma birer komutla yapılır.",
         "cost": "Linux'ta: tek kazanç uygulamasıyla 580 ila 810 MB RAM (en fazla 2 GB) ve yaklaşık 1,7 GB disk",
-        "scope": "Kapsam: KVM destekli x86_64 Linux veya CashPilotClub Desktop'ta Apple çipli bir Mac üzerinde macOS 26 ya da daha yenisi. Mac'teki sanal makine, yalnızca masaüstü uygulaması olarak sunulan kazanç uygulamaları içindir; 6 GB RAM ve en fazla 80 GB disk gerektirir.",
+        "scope": "Kapsam: KVM destekli x86_64 Linux veya CashPilotClub Desktop 2.3.0'ta Apple çipli bir Mac üzerinde macOS 26 ya da daha yenisi. Mac'teki sanal makine, yalnızca masaüstü uygulaması olarak sunulan kazanç uygulamaları içindir; 6 GB RAM ve en fazla 80 GB disk gerektirir.",
         "link": "Secure VM kılavuzunu okuyun",
         "closes": "Bir çekirdek açığının ana makineye ulaşması",
         "effort": "Linux'ta bir komut"

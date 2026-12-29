@@ -372,6 +372,7 @@
       }
     },
     "runtime": "सेवाएँ कंटेनर में चलती हैं। ऐप Docker या Podman के साथ काम करता है, और Docker न होने पर इसका सेटअप विज़ार्ड उसे इंस्टॉल करने में मदद करता है।",
+    "desktopLimits": "क्या आप Secure VM, अपने सर्वर से कमांड, प्रॉक्सी से चलने वाली सेवाएँ या किसी सेवा के डेटा का बैकअप इस्तेमाल करते हैं? <a href=\"{limitsUrl}\">वर्शन {version} में ये अभी नहीं हैं</a>। फ़िलहाल <a href=\"{oldUrl}\">वर्शन 2.3.0</a> पर ही रहें।",
     "windows": {
       "metaTitle": "Windows के लिए CashPilotClub डाउनलोड करें",
       "title": "Windows के लिए CashPilotClub Desktop",
@@ -379,7 +380,7 @@
       "installerType": "इंस्टॉलर (.exe)",
       "portable": "पोर्टेबल वर्शन",
       "portableType": "पोर्टेबल ऐप (.exe), इंस्टॉल की ज़रूरत नहीं",
-      "arch": "64-बिट (x64)। ज़्यादातर PC 64-बिट होते हैं।",
+      "arch": "64-बिट। ज़्यादातर PC को x64 फ़ाइलें चाहिए। Snapdragon जैसे Arm प्रोसेसर वाले PC को Arm64 फ़ाइलें चाहिए।",
       "requires": "Windows 10 22H2, या Windows 11 23H2 या नया चाहिए।",
       "warnTitle": "Windows या आपका एंटीवायरस चेतावनी देता है?",
       "warnText": "Windows ऐप पर अभी कोड-साइनिंग नहीं हुई है, इसलिए SmartScreen \"Windows protected your PC\" दिखा सकता है। More info पर क्लिक करें, फिर Run anyway पर। यह जाँचने के लिए कि आपके पास वही फ़ाइल है जो हमने जारी की, उसका SHA-256 चेकसम नीचे दी गई सूची से मिलाएँ।",
@@ -390,10 +391,9 @@
       "title": "macOS के लिए CashPilotClub Desktop",
       "button": "Mac के लिए डाउनलोड करें",
       "type": "Zip फ़ाइल",
-      "arch": "Apple silicon (M1 और नए)।",
+      "arch": "Apple silicon (M1 और नए) या Intel।",
       "minimum": "macOS 12 Monterey या नया चाहिए।",
       "requires": "लेखक के Apple Developer ID से साइन किया गया और Apple द्वारा नोटराइज़ किया गया। इसे अनज़िप करें और cashpilot-desktop.app खोलें।",
-      "intel": "Intel Mac है? डेस्कटॉप ऐप का Intel बिल्ड नहीं है। इसकी जगह <a href=\"{dockerUrl}\">Docker से सर्वर चलाएँ</a>।",
       "verify": "Terminal में:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "Linux के लिए CashPilotClub Desktop",
       "button": "Linux के लिए डाउनलोड करें",
       "type": "tar.gz आर्काइव",
-      "arch": "x86_64 (64-बिट PC)।",
+      "arch": "x86_64 (ज़्यादातर PC) या Arm64।",
       "minimum": "glibc 2.34 या नया चाहिए: Ubuntu 22.04, Debian 12, या नए।",
       "requires": "GTK 3 और WebKitGTK 4.1 चाहिए। आर्काइव निकालें और CashPilotClub Desktop चलाएँ।",
       "server": "सर्वर या Raspberry Pi सेट कर रहे हैं? <a href=\"{dockerUrl}\">Docker इस्तेमाल करें</a>।",
@@ -1054,7 +1054,7 @@
         "title": "Secure VM (हर कंप्यूटर पर एक VM)",
         "body": "अर्नर को उसी कंप्यूटर पर एक वर्चुअल मशीन के अंदर चलाता है। उन्हें अलग गेस्ट कर्नेल मिलता है और वे आपके LAN, होस्ट और tailnet से फेंस किए रहते हैं। Linux पर इंस्टॉल, जांच और हटाने के लिए एक-एक कमांड है।",
         "cost": "Linux पर: एक अर्नर के साथ 580 से 810 MB RAM (अधिकतम 2 GB), और लगभग 1.7 GB डिस्क",
-        "scope": "दायरा: KVM के साथ x86_64 Linux, या CashPilotClub Desktop में Apple चिप वाले Mac पर macOS 26 या उससे नया। Mac का VM केवल डेस्कटॉप ऐप के रूप में मिलने वाले अर्नर के लिए है और इसे 6 GB RAM और 80 GB तक डिस्क चाहिए।",
+        "scope": "दायरा: KVM के साथ x86_64 Linux, या CashPilotClub Desktop 2.3.0 में Apple चिप वाले Mac पर macOS 26 या उससे नया। Mac का VM केवल डेस्कटॉप ऐप के रूप में मिलने वाले अर्नर के लिए है और इसे 6 GB RAM और 80 GB तक डिस्क चाहिए।",
         "link": "Secure VM गाइड पढ़ें",
         "closes": "कर्नेल की खामी का फायदा उठाकर होस्ट तक पहुँचना",
         "effort": "Linux पर एक कमांड"

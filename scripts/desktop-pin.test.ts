@@ -14,9 +14,13 @@ describe("desktop pin in pins.json", () => {
     return {
       winInstaller: `${base}/CashPilot-Desktop-windows-amd64-setup.exe`,
       winPortable: `${base}/CashPilot-Desktop-windows-amd64.exe`,
+      winArmInstaller: `${base}/CashPilot-Desktop-windows-arm64-setup.exe`,
+      winArmPortable: `${base}/CashPilot-Desktop-windows-arm64.exe`,
       mac: `${base}/CashPilot-Desktop-darwin-arm64.zip`,
+      macIntel: `${base}/CashPilot-Desktop-darwin-amd64.zip`,
       linux: `${base}/CashPilot-Desktop-linux-amd64.tar.gz`,
-      sums: `${base}/SHA256SUMS`,
+      linuxArm: `${base}/CashPilot-Desktop-linux-arm64.tar.gz`,
+      sums: `${base}/CashPilot-Desktop-SHA256SUMS`,
       apk: "https://github.com/GeiserX/CashPilot-android/releases/download/v1.1.0/app-release.apk",
     };
   };
@@ -31,7 +35,7 @@ describe("desktop pin in pins.json", () => {
     expect(desktopReleases()).toBe(`https://github.com/${committed.repo}/releases`);
   });
 
-  test("a GeiserX/CashPilot-Desktop pin gives the URLs the site served before the pin named its repo", () => {
+  test("the repo in the pin decides where every Desktop link goes", () => {
     const pin = parsePins(withDesktopLine(OLD, "v2.3.0")).desktop;
     expect(pin).toEqual({ repo: OLD, tag: "v2.3.0" });
     expect(downloadsFor(pin.tag, "v1.1.0", pin.repo)).toEqual(expected(OLD, "v2.3.0"));
@@ -77,7 +81,7 @@ describe("bump-pins picks only a release with Desktop files", () => {
     "CashPilot-Desktop-windows-amd64.exe",
     "CashPilot-Desktop-darwin-arm64.zip",
     "CashPilot-Desktop-linux-amd64.tar.gz",
-    "SHA256SUMS",
+    "CashPilot-Desktop-SHA256SUMS",
   ].map(asset);
   const server371: GhRelease = {
     tag_name: "v3.7.1",

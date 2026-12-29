@@ -372,6 +372,7 @@
       }
     },
     "runtime": "De diensten draaien in containers. De app werkt met Docker of Podman, en de installatiewizard helpt je Docker te installeren als het ontbreekt.",
+    "desktopLimits": "Gebruik je de Secure VM, opdrachten vanaf je server, diensten via een proxy of back-ups van de gegevens van een dienst? <a href=\"{limitsUrl}\">Versie {version} heeft die nog niet</a>. Blijf voorlopig op <a href=\"{oldUrl}\">versie 2.3.0</a>.",
     "windows": {
       "metaTitle": "CashPilotClub downloaden voor Windows",
       "title": "CashPilotClub Desktop voor Windows",
@@ -379,7 +380,7 @@
       "installerType": "Installatieprogramma (.exe)",
       "portable": "Draagbare versie",
       "portableType": "Draagbare app (.exe), zonder installatie",
-      "arch": "64-bit (x64). De meeste pc's zijn 64-bit.",
+      "arch": "64-bit. De meeste pc's hebben de x64-bestanden nodig. Pc's met een Arm-processor, zoals Snapdragon, hebben de Arm64-bestanden nodig.",
       "requires": "Vereist Windows 10 22H2, of Windows 11 23H2 of nieuwer.",
       "warnTitle": "Waarschuwt Windows of je antivirus je?",
       "warnText": "De Windows-app is nog niet digitaal ondertekend, dus SmartScreen kan \"Windows heeft uw pc beschermd\" tonen. Klik op Meer informatie en dan op Toch uitvoeren. Wil je controleren of je het bestand hebt dat wij publiceerden? Vergelijk dan de SHA-256-controlesom met de lijst hieronder.",
@@ -390,10 +391,9 @@
       "title": "CashPilotClub Desktop voor macOS",
       "button": "Downloaden voor Mac",
       "type": "Zip-bestand",
-      "arch": "Apple silicon (M1 en nieuwer).",
+      "arch": "Apple silicon (M1 en nieuwer) of Intel.",
       "minimum": "Vereist macOS 12 Monterey of nieuwer.",
       "requires": "Ondertekend met de Apple Developer ID van de auteur en genotariseerd door Apple. Pak het uit en open cashpilot-desktop.app.",
-      "intel": "Intel-Mac? Er is geen Intel-versie van de desktop-app. <a href=\"{dockerUrl}\">Draai in plaats daarvan de server met Docker</a>.",
       "verify": "In Terminal:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "CashPilotClub Desktop voor Linux",
       "button": "Downloaden voor Linux",
       "type": "tar.gz-archief",
-      "arch": "x86_64 (64-bit pc).",
+      "arch": "x86_64 (de meeste pc's) of Arm64.",
       "minimum": "Vereist glibc 2.34 of nieuwer: Ubuntu 22.04, Debian 12 of nieuwer.",
       "requires": "Vereist GTK 3 en WebKitGTK 4.1. Pak het archief uit en start CashPilotClub Desktop.",
       "server": "Zet je een server of een Raspberry Pi op? <a href=\"{dockerUrl}\">Gebruik Docker</a>.",
@@ -1054,7 +1054,7 @@
         "title": "Secure VM (één VM per computer)",
         "body": "Draait earners in een virtuele machine op dezelfde computer. Ze krijgen een aparte gastkernel en blijven afgeschermd van je LAN, de host en je tailnet. Op Linux installeer, controleer en verwijder je het met telkens één commando.",
         "cost": "Op Linux: 580 tot 810 MB RAM met één earner (maximaal 2 GB) en ongeveer 1,7 GB schijfruimte",
-        "scope": "Bereik: x86_64 Linux met KVM, of macOS 26 of nieuwer op een Mac met Apple-chip in CashPilotClub Desktop. De Mac-VM is voor earners die alleen als desktopapp bestaan en heeft 6 GB RAM en tot 80 GB schijfruimte nodig.",
+        "scope": "Bereik: x86_64 Linux met KVM, of macOS 26 of nieuwer op een Mac met Apple-chip in CashPilotClub Desktop 2.3.0. De Mac-VM is voor earners die alleen als desktopapp bestaan en heeft 6 GB RAM en tot 80 GB schijfruimte nodig.",
         "link": "Lees de Secure VM-gids",
         "closes": "Een kernelexploit die de host bereikt",
         "effort": "Eén commando op Linux"

@@ -372,6 +372,7 @@
       }
     },
     "runtime": "各个服务运行在容器中。应用支持 Docker 或 Podman，如果没有安装 Docker，它的设置向导会帮你安装。",
+    "desktopLimits": "你在使用 Secure VM、来自服务器的命令、经由代理的服务，或服务数据备份吗？<a href=\"{limitsUrl}\">{version} 版本暂时还没有这些功能</a>。请暂时继续使用 <a href=\"{oldUrl}\">2.3.0 版本</a>。",
     "windows": {
       "metaTitle": "下载 Windows 版 CashPilotClub",
       "title": "Windows 版 CashPilotClub Desktop",
@@ -379,7 +380,7 @@
       "installerType": "安装程序（.exe）",
       "portable": "便携版",
       "portableType": "便携应用（.exe），无需安装",
-      "arch": "64 位（x64）。大多数电脑都是 64 位。",
+      "arch": "64 位。大多数电脑需要 x64 文件。使用 Arm 处理器（如 Snapdragon）的电脑需要 Arm64 文件。",
       "requires": "需要 Windows 10 22H2，或 Windows 11 23H2 及更高版本。",
       "warnTitle": "Windows 或杀毒软件发出警告？",
       "warnText": "Windows 应用目前还没有代码签名，所以 SmartScreen 可能会显示“Windows 已保护你的电脑”。点击“更多信息”，然后点击“仍要运行”。如果想确认你拿到的是我们发布的文件，请将它的 SHA-256 校验和与下方列表进行比对。",
@@ -390,10 +391,9 @@
       "title": "macOS 版 CashPilotClub Desktop",
       "button": "下载 Mac 版",
       "type": "Zip 文件",
-      "arch": "Apple 芯片（M1 及更新机型）。",
+      "arch": "Apple 芯片（M1 及更新机型）或 Intel。",
       "minimum": "需要 macOS 12 Monterey 或更高版本。",
       "requires": "使用作者的 Apple Developer ID 签名，并经 Apple 公证。解压后打开 cashpilot-desktop.app。",
-      "intel": "使用 Intel Mac？桌面应用没有 Intel 版本。请改为<a href=\"{dockerUrl}\">用 Docker 运行服务器版</a>。",
       "verify": "在“终端”中："
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "Linux 版 CashPilotClub Desktop",
       "button": "下载 Linux 版",
       "type": "tar.gz 压缩包",
-      "arch": "x86_64（64 位电脑）。",
+      "arch": "x86_64（大多数电脑）或 Arm64。",
       "minimum": "需要 glibc 2.34 或更高版本：Ubuntu 22.04、Debian 12 或更新版本。",
       "requires": "需要 GTK 3 和 WebKitGTK 4.1。解压后运行 CashPilotClub Desktop。",
       "server": "要部署服务器或 Raspberry Pi？<a href=\"{dockerUrl}\">请使用 Docker</a>。",
@@ -1054,7 +1054,7 @@
         "title": "Secure VM（每台电脑一台虚拟机）",
         "body": "在同一台电脑的虚拟机中运行收益应用。这些应用拥有独立的客户机内核，并与您的局域网、宿主机和 tailnet 保持围栏隔离。在 Linux 上，安装、检查和移除各只需一条命令。",
         "cost": "Linux：单个收益应用占用 580 至 810 MB 内存（最高 2 GB），磁盘约 1.7 GB",
-        "scope": "范围：支持 KVM 的 x86_64 Linux，或在搭载 Apple 芯片的 Mac 上通过 CashPilotClub Desktop 使用 macOS 26 或更高版本。Mac 虚拟机用于仅提供桌面版的收益应用，需要 6 GB 内存和最多 80 GB 磁盘。",
+        "scope": "范围：支持 KVM 的 x86_64 Linux，或在搭载 Apple 芯片的 Mac 上通过 CashPilotClub Desktop 2.3.0 使用 macOS 26 或更高版本。Mac 虚拟机用于仅提供桌面版的收益应用，需要 6 GB 内存和最多 80 GB 磁盘。",
         "link": "阅读 Secure VM 指南",
         "closes": "内核漏洞利用触及宿主机",
         "effort": "Linux 上一条命令"
