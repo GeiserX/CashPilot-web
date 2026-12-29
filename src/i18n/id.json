@@ -27,7 +27,8 @@
     "yes": "Ya",
     "no": "Tidak",
     "notStated": "Tidak disebutkan",
-    "noLimit": "Tanpa batas"
+    "noLimit": "Tanpa batas",
+    "film": "Tonton filmnya ({seconds} detik)"
   },
   "disclosure": {
     "short": "Ini adalah tautan referral. Mendaftar lewat tautan ini tidak membebani Anda apa pun.",

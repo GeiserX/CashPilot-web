@@ -27,7 +27,8 @@
     "yes": "Sí",
     "no": "No",
     "notStated": "No indicado",
-    "noLimit": "Sin límite"
+    "noLimit": "Sin límite",
+    "film": "Mira el vídeo ({seconds} segundos)"
   },
   "disclosure": {
     "short": "Son enlaces de referido. Registrarte con ellos no te cuesta nada.",

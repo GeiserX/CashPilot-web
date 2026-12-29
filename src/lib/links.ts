@@ -199,6 +199,10 @@ export const social = {
   x: "https://x.com/CashPilotClub",
   xHandle: "@CashPilotClub",
   discord: "https://discord.gg/UzsZYAh2yk",
+  youtube: "https://www.youtube.com/@CashPilotClub",
+  instagram: "https://www.instagram.com/cashpilot.club/",
+  tiktok: "https://www.tiktok.com/@cashpilot.club",
+  reddit: "https://www.reddit.com/r/CashPilotClub/",
 };
 
 export const feeds = {

@@ -27,7 +27,8 @@
     "yes": "Oui",
     "no": "Non",
     "notStated": "Non indiqué",
-    "noLimit": "Sans limite"
+    "noLimit": "Sans limite",
+    "film": "Regardez le film ({seconds} secondes)"
   },
   "disclosure": {
     "short": "Ce sont des liens de parrainage. Vous inscrire par ces liens ne vous coûte rien.",

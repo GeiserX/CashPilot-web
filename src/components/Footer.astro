@@ -16,6 +16,13 @@ const docs = docsFor(t.locale.code);
 const { agentsDoc } = await getData();
 // The botnet link stays English until the nightly sync translates it; mark it so.
 const botnetAttrs = t.locale.code !== "en" && t("footer.botnet") === en.footer.botnet ? { lang: "en", dir: "ltr" } : {};
+// Brand names, the same in every language.
+const channels = [
+  ["YouTube", social.youtube],
+  ["Instagram", social.instagram],
+  ["TikTok", social.tiktok],
+  ["Reddit", social.reddit],
+] as const;
 // The earner pages exist only in English and Spanish.
 const earners = EARNER_LOCALES.some((l) => l.code === t.locale.code) && earnerT(t.locale.code)("page.breadcrumbEarners");
 ---
@@ -58,6 +65,7 @@ const earners = EARNER_LOCALES.some((l) => l.code === t.locale.code) && earnerT(
           <li><a href={social.x} rel="me">{t("footer.x", { handle: social.xHandle })}</a></li>
           <li><a href={repo.discussions}>{t("footer.discussions")}</a></li>
           <li><a href={social.discord}>{t("footer.discord")}</a></li>
+          {channels.map(([name, url]) => <li><a href={url} rel="me">{name}</a></li>)}
         </ul>
       </nav>
       <nav aria-labelledby="ft-about">

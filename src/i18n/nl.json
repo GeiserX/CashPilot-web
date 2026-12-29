@@ -27,7 +27,8 @@
     "yes": "Ja",
     "no": "Nee",
     "notStated": "Niet vermeld",
-    "noLimit": "Geen limiet"
+    "noLimit": "Geen limiet",
+    "film": "Bekijk de film ({seconds} seconden)"
   },
   "disclosure": {
     "short": "Dit zijn verwijzingslinks. Je aanmelden via deze links kost je niets.",

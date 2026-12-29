@@ -27,7 +27,8 @@
     "yes": "예",
     "no": "아니요",
     "notStated": "명시되지 않음",
-    "noLimit": "제한 없음"
+    "noLimit": "제한 없음",
+    "film": "영상 보기({seconds}초)"
   },
   "disclosure": {
     "short": "추천 링크입니다. 이 링크로 가입해도 비용이 들지 않습니다.",

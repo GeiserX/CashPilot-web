@@ -8,6 +8,7 @@ import Disclosure from "../../components/Disclosure.astro";
 import NotStated from "../../components/NotStated.astro";
 import TypedCode from "../../components/TypedCode.astro";
 import HowItWorks from "../../components/HowItWorks.astro";
+import Film from "../../components/Film.astro";
 import Tour from "../../components/Tour.astro";
 import { localeFromPath, localeParams, useT } from "../../i18n";
 import { getData, isLive, isReferral, type Service } from "../../data";
@@ -188,6 +189,12 @@ const faqVars = {
           ))
         }
       </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="film-takeoff">
+    <div class="container">
+      <Film t={t} name="takeoff" seconds={26} />
     </div>
   </section>
 

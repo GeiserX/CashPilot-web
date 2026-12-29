@@ -27,7 +27,8 @@
     "yes": "Sim",
     "no": "Não",
     "notStated": "Não informado",
-    "noLimit": "Sem limite"
+    "noLimit": "Sem limite",
+    "film": "Assista ao vídeo ({seconds} segundos)"
   },
   "disclosure": {
     "short": "Estes são links de indicação. Cadastrar-se por eles não custa nada para você.",

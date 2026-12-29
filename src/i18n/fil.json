@@ -27,7 +27,8 @@
     "yes": "Oo",
     "no": "Hindi",
     "notStated": "Hindi nakasaad",
-    "noLimit": "Walang limit"
+    "noLimit": "Walang limit",
+    "film": "Panoorin ang video ({seconds} segundo)"
   },
   "disclosure": {
     "short": "Mga referral link ang mga ito. Wala kang babayaran kapag nag-sign up ka sa mga ito.",

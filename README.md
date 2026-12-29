@@ -65,7 +65,7 @@ Service strings from the catalog (the bonus and the minimum payout) are translat
 | `src/data/` | Build-time data fetcher and the offline snapshot |
 | `src/lib/links.ts` | Every outside URL |
 | `src/assets/shots/` | Product screenshots, cropped by `scripts/prepare-images.ts` |
-| `public/` | `CNAME`, favicon, link preview image (`scripts/make-og.ts`), first-run video and poster (`media/`) |
+| `public/` | `CNAME`, favicon, link preview image (`scripts/make-og.ts`), films, first-run video and their posters (`media/`) |
 
 To recapture the first-run walkthrough, run `bun scripts/record-onboarding.ts --cashpilot-dir ../CashPilot`. The script starts a throwaway demo instance via `uv run python scripts/ui_demo_seed.py`, records `http://127.0.0.1:8101/onboarding` at 1280 × 800 (2× scale) in dark mode with the demo account and a masked setup token, captures the welcome screen as `public/media/onboarding-poster.webp`, and downscales the recording to a silent H.264 MP4 (`public/media/onboarding.mp4`) with `+faststart`. You can also point it at an already running instance with `--url` and `--token`.
 

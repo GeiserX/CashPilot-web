@@ -27,7 +27,8 @@
     "yes": "Evet",
     "no": "Hayır",
     "notStated": "Belirtilmemiş",
-    "noLimit": "Sınır yok"
+    "noLimit": "Sınır yok",
+    "film": "Filmi izle ({seconds} saniye)"
   },
   "disclosure": {
     "short": "Bunlar referans bağlantılarıdır. Bu bağlantılarla kaydolmak size hiçbir maliyet getirmez.",

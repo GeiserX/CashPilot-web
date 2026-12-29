@@ -27,7 +27,8 @@
     "yes": "Tak",
     "no": "Nie",
     "notStated": "Brak danych",
-    "noLimit": "Bez limitu"
+    "noLimit": "Bez limitu",
+    "film": "Obejrzyj film ({seconds} s)"
   },
   "disclosure": {
     "short": "To są linki polecające. Rejestracja przez nie nic cię nie kosztuje.",

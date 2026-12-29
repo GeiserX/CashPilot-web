@@ -27,7 +27,8 @@
     "yes": "是",
     "no": "否",
     "notStated": "未注明",
-    "noLimit": "不限"
+    "noLimit": "不限",
+    "film": "观看短片（{seconds} 秒）"
   },
   "disclosure": {
     "short": "这些是推荐链接。通过它们注册不会让你多花任何费用。",
