@@ -27,7 +27,8 @@
     "yes": "Yes",
     "no": "No",
     "notStated": "Not stated",
-    "noLimit": "No limit"
+    "noLimit": "No limit",
+    "film": "Watch the film ({seconds} seconds)"
   },
   "disclosure": {
     "short": "These are referral links. Signing up through them costs you nothing.",

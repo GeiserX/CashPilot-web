@@ -1,0 +1,42 @@
+---
+// A short film from /media/film-<name>.mp4. It loads only its poster until the
+// visitor presses play, so it costs the page one image, and it never starts by itself.
+import type { Translator } from "../i18n";
+
+interface Props {
+  t: Translator;
+  name: string;
+  seconds: number;
+  /** The heading level that fits the page around it. */
+  as?: "h2" | "h3";
+}
+const { t, name, seconds, as: Heading = "h2" } = Astro.props;
+const id = `film-${name}`;
+---
+<div class="film">
+  <Heading id={id} class="film__title">{t("common.film", { seconds: t.num(seconds) })}</Heading>
+  <video controls playsinline preload="none" width="1920" height="1080" poster={`/media/film-${name}-poster.webp`} aria-labelledby={id}>
+    <source src={`/media/film-${name}.mp4`} type="video/mp4" />
+    <a href={`/media/film-${name}.mp4`}>{t("common.film", { seconds: t.num(seconds) })}</a>
+  </video>
+</div>
+
+<style>
+  .film {
+    max-width: 60rem;
+    margin-inline: auto;
+  }
+  .film__title {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    text-align: center;
+  }
+  .film video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+</style>

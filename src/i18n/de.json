@@ -27,7 +27,8 @@
     "yes": "Ja",
     "no": "Nein",
     "notStated": "Keine Angabe",
-    "noLimit": "Unbegrenzt"
+    "noLimit": "Unbegrenzt",
+    "film": "Film ansehen ({seconds} Sekunden)"
   },
   "disclosure": {
     "short": "Das sind Empfehlungslinks. Die Anmeldung darüber kostet dich nichts.",

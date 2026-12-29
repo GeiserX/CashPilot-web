@@ -27,7 +27,8 @@
     "yes": "Có",
     "no": "Không",
     "notStated": "Không nêu",
-    "noLimit": "Không giới hạn"
+    "noLimit": "Không giới hạn",
+    "film": "Xem phim ngắn ({seconds} giây)"
   },
   "disclosure": {
     "short": "Đây là các liên kết giới thiệu. Đăng ký qua các liên kết này không tốn của bạn bất kỳ chi phí nào.",

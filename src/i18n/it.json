@@ -27,7 +27,8 @@
     "yes": "Sì",
     "no": "No",
     "notStated": "Non indicato",
-    "noLimit": "Nessun limite"
+    "noLimit": "Nessun limite",
+    "film": "Guarda il video ({seconds} secondi)"
   },
   "disclosure": {
     "short": "Questi sono link referral. Iscriverti tramite questi link non ti costa nulla.",
