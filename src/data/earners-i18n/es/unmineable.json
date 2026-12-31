@@ -5,7 +5,7 @@
   },
   "a91a1a6282bd": {
     "en": "Mine with your CPU and get paid in the coin you choose, such as SHIB, DOGE or XMR. CashPilot runs XMRig against unMineable's RandomX pool, and unMineable converts the Monero your CPU mines into your coin. It pays your public address once your balance reaches the coin's payment threshold. Every worker CashPilot deploys carries CashPilot's unMineable referral code, which lowers your platform fee from 1% to 0.75%. Electricity can cost more than you earn.",
-    "text": "Mina con tu CPU y cobra en la moneda que elijas, como SHIB, DOGE o XMR. CashPilotClub ejecuta XMRig contra el pool RandomX de unMineable, y unMineable convierte a tu moneda el Monero que mina tu CPU. Paga a tu dirección pública cuando tu saldo alcanza el umbral de pago de la moneda. Cada worker que despliega CashPilotClub lleva el código de referido de unMineable de CashPilotClub, que reduce tu comisión de la plataforma del 1 % al 0,75 %. La electricidad puede costar más de lo que ganas."
+    "text": "Mina con tu CPU y cobra en la moneda que elijas, como SHIB, DOGE o XMR. CashPilot Club ejecuta XMRig contra el pool RandomX de unMineable, y unMineable convierte a tu moneda el Monero que mina tu CPU. Paga a tu dirección pública cuando tu saldo alcanza el umbral de pago de la moneda. Cada worker que despliega CashPilot Club lleva el código de referido de unMineable de CashPilot Club, que reduce tu comisión de la plataforma del 1 % al 0,75 %. La electricidad puede costar más de lo que ganas."
   },
   "b04a12f6483e": {
     "en": "compute",
@@ -93,7 +93,7 @@
   },
   "05e4007a4045": {
     "en": "CashPilot runs XMRig on Linux. unMineable’s Linux setup guide lists XMRig as supported.",
-    "text": "CashPilotClub ejecuta XMRig en Linux. La guía de instalación para Linux de unMineable indica que XMRig es compatible."
+    "text": "CashPilot Club ejecuta XMRig en Linux. La guía de instalación para Linux de unMineable indica que XMRig es compatible."
   },
   "f4b484da6307": {
     "en": "The miner submits shares to unMineable over one outbound connection.",

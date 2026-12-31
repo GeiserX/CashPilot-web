@@ -41,7 +41,7 @@
   },
   "0174a9e20e38": {
     "en": "On deploy, CashPilot creates a new wallet on the machine that runs the node and shows its seed phrase once: write it down. To use a wallet you already have, paste its seed phrase instead. After the deploy, send some Siacoin to the node's wallet for collateral and fees, then add the storage folder (/storage), set prices and announce the host in the dashboard.",
-    "text": "Al desplegar, CashPilotClub crea una cartera nueva en la máquina que ejecuta el nodo y muestra su frase semilla una sola vez: apúntala. Para usar una cartera que ya tienes, pega su frase semilla en su lugar. Después del despliegue, envía algo de Siacoin a la cartera del nodo para la garantía y las comisiones; luego añade la carpeta de almacenamiento (/storage), fija los precios y anuncia el host en el panel."
+    "text": "Al desplegar, CashPilot Club crea una cartera nueva en la máquina que ejecuta el nodo y muestra su frase semilla una sola vez: apúntala. Para usar una cartera que ya tienes, pega su frase semilla en su lugar. Después del despliegue, envía algo de Siacoin a la cartera del nodo para la garantía y las comisiones; luego añade la carpeta de almacenamiento (/storage), fija los precios y anuncia el host en el panel."
   },
   "deab002c0c25": {
     "en": "Earnings are Siacoin in your own wallet: there is no payout to a bank, so you sell on an exchange yourself.",

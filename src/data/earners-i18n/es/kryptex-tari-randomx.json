@@ -33,7 +33,7 @@
   },
   "9ae720451ae5": {
     "en": "XMRig is open source, so anyone can review the miner CashPilot runs.",
-    "text": "XMRig es de código abierto, así que cualquiera puede revisar el minero que ejecuta CashPilotClub."
+    "text": "XMRig es de código abierto, así que cualquiera puede revisar el minero que ejecuta CashPilot Club."
   },
   "464376797028": {
     "en": "Kryptex pays directly to a mining wallet without requiring a Kryptex account.",
@@ -69,7 +69,7 @@
   },
   "551b59b62b6d": {
     "en": "CashPilot runs XMRig for Tari RandomX. Kryptex publishes the pool settings for XMRig.",
-    "text": "CashPilotClub ejecuta XMRig para Tari RandomX. Kryptex publica la configuración del pool para XMRig."
+    "text": "CashPilot Club ejecuta XMRig para Tari RandomX. Kryptex publica la configuración del pool para XMRig."
   },
   "260f22038606": {
     "en": "Kryptex publishes its Stratum endpoints for Tari RandomX shares.",

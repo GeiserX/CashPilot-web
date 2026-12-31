@@ -5,7 +5,7 @@
   },
   "471959561ae7": {
     "en": "Mine Monero (XMR) with your CPU using XMRig pointed at Kryptex Pool. Mining with your Kryptex account email credits rewards to your Kryptex balance so you can withdraw in BTC, USDT, or gift cards from $1 (or mine XMR with a 0.01 XMR pool minimum). XMRig spends 1% of hashing time supporting its developers, and Kryptex Pool charges a 1% PPS+ pool fee. CashPilot keeps unMineable as the default CPU mining option (0.75% platform fee with CashPilot's referral code). Electricity can cost more than you earn.",
-    "text": "Mina Monero (XMR) con tu CPU usando XMRig apuntando a Kryptex Pool. Si minas con el correo electrónico de tu cuenta de Kryptex, las recompensas se abonan a tu saldo de Kryptex y puedes retirar en BTC, USDT o tarjetas regalo desde $1 (o minar XMR con un mínimo de 0.01 XMR en el pool). XMRig dedica el 1 % del tiempo de minado a apoyar a sus desarrolladores, y Kryptex Pool cobra una comisión del pool PPS+ del 1 %. CashPilotClub mantiene unMineable como opción predeterminada de minería con CPU (comisión de plataforma del 0,75 % con el código de referido de CashPilotClub). La electricidad puede costar más de lo que ganas."
+    "text": "Mina Monero (XMR) con tu CPU usando XMRig apuntando a Kryptex Pool. Si minas con el correo electrónico de tu cuenta de Kryptex, las recompensas se abonan a tu saldo de Kryptex y puedes retirar en BTC, USDT o tarjetas regalo desde $1 (o minar XMR con un mínimo de 0.01 XMR en el pool). XMRig dedica el 1 % del tiempo de minado a apoyar a sus desarrolladores, y Kryptex Pool cobra una comisión del pool PPS+ del 1 %. CashPilot Club mantiene unMineable como opción predeterminada de minería con CPU (comisión de plataforma del 0,75 % con el código de referido de CashPilot Club). La electricidad puede costar más de lo que ganas."
   },
   "b04a12f6483e": {
     "en": "compute",
@@ -53,7 +53,7 @@
   },
   "988296f3388f": {
     "en": "XMRig is open source and CashPilot runs a pinned, signed upstream release.",
-    "text": "XMRig es de código abierto y CashPilotClub ejecuta una versión oficial fijada y firmada."
+    "text": "XMRig es de código abierto y CashPilot Club ejecuta una versión oficial fijada y firmada."
   },
   "9f0da232d6c8": {
     "en": "The miner sends hashes to Kryptex Pool's published endpoint and does not relay anyone else's traffic.",
@@ -61,7 +61,7 @@
   },
   "9ae720451ae5": {
     "en": "XMRig is open source, so anyone can review the miner CashPilot runs.",
-    "text": "XMRig es de código abierto, así que cualquiera puede revisar el minero que ejecuta CashPilotClub."
+    "text": "XMRig es de código abierto, así que cualquiera puede revisar el minero que ejecuta CashPilot Club."
   },
   "464376797028": {
     "en": "Kryptex pays directly to a mining wallet without requiring a Kryptex account.",
@@ -97,7 +97,7 @@
   },
   "f592ae97ce53": {
     "en": "CashPilot runs its own pinned XMRig image against Kryptex Pool's published endpoint.",
-    "text": "CashPilotClub ejecuta su propia imagen fijada de XMRig contra el endpoint publicado de Kryptex Pool."
+    "text": "CashPilot Club ejecuta su propia imagen fijada de XMRig contra el endpoint publicado de Kryptex Pool."
   },
   "b1251ec5320c": {
     "en": "Kryptex documents the pool endpoint where XMRig submits Monero shares.",

@@ -5,7 +5,7 @@
   },
   "7f171f0cd8b7": {
     "en": "EarnApp by Bright Data lets you sell your unused bandwidth for passive income. Bright Data is the world's largest proxy network, powering data collection for Fortune 500 companies. CashPilot runs it from its own image, which downloads the pinned EarnApp build from Bright Data's CDN at first start, checks its sha256 and runs it in lite mode with only a UUID.",
-    "text": "EarnApp, de Bright Data, te permite vender el ancho de banda que no usas para obtener ingresos pasivos. Bright Data es la mayor red de proxies del mundo y da servicio a la recogida de datos de empresas de la lista Fortune 500. CashPilotClub lo ejecuta desde su propia imagen, que en el primer arranque descarga la versión fijada de EarnApp desde la CDN de Bright Data, comprueba su sha256 y la ejecuta en modo lite solo con un UUID."
+    "text": "EarnApp, de Bright Data, te permite vender el ancho de banda que no usas para obtener ingresos pasivos. Bright Data es la mayor red de proxies del mundo y da servicio a la recogida de datos de empresas de la lista Fortune 500. CashPilot Club lo ejecuta desde su propia imagen, que en el primer arranque descarga la versión fijada de EarnApp desde la CDN de Bright Data, comprueba su sha256 y la ejecuta en modo lite solo con un UUID."
   },
   "359fb8dbc4e0": {
     "en": "Bandwidth. EarnApp is operated by Bright Data and resells your unused home bandwidth as part of its commercial proxy and web-data network.",
@@ -37,7 +37,7 @@
   },
   "f37a60bfdb30": {
     "en": "EarnApp's help centre says installing it in Docker containers, virtual machines, hosting services or home servers is strictly prohibited, which is how CashPilot runs it.",
-    "text": "El centro de ayuda de EarnApp dice que está estrictamente prohibido instalarlo en contenedores Docker, máquinas virtuales, servicios de alojamiento o servidores domésticos, que es justo como lo ejecuta CashPilotClub."
+    "text": "El centro de ayuda de EarnApp dice que está estrictamente prohibido instalarlo en contenedores Docker, máquinas virtuales, servicios de alojamiento o servidores domésticos, que es justo como lo ejecuta CashPilot Club."
   },
   "a800fa42ea79": {
     "en": "The same help article says an account found running that way is terminated without notice and its pending payments are cancelled.",

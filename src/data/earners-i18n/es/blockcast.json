@@ -5,7 +5,7 @@
   },
   "90939cf8addf": {
     "en": "Blockcast BEACON is an outbound-only telemetry and reachability node for the Blockcast broadcast CDN network. It earns points only — Blockcast's docs state that earning and tracking rewards are coming soon and no token has launched. CashPilot lists BEACON only (never RELAY, which requires a stake and inbound ports 53, 80, 443, and 2268 that break the LAN fence). CashPilot does not deploy Blockcast directly because its official Docker Compose stack mounts /var/run/docker.sock as root to spawn sibling containers, which conflicts with CashPilot's socket-proxy security baseline.",
-    "text": "Blockcast BEACON es un nodo de telemetría y alcanzabilidad solo de salida para la red CDN de difusión de Blockcast. Solo gana puntos: la documentación de Blockcast indica que la obtención y el seguimiento de recompensas llegarán pronto y que todavía no se ha lanzado ningún token. CashPilotClub solo incluye BEACON (nunca RELAY, que exige un depósito en staking y abrir los puertos de entrada 53, 80, 443 y 2268, lo que rompe el aislamiento de la LAN). CashPilotClub no despliega Blockcast directamente porque su stack oficial de Docker Compose monta /var/run/docker.sock como root para lanzar contenedores hermanos, lo que choca con la base de seguridad de CashPilotClub basada en un proxy del socket."
+    "text": "Blockcast BEACON es un nodo de telemetría y alcanzabilidad solo de salida para la red CDN de difusión de Blockcast. Solo gana puntos: la documentación de Blockcast indica que la obtención y el seguimiento de recompensas llegarán pronto y que todavía no se ha lanzado ningún token. CashPilot Club solo incluye BEACON (nunca RELAY, que exige un depósito en staking y abrir los puertos de entrada 53, 80, 443 y 2268, lo que rompe el aislamiento de la LAN). CashPilot Club no despliega Blockcast directamente porque su stack oficial de Docker Compose monta /var/run/docker.sock como root para lanzar contenedores hermanos, lo que choca con la base de seguridad de CashPilot Club basada en un proxy del socket."
   },
   "b4d93bb03f41": {
     "en": "Network reachability and CDN telemetry signals (BEACON mode only).",
@@ -21,7 +21,7 @@
   },
   "7ddb7b883bf9": {
     "en": "Low in BEACON-only mode (outbound-only, no inbound ports). RELAY mode opens ports 53, 80, 443, and 2268 and serves CDN traffic, so CashPilot refuses it.",
-    "text": "Bajo en el modo solo BEACON (solo de salida, sin puertos de entrada). El modo RELAY abre los puertos 53, 80, 443 y 2268 y sirve tráfico de CDN, por lo que CashPilotClub lo rechaza."
+    "text": "Bajo en el modo solo BEACON (solo de salida, sin puertos de entrada). El modo RELAY abre los puertos 53, 80, 443 y 2268 y sirve tráfico de CDN, por lo que CashPilot Club lo rechaza."
   },
   "51c8a4248e24": {
     "en": "Register each BEACON in app.blockcast.network using the Hardware ID and Challenge Key printed by `blockcastd init`. Points start after 24 hours online.",
@@ -37,7 +37,7 @@
   },
   "695e731cfe82": {
     "en": "BEACON only (outbound-only, no inbound ports; NEVER enable RELAY mode). Self-managed via Blockcast/beacon-docker-compose because blockcastd mounts /var/run/docker.sock as root to launch beacond and control-proxy, which conflicts with CashPilot's unprivileged container baseline. Requires a one-time browser registration with the Hardware ID and Challenge Key from `blockcastd init`.",
-    "text": "Solo BEACON (solo de salida, sin puertos de entrada; no actives NUNCA el modo RELAY). Autogestionado mediante Blockcast/beacon-docker-compose, porque blockcastd monta /var/run/docker.sock como root para lanzar beacond y control-proxy, lo que choca con la base de contenedores sin privilegios de CashPilotClub. Requiere un registro único en el navegador con el ID de hardware (Hardware ID) y la clave de desafío (Challenge Key) que da `blockcastd init`."
+    "text": "Solo BEACON (solo de salida, sin puertos de entrada; no actives NUNCA el modo RELAY). Autogestionado mediante Blockcast/beacon-docker-compose, porque blockcastd monta /var/run/docker.sock como root para lanzar beacond y control-proxy, lo que choca con la base de contenedores sin privilegios de CashPilot Club. Requiere un registro único en el navegador con el ID de hardware (Hardware ID) y la clave de desafío (Challenge Key) que da `blockcastd init`."
   },
   "72e4c2cc9d27": {
     "en": "The BEACON documentation lists rewards as coming soon and gives no cash-out method or schedule.",
