@@ -393,7 +393,7 @@
       "type": "Tệp zip",
       "arch": "Apple silicon (M1 trở lên) hoặc Intel.",
       "minimum": "Cần macOS 12 Monterey trở lên.",
-      "requires": "Được ký bằng Apple Developer ID của tác giả và được Apple công chứng. Giải nén rồi mở cashpilot-desktop.app.",
+      "requires": "Được ký bằng Apple Developer ID của tác giả và được Apple công chứng. Giải nén, chuyển cashpilot-desktop.app vào thư mục Ứng dụng (Applications) rồi mở từ đó.",
       "verify": "Trong Terminal:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "CashPilotClub Desktop cho Linux",
       "button": "Tải cho Linux",
       "type": "Tệp nén tar.gz",
-      "arch": "x86_64 (hầu hết máy tính) hoặc Arm64.",
+      "arch": "Không chắc cần tệp nào? Chạy <code>uname -m</code> trong terminal. Nếu hiện <code>x86_64</code> (hầu hết máy tính), hãy tải tệp x86_64. Nếu hiện <code>aarch64</code>, hãy tải tệp Arm64.",
       "minimum": "Cần glibc 2.34 trở lên: Ubuntu 22.04, Debian 12 hoặc mới hơn.",
       "requires": "Cần GTK 3 và WebKitGTK 4.1. Giải nén tệp rồi chạy CashPilotClub Desktop.",
       "server": "Đang dựng máy chủ hoặc Raspberry Pi? <a href=\"{dockerUrl}\">Hãy dùng Docker</a>.",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Ứng dụng máy tính",
         "text": "CashPilotClub trong một cửa sổ trên máy tính của bạn. Ứng dụng chạy các dịch vụ trên chính máy đó và hiển thị bảng điều khiển.",
-        "skills": "Không cần",
+        "skills": "Cài Docker nếu chưa có. Trên Linux, việc này cần biết dùng terminal cơ bản.",
         "tools": "Một máy tính Windows, Mac hoặc Linux luôn bật"
       },
       "server": {

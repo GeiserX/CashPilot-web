@@ -393,7 +393,7 @@
       "type": "Fichier zip",
       "arch": "Apple silicon (M1 et plus récents) ou Intel.",
       "minimum": "Nécessite macOS 12 Monterey ou plus récent.",
-      "requires": "Signée avec l'Apple Developer ID de l'auteur et notarisée par Apple. Décompressez-la et ouvrez cashpilot-desktop.app.",
+      "requires": "Signée avec l'Apple Developer ID de l'auteur et notarisée par Apple. Décompressez-la, déplacez cashpilot-desktop.app dans le dossier Applications et ouvrez-la depuis ce dossier.",
       "verify": "Dans le Terminal :"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "CashPilotClub Desktop pour Linux",
       "button": "Télécharger pour Linux",
       "type": "Archive tar.gz",
-      "arch": "x86_64 (la plupart des PC) ou Arm64.",
+      "arch": "Vous ne savez pas quel fichier choisir ? Lancez <code>uname -m</code> dans un terminal. S'il affiche <code>x86_64</code> (la plupart des PC), prenez le fichier x86_64. S'il affiche <code>aarch64</code>, prenez le fichier Arm64.",
       "minimum": "Nécessite glibc 2.34 ou plus récent : Ubuntu 22.04, Debian 12 ou plus récent.",
       "requires": "Nécessite GTK 3 et WebKitGTK 4.1. Extrayez l'archive et lancez CashPilotClub Desktop.",
       "server": "Vous installez un serveur ou un Raspberry Pi ? <a href=\"{dockerUrl}\">Utilisez Docker</a>.",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Application de bureau",
         "text": "CashPilotClub dans une fenêtre sur votre ordinateur. Elle fait tourner les services sur cet ordinateur et affiche le tableau de bord.",
-        "skills": "Aucune",
+        "skills": "Installer Docker s'il manque. Sous Linux, cela demande les bases du terminal.",
         "tools": "Un ordinateur Windows, Mac ou Linux qui reste allumé"
       },
       "server": {

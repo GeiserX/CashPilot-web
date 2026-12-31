@@ -393,7 +393,7 @@
       "type": "File zip",
       "arch": "Apple silicon (M1 dan yang lebih baru) atau Intel.",
       "minimum": "Butuh macOS 12 Monterey atau yang lebih baru.",
-      "requires": "Ditandatangani dengan Apple Developer ID milik penulis dan dinotarisasi oleh Apple. Ekstrak lalu buka cashpilot-desktop.app.",
+      "requires": "Ditandatangani dengan Apple Developer ID milik penulis dan dinotarisasi oleh Apple. Ekstrak, pindahkan cashpilot-desktop.app ke folder Aplikasi, lalu buka dari sana.",
       "verify": "Di Terminal:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "CashPilotClub Desktop untuk Linux",
       "button": "Unduh untuk Linux",
       "type": "Arsip tar.gz",
-      "arch": "x86_64 (sebagian besar PC) atau Arm64.",
+      "arch": "Tidak yakin file mana yang Anda butuhkan? Jalankan <code>uname -m</code> di terminal. Jika muncul <code>x86_64</code> (sebagian besar PC), ambil file x86_64. Jika muncul <code>aarch64</code>, ambil file Arm64.",
       "minimum": "Butuh glibc 2.34 atau yang lebih baru: Ubuntu 22.04, Debian 12, atau yang lebih baru.",
       "requires": "Butuh GTK 3 dan WebKitGTK 4.1. Ekstrak arsipnya lalu jalankan CashPilotClub Desktop.",
       "server": "Menyiapkan server atau Raspberry Pi? <a href=\"{dockerUrl}\">Gunakan Docker</a>.",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Aplikasi desktop",
         "text": "CashPilotClub dalam satu jendela di komputer Anda. Aplikasi ini menjalankan layanan di komputer tersebut dan menampilkan dasbor.",
-        "skills": "Tidak ada",
+        "skills": "Memasang Docker jika belum ada. Di Linux, ini memerlukan dasar-dasar memakai terminal.",
         "tools": "Komputer Windows, Mac, atau Linux yang selalu menyala"
       },
       "server": {

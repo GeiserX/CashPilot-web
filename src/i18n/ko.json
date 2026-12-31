@@ -393,7 +393,7 @@
       "type": "Zip 파일",
       "arch": "Apple 실리콘 (M1 이상) 또는 Intel.",
       "minimum": "macOS 12 Monterey 이상이 필요합니다.",
-      "requires": "작성자의 Apple Developer ID로 서명되었고 Apple의 공증을 받았습니다. 압축을 풀고 cashpilot-desktop.app을 여세요.",
+      "requires": "작성자의 Apple Developer ID로 서명되었고 Apple의 공증을 받았습니다. 압축을 풀고 cashpilot-desktop.app을 응용 프로그램 폴더로 옮긴 다음 거기에서 여세요.",
       "verify": "터미널에서:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "Linux용 CashPilotClub Desktop",
       "button": "Linux용 다운로드",
       "type": "tar.gz 압축 파일",
-      "arch": "x86_64 (대부분의 PC) 또는 Arm64.",
+      "arch": "어떤 파일이 필요한지 모르겠나요? 터미널에서 <code>uname -m</code> 명령을 실행하세요. <code>x86_64</code>(대부분의 PC)가 나오면 x86_64 파일을, <code>aarch64</code>가 나오면 Arm64 파일을 받으세요.",
       "minimum": "glibc 2.34 이상이 필요합니다: Ubuntu 22.04, Debian 12 또는 그 이후 버전.",
       "requires": "GTK 3과 WebKitGTK 4.1이 필요합니다. 압축을 풀고 CashPilotClub Desktop을 실행하세요.",
       "server": "서버나 Raspberry Pi에 설치하나요? <a href=\"{dockerUrl}\">Docker를 사용하세요</a>.",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "데스크톱 앱",
         "text": "컴퓨터의 창에서 실행되는 CashPilotClub입니다. 그 컴퓨터에서 서비스를 실행하고 대시보드를 보여 줍니다.",
-        "skills": "없음",
+        "skills": "Docker가 없으면 설치하기. Linux에서는 기본적인 터미널 사용이 필요합니다.",
         "tools": "계속 켜 두는 Windows, Mac 또는 Linux 컴퓨터"
       },
       "server": {

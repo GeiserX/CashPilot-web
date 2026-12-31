@@ -393,7 +393,7 @@
       "type": "Zip-архив",
       "arch": "Apple silicon (M1 и новее) или Intel.",
       "minimum": "Нужна macOS 12 Monterey или новее.",
-      "requires": "Подписано Apple Developer ID автора и заверено Apple. Распакуйте архив и откройте cashpilot-desktop.app.",
+      "requires": "Подписано Apple Developer ID автора и заверено Apple. Распакуйте архив, переместите cashpilot-desktop.app в папку «Программы» и откройте приложение оттуда.",
       "verify": "В Терминале:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "CashPilotClub Desktop для Linux",
       "button": "Скачать для Linux",
       "type": "Архив tar.gz",
-      "arch": "x86_64 (большинство ПК) или Arm64.",
+      "arch": "Не знаете, какой файл нужен? Выполните <code>uname -m</code> в терминале. Если выводится <code>x86_64</code> (большинство ПК), берите файл x86_64. Если выводится <code>aarch64</code>, берите файл Arm64.",
       "minimum": "Нужна glibc 2.34 или новее: Ubuntu 22.04, Debian 12 или новее.",
       "requires": "Нужны GTK 3 и WebKitGTK 4.1. Распакуйте архив и запустите CashPilotClub Desktop.",
       "server": "Настраиваете сервер или Raspberry Pi? <a href=\"{dockerUrl}\">Используйте Docker</a>.",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Приложение для компьютера",
         "text": "CashPilotClub в окне на вашем компьютере. Оно запускает сервисы на этом компьютере и показывает панель.",
-        "skills": "Никаких",
+        "skills": "Установить Docker, если его нет. В Linux для этого нужна базовая работа в терминале.",
         "tools": "Компьютер с Windows, macOS или Linux, который всегда включён"
       },
       "server": {

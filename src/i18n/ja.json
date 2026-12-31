@@ -393,7 +393,7 @@
       "type": "Zip ファイル",
       "arch": "Apple シリコン（M1 以降）または Intel。",
       "minimum": "macOS 12 Monterey 以降が必要です。",
-      "requires": "作者の Apple Developer ID で署名され、Apple の公証を受けています。解凍して cashpilot-desktop.app を開いてください。",
+      "requires": "作者の Apple Developer ID で署名され、Apple の公証を受けています。解凍して cashpilot-desktop.app を「アプリケーション」フォルダに移動し、そこから開いてください。",
       "verify": "ターミナルで："
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "Linux 版 CashPilotClub Desktop",
       "button": "Linux 版をダウンロード",
       "type": "tar.gz アーカイブ",
-      "arch": "x86_64（ほとんどのパソコン）または Arm64。",
+      "arch": "どのファイルが必要かわからない場合は、ターミナルで <code>uname -m</code> を実行してください。<code>x86_64</code> と表示されたら（ほとんどのパソコン）x86_64 のファイル、<code>aarch64</code> と表示されたら Arm64 のファイルを選んでください。",
       "minimum": "glibc 2.34 以降が必要です：Ubuntu 22.04、Debian 12 またはそれ以降。",
       "requires": "GTK 3 と WebKitGTK 4.1 が必要です。アーカイブを展開して CashPilotClub Desktop を実行してください。",
       "server": "サーバーや Raspberry Pi にセットアップしますか？<a href=\"{dockerUrl}\">Docker を使ってください</a>。",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "デスクトップアプリ",
         "text": "パソコンのウィンドウで動く CashPilotClub です。そのパソコンでサービスを動かし、ダッシュボードを表示します。",
-        "skills": "なし",
+        "skills": "Docker がなければインストールする。Linux ではターミナルの基本操作が必要です。",
         "tools": "常時稼働している Windows、Mac、Linux のパソコン"
       },
       "server": {

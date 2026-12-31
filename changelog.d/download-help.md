@@ -1,0 +1,1 @@
+- Fix the download page help found when new visitors walked it: the Linux panel says how to choose between the x86_64 and Arm64 files, the desktop app card says that it needs Docker, the Mac panel says to move the app to the Applications folder, the footer opens the download page, and the earner pages name the Desktop version that has the Secure VM.
