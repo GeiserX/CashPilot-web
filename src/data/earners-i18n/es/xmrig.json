@@ -5,7 +5,7 @@
   },
   "a578c826aa2d": {
     "en": "Mine Monero with your CPU. CashPilot runs XMRig, and your chosen pool pays Monero to your public payout address. XMRig uses 1% of hashing time to support its developers. Electricity can cost more than the XMR you earn.",
-    "text": "Mina Monero con tu CPU. CashPilotClub ejecuta XMRig, y el pool que elijas paga Monero a tu dirección de cobro pública. XMRig dedica el 1 % del tiempo de hash a apoyar a sus desarrolladores. La electricidad puede costar más que los XMR que ganes."
+    "text": "Mina Monero con tu CPU. CashPilot Club ejecuta XMRig, y el pool que elijas paga Monero a tu dirección de cobro pública. XMRig dedica el 1 % del tiempo de hash a apoyar a sus desarrolladores. La electricidad puede costar más que los XMR que ganes."
   },
   "b04a12f6483e": {
     "en": "compute",
@@ -77,7 +77,7 @@
   },
   "b916d4207e0b": {
     "en": "CashPilot can run the miner on an owned machine. Check hosting terms before using a VPS.",
-    "text": "CashPilotClub puede ejecutar el minero en una máquina propia. Revisa las condiciones del alojamiento antes de usar un VPS."
+    "text": "CashPilot Club puede ejecutar el minero en una máquina propia. Revisa las condiciones del alojamiento antes de usar un VPS."
   },
   "971114fe3b62": {
     "en": "The miner submits shares to pools over outbound connections.",

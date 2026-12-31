@@ -3,9 +3,9 @@
     "en": "Mine Ethereum Classic on an NVIDIA GPU and get account credit in Bitcoin",
     "text": "Mina Ethereum Classic en una GPU NVIDIA y recibe saldo en Bitcoin en tu cuenta"
   },
-  "070fc48a5838": {
-    "en": "Mine Ethereum Classic (ETC) with SRBMiner-Multi on one NVIDIA GPU with at least 5 GB of memory. Kryptex converts the rewards to Bitcoin and keeps the balance in your account until you request a withdrawal. Kryptex says ETC mining needs ASICs and calls GPU mining of ETC useless. CashPilotClub has not yet tested the email login with SRBMiner-Multi on this pool.",
-    "text": "Mina Ethereum Classic (ETC) con SRBMiner-Multi en una GPU NVIDIA con al menos 5 GB de memoria. Kryptex convierte las recompensas a Bitcoin y guarda el saldo en tu cuenta hasta que solicitas un retiro. Kryptex dice que la minería de ETC necesita ASIC y considera inútil minar ETC con GPU. CashPilotClub aún no ha probado el inicio de sesión por correo con SRBMiner-Multi en este pool."
+  "98deb6355ad2": {
+    "en": "Mine Ethereum Classic (ETC) with SRBMiner-Multi on one NVIDIA GPU with at least 5 GB of memory. Kryptex converts the rewards to Bitcoin and keeps the balance in your account until you request a withdrawal. Kryptex says ETC mining needs ASICs and calls GPU mining of ETC useless. CashPilot Club has not yet tested the email login with SRBMiner-Multi on this pool.",
+    "text": "Mina Ethereum Classic (ETC) con SRBMiner-Multi en una GPU NVIDIA con al menos 5 GB de memoria. Kryptex convierte las recompensas a Bitcoin y guarda el saldo en tu cuenta hasta que solicitas un retiro. Kryptex dice que la minería de ETC necesita ASIC y considera inútil minar ETC con GPU. CashPilot Club aún no ha probado el inicio de sesión por correo con SRBMiner-Multi en este pool."
   },
   "b04a12f6483e": {
     "en": "compute",
@@ -103,9 +103,9 @@
     "en": "Kryptex opened its mining pools for direct access in August 2022.",
     "text": "Kryptex abrió sus pools de minería al acceso directo en agosto de 2022."
   },
-  "6ae2dc47359e": {
-    "en": "Kryptex's ETC payout address sent 1.13015325 ETC to a pool miner on 2026-12-07 (https://etc.blockscout.com/tx/0x089be5d4a772bdab67d6b1e3e0035c54aae7dd3baf890d23654c5d24e8a11e7d), and that miner's pool page lists confirmed payouts every four hours up to 2026-12-09. That shows wallet payouts in ETC only. We found no verifiable report of a Bitcoin withdrawal from account mining of ETC, the mode CashPilotClub runs, and no payout of our own.",
-    "text": "La dirección de pagos ETC de Kryptex envió 1,13015325 ETC a un minero del pool el 2026-12-07 (https://etc.blockscout.com/tx/0x089be5d4a772bdab67d6b1e3e0035c54aae7dd3baf890d23654c5d24e8a11e7d), y la página de ese minero en el pool muestra pagos confirmados cada cuatro horas hasta el 2026-12-09. Eso demuestra pagos a wallet solo en ETC. No encontramos ningún informe verificable de una retirada en Bitcoin desde la minería de ETC con cuenta, el modo que ejecuta CashPilotClub, ni ningún pago propio."
+  "79ac7844ab81": {
+    "en": "Kryptex's ETC payout address sent 1.13015325 ETC to a pool miner on 2026-12-07 (https://etc.blockscout.com/tx/0x089be5d4a772bdab67d6b1e3e0035c54aae7dd3baf890d23654c5d24e8a11e7d), and that miner's pool page lists confirmed payouts every four hours up to 2026-12-09. That shows wallet payouts in ETC only. We found no verifiable report of a Bitcoin withdrawal from account mining of ETC, the mode CashPilot Club runs, and no payout of our own.",
+    "text": "La dirección de pagos ETC de Kryptex envió 1,13015325 ETC a un minero del pool el 2026-12-07 (https://etc.blockscout.com/tx/0x089be5d4a772bdab67d6b1e3e0035c54aae7dd3baf890d23654c5d24e8a11e7d), y la página de ese minero en el pool muestra pagos confirmados cada cuatro horas hasta el 2026-12-09. Eso demuestra pagos a wallet solo en ETC. No encontramos ningún informe verificable de una retirada en Bitcoin desde la minería de ETC con cuenta, el modo que ejecuta CashPilot Club, ni ningún pago propio."
   },
   "d443a4d16f43": {
     "en": "Kryptex holds a BTC balance and charges fees that vary by withdrawal method. Kryptex keeps 1% of rewards as its pool fee, and the miner keeps 0.65% of hashing time.",
@@ -115,9 +115,9 @@
     "en": "The terms give six months before Kryptex can suspend an inactive account.",
     "text": "Las condiciones dan seis meses antes de que Kryptex pueda suspender una cuenta inactiva."
   },
-  "9de25ad2437d": {
-    "en": "The Kryptex terms say nothing about virtual machines, servers or containers. CashPilotClub runs the miner on an owned machine. Check hosting terms before using a VPS.",
-    "text": "Las condiciones de Kryptex no dicen nada de máquinas virtuales, servidores ni contenedores. CashPilotClub ejecuta el minero en una máquina propia. Revisa las condiciones del alojamiento antes de usar un VPS."
+  "d14ee04c25a9": {
+    "en": "The Kryptex terms say nothing about virtual machines, servers or containers. CashPilot Club runs the miner on an owned machine. Check hosting terms before using a VPS.",
+    "text": "Las condiciones de Kryptex no dicen nada de máquinas virtuales, servidores ni contenedores. CashPilot Club ejecuta el minero en una máquina propia. Revisa las condiciones del alojamiento antes de usar un VPS."
   },
   "7a90f01b1927": {
     "en": "Kryptex documents the TLS endpoint where SRBMiner-Multi submits Ethereum Classic shares.",

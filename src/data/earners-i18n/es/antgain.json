@@ -43,9 +43,9 @@
     "en": "AntGain accepts hosting and datacenter addresses. It labels them Hosting, and the label can change which earning rules apply. AntGain does not publish the rates.",
     "text": "AntGain acepta direcciones de hosting y de centros de datos. Las etiqueta como Hosting, y la etiqueta puede cambiar qué reglas de ganancia se aplican. AntGain no publica las tarifas."
   },
-  "a3250d152c3b": {
-    "en": "Copy the API key from Account Settings in the AntGain dashboard. Each box needs its own volume: AntGain says never to copy a node's data or Docker volume to another active device. CashPilotClub sets ANTGAIN_DOCKER_AUTO_UPDATE to 0, so the container does not replace the pinned client when it starts. AntGain can still update the running client.",
-    "text": "Copia la clave API desde Account Settings en el panel de AntGain. Cada equipo necesita su propio volumen: AntGain dice que nunca copies los datos de un nodo ni su volumen de Docker a otro dispositivo activo. CashPilotClub pone ANTGAIN_DOCKER_AUTO_UPDATE a 0, así que el contenedor no sustituye el cliente fijado al arrancar. AntGain puede seguir actualizando el cliente en marcha."
+  "227b2843fbd5": {
+    "en": "Copy the API key from Account Settings in the AntGain dashboard. Each box needs its own volume: AntGain says never to copy a node's data or Docker volume to another active device. CashPilot Club sets ANTGAIN_DOCKER_AUTO_UPDATE to 0, so the container does not replace the pinned client when it starts. AntGain can still update the running client.",
+    "text": "Copia la clave API desde Account Settings en el panel de AntGain. Cada equipo necesita su propio volumen: AntGain dice que nunca copies los datos de un nodo ni su volumen de Docker a otro dispositivo activo. CashPilot Club pone ANTGAIN_DOCKER_AUTO_UPDATE a 0, así que el contenedor no sustituye el cliente fijado al arrancar. AntGain puede seguir actualizando el cliente en marcha."
   },
   "8be83c841f22": {
     "en": "AntGain names no company, address or jurisdiction in its terms, privacy policy, About or Contact pages. The only contacts are a support form and an email address.",
@@ -135,8 +135,8 @@
     "en": "Update the client at start",
     "text": "Actualizar el cliente al arrancar"
   },
-  "268a96979c09": {
-    "en": "Leave at 0. In CashPilotClub the start-up update cannot write the client (the container has no write override as root), so 1 only logs a failed update. AntGain can still update the running client.",
-    "text": "Déjalo en 0. En CashPilotClub, la actualización al arrancar no puede escribir el cliente (el contenedor no tiene permiso para escribir como root), así que 1 solo registra una actualización fallida. AntGain puede seguir actualizando el cliente en marcha."
+  "9d7751e56a54": {
+    "en": "Leave at 0. In CashPilot Club the start-up update cannot write the client (the container has no write override as root), so 1 only logs a failed update. AntGain can still update the running client.",
+    "text": "Déjalo en 0. En CashPilot Club, la actualización al arrancar no puede escribir el cliente (el contenedor no tiene permiso para escribir como root), así que 1 solo registra una actualización fallida. AntGain puede seguir actualizando el cliente en marcha."
   }
 }

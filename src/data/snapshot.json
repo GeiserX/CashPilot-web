@@ -203,7 +203,7 @@
             "label": "Update the client at start",
             "required": false,
             "secret": false,
-            "description": "Leave at 0. In CashPilotClub the start-up update cannot write the client (the container has no write override as root), so 1 only logs a failed update. AntGain can still update the running client.",
+            "description": "Leave at 0. In CashPilot Club the start-up update cannot write the client (the container has no write override as root), so 1 only logs a failed update. AntGain can still update the running client.",
             "default": "0"
           }
         ],
@@ -225,7 +225,7 @@
         ],
         "devices": [],
         "gpuVendor": null,
-        "setup": "Copy the API key from Account Settings in the AntGain dashboard. Each box needs its own volume: AntGain says never to copy a node's data or Docker volume to another active device. CashPilotClub sets ANTGAIN_DOCKER_AUTO_UPDATE to 0, so the container does not replace the pinned client when it starts. AntGain can still update the running client.",
+        "setup": "Copy the API key from Account Settings in the AntGain dashboard. Each box needs its own volume: AntGain says never to copy a node's data or Docker volume to another active device. CashPilot Club sets ANTGAIN_DOCKER_AUTO_UPDATE to 0, so the container does not replace the pinned client when it starts. AntGain can still update the running client.",
         "account": true,
         "program": true,
         "devicesPerAccount": null,
@@ -4728,7 +4728,7 @@
         "windows"
       ],
       "detail": {
-        "description": "Mine Ethereum Classic (ETC) with SRBMiner-Multi on one NVIDIA GPU with at least 5 GB of memory. Kryptex converts the rewards to Bitcoin and keeps the balance in your account until you request a withdrawal. Kryptex says ETC mining needs ASICs and calls GPU mining of ETC useless. CashPilotClub has not yet tested the email login with SRBMiner-Multi on this pool.",
+        "description": "Mine Ethereum Classic (ETC) with SRBMiner-Multi on one NVIDIA GPU with at least 5 GB of memory. Kryptex converts the rewards to Bitcoin and keeps the balance in your account until you request a withdrawal. Kryptex says ETC mining needs ASICs and calls GPU mining of ETC useless. CashPilot Club has not yet tested the email login with SRBMiner-Multi on this pool.",
         "image": "drumsergio/cashpilot-srbminer-multi:3.9.0-r1@sha256:a1aee5f41abc7d748827cd6e27540564c6930a74c44f954844840ece4a91c059",
         "imageOfficial": true,
         "imagePlatforms": [
@@ -4799,10 +4799,10 @@
             "longevity": "good"
           },
           "notes": {
-            "payout_record": "Kryptex's ETC payout address sent 1.13015325 ETC to a pool miner on 2026-12-07 (https://etc.blockscout.com/tx/0x089be5d4a772bdab67d6b1e3e0035c54aae7dd3baf890d23654c5d24e8a11e7d), and that miner's pool page lists confirmed payouts every four hours up to 2026-12-09. That shows wallet payouts in ETC only. We found no verifiable report of a Bitcoin withdrawal from account mining of ETC, the mode CashPilotClub runs, and no payout of our own.",
+            "payout_record": "Kryptex's ETC payout address sent 1.13015325 ETC to a pool miner on 2026-12-07 (https://etc.blockscout.com/tx/0x089be5d4a772bdab67d6b1e3e0035c54aae7dd3baf890d23654c5d24e8a11e7d), and that miner's pool page lists confirmed payouts every four hours up to 2026-12-09. That shows wallet payouts in ETC only. We found no verifiable report of a Bitcoin withdrawal from account mining of ETC, the mode CashPilot Club runs, and no payout of our own.",
             "payout_terms": "Kryptex holds a BTC balance and charges fees that vary by withdrawal method. Kryptex keeps 1% of rewards as its pool fee, and the miner keeps 0.65% of hashing time.",
             "account_safety": "The terms give six months before Kryptex can suspend an inactive account.",
-            "terms_fit": "The Kryptex terms say nothing about virtual machines, servers or containers. CashPilotClub runs the miner on an owned machine. Check hosting terms before using a VPS.",
+            "terms_fit": "The Kryptex terms say nothing about virtual machines, servers or containers. CashPilot Club runs the miner on an owned machine. Check hosting terms before using a VPS.",
             "traffic_transparency": "Kryptex documents the TLS endpoint where SRBMiner-Multi submits Ethereum Classic shares.",
             "privacy": "The miner is closed source. Kryptex sees the account email, worker name and IP address.",
             "identity_checks": "A direct wallet payout does not require a Kryptex account. Account withdrawals use email confirmation.",
@@ -9552,7 +9552,7 @@
             "label": "Wallet seed phrase",
             "required": true,
             "secret": true,
-            "description": "BIP-39 seed phrase that controls the host's Siacoin wallet. CashPilotClub creates it when you deploy and shows it once; an older client asks for it here instead, and you can make one with `docker run --rm ghcr.io/siafoundation/hostd seed`. Back it up -- it is the ONLY way to reach the earnings",
+            "description": "BIP-39 seed phrase that controls the host's Siacoin wallet. CashPilot Club creates it when you deploy and shows it once; an older client asks for it here instead, and you can make one with `docker run --rm ghcr.io/siafoundation/hostd seed`. Back it up -- it is the ONLY way to reach the earnings",
             "default": null
           },
           {
@@ -11490,7 +11490,7 @@
         "ios"
       ],
       "detail": {
-        "description": "App-store reviewers report payouts, and we have yet to receive one ourselves. Trees App pays for the internet bandwidth your device shares while its app runs. Its help centre gives $0.10 per GB shared on a desktop. Trees Research Inc. sells that bandwidth to its affiliate Proxidize Ltd, which resells it for market research, price comparison and search-results monitoring, and it funds tree planting from qualifying sharing. There is no Docker image and no Linux client, so CashPilotClub cannot deploy it: you install the Windows, macOS or Android app yourself. Only one device per network (IP address) earns. Payouts go through Tremendous from $5, to PayPal, Cash App, Venmo, prepaid cards, gift cards or, in some regions, a bank account.",
+        "description": "App-store reviewers report payouts, and we have yet to receive one ourselves. Trees App pays for the internet bandwidth your device shares while its app runs. Its help centre gives $0.10 per GB shared on a desktop. Trees Research Inc. sells that bandwidth to its affiliate Proxidize Ltd, which resells it for market research, price comparison and search-results monitoring, and it funds tree planting from qualifying sharing. There is no Docker image and no Linux client, so CashPilot Club cannot deploy it: you install the Windows, macOS or Android app yourself. Only one device per network (IP address) earns. Payouts go through Tremendous from $5, to PayPal, Cash App, Venmo, prepaid cards, gift cards or, in some regions, a bank account.",
         "image": null,
         "imageOfficial": true,
         "imagePlatforms": [],
@@ -11543,7 +11543,7 @@
             "payout_record": "We read the Google Play and App Store listings and searched Reddit, Trustpilot, AppBrain and review sites. More than ten Google Play reviewers between July and December 2026 say they cashed out. Three describe a problem with a cash-out (one cancelled, one held in review for over a week, one missing until support fixed it), which is rare next to the reports of payouts. We have no payout of our own. Reddit and Trustpilot did not load.",
             "payout_terms": "A $5 minimum and PayPal through Tremendous, but the processing fee is not fixed and the first cash-out waits for a manual review.",
             "account_safety": "The terms let Trees App withhold, reverse or forfeit rewards for invalid activity or breaches. We found no pattern of bans at cash-out.",
-            "terms_fit": "CashPilotClub does not run Trees App. There is no Docker image and no Linux client, so you install its own Windows, macOS or Android app. The terms name virtual machines and emulators among banned means to misrepresent a device, and only one device per IP earns.",
+            "terms_fit": "CashPilot Club does not run Trees App. There is no Docker image and no Linux client, so you install its own Windows, macOS or Android app. The terms name virtual machines and emulators among banned means to misrepresent a device, and only one device per IP earns.",
             "traffic_transparency": "Names the buyer, Proxidize Ltd, and its uses, and says customers are verified, but not how.",
             "privacy": "Closed-source app. It collects device identifiers and the MAC address, and passes your IP to Proxidize.",
             "identity_checks": "Sign-in by email code, Google or Apple. The terms reserve identity and tax checks for payouts.",

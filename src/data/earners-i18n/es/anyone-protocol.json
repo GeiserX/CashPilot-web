@@ -5,7 +5,7 @@
   },
   "224facda1bca": {
     "en": "Anyone Protocol (formerly ATOR) is a decentralized onion-routing privacy network. Node operators run relay nodes and earn ANYONE tokens for bandwidth contributed. Think \"incentivized Tor.\" CashPilot runs it from its own image, built from the project's signed Debian package, for amd64 and arm64. Configuration is file-based via an anonrc file mounted into the container (Nickname, ContactInfo, ORPort, etc.). A relay earns nothing until 100 ANYONE is locked for it for at least 180 days, and rewards are claimed by signing in your wallet. The relay also lists your public IP in the network's relay directory, which may hurt the IP reputation residential bandwidth apps pay for.",
-    "text": "Anyone Protocol (antes ATOR) es una red de privacidad descentralizada de enrutamiento cebolla. Los operadores de nodos ejecutan nodos relay y ganan tokens ANYONE por el ancho de banda que aportan. Es, en la práctica, «Tor con incentivos». CashPilotClub lo ejecuta desde su propia imagen, construida a partir del paquete Debian firmado del proyecto, para amd64 y arm64. La configuración se hace con un archivo anonrc montado en el contenedor (Nickname, ContactInfo, ORPort, etc.). Un relay no gana nada hasta que se bloquean 100 ANYONE para él durante al menos 180 días, y las recompensas se reclaman firmando en tu cartera. El relay también publica tu IP pública en el directorio de relays de la red, lo que puede perjudicar la reputación de IP por la que pagan los servicios de ancho de banda residencial."
+    "text": "Anyone Protocol (antes ATOR) es una red de privacidad descentralizada de enrutamiento cebolla. Los operadores de nodos ejecutan nodos relay y ganan tokens ANYONE por el ancho de banda que aportan. Es, en la práctica, «Tor con incentivos». CashPilot Club lo ejecuta desde su propia imagen, construida a partir del paquete Debian firmado del proyecto, para amd64 y arm64. La configuración se hace con un archivo anonrc montado en el contenedor (Nickname, ContactInfo, ORPort, etc.). Un relay no gana nada hasta que se bloquean 100 ANYONE para él durante al menos 180 días, y las recompensas se reclaman firmando en tu cartera. El relay también publica tu IP pública en el directorio de relays de la red, lo que puede perjudicar la reputación de IP por la que pagan los servicios de ancho de banda residencial."
   },
   "87745f627646": {
     "en": "Bandwidth, as a relay in the Anyone network (a Tor fork).",
@@ -25,7 +25,7 @@
   },
   "291f7428f6a2": {
     "en": "There is no account to sign up for, so there is nothing to limit per account. To earn you still need an Ethereum wallet with 100 ANYONE locked for each relay for at least 180 days, and CashPilot needs the relay fingerprints to read the rewards. The project does not publish a per-IP relay limit, and the catalog does not declare one.",
-    "text": "No hay ninguna cuenta que crear, así que no hay nada que limitar por cuenta. Para ganar sigues necesitando una cartera de Ethereum con 100 ANYONE bloqueados por cada relay durante al menos 180 días, y CashPilotClub necesita las huellas (fingerprints) de los relays para leer las recompensas. El proyecto no publica un límite de relays por IP y el catálogo no declara ninguno."
+    "text": "No hay ninguna cuenta que crear, así que no hay nada que limitar por cuenta. Para ganar sigues necesitando una cartera de Ethereum con 100 ANYONE bloqueados por cada relay durante al menos 180 días, y CashPilot Club necesita las huellas (fingerprints) de los relays para leer las recompensas. El proyecto no publica un límite de relays por IP y el catálogo no declara ninguno."
   },
   "75743e03bad2": {
     "en": "Epoch-based",
@@ -65,7 +65,7 @@
   },
   "2e36c9093df6": {
     "en": "CashPilot builds its own image from Anyone's published relay software, which needs no account.",
-    "text": "CashPilotClub construye su propia imagen a partir del software de relay publicado por Anyone, que no necesita cuenta."
+    "text": "CashPilot Club construye su propia imagen a partir del software de relay publicado por Anyone, que no necesita cuenta."
   },
   "01c79e657711": {
     "en": "The terms name the Foundation for Anyone as the operator.",
@@ -85,7 +85,7 @@
   },
   "13f9ed7231b3": {
     "en": "CashPilot builds its own image from published relay software",
-    "text": "CashPilotClub construye su propia imagen a partir del software de relay publicado"
+    "text": "CashPilot Club construye su propia imagen a partir del software de relay publicado"
   },
   "7e87226874b2": {
     "en": "Relays other people's traffic unvetted, exits draw abuse",

@@ -5,7 +5,7 @@
   },
   "9b4fc5d37830": {
     "en": "OCEAN is a Bitcoin mining pool with no account: your miner logs in with your Bitcoin address as its username, and the pool pays that address. CashPilot does not run a miner here. It reads the unpaid balance OCEAN holds for your address, so you see what your ASIC (a Bitaxe, an Antminer) has earned next to your other income. The unpaid balance is earned but not received: OCEAN pays it on-chain once it passes the payout threshold.",
-    "text": "OCEAN es un pool de minería de Bitcoin sin cuenta: tu minero inicia sesión con tu dirección de Bitcoin como nombre de usuario, y el pool paga a esa dirección. Aquí CashPilotClub no ejecuta ningún minero. Lee el saldo pendiente de pago que OCEAN guarda para tu dirección, para que veas lo que ha ganado tu ASIC (un Bitaxe, un Antminer) junto al resto de tus ingresos. El saldo pendiente está ganado pero no recibido: OCEAN lo paga en la cadena cuando supera el umbral de cobro."
+    "text": "OCEAN es un pool de minería de Bitcoin sin cuenta: tu minero inicia sesión con tu dirección de Bitcoin como nombre de usuario, y el pool paga a esa dirección. Aquí CashPilot Club no ejecuta ningún minero. Lee el saldo pendiente de pago que OCEAN guarda para tu dirección, para que veas lo que ha ganado tu ASIC (un Bitaxe, un Antminer) junto al resto de tus ingresos. El saldo pendiente está ganado pero no recibido: OCEAN lo paga en la cadena cuando supera el umbral de cobro."
   },
   "b04a12f6483e": {
     "en": "compute",
@@ -89,7 +89,7 @@
   },
   "57c2c14f3a38": {
     "en": "CashPilot reads OCEAN balances. You run the miner yourself.",
-    "text": "CashPilotClub lee los saldos de OCEAN. El minero lo ejecutas tú."
+    "text": "CashPilot Club lee los saldos de OCEAN. El minero lo ejecutas tú."
   },
   "a913c7ef706b": {
     "en": "OCEAN lists prohibited uses in its terms and documents how it accepts and counts work.",

@@ -5,7 +5,7 @@
   },
   "9153eb8d00f9": {
     "en": "SupportXMR is a Monero mining pool with no account: your miner logs in with your Monero address as its username, and the pool pays that address. CashPilot does not run a miner here. It reads the balance SupportXMR holds for your address, so you see what your CPU miner has earned next to your other income. The balance is earned but not received: the pool pays it once it passes your payout threshold.",
-    "text": "SupportXMR es un pool de minería de Monero sin cuenta: tu minero inicia sesión con tu dirección de Monero como nombre de usuario, y el pool paga a esa dirección. Aquí CashPilotClub no ejecuta ningún minero. Lee el saldo que SupportXMR guarda para tu dirección, para que veas lo que ha ganado tu minero de CPU junto al resto de tus ingresos. El saldo está ganado pero no recibido: el pool lo paga cuando supera tu umbral de cobro."
+    "text": "SupportXMR es un pool de minería de Monero sin cuenta: tu minero inicia sesión con tu dirección de Monero como nombre de usuario, y el pool paga a esa dirección. Aquí CashPilot Club no ejecuta ningún minero. Lee el saldo que SupportXMR guarda para tu dirección, para que veas lo que ha ganado tu minero de CPU junto al resto de tus ingresos. El saldo está ganado pero no recibido: el pool lo paga cuando supera tu umbral de cobro."
   },
   "b04a12f6483e": {
     "en": "compute",
@@ -69,7 +69,7 @@
   },
   "807019718e99": {
     "en": "CashPilot tracks the pool balance. You run the miner yourself.",
-    "text": "CashPilotClub sigue el saldo del pool. El minero lo ejecutas tú."
+    "text": "CashPilot Club sigue el saldo del pool. El minero lo ejecutas tú."
   },
   "8d3b690eb43c": {
     "en": "The pool uses miners’ work to mine Monero and allocates resulting payouts to contributors.",

@@ -5,7 +5,7 @@
   },
   "673d2e589690": {
     "en": "Track the unpaid Kaspa balance HeroMiners holds for your public payout address. Run your own Kaspa miner and point it at the pool. CashPilot reads the pool balance and asks you to confirm payouts when the balance drops.",
-    "text": "Haz seguimiento del saldo no pagado de Kaspa que HeroMiners guarda para tu dirección pública de cobro. Ejecuta tu propio minero de Kaspa y apúntalo al pool. CashPilotClub lee el saldo del pool y te pide que confirmes los cobros cuando el saldo baja."
+    "text": "Haz seguimiento del saldo no pagado de Kaspa que HeroMiners guarda para tu dirección pública de cobro. Ejecuta tu propio minero de Kaspa y apúntalo al pool. CashPilot Club lee el saldo del pool y te pide que confirmes los cobros cuando el saldo baja."
   },
   "b04a12f6483e": {
     "en": "compute",
@@ -73,7 +73,7 @@
   },
   "96c7961017be": {
     "en": "You run the miner and CashPilot tracks it. The pool documents conditions for using rented GPU fleets.",
-    "text": "Tú ejecutas el minero y CashPilotClub lo sigue. El pool documenta condiciones para usar flotas de GPU alquiladas."
+    "text": "Tú ejecutas el minero y CashPilot Club lo sigue. El pool documenta condiciones para usar flotas de GPU alquiladas."
   },
   "81fc4b9c7ff5": {
     "en": "HeroMiners describes how its mining pool uses and verifies work. Its terms set rules against pool hopping and botnet mining.",

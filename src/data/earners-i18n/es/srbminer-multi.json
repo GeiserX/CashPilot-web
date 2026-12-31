@@ -5,7 +5,7 @@
   },
   "a32202ef76d4": {
     "en": "Mine Pearl, Zano or Ravencoin with one NVIDIA GPU. CashPilot downloads the official SRBMiner-Multi release at first start and checks its SHA-256. Your chosen pool pays your public payout address. SRBMiner-Multi keeps 2% of hashing time on Pearl and 0.85% on the other two. Electricity can cost more than the coins you earn.",
-    "text": "Mina Pearl, Zano o Ravencoin con una GPU NVIDIA. CashPilotClub descarga la versión oficial de SRBMiner-Multi en el primer arranque y comprueba su SHA-256. El pool que elijas paga a tu dirección de cobro pública. SRBMiner-Multi se queda con el 2 % del tiempo de hash en Pearl y con el 0,85 % en las otras dos. La electricidad puede costar más que las monedas que ganes."
+    "text": "Mina Pearl, Zano o Ravencoin con una GPU NVIDIA. CashPilot Club descarga la versión oficial de SRBMiner-Multi en el primer arranque y comprueba su SHA-256. El pool que elijas paga a tu dirección de cobro pública. SRBMiner-Multi se queda con el 2 % del tiempo de hash en Pearl y con el 0,85 % en las otras dos. La electricidad puede costar más que las monedas que ganes."
   },
   "b04a12f6483e": {
     "en": "compute",
@@ -85,7 +85,7 @@
   },
   "514055ea49d4": {
     "en": "CashPilot runs the upstream miner release in its own container. The miner licence leaves container use unaddressed.",
-    "text": "CashPilotClub ejecuta la versión original del minero en su propio contenedor. La licencia del minero no trata el uso de contenedores."
+    "text": "CashPilot Club ejecuta la versión original del minero en su propio contenedor. La licencia del minero no trata el uso de contenedores."
   },
   "b35e797a36e9": {
     "en": "The miner submits work to the pool over an outbound connection.",
