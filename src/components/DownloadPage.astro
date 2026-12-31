@@ -273,7 +273,7 @@ const checksumFiles: Record<string, string[]> = {
               </div>
               <p class="limits" set:html={t("download.desktopLimits", limits)} />
               <ul class="reqs">
-                <li>{t("download.linux.arch")}</li>
+                <li set:html={t("download.linux.arch")} />
                 <li>{t("download.linux.minimum")}</li>
                 <li>{t("download.linux.requires")}</li>
                 <li>{t("download.runtime")}</li>

@@ -393,7 +393,7 @@
       "type": "ไฟล์ zip",
       "arch": "Apple silicon (M1 ขึ้นไป) หรือ Intel",
       "minimum": "ต้องใช้ macOS 12 Monterey ขึ้นไป",
-      "requires": "ลงนามด้วย Apple Developer ID ของผู้พัฒนาและผ่านการรับรองจาก Apple แตกไฟล์แล้วเปิด cashpilot-desktop.app",
+      "requires": "ลงนามด้วย Apple Developer ID ของผู้พัฒนาและผ่านการรับรองจาก Apple แตกไฟล์ ย้าย cashpilot-desktop.app ไปไว้ในโฟลเดอร์แอปพลิเคชัน (Applications) แล้วเปิดจากที่นั่น",
       "verify": "ใน Terminal:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "CashPilotClub Desktop สำหรับ Linux",
       "button": "ดาวน์โหลดสำหรับ Linux",
       "type": "ไฟล์บีบอัด tar.gz",
-      "arch": "x86_64 (พีซีส่วนใหญ่) หรือ Arm64",
+      "arch": "ไม่แน่ใจว่าต้องใช้ไฟล์ไหนใช่ไหม? รัน <code>uname -m</code> ในเทอร์มินัล ถ้าขึ้นว่า <code>x86_64</code> (พีซีส่วนใหญ่) ให้เลือกไฟล์ x86_64 ถ้าขึ้นว่า <code>aarch64</code> ให้เลือกไฟล์ Arm64",
       "minimum": "ต้องใช้ glibc 2.34 ขึ้นไป: Ubuntu 22.04, Debian 12 หรือใหม่กว่า",
       "requires": "ต้องใช้ GTK 3 และ WebKitGTK 4.1 แตกไฟล์แล้วรัน CashPilotClub Desktop",
       "server": "กำลังตั้งเซิร์ฟเวอร์หรือ Raspberry Pi ใช่ไหม? <a href=\"{dockerUrl}\">ใช้ Docker</a>",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "แอปเดสก์ท็อป",
         "text": "CashPilotClub ในหน้าต่างบนคอมพิวเตอร์ของคุณ รันบริการบนคอมพิวเตอร์เครื่องนั้นและแสดงแดชบอร์ด",
-        "skills": "ไม่ต้องมี",
+        "skills": "ติดตั้ง Docker หรือ Podman ถ้ายังไม่มีทั้งคู่ บน Linux ต้องใช้เทอร์มินัลขั้นพื้นฐานเป็น",
         "tools": "คอมพิวเตอร์ Windows, Mac หรือ Linux ที่เปิดไว้ตลอด"
       },
       "server": {

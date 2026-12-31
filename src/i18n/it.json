@@ -393,7 +393,7 @@
       "type": "File zip",
       "arch": "Apple silicon (M1 e successivi) o Intel.",
       "minimum": "Richiede macOS 12 Monterey o successivo.",
-      "requires": "Firmata con l'Apple Developer ID dell'autore e notarizzata da Apple. Decomprimila e apri cashpilot-desktop.app.",
+      "requires": "Firmata con l'Apple Developer ID dell'autore e notarizzata da Apple. Decomprimila, sposta cashpilot-desktop.app nella cartella Applicazioni e aprila da lì.",
       "verify": "Nel Terminale:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "CashPilotClub Desktop per Linux",
       "button": "Scarica per Linux",
       "type": "Archivio tar.gz",
-      "arch": "x86_64 (la maggior parte dei PC) o Arm64.",
+      "arch": "Non sai quale file ti serve? Esegui <code>uname -m</code> in un terminale. Se compare <code>x86_64</code> (la maggior parte dei PC), scarica il file x86_64. Se compare <code>aarch64</code>, scarica il file Arm64.",
       "minimum": "Richiede glibc 2.34 o successivo: Ubuntu 22.04, Debian 12 o successivi.",
       "requires": "Richiede GTK 3 e WebKitGTK 4.1. Estrai l'archivio ed esegui CashPilotClub Desktop.",
       "server": "Stai configurando un server o un Raspberry Pi? <a href=\"{dockerUrl}\">Usa Docker</a>.",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "App desktop",
         "text": "CashPilotClub in una finestra sul tuo computer. Esegue i servizi su quel computer e mostra la dashboard.",
-        "skills": "Nessuna",
+        "skills": "Installare Docker o Podman se mancano entrambi. Su Linux richiede un uso di base del terminale.",
         "tools": "Un computer Windows, Mac o Linux che resta acceso"
       },
       "server": {

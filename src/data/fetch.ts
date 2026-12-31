@@ -64,8 +64,7 @@ export interface RatingRules {
 
 /**
  * Where CashPilot Desktop's Secure VM may run a service, read from the Desktop
- * repo (catalog-overlay/append and internal/linuxvm/allow/allow.go). The site
- * only shows it; it never decides it.
+ * repo (catalog-overlay/append). The site only shows it; it never decides it.
  */
 export interface SecureVm {
   linux: boolean;
@@ -284,29 +283,39 @@ export async function fetchCollectors(): Promise<string[]> {
   return slugs;
 }
 
-/** Secure VM placement from CashPilot Desktop: its catalog overlay (macOS, Windows, refused) and its Linux allowlist. */
-export async function fetchSecureVm(): Promise<Record<string, SecureVm>> {
+/** The last Desktop version with a Secure VM. The earner pages name it (page.fact.secureVm). */
+export const SECURE_VM_TAG = "v2.3.0";
+
+/** The Secure VM fields of Desktop's catalog overlay at one ref. That version runs no Secure VM on Linux. */
+async function secureVmAt(ref: string): Promise<Record<string, SecureVm>> {
   const repo = REPOS.desktop;
-  const tree = await gh(`repos/${OWNER}/${repo}/git/trees/main?recursive=1`);
+  const tree = await gh(`repos/${OWNER}/${repo}/git/trees/${ref}?recursive=1`);
   const paths: string[] = tree.tree
     .map((t: any) => t.path as string)
     .filter((p: string) => /^catalog-overlay\/append\/[^_/][^/]*\/[^/]+\.ya?ml$/.test(p));
   const out: Record<string, SecureVm> = {};
-  const entry = (slug: string) => (out[slug] ??= { linux: false, macos: false, windows: false, refused: null });
   await pool(paths, 6, async (p) => {
-    const guest = (parseYaml(await raw(repo, "main", p)) as any)?.guest;
+    const guest = (parseYaml(await raw(repo, ref, p)) as any)?.guest;
     if (!guest || typeof guest !== "object") return;
-    const slug = p.split("/").pop()!.replace(/\.ya?ml$/, "");
-    const e = entry(slug);
-    if (guest.macos) e.macos = true;
-    if (guest.windows) e.windows = true;
-    if (typeof guest.refused === "string") e.refused = guest.refused;
+    out[p.split("/").pop()!.replace(/\.ya?ml$/, "")] = {
+      linux: false,
+      macos: Boolean(guest.macos),
+      windows: Boolean(guest.windows),
+      refused: typeof guest.refused === "string" ? guest.refused : null,
+    };
   });
-  const allow = await raw(repo, "main", "internal/linuxvm/allow/allow.go");
-  const body = allow.match(/var Slugs = \[\]string\{([^}]*)\}/)?.[1];
-  if (!body) throw new Error("var Slugs not found in CashPilot-Desktop internal/linuxvm/allow/allow.go");
-  for (const m of body.matchAll(/"([a-z0-9-]+)"/g)) entry(m[1]!).linux = true;
+  if (!Object.keys(out).length) throw new Error(`no Secure VM entries in ${repo} at ${ref}`);
   return out;
+}
+
+/**
+ * Where the Secure VM of SECURE_VM_TAG may run a service. A refusal added to
+ * the catalog after that release wins: the provider's terms bind there too.
+ */
+export async function fetchSecureVm(): Promise<Record<string, SecureVm>> {
+  const [released, current] = await Promise.all([secureVmAt(SECURE_VM_TAG), secureVmAt("main")]);
+  for (const [slug, v] of Object.entries(current)) if (v.refused) released[slug] = v;
+  return released;
 }
 
 /**

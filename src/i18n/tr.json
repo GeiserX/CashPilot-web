@@ -393,7 +393,7 @@
       "type": "Zip dosyası",
       "arch": "Apple silicon (M1 ve sonrası) veya Intel.",
       "minimum": "macOS 12 Monterey veya daha yenisi gerekir.",
-      "requires": "Yazarın Apple Developer ID'siyle imzalandı ve Apple tarafından onaylandı. Arşivi açın ve cashpilot-desktop.app'i başlatın.",
+      "requires": "Yazarın Apple Developer ID'siyle imzalandı ve Apple tarafından onaylandı. Arşivi açın, cashpilot-desktop.app'i Uygulamalar klasörüne taşıyın ve oradan başlatın.",
       "verify": "Terminal'de:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "Linux için CashPilotClub Desktop",
       "button": "Linux için indir",
       "type": "tar.gz arşivi",
-      "arch": "x86_64 (çoğu bilgisayar) veya Arm64.",
+      "arch": "Hangi dosyaya ihtiyacınız olduğundan emin değil misiniz? Bir terminalde <code>uname -m</code> komutunu çalıştırın. <code>x86_64</code> yazıyorsa (çoğu bilgisayar) x86_64 dosyasını, <code>aarch64</code> yazıyorsa Arm64 dosyasını indirin.",
       "minimum": "glibc 2.34 veya daha yenisi gerekir: Ubuntu 22.04, Debian 12 ya da daha yenisi.",
       "requires": "GTK 3 ve WebKitGTK 4.1 gerekir. Arşivi açın ve CashPilotClub Desktop'ı çalıştırın.",
       "server": "Bir sunucu veya Raspberry Pi mi kuruyorsunuz? <a href=\"{dockerUrl}\">Docker kullanın</a>.",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Masaüstü uygulaması",
         "text": "Bilgisayarınızda bir pencerede CashPilotClub. Hizmetleri o bilgisayarda çalıştırır ve paneli gösterir.",
-        "skills": "Gerekmez",
+        "skills": "Docker da Podman da yoksa birini kurmak. Linux'ta bunun için temel terminal kullanımı gerekir.",
         "tools": "Sürekli açık kalan bir Windows, Mac veya Linux bilgisayar"
       },
       "server": {

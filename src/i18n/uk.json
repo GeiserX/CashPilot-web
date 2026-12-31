@@ -393,7 +393,7 @@
       "type": "Zip-архів",
       "arch": "Apple silicon (M1 і новіші) або Intel.",
       "minimum": "Потрібна macOS 12 Monterey або новіша.",
-      "requires": "Підписано Apple Developer ID автора та засвідчено Apple. Розпакуйте архів і відкрийте cashpilot-desktop.app.",
+      "requires": "Підписано Apple Developer ID автора та засвідчено Apple. Розпакуйте архів, перемістіть cashpilot-desktop.app до папки «Програми» і відкрийте застосунок звідти.",
       "verify": "У Терміналі:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "CashPilotClub Desktop для Linux",
       "button": "Завантажити для Linux",
       "type": "Архів tar.gz",
-      "arch": "x86_64 (більшість ПК) або Arm64.",
+      "arch": "Не знаєте, який файл потрібен? Виконайте <code>uname -m</code> у терміналі. Якщо виводиться <code>x86_64</code> (більшість ПК), беріть файл x86_64. Якщо виводиться <code>aarch64</code>, беріть файл Arm64.",
       "minimum": "Потрібна glibc 2.34 або новіша: Ubuntu 22.04, Debian 12 чи новіші.",
       "requires": "Потрібні GTK 3 і WebKitGTK 4.1. Розпакуйте архів і запустіть CashPilotClub Desktop.",
       "server": "Налаштовуєте сервер чи Raspberry Pi? <a href=\"{dockerUrl}\">Використовуйте Docker</a>.",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Застосунок для комп'ютера",
         "text": "CashPilotClub у вікні на вашому комп'ютері. Він запускає сервіси на цьому комп'ютері й показує панель.",
-        "skills": "Жодних",
+        "skills": "Установити Docker або Podman, якщо немає ні того, ні іншого. У Linux для цього потрібна базова робота в терміналі.",
         "tools": "Комп'ютер із Windows, macOS чи Linux, що завжди ввімкнений"
       },
       "server": {

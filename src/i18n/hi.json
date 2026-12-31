@@ -393,7 +393,7 @@
       "type": "Zip फ़ाइल",
       "arch": "Apple silicon (M1 और नए) या Intel।",
       "minimum": "macOS 12 Monterey या नया चाहिए।",
-      "requires": "लेखक के Apple Developer ID से साइन किया गया और Apple द्वारा नोटराइज़ किया गया। इसे अनज़िप करें और cashpilot-desktop.app खोलें।",
+      "requires": "लेखक के Apple Developer ID से साइन किया गया और Apple द्वारा नोटराइज़ किया गया। इसे अनज़िप करें, cashpilot-desktop.app को Applications फ़ोल्डर में ले जाएँ और वहीं से खोलें।",
       "verify": "Terminal में:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "Linux के लिए CashPilotClub Desktop",
       "button": "Linux के लिए डाउनलोड करें",
       "type": "tar.gz आर्काइव",
-      "arch": "x86_64 (ज़्यादातर PC) या Arm64।",
+      "arch": "पक्का नहीं कि कौन-सी फ़ाइल चाहिए? टर्मिनल में <code>uname -m</code> चलाएँ। अगर <code>x86_64</code> दिखे (ज़्यादातर PC), तो x86_64 फ़ाइल लें। अगर <code>aarch64</code> दिखे, तो Arm64 फ़ाइल लें।",
       "minimum": "glibc 2.34 या नया चाहिए: Ubuntu 22.04, Debian 12, या नए।",
       "requires": "GTK 3 और WebKitGTK 4.1 चाहिए। आर्काइव निकालें और CashPilotClub Desktop चलाएँ।",
       "server": "सर्वर या Raspberry Pi सेट कर रहे हैं? <a href=\"{dockerUrl}\">Docker इस्तेमाल करें</a>।",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "डेस्कटॉप ऐप",
         "text": "आपके कंप्यूटर पर एक विंडो में CashPilotClub। यह उसी कंप्यूटर पर सेवाएँ चलाता है और डैशबोर्ड दिखाता है।",
-        "skills": "कोई नहीं",
+        "skills": "Docker या Podman में से कोई भी न हो तो एक इंस्टॉल करना। Linux पर इसके लिए टर्मिनल का बुनियादी इस्तेमाल आना चाहिए।",
         "tools": "Windows, Mac या Linux कंप्यूटर जो चालू रहता हो"
       },
       "server": {

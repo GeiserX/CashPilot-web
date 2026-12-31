@@ -14622,48 +14622,6 @@
       "macos": true,
       "windows": false,
       "refused": null
-    },
-    "earnfm": {
-      "linux": true,
-      "macos": false,
-      "windows": false,
-      "refused": null
-    },
-    "packetstream": {
-      "linux": true,
-      "macos": false,
-      "windows": false,
-      "refused": null
-    },
-    "proxybase": {
-      "linux": true,
-      "macos": false,
-      "windows": false,
-      "refused": null
-    },
-    "proxylite": {
-      "linux": true,
-      "macos": false,
-      "windows": false,
-      "refused": null
-    },
-    "proxyrack": {
-      "linux": true,
-      "macos": false,
-      "windows": false,
-      "refused": null
-    },
-    "repocket": {
-      "linux": true,
-      "macos": false,
-      "windows": false,
-      "refused": null
-    },
-    "traffmonetizer": {
-      "linux": true,
-      "macos": false,
-      "windows": false,
-      "refused": null
     }
   },
   "projectPayouts": [

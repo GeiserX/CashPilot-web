@@ -393,7 +393,7 @@
       "type": "Zip 文件",
       "arch": "Apple 芯片（M1 及更新机型）或 Intel。",
       "minimum": "需要 macOS 12 Monterey 或更高版本。",
-      "requires": "使用作者的 Apple Developer ID 签名，并经 Apple 公证。解压后打开 cashpilot-desktop.app。",
+      "requires": "使用作者的 Apple Developer ID 签名，并经 Apple 公证。解压后将 cashpilot-desktop.app 移到“应用程序”文件夹，再从那里打开。",
       "verify": "在“终端”中："
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "Linux 版 CashPilotClub Desktop",
       "button": "下载 Linux 版",
       "type": "tar.gz 压缩包",
-      "arch": "x86_64（大多数电脑）或 Arm64。",
+      "arch": "不确定需要哪个文件？在终端中运行 <code>uname -m</code>。如果显示 <code>x86_64</code>（大多数电脑），请下载 x86_64 文件；如果显示 <code>aarch64</code>，请下载 Arm64 文件。",
       "minimum": "需要 glibc 2.34 或更高版本：Ubuntu 22.04、Debian 12 或更新版本。",
       "requires": "需要 GTK 3 和 WebKitGTK 4.1。解压后运行 CashPilotClub Desktop。",
       "server": "要部署服务器或 Raspberry Pi？<a href=\"{dockerUrl}\">请使用 Docker</a>。",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "桌面应用",
         "text": "在你电脑的窗口中运行 CashPilotClub。它会在这台电脑上运行服务并显示仪表盘。",
-        "skills": "无",
+        "skills": "如果 Docker 和 Podman 都没有，需要先安装其中一个。在 Linux 上，这需要会基本的终端操作。",
         "tools": "一台一直开着的 Windows、Mac 或 Linux 电脑"
       },
       "server": {

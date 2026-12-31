@@ -393,7 +393,7 @@
       "type": "Plik ZIP",
       "arch": "Apple silicon (M1 i nowsze) lub Intel.",
       "minimum": "Wymaga macOS 12 Monterey lub nowszego.",
-      "requires": "Podpisana identyfikatorem Apple Developer ID autora i poświadczona przez Apple. Rozpakuj ją i otwórz cashpilot-desktop.app.",
+      "requires": "Podpisana identyfikatorem Apple Developer ID autora i poświadczona przez Apple. Rozpakuj ją, przenieś cashpilot-desktop.app do folderu Aplikacje i otwórz stamtąd.",
       "verify": "W Terminalu:"
     },
     "linux": {
@@ -401,7 +401,7 @@
       "title": "CashPilotClub Desktop na Linuksa",
       "button": "Pobierz na Linuksa",
       "type": "Archiwum tar.gz",
-      "arch": "x86_64 (większość komputerów PC) lub Arm64.",
+      "arch": "Nie wiesz, którego pliku potrzebujesz? Uruchom <code>uname -m</code> w terminalu. Jeśli pojawi się <code>x86_64</code> (większość komputerów PC), pobierz plik x86_64. Jeśli pojawi się <code>aarch64</code>, pobierz plik Arm64.",
       "minimum": "Wymaga glibc 2.34 lub nowszej: Ubuntu 22.04, Debian 12 lub nowszy.",
       "requires": "Wymaga GTK 3 i WebKitGTK 4.1. Rozpakuj archiwum i uruchom CashPilotClub Desktop.",
       "server": "Konfigurujesz serwer lub Raspberry Pi? <a href=\"{dockerUrl}\">Użyj Dockera</a>.",
@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Aplikacja na komputer",
         "text": "CashPilotClub w oknie na twoim komputerze. Uruchamia usługi na tym komputerze i pokazuje panel.",
-        "skills": "Brak",
+        "skills": "Instalacja Dockera lub Podmana, jeśli brakuje obu. W Linuksie wymaga to podstaw pracy w terminalu.",
         "tools": "Stale włączony komputer: Windows, Mac lub Linux"
       },
       "server": {
