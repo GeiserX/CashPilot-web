@@ -9,9 +9,12 @@ const mark = await Bun.file("src/assets/mark.svg").text();
 const icon = await Bun.file("public/favicon.svg").text();
 
 // The hero crop: the dashboard working, without the "Needs attention" list.
-const shot = await sharp("src/assets/shots/hero.png")
+const hero = sharp("src/assets/shots/hero.png");
+const { width, height } = await hero.metadata();
+const navHeight = 96;
+const shot = await hero
   // Leave out the old navigation bar so the preview shows one wordmark.
-  .extract({ left: 0, top: 96, width: 2880, height: 1204 })
+  .extract({ left: 0, top: navHeight, width, height: height - navHeight })
   .resize(760)
   .png()
   .toBuffer();
