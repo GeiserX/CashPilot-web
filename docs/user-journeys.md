@@ -9,7 +9,7 @@ The last run was the December 2026 test-as-user run. Round 1 ran on 2026-12-15 a
 - AI agents played the visitors. We call them walkers. Each walker got a persona, a goal in the visitor's own words, a done condition and a budget of 20 actions for each journey. It got no list of steps and no knowledge of the site's code or known issues.
 - A separate scorer read each walk's record and scored each journey. Another agent then verified every candidate finding against the code and the built site. Verified findings got an F-number. Fixers made one local branch for each root cause. A reviewer checked each branch, and a second reviewer re-checked the review fixes.
 - Fresh walkers then walked the same briefs again on the fixed build. The website briefs were byte for byte the round 1 briefs.
-- Each walk ran against a local build of the site and a local copy of the CashPilotClub docs. The public sites were blocked, so links to the public docs went to the local copy. That swap is part of the test setup and does not count against the site.
+- Each walk ran against a local build of the site and a local copy of the CashPilot Club docs. The public sites were blocked, so links to the public docs went to the local copy. That swap is part of the test setup and does not count against the site.
 - Desktop walks used Chromium at 1440 × 900. Phone walks used Chromium with touch emulation at an iPhone size.
 - The "-b" walks used a second model, so that one model's habits do not decide a result.
 - Before round 1, two control walks checked that a walker and the scorer can fail. A planted fault was put into a copy of the site for each one. The desktop control found its fault. The phone control walker went around its fault, so an inspection of its screenshots checked it instead. The phone control walk also noticed F36, F37 and F53. The verifier checked those three again on the site without the planted fault.
@@ -29,11 +29,11 @@ The last run was the December 2026 test-as-user run. Round 1 ran on 2026-12-15 a
 | --- | --- |
 | The website at desktop width | https://cashpilot.club/ |
 | The website at phone width | The same address, on a phone-size touch screen |
-| The CashPilotClub docs, reached from the site | The links that the site gives. The docs come from the CashPilot repo, so fixes to them go there. |
+| The CashPilot Club docs, reached from the site | The links that the site gives. The docs come from the CashPilot repo, so fixes to them go there. |
 
 ## Persona
 
-**New visitor.** Knows nothing about CashPilotClub. A friend mentioned it. Has an Apple-silicon Mac that stays on and a Raspberry Pi 4, and also rents a small VPS. Reads English and Spanish. Downloads nothing and signs up for nothing. Wants to understand the project, find out how to install it on those machines, judge one earner and the risk, and find the manual.
+**New visitor.** Knows nothing about CashPilot Club. A friend mentioned it. Has an Apple-silicon Mac that stays on and a Raspberry Pi 4, and also rents a small VPS. Reads English and Spanish. Downloads nothing and signs up for nothing. Wants to understand the project, find out how to install it on those machines, judge one earner and the risk, and find the manual.
 
 ## Journeys
 
@@ -43,10 +43,10 @@ The goals below are short forms of the briefs. Each journey had a budget of 20 a
 | --- | --- | --- | --- |
 | J1 | What is it, and what's the catch | Learn what it does, what it costs and how the project makes money. | The visitor can say both in two sentences, and whether it costs anything. |
 | J2 | How you would install it | Learn how to install it on the Mac and on the Pi, and what each needs first. | For each machine, the visitor knows the way to install, what it needs and the first file or command. Nothing is downloaded. |
-| J3 | One earner: Honeygain | Learn whether Honeygain works on a home connection, its devices per IP, its minimum payout, whether it still pays, and whether CashPilotClub gets a referral reward. | The visitor has an answer to each of the five questions. |
+| J3 | One earner: Honeygain | Learn whether Honeygain works on a home connection, its devices per IP, its minimum payout, whether it still pays, and whether CashPilot Club gets a referral reward. | The visitor has an answer to each of the five questions. |
 | J4 | See it before you install | See the dashboard with some data in it. | The visitor has seen sample data and can name two things it shows for each machine. |
-| J5 | Is it safe | Find what the site says about a botnet and about a slower internet connection. | The visitor can give the site's short answer to both, and one thing CashPilotClub cannot protect against. |
-| J6 | The full manual | Find the manual, and in it how to remove CashPilotClub completely. | The visitor reached the manual from the site and knows the title of the removal part. |
+| J5 | Is it safe | Find what the site says about a botnet and about a slower internet connection. | The visitor can give the site's short answer to both, and one thing CashPilot Club cannot protect against. |
+| J6 | The full manual | Find the manual, and in it how to remove CashPilot Club completely. | The visitor reached the manual from the site and knows the title of the removal part. |
 | J7 | In Spanish | Read what it is and how to install it in Spanish, then go back to English. | The visitor knows whether that worked in Spanish, which parts stayed in English, and whether English came back. |
 | J8 | What about a VPS | Learn whether a VPS is worth it and which apps accept one. | The visitor knows how many apps accept a VPS, one by name, and what the site says about the rent. |
 
@@ -97,7 +97,7 @@ Severity follows the test-as-user scale:
 
 | Finding | Severity | What the walkers met | Fix | Re-walk |
 | --- | --- | --- | --- | --- |
-| F01 | blocker | Provider Pulse showed "No record" under "Paid CashPilotClub" for every provider, Honeygain too, although the project records Honeygain payments. | Branch `tau/fix-pulse-project-payouts` at `8c762ad`, not landed yet. The payout parser now reads the real record and stops the build on a malformed one. | Gone. Honeygain shows "✓ Received". |
+| F01 | blocker | Provider Pulse showed "No record" under "Paid CashPilot Club" for every provider, Honeygain too, although the project records Honeygain payments. | Branch `tau/fix-pulse-project-payouts` at `8c762ad`, not landed yet. The payout parser now reads the real record and stops the build on a malformed one. | Gone. Honeygain shows "✓ Received". |
 | F07 | major | The Docker card skipped the folder that the linked guide assumes. | Branch `tau/fix-docker-card-folder` at `35acb0f`, not landed yet. The card creates and enters the `cashpilot` folder and checks the compose file against `SHA256SUMS`. `bump-pins` checks that line too. | Gone. Step 1 starts with `mkdir -p cashpilot`. |
 | F25 | minor | The Pi setup said only "Open http://localhost:8080", and the headless access steps were only in the docs. | Branch `tau/fix-pi-headless-address` at `57a914b`, not landed yet. | Gone. Step 3 gives the `ssh -L` tunnel. |
 | F26 | minor | The Pi card assumed Docker and left the Compose version and RAM to the guide. | Branch `tau/fix-pi-docker-prereq` at `d780d04`, not landed yet. | Partly. The card now points to the prerequisites. The minimum versions are still only in the guide. |
@@ -120,8 +120,8 @@ Each fix branch has a test in the repo's own test stack. On `29507b9`, 313 tests
 
 | Finding | Severity | Problem | Who | Status |
 | --- | --- | --- | --- | --- |
-| F23 | minor | The referral wording changes who gets the reward. The home page says "the CashPilotClub project". The Shops text says "I". The Honeygain guide says "the CashPilot maintainer". Both re-walks still saw this. | The owner decides who receives referral rewards. | Open, owner decision. Branch `tau/fix-referral-beneficiary-wording` at `eec03b6`, not landed yet, names the project. It is kept out of `tau/merge-web-test3` until the owner decides. |
-| F08 | major | The Fleet demo shows "Boxes 3" and "Reporting 3" above "Costs are known for 0 of 5 machines". The phone re-walk still saw this. | The owner decides the wording. The screenshot comes from the CashPilotClub dashboard, which counts devices as machines. A fix needs a change in the CashPilot repo, then a new screenshot, crop and alt text here. | `NEEDS-FIX`, owner decision. |
+| F23 | minor | The referral wording changes who gets the reward. The home page says "the CashPilot Club project". The Shops text says "I". The Honeygain guide says "the CashPilot maintainer". Both re-walks still saw this. | The owner decides who receives referral rewards. | Open, owner decision. Branch `tau/fix-referral-beneficiary-wording` at `eec03b6`, not landed yet, names the project. It is kept out of `tau/merge-web-test3` until the owner decides. |
+| F08 | major | The Fleet demo shows "Boxes 3" and "Reporting 3" above "Costs are known for 0 of 5 machines". The phone re-walk still saw this. | The owner decides the wording. The screenshot comes from the CashPilot Club dashboard, which counts devices as machines. A fix needs a change in the CashPilot repo, then a new screenshot, crop and alt text here. | `NEEDS-FIX`, owner decision. |
 
 ### Still open
 
@@ -166,10 +166,10 @@ These are minor or cosmetic. "Verified" means that the verifier confirmed the fi
 
 ## What held
 
-- J1: every walk found what CashPilotClub does, that it has no price, no paid plan and no ads, and that providers may pay the project a referral reward.
+- J1: every walk found what CashPilot Club does, that it has no price, no paid plan and no ads, and that providers may pay the project a referral reward.
 - J3: every walk answered all five Honeygain questions.
 - J4: every walk saw the dashboard sample and named two facts for each machine.
-- J6: every walk reached the manual and the title "Removing CashPilotClub completely".
+- J6: every walk reached the manual and the title "Removing CashPilot Club completely".
 - J7: every walk read the overview and the install page in Spanish and got back to English. In rw-web-desk-a, the language menu worked after Back on the first try.
 - J8: every walk found the 17 services that accept a VPS and the warning that a VPS "can easily earn less than" its rent.
 - The two PacketStream codes are correct. `7xgZ` is the bandwidth-sharing referral. `99j1kcvrrd` is the affiliate link for buyers of proxies (commit `487f4df`). They belong to two different programmes.

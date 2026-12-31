@@ -21,7 +21,7 @@ describe("Provider Pulse: two kinds of evidence", () => {
     const p = dict("en");
     expect(p.table.status).toBe("Payout rating");
     expect(p.status.good).toBe("Payouts arrive");
-    expect(p.table.projectPayout).toBe("Paid CashPilotClub");
+    expect(p.table.projectPayout).toBe("Paid CashPilot Club");
     expect(p.projectPayout.verified).toBe("Received");
     expect(p.projectPayout.unconfirmed).toBe("No dated receipt");
   });

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/images/banner.svg" alt="CashPilotClub: every earner, every box, one view" width="100%">
+  <img src="docs/images/banner.svg" alt="CashPilot Club: every earner, every box, one view" width="100%">
 </p>
 
-<h1 align="center">CashPilotClub website</h1>
+<h1 align="center">CashPilot Club website</h1>
 
 <p align="center">
   <a href="https://github.com/GeiserX/CashPilot-web/actions/workflows/pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/GeiserX/CashPilot-web/pages.yml?style=flat-square&label=deploy" alt="Deploy"></a>
@@ -13,7 +13,7 @@
 
 <p align="center"><strong>Every earner, every box, one view.</strong></p>
 
-The source of https://cashpilot.club, the website of [CashPilotClub](https://github.com/GeiserX/CashPilot), formerly CashPilot. CashPilotClub is a self-hosted dashboard for bandwidth sharing, DePIN, mining, GPU compute and storage earners. It tracks them across servers, desktops and phones, and it can fence these apps off from your home network, so they reach the internet and nothing else. The site has a landing page, downloads for every system, the referral disclosure, and the privacy and disclaimer pages. The site is static with a dark theme. Self-hosted Umami counts visits without cookies.
+The source of https://cashpilot.club, the website of [CashPilot Club](https://github.com/GeiserX/CashPilot), formerly CashPilot. CashPilot Club is a self-hosted dashboard for bandwidth sharing, DePIN, mining, GPU compute and storage earners. It tracks them across servers, desktops and phones, and it can fence these apps off from your home network, so they reach the internet and nothing else. The site has a landing page, downloads for every system, the referral disclosure, and the privacy and disclaimer pages. The site is static with a dark theme. Self-hosted Umami counts visits without cookies.
 
 ## Build
 
@@ -79,12 +79,12 @@ A sibling release workflow can send a `release` repository dispatch (`event_type
 
 - No earnings figure stated as typical.
 - A referral note next to every block of provider links, and every referral link listed on `/referrals/`.
-- No personal data about anyone. Credit "CashPilotClub contributors".
+- No personal data about anyone. Credit "CashPilot Club contributors".
 - Self-hosted Umami counts site visits without cookies. There are no newsletters or tracking pixels.
 
 ## Useful tools & discounts
 
-If you are building or growing a CashPilotClub setup, these tools and discounts pair well with it:
+If you are building or growing a CashPilot Club setup, these tools and discounts pair well with it:
 
 - **[Seeed Studio](https://www.seeedstudio.com/?ref=z9chjIn)** — single-board computers and sensors to run earners at home.
 - **[FreshMiners](https://freshminers.com/?ref=35)** — mining hardware for the mining earners.
@@ -99,5 +99,5 @@ If you are building or growing a CashPilotClub setup, these tools and discounts 
 
 ## License & Trademark
 
-- Code: [GPL-3.0-or-later](LICENSE). CashPilotClub contributors.
+- Code: [GPL-3.0-or-later](LICENSE). CashPilot Club contributors.
 - Name and logo: [TRADEMARK.md](TRADEMARK.md).

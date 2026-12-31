@@ -118,8 +118,8 @@ const article = {
   mainEntityOfPage: url(route),
   ...(reviewed ? { dateModified: reviewed } : {}),
   about: { "@type": "Thing", name: s.name },
-  author: { "@type": "Organization", name: "CashPilotClub contributors", url: repo.web },
-  publisher: { "@type": "Organization", name: "CashPilotClub", url: url("/") },
+  author: { "@type": "Organization", name: "CashPilot Club contributors", url: repo.web },
+  publisher: { "@type": "Organization", name: "CashPilot Club", url: url("/") },
 };
 ---
 <Base t={t} route={route} title={title} description={description} locales={EARNER_LOCALES}>
