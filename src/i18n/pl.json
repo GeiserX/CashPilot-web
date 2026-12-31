@@ -1,12 +1,12 @@
 {
   "meta": {
-    "siteName": "CashPilotClub",
-    "titleSuffix": "CashPilotClub",
-    "ogImageAlt": "CashPilotClub: zaprzęgnij nieużywany sprzęt do pracy. Wszystkie wypłaty w jednym panelu."
+    "siteName": "CashPilot Club",
+    "titleSuffix": "CashPilot Club",
+    "ogImageAlt": "CashPilot Club: zaprzęgnij nieużywany sprzęt do pracy. Wszystkie wypłaty w jednym panelu."
   },
   "nav": {
     "skip": "Przejdź do treści",
-    "home": "Strona główna CashPilotClub",
+    "home": "Strona główna CashPilot Club",
     "docs": "Dokumentacja",
     "github": "GitHub",
     "download": "Pobierz",
@@ -35,13 +35,13 @@
     "more": "Jak działają linki polecające"
   },
   "home": {
-    "title": "CashPilotClub: każda usługa zarobkowa, każda maszyna, jeden widok",
+    "title": "CashPilot Club: każda usługa zarobkowa, każda maszyna, jeden widok",
     "description": "Darmowe oprogramowanie open source, które uruchamia usługi udostępniania łącza, DePIN, kopania kryptowalut, GPU i przestrzeni dyskowej na twoich własnych maszynach i pokazuje wszystkie wypłaty w jednym panelu. Może odgrodzić te aplikacje od twojej sieci domowej, tak by miały dostęp do internetu i do niczego więcej.",
     "hero": {
       "pill": "Darmowe i open source, GPL-3.0",
       "title": "Zaprzęgnij nieużywany sprzęt do pracy.",
       "titleAccent": "Wszystkie wypłaty w jednym panelu.",
-      "lead": "CashPilotClub konfiguruje aplikacje do udostępniania łącza, DePIN, kopania kryptowalut, GPU i przestrzeni dyskowej na komputerach, które już masz, i śledzi, ile płaci ci każda z nich.",
+      "lead": "CashPilot Club konfiguruje aplikacje do udostępniania łącza, DePIN, kopania kryptowalut, GPU i przestrzeni dyskowej na komputerach, które już masz, i śledzi, ile płaci ci każda z nich.",
       "claims": {
         "machines": "Wszystkie twoje maszyny w jednym widoku",
         "fence": "Może odgrodzić aplikacje od twojej sieci domowej",
@@ -49,12 +49,12 @@
       },
       "download": "Pobierz",
       "selfhost": "Własny serwer z Dockerem",
-      "expect": "CashPilotClub ci nie płaci. Płacą dostawcy. Zarobki zależą od twojego kraju, łącza i sprzętu.",
-      "imageAlt": "Panel CashPilotClub: saldo, zarobki z dziś i z tego miesiąca, usługi na każdej maszynie i zarobki dzienne.",
-      "imageAltMobile": "Panel CashPilotClub na telefonie: saldo oraz zarobki z dziś i z tego miesiąca."
+      "expect": "CashPilot Club ci nie płaci. Płacą dostawcy. Zarobki zależą od twojego kraju, łącza i sprzętu.",
+      "imageAlt": "Panel CashPilot Club: saldo, zarobki z dziś i z tego miesiąca, usługi na każdej maszynie i zarobki dzienne.",
+      "imageAltMobile": "Panel CashPilot Club na telefonie: saldo oraz zarobki z dziś i z tego miesiąca."
     },
     "stats": {
-      "label": "CashPilotClub w liczbach",
+      "label": "CashPilot Club w liczbach",
       "stars": "gwiazdki na GitHubie",
       "pulls": "pobrania z Docker Hub",
       "services": "obsługiwane usługi",
@@ -74,16 +74,16 @@
       "lead": "Trzy kroki i żadnego konta u nas.",
       "steps": {
         "install": {
-          "title": "Zainstaluj CashPilotClub",
+          "title": "Zainstaluj CashPilot Club",
           "text": "Użyj aplikacji na komputer. Albo uruchom serwer z Dockerem na serwerze domowym, NAS-ie lub Raspberry Pi."
         },
         "pick": {
           "title": "Wybierz usługi",
-          "text": "Wybierz z katalogu, zarejestruj się u dostawcy i wklej swoje dane logowania. Jeśli usługa ma obraz Dockera, CashPilotClub uruchamia ją w osobnym kontenerze. W pozostałych przypadkach odczytuje twoje saldo."
+          "text": "Wybierz z katalogu, zarejestruj się u dostawcy i wklej swoje dane logowania. Jeśli usługa ma obraz Dockera, CashPilot Club uruchamia ją w osobnym kontenerze. W pozostałych przypadkach odczytuje twoje saldo."
         },
         "watch": {
           "title": "Śledź każdą wypłatę",
-          "text": "CashPilotClub co godzinę odczytuje twoje salda i zapisuje historię. Gdy saldo spadnie, zapyta cię, czy była to wypłata."
+          "text": "CashPilot Club co godzinę odczytuje twoje salda i zapisuje historię. Gdy saldo spadnie, zapyta cię, czy była to wypłata."
         }
       }
     },
@@ -123,9 +123,9 @@
     "tour": {
       "demo": {
         "title": "Przewodnik po pierwszym uruchomieniu",
-        "lead": "Film pokazuje świeżą instalację CashPilotClub z danymi demonstracyjnymi.",
+        "lead": "Film pokazuje świeżą instalację CashPilot Club z danymi demonstracyjnymi.",
         "steps": {
-          "welcome": "Po instalacji otwórz CashPilotClub i uruchom kreator powitalny.",
+          "welcome": "Po instalacji otwórz CashPilot Club i uruchom kreator powitalny.",
           "account": "Utwórz konto właściciela za pomocą jednorazowego tokenu konfiguracji z dzienników serwera.",
           "services": "Otwórz „Dodaj usługi” i wybierz kategorie do skonfigurowania."
         }
@@ -150,12 +150,12 @@
       },
       "desktop": {
         "title": "Aplikacja na komputer",
-        "text": "Pełny panel w oknie w systemie Windows, macOS lub Linux. Aplikacja może też dołączyć do serwera CashPilotClub, który już u ciebie działa.",
-        "alt": "CashPilotClub Desktop na macOS z saldem oraz zarobkami z dziś i z tego miesiąca."
+        "text": "Pełny panel w oknie w systemie Windows, macOS lub Linux. Aplikacja może też dołączyć do serwera CashPilot Club, który już u ciebie działa.",
+        "alt": "CashPilot Club Desktop na macOS z saldem oraz zarobkami z dziś i z tego miesiąca."
       },
       "android": {
         "title": "Aplikacja towarzysząca na Androida",
-        "text": "Śledzi aplikacje zarobkowe na twoim telefonie i zgłasza ich stan do twojego serwera CashPilotClub lub aplikacji na komputer.",
+        "text": "Śledzi aplikacje zarobkowe na twoim telefonie i zgłasza ich stan do twojego serwera CashPilot Club lub aplikacji na komputer.",
         "alt": "Ekran główny aplikacji na Androida: wszystkie sześć aplikacji zarobkowych działa, z ilością danych zużytych przez każdą w ciągu 24 godzin."
       }
     },
@@ -178,26 +178,26 @@
         "title": "Bez konta u nas",
         "text": "Bez rejestracji i bez e-maila. Rejestrujesz się tylko u wybranych przez siebie dostawców."
       },
-      "funding": "Kto za to płaci? Niektóre linki do dostawców to linki polecające. Jeśli zarejestrujesz się przez jeden z nich, dostawca może zapłacić projektowi CashPilotClub nagrodę. Nie pochodzi ona z twoich zarobków."
+      "funding": "Kto za to płaci? Niektóre linki do dostawców to linki polecające. Jeśli zarejestrujesz się przez jeden z nich, dostawca może zapłacić projektowi CashPilot Club nagrodę. Nie pochodzi ona z twoich zarobków."
     },
     "control": {
       "title": "Kontrola zostaje w twoich rękach",
-      "lead": "CashPilotClub działa na twoich maszynach. Widzisz, co robi, i możesz go zatrzymać w każdej chwili.",
+      "lead": "CashPilot Club działa na twoich maszynach. Widzisz, co robi, i możesz go zatrzymać w każdej chwili.",
       "logins": {
         "title": "Twoje dane logowania zostają na twojej maszynie",
-        "text": "CashPilotClub przechowuje je zaszyfrowane we własnej bazie danych. Dane logowania trafiają tylko do usługi, która ich potrzebuje."
+        "text": "CashPilot Club przechowuje je zaszyfrowane we własnej bazie danych. Dane logowania trafiają tylko do usługi, która ich potrzebuje."
       },
       "containers": {
         "title": "Każda usługa we własnym kontenerze",
-        "text": "Każda usługa uruchomiona przez CashPilotClub działa oddzielnie od innych, bez dodatkowych uprawnień i z limitem procesów."
+        "text": "Każda usługa uruchomiona przez CashPilot Club działa oddzielnie od innych, bez dodatkowych uprawnień i z limitem procesów."
       },
       "lan": {
         "title": "Z dala od twojej sieci domowej",
-        "text": "CashPilotClub może odgrodzić uruchamiane przez siebie aplikacje od twojej sieci domowej, tak by miały dostęp do internetu i do niczego więcej. <a href=\"{securityUrl}\">Ochrona sieci domowej</a>."
+        "text": "CashPilot Club może odgrodzić uruchamiane przez siebie aplikacje od twojej sieci domowej, tak by miały dostęp do internetu i do niczego więcej. <a href=\"{securityUrl}\">Ochrona sieci domowej</a>."
       },
       "stop": {
         "title": "Zatrzymaj wszystko w każdej chwili",
-        "text": "Jedno kliknięcie zatrzymuje lub usuwa usługę. <a href=\"{uninstallUrl}\">Poradnik</a> pokazuje, jak całkowicie usunąć CashPilotClub."
+        "text": "Jedno kliknięcie zatrzymuje lub usuwa usługę. <a href=\"{uninstallUrl}\">Poradnik</a> pokazuje, jak całkowicie usunąć CashPilot Club."
       },
       "ratings": "Każdy dostawca dostaje ocenę od A do F na podstawie tych samych dziesięciu pytań, a każda odpowiedź ma link do źródła.",
       "ratingsLink": "Zobacz oceny dostawców"
@@ -245,15 +245,15 @@
       "signup": "Zarejestruj się",
       "signupLabel": "Zarejestruj się: {name} (link polecający)",
       "signupLabelPlain": "Zarejestruj się: {name}",
-      "guideLabel": "Poradnik CashPilotClub: {name}",
+      "guideLabel": "Poradnik CashPilot Club: {name}",
       "all": "Wszystkie usługi w dokumentacji ({count})",
       "referrals": "Wszystkie linki polecające",
       "notStatedNote": "– oznacza, że katalog tego nie podaje."
     },
     "compare": {
-      "title": "CashPilotClub na tle innych",
+      "title": "CashPilot Club na tle innych",
       "lead": "Fakty o innych narzędziach, które uruchamiają kilka z tych usług. Sprawdzone {date}.",
-      "caption": "CashPilotClub i inne narzędzia, funkcja po funkcji",
+      "caption": "CashPilot Club i inne narzędzia, funkcja po funkcji",
       "feature": "Funkcja",
       "rows": {
         "license": "Licencja",
@@ -283,18 +283,18 @@
         "deadCf": "Tak: IPRoyal Pawns i Peer2Profit",
         "cpFence": "Tak, w nowych instalacjach Dockera; zaktualizowane instalacje mogą to włączyć"
       },
-      "security": "W CashPilotClub bezpieczeństwo jest na pierwszym miejscu. Każda aplikacja z katalogu, którą uruchamia, działa z ograniczeniami, z obrazu przypiętego przez digest. W nowych instalacjach Dockera CashPilotClub odgradza te aplikacje od twojej sieci domowej, tak by miały dostęp do internetu i do niczego więcej. <a href=\"{securityUrl}\">Przeczytaj domyślne ustawienia bezpieczeństwa</a>.",
+      "security": "W CashPilot Club bezpieczeństwo jest na pierwszym miejscu. Każda aplikacja z katalogu, którą uruchamia, działa z ograniczeniami, z obrazu przypiętego przez digest. W nowych instalacjach Dockera CashPilot Club odgradza te aplikacje od twojej sieci domowej, tak by miały dostęp do internetu i do niczego więcej. <a href=\"{securityUrl}\">Przeczytaj domyślne ustawienia bezpieczeństwa</a>.",
       "more": "Pełne porównanie ze źródłem dla każdej komórki",
       "igmNote": "income-generator dodał swój Guard w wydaniu 3.0.0-beta.10. <a href=\"{releaseUrl}\">Informacje o wydaniu</a> mówią, że Guard jest domyślnie włączony w nowych obsługiwanych instalacjach, a istniejące instalacje mogą go włączyć.",
-      "maintained": "IPRoyal Pawns zakończył udostępnianie pasma w 2026 roku. Ten wiersz liczy martwe aplikacje, które nadal można wybrać lub skonfigurować w każdym projekcie. CashPilotClub oznacza aplikację jako martwą, gdy jej usługa zostaje zamknięta, i od tej chwili odmawia jej wdrożenia. Strona <a href=\"{discontinuedUrl}\">zakończonych usług</a> wymienia usługi, które przestały działać, i powody.",
-      "fenceNote": "CashPilotClub domyślnie odgradza aplikacje w nowych instalacjach Dockera. Zaktualizowana instalacja zachowuje starą sieć, dopóki nie włączysz izolacji na stronie Flota. Podman nie jest odgradzany."
+      "maintained": "IPRoyal Pawns zakończył udostępnianie pasma w 2026 roku. Ten wiersz liczy martwe aplikacje, które nadal można wybrać lub skonfigurować w każdym projekcie. CashPilot Club oznacza aplikację jako martwą, gdy jej usługa zostaje zamknięta, i od tej chwili odmawia jej wdrożenia. Strona <a href=\"{discontinuedUrl}\">zakończonych usług</a> wymienia usługi, które przestały działać, i powody.",
+      "fenceNote": "CashPilot Club domyślnie odgradza aplikacje w nowych instalacjach Dockera. Zaktualizowana instalacja zachowuje starą sieć, dopóki nie włączysz izolacji na stronie Flota. Podman nie jest odgradzany."
     },
     "faq": {
       "title": "Pytania",
       "items": {
         "slow": {
           "q": "Czy to spowolni mój internet?",
-          "a": "Może. Usługi udostępniania łącza przesyłają ruch innych firm przez twoje łącze, więc zajmują część przepustowości wysyłania i pobierania. CashPilotClub pokazuje zużycie sieci przez każdą maszynę, więc widzisz, co zużywa najwięcej, i możesz to zatrzymać."
+          "a": "Może. Usługi udostępniania łącza przesyłają ruch innych firm przez twoje łącze, więc zajmują część przepustowości wysyłania i pobierania. CashPilot Club pokazuje zużycie sieci przez każdą maszynę, więc widzisz, co zużywa najwięcej, i możesz to zatrzymać."
         },
         "legal": {
           "q": "Czy to legalne?",
@@ -302,7 +302,7 @@
         },
         "safe": {
           "q": "Czy to bezpieczne?",
-          "a": "W usługach udostępniania łącza ruch innych osób korzysta z twojego adresu IP, dlatego najpierw przeczytaj warunki każdego dostawcy. CashPilotClub uruchamia każdą usługę we własnym kontenerze i może odgrodzić ją od twojej sieci domowej, tak by miała dostęp do internetu i do niczego więcej. Zanim zaczniesz, przeczytaj poradnik <a href=\"{securityUrl}\">Ochrona sieci domowej</a>."
+          "a": "W usługach udostępniania łącza ruch innych osób korzysta z twojego adresu IP, dlatego najpierw przeczytaj warunki każdego dostawcy. CashPilot Club uruchamia każdą usługę we własnym kontenerze i może odgrodzić ją od twojej sieci domowej, tak by miała dostęp do internetu i do niczego więcej. Zanim zaczniesz, przeczytaj poradnik <a href=\"{securityUrl}\">Ochrona sieci domowej</a>."
         },
         "earn": {
           "q": "Ile zarobię?",
@@ -310,19 +310,19 @@
         },
         "free": {
           "q": "Dlaczego jest za darmo?",
-          "a": "CashPilotClub to wolne oprogramowanie na licencji GPL-3.0, tworzone przez jego współtwórców. Niektóre linki do dostawców to linki polecające, a nagrody z nich pomagają finansować projekt. <a href=\"{referralsUrl}\">Jak działają linki polecające</a>."
+          "a": "CashPilot Club to wolne oprogramowanie na licencji GPL-3.0, tworzone przez jego współtwórców. Niektóre linki do dostawców to linki polecające, a nagrody z nich pomagają finansować projekt. <a href=\"{referralsUrl}\">Jak działają linki polecające</a>."
         },
         "docker": {
           "q": "Czy potrzebuję Dockera?",
-          "a": "Tak, dla usług uruchamianych przez CashPilotClub, bo działają w kontenerach. Aplikacja na komputer działa z Dockerem lub Podmanem, a jej kreator konfiguracji pomaga zainstalować Dockera. Aplikacja na Androida nie potrzebuje Dockera, ale zgłasza dane do serwera CashPilotClub lub aplikacji na komputer."
+          "a": "Tak, dla usług uruchamianych przez CashPilot Club, bo działają w kontenerach. Aplikacja na komputer działa z Dockerem lub Podmanem, a jej kreator konfiguracji pomaga zainstalować Dockera. Aplikacja na Androida nie potrzebuje Dockera, ale zgłasza dane do serwera CashPilot Club lub aplikacji na komputer."
         },
         "pi": {
           "q": "Czy działa na Raspberry Pi?",
-          "a": "Tak, na Pi 3, 4 lub 5 z systemem 64-bitowym. Większość usług publikuje wersję na ARM, a CashPilotClub przed wdrożeniem sprawdza, czy usługa działa na twoim procesorze. <a href=\"{armUrl}\">Uruchamianie na ARM</a>."
+          "a": "Tak, na Pi 3, 4 lub 5 z systemem 64-bitowym. Większość usług publikuje wersję na ARM, a CashPilot Club przed wdrożeniem sprawdza, czy usługa działa na twoim procesorze. <a href=\"{armUrl}\">Uruchamianie na ARM</a>."
         },
         "data": {
-          "q": "Czy projekt CashPilotClub widzi moje dane logowania lub zarobki?",
-          "a": "Nie. CashPilotClub działa na twoich maszynach i nic nie wysyła do projektu. Twoje dane logowania zostają w twoim własnym CashPilotClub, zaszyfrowane w jego bazie danych. <a href=\"{privacyUrl}\">Prywatność</a>."
+          "q": "Czy projekt CashPilot Club widzi moje dane logowania lub zarobki?",
+          "a": "Nie. CashPilot Club działa na twoich maszynach i nic nie wysyła do projektu. Twoje dane logowania zostają w twoim własnym CashPilot Club, zaszyfrowane w jego bazie danych. <a href=\"{privacyUrl}\">Prywatność</a>."
         }
       }
     },
@@ -335,9 +335,9 @@
     }
   },
   "download": {
-    "title": "Pobierz CashPilotClub",
-    "metaTitle": "Pobierz CashPilotClub na Windows, macOS, Linuksa, Androida i Dockera",
-    "description": "Darmowe pobieranie CashPilotClub na Windows, macOS, Linuksa i Androida oraz serwer w Dockerze na serwery domowe, NAS i Raspberry Pi. Bez zakładania konta.",
+    "title": "Pobierz CashPilot Club",
+    "metaTitle": "Pobierz CashPilot Club na Windows, macOS, Linuksa, Androida i Dockera",
+    "description": "Darmowe pobieranie CashPilot Club na Windows, macOS, Linuksa i Androida oraz serwer w Dockerze na serwery domowe, NAS i Raspberry Pi. Bez zakładania konta.",
     "lead": "Wybierz swój system. Każde pobranie jest darmowe. Bez konta, bez e-maila, bez rejestracji.",
     "pickerLabel": "Wybierz system",
     "detected": "Twój system",
@@ -374,8 +374,8 @@
     "runtime": "Usługi działają w kontenerach. Aplikacja działa z Dockerem lub Podmanem, a jej kreator konfiguracji pomaga zainstalować Dockera, jeśli go brakuje.",
     "desktopLimits": "Używasz Secure VM, poleceń z serwera, usług przez proxy lub kopii zapasowych danych usługi? <a href=\"{limitsUrl}\">Wersja {version} jeszcze ich nie ma</a>. Na razie zostań przy <a href=\"{oldUrl}\">wersji 2.3.0</a>.",
     "windows": {
-      "metaTitle": "Pobierz CashPilotClub na Windows",
-      "title": "CashPilotClub Desktop na Windows",
+      "metaTitle": "Pobierz CashPilot Club na Windows",
+      "title": "CashPilot Club Desktop na Windows",
       "installer": "Pobierz instalator",
       "installerType": "Instalator (.exe)",
       "portable": "Wersja przenośna",
@@ -387,8 +387,8 @@
       "verify": "W PowerShell:"
     },
     "macos": {
-      "metaTitle": "Pobierz CashPilotClub na macOS",
-      "title": "CashPilotClub Desktop na macOS",
+      "metaTitle": "Pobierz CashPilot Club na macOS",
+      "title": "CashPilot Club Desktop na macOS",
       "button": "Pobierz na Maca",
       "type": "Plik ZIP",
       "arch": "Apple silicon (M1 i nowsze) lub Intel.",
@@ -397,23 +397,23 @@
       "verify": "W Terminalu:"
     },
     "linux": {
-      "metaTitle": "Pobierz CashPilotClub na Linuksa",
-      "title": "CashPilotClub Desktop na Linuksa",
+      "metaTitle": "Pobierz CashPilot Club na Linuksa",
+      "title": "CashPilot Club Desktop na Linuksa",
       "button": "Pobierz na Linuksa",
       "type": "Archiwum tar.gz",
       "arch": "Nie wiesz, którego pliku potrzebujesz? Uruchom <code>uname -m</code> w terminalu. Jeśli pojawi się <code>x86_64</code> (większość komputerów PC), pobierz plik x86_64. Jeśli pojawi się <code>aarch64</code>, pobierz plik Arm64.",
       "minimum": "Wymaga glibc 2.34 lub nowszej: Ubuntu 22.04, Debian 12 lub nowszy.",
-      "requires": "Wymaga GTK 3 i WebKitGTK 4.1. Rozpakuj archiwum i uruchom CashPilotClub Desktop.",
+      "requires": "Wymaga GTK 3 i WebKitGTK 4.1. Rozpakuj archiwum i uruchom CashPilot Club Desktop.",
       "server": "Konfigurujesz serwer lub Raspberry Pi? <a href=\"{dockerUrl}\">Użyj Dockera</a>.",
       "verify": "W terminalu:"
     },
     "android": {
-      "metaTitle": "Pobierz CashPilotClub na Androida",
-      "title": "CashPilotClub na Androida",
+      "metaTitle": "Pobierz CashPilot Club na Androida",
+      "title": "CashPilot Club na Androida",
       "button": "Pobierz APK",
       "type": "Plik APK",
       "requires": "Android 8.0 lub nowszy. Telefon poprosi o zgodę na instalowanie aplikacji z przeglądarki.",
-      "what": "Aplikacja na Androida śledzi aplikacje zarobkowe na twoim telefonie i zgłasza ich stan do twojego serwera CashPilotClub lub aplikacji na komputer. Potrzebuje jednego z nich, aby mieć dokąd wysyłać dane.",
+      "what": "Aplikacja na Androida śledzi aplikacje zarobkowe na twoim telefonie i zgłasza ich stan do twojego serwera CashPilot Club lub aplikacji na komputer. Potrzebuje jednego z nich, aby mieć dokąd wysyłać dane.",
       "qr": "Zeskanuj telefonem, aby pobrać APK.",
       "qrAlt": "Kod QR z linkiem do pobrania APK na Androida",
       "stores": "F-Droid: w przygotowaniu.",
@@ -428,11 +428,11 @@
       }
     },
     "docker": {
-      "metaTitle": "Własny serwer CashPilotClub z Dockerem",
-      "title": "Serwer CashPilotClub z Dockerem",
+      "metaTitle": "Własny serwer CashPilot Club z Dockerem",
+      "title": "Serwer CashPilot Club z Dockerem",
       "lead": "Na serwer domowy, NAS, Raspberry Pi lub dowolną maszynę, która jest stale włączona. Panel otwierasz w przeglądarce.",
       "requires": "Wymaga Dockera z Compose, w systemie Linux, macOS lub Windows, amd64 lub arm64.",
-      "step1": "Pobierz plik compose i uruchom CashPilotClub:",
+      "step1": "Pobierz plik compose i uruchom CashPilot Club:",
       "step2": "Wyświetl token konfiguracji:",
       "step3": "Otwórz {url} i wpisz token. Kreator konfiguracji zrobi resztę.",
       "headless": "Na serwerze lub Pi bez ekranu panel nasłuchuje tylko na tej maszynie. Najpierw uruchom {cmd} na własnym komputerze, jak pokazuje <a href=\"{url}\">poradnik</a>. Zastąp {host} swoją nazwą użytkownika SSH i adresem serwera.",
@@ -493,13 +493,13 @@
       "tools": "Potrzebny sprzęt",
       "desktop": {
         "title": "Aplikacja na komputer",
-        "text": "CashPilotClub w oknie na twoim komputerze. Uruchamia usługi na tym komputerze i pokazuje panel.",
+        "text": "CashPilot Club w oknie na twoim komputerze. Uruchamia usługi na tym komputerze i pokazuje panel.",
         "skills": "Instalacja Dockera lub Podmana, jeśli brakuje obu. W Linuksie wymaga to podstaw pracy w terminalu.",
         "tools": "Stale włączony komputer: Windows, Mac lub Linux"
       },
       "server": {
         "title": "Serwer z Dockerem",
-        "text": "CashPilotClub na serwerze domowym, NAS-ie lub Raspberry Pi. Może zarządzać wieloma maszynami z jednego panelu.",
+        "text": "CashPilot Club na serwerze domowym, NAS-ie lub Raspberry Pi. Może zarządzać wieloma maszynami z jednego panelu.",
         "skills": "Podstawy pracy w terminalu",
         "tools": "Stale włączona maszyna z Dockerem"
       },
@@ -507,31 +507,31 @@
         "title": "Aplikacja towarzysząca na Androida",
         "text": "Śledzi aplikacje zarobkowe na twoim telefonie i dodaje telefon do twojego panelu.",
         "skills": "Brak",
-        "tools": "Telefon z Androidem i serwer CashPilotClub lub aplikacja na komputer"
+        "tools": "Telefon z Androidem i serwer CashPilot Club lub aplikacja na komputer"
       }
     },
     "more": {
       "title": "Więcej sposobów połączenia",
       "mcp": {
         "title": "Serwer MCP dla asystentów AI",
-        "text": "Pozwala asystentowi AI odczytać stan i zarobki z twojego CashPilotClub. Wersja {version}, dla systemów Windows, macOS i Linux."
+        "text": "Pozwala asystentowi AI odczytać stan i zarobki z twojego CashPilot Club. Wersja {version}, dla systemów Windows, macOS i Linux."
       },
       "ha": {
         "title": "Integracja z Home Assistant",
-        "text": "Pokazuje twoje zarobki i usługi CashPilotClub w Home Assistant."
+        "text": "Pokazuje twoje zarobki i usługi CashPilot Club w Home Assistant."
       }
     },
     "signingPolicy": "<a href=\"{policyUrl}\">Zasady podpisywania kodu</a> mówią, które kompilacje są podpisane i jak."
   },
   "hardware": {
-    "title": "Sprzęt dla CashPilotClub",
-    "metaTitle": "Sprzęt, na którym działa CashPilotClub",
-    "description": "Na jakim sprzęcie działa CashPilotClub i jego aplikacje zarobkowe oraz jak sprawdzić, czy nowe urządzenie się zwróci.",
+    "title": "Sprzęt dla CashPilot Club",
+    "metaTitle": "Sprzęt, na którym działa CashPilot Club",
+    "description": "Na jakim sprzęcie działa CashPilot Club i jego aplikacje zarobkowe oraz jak sprawdzić, czy nowe urządzenie się zwróci.",
     "lead": "Nie potrzebujesz nowego sprzętu. Maszyna, która i tak jest włączona przez cały dzień, to najtańsze miejsce na aplikacje zarobkowe. Kupuj urządzenie tylko wtedy, gdy liczby się u ciebie zgadzają.",
     "buyAt": "Kup w:",
     "check": {
       "title": "Sprawdź liczby przed zakupem",
-      "p1": "Większość urządzeń nigdy się nie zwraca. CashPilotClub nie obiecuje żadnych zarobków, a nic na tej stronie nie jest typowym wynikiem.",
+      "p1": "Większość urządzeń nigdy się nie zwraca. CashPilot Club nie obiecuje żadnych zarobków, a nic na tej stronie nie jest typowym wynikiem.",
       "p2": "Przed zakupem oszacuj koszt prądu urządzenia. Pomnóż jego pobór z gniazdka w watach przez 730 godzin, podziel przez 1000 i pomnóż przez swoją cenę za kWh. Na przykład urządzenie o poborze 10 W zużywa 7,3 kWh miesięcznie, co przy cenie 0,30 za kWh kosztuje 2,19. Porównaj ten koszt z tym, ile spodziewasz się, że urządzenie zarobi, i traktuj dane o zarobkach podawane przez sprzedawcę jako najlepszy przypadek. Gdy urządzenie już działa, wpisz jego pobór z gniazdka w jego wierszu tabeli Maszyny na stronie Flota. Blok <a href=\"{runningCostsUrl}\">Koszty działania</a> zestawi wtedy ten koszt z tym, ile urządzenie faktycznie zarobiło, i pokaże cenę prądu, przy której wychodzi na zero."
     },
     "items": {
@@ -541,44 +541,44 @@
       },
       "os": {
         "title": "System operacyjny dla serwera domowego",
-        "text": "Unraid to płatny system operacyjny dla serwera domowego lub NAS-a. Uruchamia aplikacje Docker, a CashPilotClub instaluje się na nim z Community Applications. Darmowy Linux, taki jak Debian lub Ubuntu, też uruchomi CashPilotClub z Docker Compose."
+        "text": "Unraid to płatny system operacyjny dla serwera domowego lub NAS-a. Uruchamia aplikacje Docker, a CashPilot Club instaluje się na nim z Community Applications. Darmowy Linux, taki jak Debian lub Ubuntu, też uruchomi CashPilot Club z Docker Compose."
       },
       "pi": {
         "title": "Raspberry Pi i inne płytki ARM",
-        "text": "Mała płytka ARM pobiera mało prądu i uruchamia workera CashPilotClub. Nie każda aplikacja zarobkowa ma obraz dla ARM. Przed zakupem sprawdź <a href=\"{armUrl}\">listę usług na ARM</a>."
+        "text": "Mała płytka ARM pobiera mało prądu i uruchamia workera CashPilot Club. Nie każda aplikacja zarobkowa ma obraz dla ARM. Przed zakupem sprawdź <a href=\"{armUrl}\">listę usług na ARM</a>."
       },
       "minipc": {
         "title": "Mini PC z procesorem x86",
-        "text": "Mały mini PC, na przykład z procesorem Intel N100, uruchamia każdą usługę, którą wdraża CashPilotClub, z wyjątkiem tych, które wymagają GPU. Zmierz jego pobór z gniazdka: zależy on od modelu, zasilacza i dysków."
+        "text": "Mały mini PC, na przykład z procesorem Intel N100, uruchamia każdą usługę, którą wdraża CashPilot Club, z wyjątkiem tych, które wymagają GPU. Zmierz jego pobór z gniazdka: zależy on od modelu, zasilacza i dysków."
       },
       "bitaxe": {
         "title": "Bitaxe i inne małe koparki Bitcoina",
-        "text": "Samodzielne kopanie małą koparką to loteria. Koparka o mocy 1,2 TH/s ma szansę około 1 na 16 000 rocznie na znalezienie bloku. Ta liczba to hashe koparki w ciągu roku podzielone przez hashe potrzebne na jeden blok (trudność × 2³²). Uwzględnia trudność sieci, którą <a href=\"https://mempool.space/mining\">mempool.space</a> pokazywał 27 listopada 2026 (145,09 T). Większość właścicieli nigdy go nie znajduje. Pula wypłaca zamiast tego małe, regularne kwoty. CashPilotClub odczytuje <a href=\"{miningDevicesUrl}\">Bitaxe i inne koparki z AxeOS</a> w twojej sieci."
+        "text": "Samodzielne kopanie małą koparką to loteria. Koparka o mocy 1,2 TH/s ma szansę około 1 na 16 000 rocznie na znalezienie bloku. Ta liczba to hashe koparki w ciągu roku podzielone przez hashe potrzebne na jeden blok (trudność × 2³²). Uwzględnia trudność sieci, którą <a href=\"https://mempool.space/mining\">mempool.space</a> pokazywał 27 listopada 2026 (145,09 T). Większość właścicieli nigdy go nie znajduje. Pula wypłaca zamiast tego małe, regularne kwoty. CashPilot Club odczytuje <a href=\"{miningDevicesUrl}\">Bitaxe i inne koparki z AxeOS</a> w twojej sieci."
       },
       "deeper": {
         "title": "Deeper Connect",
-        "text": "Deeper Connect to router, który zarabia w Deeper Network. Najpierw kupujesz urządzenie, za około 200 do 500 $. CashPilotClub go nie uruchamia ani nie odczytuje. Wypłaty są w {token}, tokenie, którego cena może spaść. Nagrody zależą też od oceny kredytowej, która rośnie powoli. Urządzenie może się nigdy nie zwrócić."
+        "text": "Deeper Connect to router, który zarabia w Deeper Network. Najpierw kupujesz urządzenie, za około 200 do 500 $. CashPilot Club go nie uruchamia ani nie odczytuje. Wypłaty są w {token}, tokenie, którego cena może spaść. Nagrody zależą też od oceny kredytowej, która rośnie powoli. Urządzenie może się nigdy nie zwrócić."
       },
       "devices": {
         "title": "Urządzenia dla innych sieci",
-        "text": "Niektóre sieci płacą za urządzenie, które stawiasz na zewnątrz lub w oknie, takie jak stacja pogodowa WeatherXM czy satelitarna stacja bazowa GEODNET. CashPilotClub nie uruchamia ani nie odczytuje tych urządzeń. Nie mamy zmierzonego okresu zwrotu dla nich. Ich nagrody zależą od tego, gdzie postawisz urządzenie i ile innych jest w pobliżu. Są wypłacane we własnym tokenie każdej sieci, a jego cena może spaść."
+        "text": "Niektóre sieci płacą za urządzenie, które stawiasz na zewnątrz lub w oknie, takie jak stacja pogodowa WeatherXM czy satelitarna stacja bazowa GEODNET. CashPilot Club nie uruchamia ani nie odczytuje tych urządzeń. Nie mamy zmierzonego okresu zwrotu dla nich. Ich nagrody zależą od tego, gdzie postawisz urządzenie i ile innych jest w pobliżu. Są wypłacane we własnym tokenie każdej sieci, a jego cena może spaść."
       }
     },
     "deeperLink": "Sklep Deeper Connect",
     "deeperDisclosure": "Jeśli kupisz przez ten link, Deeper zapłaci projektowi prowizję. Nie podnosi to twojej ceny.",
     "how": {
       "title": "Jak wybieramy linki do sklepów",
-      "p1": "Każdy link do sklepu prowadzi do własnej strony sklepu, a sklepy są wyświetlane w kolejności alfabetycznej. Gdy projekt ma kod partnerski w danym sklepie, jego link zawiera ten kod i ma oznaczenie „Link płatny”. Link do usługi z katalogu CashPilotClub, takiej jak Deeper Network, zawsze zawiera kod polecający projektu. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
+      "p1": "Każdy link do sklepu prowadzi do własnej strony sklepu, a sklepy są wyświetlane w kolejności alfabetycznej. Gdy projekt ma kod partnerski w danym sklepie, jego link zawiera ten kod i ma oznaczenie „Link płatny”. Link do usługi z katalogu CashPilot Club, takiej jak Deeper Network, zawsze zawiera kod polecający projektu. Prowizja nie zmienia twojej ceny, kolejności ani treści tej strony."
     }
   },
   "vps": {
-    "title": "CashPilotClub na VPS",
-    "metaTitle": "Uruchom CashPilotClub na VPS",
+    "title": "CashPilot Club na VPS",
+    "metaTitle": "Uruchom CashPilot Club na VPS",
     "description": "Które aplikacje zarobkowe akceptują VPS, jak zestawić jego czynsz z tym, co zarabia, i co sprawdzić w warunkach hostingu.",
-    "lead": "VPS to wirtualny serwer, który wynajmujesz od firmy hostingowej. Może uruchamiać workera CashPilotClub. Większość aplikacji zarobkowych za przepustowość odrzuca IP hostingowe, więc na VPS zarabiają tylko niektóre usługi.",
+    "lead": "VPS to wirtualny serwer, który wynajmujesz od firmy hostingowej. Może uruchamiać workera CashPilot Club. Większość aplikacji zarobkowych za przepustowość odrzuca IP hostingowe, więc na VPS zarabiają tylko niektóre usługi.",
     "rent": {
       "title": "Policz czynsz",
-      "p1": "VPS kosztuje stałą opłatę co miesiąc i łatwo może zarobić mniej. CashPilotClub nie obiecuje żadnych zarobków, a nic na tej stronie nie jest typowym wynikiem.",
+      "p1": "VPS kosztuje stałą opłatę co miesiąc i łatwo może zarobić mniej. CashPilot Club nie obiecuje żadnych zarobków, a nic na tej stronie nie jest typowym wynikiem.",
       "p2": "Wpisz opłatę jako czynsz maszyny w jej wierszu na stronie Flota. Blok <a href=\"{runningCostsUrl}\">Koszty działania</a> odejmie wtedy czynsz od tego, co maszyna zarobiła, i pokaże wynik netto."
     },
     "hosts": {
@@ -600,7 +600,7 @@
     },
     "services": {
       "title": "Usługi, które akceptują VPS",
-      "lead": "Na dzień {date} katalog CashPilotClub wymienia usługi, które zarabiają na IP z centrum danych i nie potrzebują GPU (łącznie: {count}). Uwaga pod usługą pochodzi z katalogu. Pozostałe usługi wymagają domowego łącza, GPU lub aplikacji, która nie działa w środowisku Docker.",
+      "lead": "Na dzień {date} katalog CashPilot Club wymienia usługi, które zarabiają na IP z centrum danych i nie potrzebują GPU (łącznie: {count}). Uwaga pod usługą pochodzi z katalogu. Pozostałe usługi wymagają domowego łącza, GPU lub aplikacji, która nie działa w środowisku Docker.",
       "link": "Zarejestruj się",
       "guide": "Przewodnik"
     },
@@ -616,7 +616,7 @@
   "cashOut": {
     "title": "Wypłać swoje tokeny",
     "metaTitle": "Gdzie sprzedać zarobione tokeny",
-    "description": "Co sprawdzić przed sprzedażą tokenów, które zarabiają użytkownicy CashPilotClub, niezależnie od miejsca zamieszkania, i które platformy z autoryzacją MiCA sprzedają je w UE.",
+    "description": "Co sprawdzić przed sprzedażą tokenów, które zarabiają użytkownicy CashPilot Club, niezależnie od miejsca zamieszkania, i które platformy z autoryzacją MiCA sprzedają je w UE.",
     "lead": "Niektóre aplikacje zarobkowe płacą we własnym tokenie lub w Bitcoinie. Ta strona omawia tokeny: {tokens}: co sprawdzić przed sprzedażą, niezależnie od miejsca zamieszkania, i które platformy sprzedają każdy z nich w UE.",
     "risk": {
       "title": "Ostrzeżenie o ryzyku",
@@ -627,7 +627,7 @@
       "licensed": "Korzystaj z platformy, która ma w twoim kraju licencję na usługi kryptowalutowe. Twój regulator finansowy prowadzi ich publiczny rejestr.",
       "network": "Sprawdź, czy platforma obsługuje token w sieci, w której go wysyłasz. Token wysłany w niewłaściwej sieci może przepaść.",
       "small": "Najpierw wyślij małą kwotę, a resztę wyślij, gdy ta dotrze.",
-      "tax": "W wielu krajach sprzedaż tokena podlega opodatkowaniu. CashPilotClub może <a href=\"{incomeExportUrl}\">wyeksportować twoje zarobki</a> do twojej dokumentacji podatkowej."
+      "tax": "W wielu krajach sprzedaż tokena podlega opodatkowaniu. CashPilot Club może <a href=\"{incomeExportUrl}\">wyeksportować twoje zarobki</a> do twojej dokumentacji podatkowej."
     },
     "tax": {
       "title": "Narzędzia do zeznania podatkowego",
@@ -663,9 +663,9 @@
   },
   "referrals": {
     "title": "Linki polecające",
-    "metaTitle": "Linki polecające CashPilotClub i jak działają",
-    "description": "Każdy link do dostawcy z kodem polecającym CashPilotClub i co oznacza dla ciebie.",
-    "lead": "Ta strona wymienia każdy link do dostawcy z kodem polecającym CashPilotClub i wyjaśnia, co każdy z nich oznacza dla ciebie.",
+    "metaTitle": "Linki polecające CashPilot Club i jak działają",
+    "description": "Każdy link do dostawcy z kodem polecającym CashPilot Club i co oznacza dla ciebie.",
+    "lead": "Ta strona wymienia każdy link do dostawcy z kodem polecającym CashPilot Club i wyjaśnia, co każdy z nich oznacza dla ciebie.",
     "howTitle": "Jak działają linki polecające",
     "how2": "Niektórzy dostawcy dają też tobie bonus za rejestrację przez link. Pokazujemy go tam, gdzie podaje go katalog.",
     "count": "Dostawcy: {count}, według katalogu z {date}.",
@@ -677,8 +677,8 @@
     "codeEntry": "Link nie przekazuje kodu. Wpisz {code}, gdy aplikacja poprosi o kod polecający.",
     "codeReferral": "Jeśli formularz rejestracji poprosi o kod polecający, wpisz {code}.",
     "codeCoupon": "Przy płatności wpisz kod kuponu {code}.",
-    "guide": "Poradnik CashPilotClub",
-    "guideLabel": "Poradnik CashPilotClub: {name}",
+    "guide": "Poradnik CashPilot Club",
+    "guideLabel": "Poradnik CashPilot Club: {name}",
     "toc": "Przejdź do grupy",
     "tocCount": "z linkiem polecającym: {count}",
     "caption": "{group}: linki polecające i co daje każdy z nich",
@@ -688,8 +688,8 @@
   "privacy": {
     "title": "Prywatność",
     "metaTitle": "Prywatność",
-    "description": "Ta strona zlicza wizyty za pomocą Umami na własnym serwerze, bez plików cookie. Aplikacje CashPilotClub nie wysyłają danych o użytkowaniu do projektu.",
-    "lead": "Ta strona zlicza wizyty za pomocą Umami na własnym serwerze, bez plików cookie. Aplikacje CashPilotClub nie wysyłają danych o użytkowaniu do projektu.",
+    "description": "Ta strona zlicza wizyty za pomocą Umami na własnym serwerze, bez plików cookie. Aplikacje CashPilot Club nie wysyłają danych o użytkowaniu do projektu.",
+    "lead": "Ta strona zlicza wizyty za pomocą Umami na własnym serwerze, bez plików cookie. Aplikacje CashPilot Club nie wysyłają danych o użytkowaniu do projektu.",
     "site": {
       "title": "Ta strona",
       "p1": "Ta strona zlicza wizyty za pomocą Umami na własnym serwerze, bez plików cookie.",
@@ -697,14 +697,14 @@
       "p3": "Stronę hostuje GitHub Pages, a ruch do niej obsługuje Cloudflare. Obie firmy mogą ze względów bezpieczeństwa zapisywać adres IP każdej wizyty, a Cloudflare może poprosić twoją przeglądarkę o zgłaszanie mu błędów sieciowych. Przeczytaj <a href=\"{githubPrivacyUrl}\">oświadczenie o prywatności GitHuba</a> i <a href=\"{cloudflarePrivacyUrl}\">politykę prywatności Cloudflare</a>."
     },
     "apps": {
-      "title": "Aplikacje CashPilotClub",
-      "p1": "Serwer webowy, aplikacja na komputer i aplikacja na Androida nie mają telemetrii. Nic nie wysyłają do projektu CashPilotClub.",
-      "p2": "Twoje dane logowania i zarobki zostają w twoim własnym CashPilotClub. Aplikacje łączą się tylko z usługami, których potrzebują: z dostawcami, których skonfigurujesz, z GitHubem, aby sprawdzić, czy jest nowa wersja, z publicznymi usługami do sprawdzania adresu IP i kursów walut oraz z eksploratorami blockchain, aby odczytać salda on-chain.",
+      "title": "Aplikacje CashPilot Club",
+      "p1": "Serwer webowy, aplikacja na komputer i aplikacja na Androida nie mają telemetrii. Nic nie wysyłają do projektu CashPilot Club.",
+      "p2": "Twoje dane logowania i zarobki zostają w twoim własnym CashPilot Club. Aplikacje łączą się tylko z usługami, których potrzebują: z dostawcami, których skonfigurujesz, z GitHubem, aby sprawdzić, czy jest nowa wersja, z publicznymi usługami do sprawdzania adresu IP i kursów walut oraz z eksploratorami blockchain, aby odczytać salda on-chain.",
       "p3": "Obecnie panel webowy ładuje też czcionki z Google Fonts i bibliotekę wykresów z jsDelivr. Dokumentacja wymienia <a href=\"{comparisonUrl}\">każde połączenie wychodzące</a> i opisuje, jak wyłączyć te opcjonalne."
     },
     "providers": {
       "title": "Dostawcy",
-      "p1": "Gdy rejestrujesz się u dostawcy, obowiązuje jego własna polityka prywatności. Link polecający informuje dostawcę, że przychodzisz z CashPilotClub."
+      "p1": "Gdy rejestrujesz się u dostawcy, obowiązuje jego własna polityka prywatności. Link polecający informuje dostawcę, że przychodzisz z CashPilot Club."
     },
     "contact": {
       "title": "Kontakt",
@@ -714,7 +714,7 @@
   "disclaimer": {
     "title": "Zastrzeżenia prawne",
     "metaTitle": "Zastrzeżenia prawne",
-    "description": "CashPilotClub nie udziela porad finansowych ani prawnych, nie obiecuje zarobków i nie jest częścią dostawców, których usługi uruchamia.",
+    "description": "CashPilot Club nie udziela porad finansowych ani prawnych, nie obiecuje zarobków i nie jest częścią dostawców, których usługi uruchamia.",
     "lead": "Przeczytaj to, zanim zaczniesz.",
     "items": {
       "advice": {
@@ -731,15 +731,15 @@
       },
       "providers": {
         "title": "Niezależni dostawcy",
-        "text": "Dostawcy to odrębne firmy. CashPilotClub nie jest ich częścią i nie ma wpływu na ich warunki, wypłaty ani decyzje dotyczące kont. Niektórzy dostawcy płacą projektowi nagrody za polecenia."
+        "text": "Dostawcy to odrębne firmy. CashPilot Club nie jest ich częścią i nie ma wpływu na ich warunki, wypłaty ani decyzje dotyczące kont. Niektórzy dostawcy płacą projektowi nagrody za polecenia."
       },
       "warranty": {
         "title": "Brak gwarancji",
-        "text": "CashPilotClub to wolne oprogramowanie na licencji GPL-3.0-or-later. Jest dostarczane bez żadnej gwarancji, zgodnie z sekcjami 15 i 16 licencji."
+        "text": "CashPilot Club to wolne oprogramowanie na licencji GPL-3.0-or-later. Jest dostarczane bez żadnej gwarancji, zgodnie z sekcjami 15 i 16 licencji."
       },
       "trademarks": {
         "title": "Znaki towarowe",
-        "text": "Nazwy i logo dostawców i platform należą do ich właścicieli. Używamy ich tu tylko po to, by wskazać, z czym współpracuje CashPilotClub."
+        "text": "Nazwy i logo dostawców i platform należą do ich właścicieli. Używamy ich tu tylko po to, by wskazać, z czym współpracuje CashPilot Club."
       }
     }
   },
@@ -759,16 +759,16 @@
     "referrals": "Linki polecające",
     "privacy": "Prywatność",
     "disclaimer": "Zastrzeżenia prawne",
-    "web": "Serwer CashPilotClub",
-    "desktop": "CashPilotClub Desktop",
-    "android": "CashPilotClub na Androida",
+    "web": "Serwer CashPilot Club",
+    "desktop": "CashPilot Club Desktop",
+    "android": "CashPilot Club na Androida",
     "mcp": "Serwer MCP",
     "feed": "Kanał wydań",
     "x": "X: {handle}",
     "agents": "Dla agentów AI",
     "contact": "Kontakt",
     "legal": "Sprawdź lokalne przepisy i warunki swojego dostawcy internetu. To nie jest porada finansowa.",
-    "credit": "Tworzone przez współtwórców CashPilotClub. Wolne oprogramowanie na licencji GPL-3.0-or-later.",
+    "credit": "Tworzone przez współtwórców CashPilot Club. Wolne oprogramowanie na licencji GPL-3.0-or-later.",
     "hardware": "Sprzęt",
     "vps": "Hosting VPS",
     "cashOut": "Wypłacanie",
@@ -778,7 +778,7 @@
     "proxies": "Proxy",
     "discussions": "GitHub Discussions",
     "discord": "Discord",
-    "renamed": "CashPilot nazywa się teraz CashPilotClub.",
+    "renamed": "CashPilot nazywa się teraz CashPilot Club.",
     "botnet": "Czy to botnet?",
     "security": "Bezpieczeństwo"
   },
@@ -806,7 +806,7 @@
   },
   "secureSetup": {
     "title": "Zabezpiecz swoją konfigurację",
-    "metaTitle": "Portfele sprzętowe i prywatność w CashPilotClub",
+    "metaTitle": "Portfele sprzętowe i prywatność w CashPilot Club",
     "description": "Jak przechowywać wypłaty w kryptowalutach w portfelu sprzętowym, rozdzielać konta u dostawców i unikać blokad za VPN na maszynach z aplikacjami zarobkowymi.",
     "lead": "Trzymaj zarobione kryptowaluty poza giełdami, używaj osobnych danych logowania u każdego dostawcy i oddziel maszyny z aplikacjami zarobkowymi barierą od swojej sieci domowej.",
     "vpnWarning": {
@@ -837,10 +837,10 @@
   "pulse": {
     "title": "Provider Pulse",
     "metaTitle": "Provider Pulse: czy nadal płaci?",
-    "description": "Oceny wypłat, datowane wpływy projektu, aktywa wypłat i daty przeglądu dla każdego aktywnego dostawcy w katalogu CashPilotClub.",
-    "lead": "Czy dostawca nadal płaci? Ta strona pokazuje ocenę wypłat każdego dostawcy z katalogu CashPilotClub, to, czy projekt ma od niego datowany wpływ, rodzaje aktywów wypłat i daty przeglądu. Nie publikujemy tu żadnych prywatnych danych o zarobkach ani kwot w dolarach.",
+    "description": "Oceny wypłat, datowane wpływy projektu, aktywa wypłat i daty przeglądu dla każdego aktywnego dostawcy w katalogu CashPilot Club.",
+    "lead": "Czy dostawca nadal płaci? Ta strona pokazuje ocenę wypłat każdego dostawcy z katalogu CashPilot Club, to, czy projekt ma od niego datowany wpływ, rodzaje aktywów wypłat i daty przeglądu. Nie publikujemy tu żadnych prywatnych danych o zarobkach ani kwot w dolarach.",
     "scope": {
-      "projectPayout": "„Wypłata dla CashPilotClub” to osobna kolumna. „Otrzymana” oznacza, że projekt opublikował potwierdzoną datę wpływu. „Brak datowanego wpływu” oznacza, że nie podano takiej daty, nawet jeśli projekt zgłosił automatyczne rozliczenia. Ocena wypłat może opierać się na zgłoszeniach użytkowników, więc dostawca może mieć stan „Wypłaty docierają” bez datowanego wpływu.",
+      "projectPayout": "„Wypłata dla CashPilot Club” to osobna kolumna. „Otrzymana” oznacza, że projekt opublikował potwierdzoną datę wpływu. „Brak datowanego wpływu” oznacza, że nie podano takiej daty, nawet jeśli projekt zgłosił automatyczne rozliczenia. Ocena wypłat może opierać się na zgłoszeniach użytkowników, więc dostawca może mieć stan „Wypłaty docierają” bez datowanego wpływu.",
       "title": "Co pokazuje ta tabela",
       "p1": "Każdy wiersz pokazuje ocenę wypłat z katalogu, walutę lub metodę wypłaty i datę ostatniego przeglądu. Zarobki znacznie się różnią w zależności od kraju i połączenia. Nie podajemy wartości typowych.",
       "p2": "Werdykty dotyczące stanu są zgodne z opublikowaną <a href=\"{ratingsUrl}\">metodą oceny</a>. Masz świeże potwierdzenie wypłaty lub chcesz zgłosić brak wypłaty? Podziel się tym w <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
@@ -859,8 +859,8 @@
       "unconfirmed": "Brak datowanego wpływu"
     },
     "table": {
-      "projectPayout": "Wypłata dla CashPilotClub",
-      "caption": "Oceny wypłat i datowane wpływy projektu dla aktywnych dostawców w CashPilotClub",
+      "projectPayout": "Wypłata dla CashPilot Club",
+      "caption": "Oceny wypłat i datowane wpływy projektu dla aktywnych dostawców w CashPilot Club",
       "provider": "Dostawca",
       "status": "Ocena wypłat",
       "asset": "Waluta / metoda wypłaty",
@@ -876,29 +876,29 @@
     }
   },
   "proxies": {
-    "title": "Proxy dla CashPilotClub",
-    "metaTitle": "Proxy domowe i ISP dla CashPilotClub",
-    "description": "Kiedy używać proxy domowego lub ISP z CashPilotClub, które aplikacje do udostępniania łącza zakazują proxy oraz jak wypada bilans kosztów i ryzyka blokady.",
-    "lead": "CashPilotClub może kierować dodatkowe kopie obsługiwanych aplikacji zarobkowych przez proxy SOCKS5 lub HTTP CONNECT albo przez exit node Tailscale. Zanim zapłacisz za proxy, sprawdź warunki każdego dostawcy i miesięczny koszt.",
+    "title": "Proxy dla CashPilot Club",
+    "metaTitle": "Proxy domowe i ISP dla CashPilot Club",
+    "description": "Kiedy używać proxy domowego lub ISP z CashPilot Club, które aplikacje do udostępniania łącza zakazują proxy oraz jak wypada bilans kosztów i ryzyka blokady.",
+    "lead": "CashPilot Club może kierować dodatkowe kopie obsługiwanych aplikacji zarobkowych przez proxy SOCKS5 lub HTTP CONNECT albo przez exit node Tailscale. Zanim zapłacisz za proxy, sprawdź warunki każdego dostawcy i miesięczny koszt.",
     "warning": {
       "title": "Wiele aplikacji do udostępniania łącza zakazuje proxy",
-      "text": "Używanie komercyjnego proxy z aplikacją zarobkową, która zabrania proxy lub VPN-ów, może skończyć się zawieszeniem konta i utratą niewypłaconych sald. CashPilotClub ogranicza kopie przez proxy na podstawie flag katalogu (proxy_prohibited i proxy_risk) i odrzuca usługi, których warunki zakazują proxy lub kontenerów."
+      "text": "Używanie komercyjnego proxy z aplikacją zarobkową, która zabrania proxy lub VPN-ów, może skończyć się zawieszeniem konta i utratą niewypłaconych sald. CashPilot Club ogranicza kopie przez proxy na podstawie flag katalogu (proxy_prohibited i proxy_risk) i odrzuca usługi, których warunki zakazują proxy lub kontenerów."
     },
     "tos": {
       "title": "Które aplikacje zakazują proxy lub niosą ryzyko blokady",
-      "p1": "Usługi, których warunki zabraniają Dockera, maszyn wirtualnych lub proxy — takie jak EarnApp — oraz usługi wymagające portów przychodzących lub GPU — takie jak Storj, Sia, Anyone Protocol i koparki GPU — są w CashPilotClub wykluczone z kopii przez proxy.",
-      "p2": "Inne aplikacje do udostępniania łącza zabraniają VPN-ów i adresów IP z centrów danych i mogą zawiesić konta, które współdzielą adres proxy. Na przykład Honeygain wymaga w CashPilotClub wyraźnego potwierdzenia ryzyka, zanim skierujesz go przez proxy lub utworzysz jego kopię przez proxy, bo jeden wspólny IP wyjściowy może doprowadzić do zawieszenia wielu kont naraz.",
+      "p1": "Usługi, których warunki zabraniają Dockera, maszyn wirtualnych lub proxy — takie jak EarnApp — oraz usługi wymagające portów przychodzących lub GPU — takie jak Storj, Sia, Anyone Protocol i koparki GPU — są w CashPilot Club wykluczone z kopii przez proxy.",
+      "p2": "Inne aplikacje do udostępniania łącza zabraniają VPN-ów i adresów IP z centrów danych i mogą zawiesić konta, które współdzielą adres proxy. Na przykład Honeygain wymaga w CashPilot Club wyraźnego potwierdzenia ryzyka, zanim skierujesz go przez proxy lub utworzysz jego kopię przez proxy, bo jeden wspólny IP wyjściowy może doprowadzić do zawieszenia wielu kont naraz.",
       "p3": "Komercyjni dostawcy proxy domowych i ISP również decydują, jaki ruch przepuszczają. Wielu z nich blokuje połączenia z konkurencyjnymi sieciami udostępniania łącza albo zezwala tylko na porty 80 i 443. Zanim zaczniesz polegać na proxy, zawsze sprawdź łączność i przejrzyj logi kontenera."
     },
     "cost": {
       "title": "Koszty a ryzyko blokady",
       "p1": "Proxy domowe rozliczane za gigabajt prawie zawsze kosztują za GB znacznie więcej, niż płacą aplikacje zarobkowe za przepustowość. Płacenie za GB, by uruchamiać aplikację zarobkową za przepustowość, przyniesie stratę.",
-      "p2": "Statyczne proxy ISP pobierają stałą miesięczną opłatę za każdy IP. Podobnie jak VPS, płatne proxy może łatwo zarobić mniej, niż kosztuje jego wynajem. CashPilotClub nie obiecuje żadnych zarobków, a nic na tej stronie nie jest typowym wynikiem.",
-      "p3": "Jeśli masz drugie łącze domowe albo, za zgodą, dostęp do łącza krewnego, exit node Tailscale pozwala uniknąć zarówno opłat za proxy, jak i ograniczeń portów komercyjnych proxy. Zobacz <a href=\"{proxiesDocUrl}\">przewodnik po kopiach przez proxy</a>, aby dowiedzieć się, jak CashPilotClub izoluje każdy tunel i w razie awarii blokuje ruch."
+      "p2": "Statyczne proxy ISP pobierają stałą miesięczną opłatę za każdy IP. Podobnie jak VPS, płatne proxy może łatwo zarobić mniej, niż kosztuje jego wynajem. CashPilot Club nie obiecuje żadnych zarobków, a nic na tej stronie nie jest typowym wynikiem.",
+      "p3": "Jeśli masz drugie łącze domowe albo, za zgodą, dostęp do łącza krewnego, exit node Tailscale pozwala uniknąć zarówno opłat za proxy, jak i ograniczeń portów komercyjnych proxy. Zobacz <a href=\"{proxiesDocUrl}\">przewodnik po kopiach przez proxy</a>, aby dowiedzieć się, jak CashPilot Club izoluje każdy tunel i w razie awarii blokuje ruch."
     },
     "providers": {
       "title": "Dostawcy proxy domowych i ISP",
-      "p1": "CashPilotClub działa z każdym standardowym proxy SOCKS5 lub HTTP CONNECT; nic w CashPilotClub nie jest powiązane z konkretnym dostawcą.",
+      "p1": "CashPilot Club działa z każdym standardowym proxy SOCKS5 lub HTTP CONNECT; nic w CashPilot Club nie jest powiązane z konkretnym dostawcą.",
       "p2": "Zanim wykupisz subskrypcję, sprawdź zasady dopuszczalnego użytkowania każdego dostawcy, ograniczenia portów i model rozliczeń.",
       "links": "Dostawcy proxy:"
     },
@@ -908,14 +908,14 @@
     }
   },
   "botnet": {
-    "metaTitle": "Czy CashPilotClub to botnet? Co robią te aplikacje i incydenty z 2026 roku",
-    "description": "Prosta odpowiedź ze źródłami: co robią aplikacje do udostępniania łącza, co robi, a czego nie robi izolacja w CashPilotClub, oraz sprawy botnetów z 2026 roku, w których padły nazwy dostawców proxy.",
+    "metaTitle": "Czy CashPilot Club to botnet? Co robią te aplikacje i incydenty z 2026 roku",
+    "description": "Prosta odpowiedź ze źródłami: co robią aplikacje do udostępniania łącza, co robi, a czego nie robi izolacja w CashPilot Club, oraz sprawy botnetów z 2026 roku, w których padły nazwy dostawców proxy.",
     "title": "Czy to botnet?",
-    "lead": "Nie. Ale to uczciwe pytanie, a pełna odpowiedź ma znaczenie. Ta strona wyjaśnia, co robią te aplikacje, co CashPilotClub chroni, a czego chronić nie może, oraz które incydenty z 2026 roku dotyczyły tego samego rodzaju oprogramowania. Każde twierdzenie zawiera link do źródła.",
+    "lead": "Nie. Ale to uczciwe pytanie, a pełna odpowiedź ma znaczenie. Ta strona wyjaśnia, co robią te aplikacje, co CashPilot Club chroni, a czego chronić nie może, oraz które incydenty z 2026 roku dotyczyły tego samego rodzaju oprogramowania. Każde twierdzenie zawiera link do źródła.",
     "short": {
       "title": "Krótka odpowiedź",
-      "p1": "Botnet działa na urządzeniach, których właściciele się na to nie zgodzili. CashPilotClub działa tylko na maszynach, które należą do ciebie, uruchamia tylko wybrane przez ciebie aplikacje i tylko wtedy, gdy sam go zainstalujesz. W każdej chwili możesz zatrzymać lub usunąć każdą aplikację.",
-      "p2": "Jednak aplikacje do udostępniania łącza z katalogu rzeczywiście pozwalają obcym osobom przesyłać ruch internetowy przez twoje łącze. W 2026 roku przestępcy zbudowali botnety z tego samego rodzaju oprogramowania proxy, a w niektórych z tych spraw padły nazwy dostawców obsługiwanych przez CashPilotClub. Powinieneś o tym wiedzieć, zanim zaczniesz."
+      "p1": "Botnet działa na urządzeniach, których właściciele się na to nie zgodzili. CashPilot Club działa tylko na maszynach, które należą do ciebie, uruchamia tylko wybrane przez ciebie aplikacje i tylko wtedy, gdy sam go zainstalujesz. W każdej chwili możesz zatrzymać lub usunąć każdą aplikację.",
+      "p2": "Jednak aplikacje do udostępniania łącza z katalogu rzeczywiście pozwalają obcym osobom przesyłać ruch internetowy przez twoje łącze. W 2026 roku przestępcy zbudowali botnety z tego samego rodzaju oprogramowania proxy, a w niektórych z tych spraw padły nazwy dostawców obsługiwanych przez CashPilot Club. Powinieneś o tym wiedzieć, zanim zaczniesz."
     },
     "what": {
       "title": "Co robią te aplikacje",
@@ -923,7 +923,7 @@
       "p2": "Inne aplikacje z katalogu wynajmują przestrzeń dyskową, czas GPU lub CPU albo kopią kryptowaluty. Korzystają z twojego sprzętu, ale nie wysyłają cudzego ruchu sieciowego z twojego adresu IP."
     },
     "does": {
-      "title": "Co robi CashPilotClub",
+      "title": "Co robi CashPilot Club",
       "items": {
         "consent": "To ty go instalujesz, wybierasz każdą aplikację i możesz zatrzymać każdą z nich z poziomu panelu. Nic nie instaluje się samo i nic nie działa na urządzeniu, którego nie skonfigurowałeś.",
         "noSdk": "Uruchamia własną aplikację każdego dostawcy w osobnym kontenerze. Nie osadza żadnego SDK proxy w innym oprogramowaniu i odrzuca dostawców, którzy płacą wyłącznie przez SDK. Odrzucone usługi wymienia strona <a href=\"{discontinuedUrl}\">wycofanych usług</a>.",
@@ -933,7 +933,7 @@
       }
     },
     "doesNot": {
-      "title": "Czego CashPilotClub nie może zrobić",
+      "title": "Czego CashPilot Club nie może zrobić",
       "items": {
         "traffic": "Nie widzi ani nie filtruje ruchu, który klienci dostawcy przesyłają przez twoje łącze. Kontroluje go dostawca. Jeśli klient nadużyje usługi, ruch i tak wychodzi z twojego adresu IP.",
         "reputation": "Bariera chroni twoją sieć domową, a nie twój adres IP. Twój IP może trafić na listy blokad, strony mogą wyświetlać ci więcej CAPTCHA, a twój dostawca internetu może mieć zastrzeżenia.",
@@ -943,24 +943,24 @@
     },
     "incidents": {
       "title": "Znane incydenty w 2026 roku",
-      "lead": "Te raporty dotyczą botnetów i sieci proxy, które sprzedawały dostęp do nich. Żaden z nich nie stwierdza, że dostawca obsługiwany przez CashPilotClub prowadził botnet. Niektóre wymieniają dostawców, których CashPilotClub obsługuje i od których otrzymuje prowizje z poleceń, dlatego je tu wymieniamy.",
+      "lead": "Te raporty dotyczą botnetów i sieci proxy, które sprzedawały dostęp do nich. Żaden z nich nie stwierdza, że dostawca obsługiwany przez CashPilot Club prowadził botnet. Niektóre wymieniają dostawców, których CashPilot Club obsługuje i od których otrzymuje prowizje z poleceń, dlatego je tu wymieniamy.",
       "caption": "Incydenty z botnetami i proxy w 2026 roku, ze źródłami",
       "date": "Data",
       "event": "Co się stało",
       "source": "Źródło",
       "items": {
         "kimwolf": "Botnet Kimwolf wykorzystywał sieci proxy z IP domowymi, aby docierać do urządzeń w sieciach domowych użytkowników proxy.",
-        "ipidea": "Google zakłócił działanie IPIDEA, jednej z największych sieci proxy z IP domowymi. Google ostrzegł użytkowników, by uważali na aplikacje płacące za niewykorzystaną przepustowość. Wśród próbek złośliwego oprogramowania był PacketShare, aplikacja proxy, której CashPilotClub już nie obsługuje.",
+        "ipidea": "Google zakłócił działanie IPIDEA, jednej z największych sieci proxy z IP domowymi. Google ostrzegł użytkowników, by uważali na aplikacje płacące za niewykorzystaną przepustowość. Wśród próbek złośliwego oprogramowania był PacketShare, aplikacja proxy, której CashPilot Club już nie obsługuje.",
         "ic3": "FBI wymieniło programy dochodu pasywnego, czyli aplikacje płacące za przepustowość twojego łącza internetowego, wśród sposobów, w jakie przestępcy zdobywają domowe adresy IP.",
         "netnut": "FBI i IRS-CI przejęły domeny platformy proxy NetNut, którą badacze powiązali z botnetem Popa obejmującym co najmniej dwa miliony urządzeń.",
         "avast": "Gen, firma stojąca za Avast, naliczyła 20,8 miliona zablokowanych ataków na komputery z Windows powiązanych z ruchem proxy z IP domowych od stycznia do połowy września 2026 roku i ostrzegła, że dostawcy internetu często zabraniają odsprzedawania domowego łącza.",
-        "xcpe": "Google wraz z partnerami zlikwidował botnet XCPE obejmujący ponad 1,3 miliona przystawek TV. Złośliwe oprogramowanie ładowało SDK proxy Honeygain (AppSalt), Traffmonetizer i EarnFM oraz włączało flagę zgody w SDK Honeygain bez pytania właściciela. CashPilotClub obsługuje wszystkich trzech dostawców i otrzymuje od nich prowizje z poleceń."
+        "xcpe": "Google wraz z partnerami zlikwidował botnet XCPE obejmujący ponad 1,3 miliona przystawek TV. Złośliwe oprogramowanie ładowało SDK proxy Honeygain (AppSalt), Traffmonetizer i EarnFM oraz włączało flagę zgody w SDK Honeygain bez pytania właściciela. CashPilot Club obsługuje wszystkich trzech dostawców i otrzymuje od nich prowizje z poleceń."
       },
       "sourceLabel": "Przeczytaj raport"
     },
     "terms": {
       "title": "Ryzyka, które wymieniają sami dostawcy",
-      "p1": "Własne <a href=\"{honeygainUrl}\">warunki korzystania</a> Honeygain ostrzegają, że twój dostawca internetu może uznać udostępnianie za naruszenie swoich warunków i może ograniczyć, zawiesić lub rozwiązać twoją usługę, a twój adres IP może zostać dodany do zewnętrznych list blokad. Inni dostawcy piszą podobnie. CashPilotClub pokazuje te uwagi o ryzyku ze strony dostawcy internetu w swoim katalogu."
+      "p1": "Własne <a href=\"{honeygainUrl}\">warunki korzystania</a> Honeygain ostrzegają, że twój dostawca internetu może uznać udostępnianie za naruszenie swoich warunków i może ograniczyć, zawiesić lub rozwiązać twoją usługę, a twój adres IP może zostać dodany do zewnętrznych list blokad. Inni dostawcy piszą podobnie. CashPilot Club pokazuje te uwagi o ryzyku ze strony dostawcy internetu w swoim katalogu."
     },
     "you": {
       "title": "Co możesz zrobić",
@@ -970,25 +970,25 @@
         "separate": "Uruchamiaj aplikacje na maszynie, na której nie masz nic prywatnego, i nigdy w sieci firmowej.",
         "watch": "Obserwuj swoje połączenie. Jeśli twój IP trafi na czarne listy albo twój dostawca internetu zgłosi zastrzeżenia, zatrzymaj aplikacje z kategorii przepustowość.",
         "speed": "Aplikacje z kategorii przepustowość mogą spowolnić twoje połączenie, ponieważ korzystają z części twojego wysyłania i pobierania. Odpowiedź na pytanie <a href=\"{slowUrl}\">Czy to spowolni mój internet?</a> pokazuje, jak sprawdzić, co zużywa najwięcej, i jak to zatrzymać.",
-        "stop": "Zatrzymuj każdą aplikację z panelu. <code>docker compose down</code> zatrzymuje tylko sam CashPilotClub, a wdrożone przez niego aplikacje dalej działają."
+        "stop": "Zatrzymuj każdą aplikację z panelu. <code>docker compose down</code> zatrzymuje tylko sam CashPilot Club, a wdrożone przez niego aplikacje dalej działają."
       }
     },
     "report": {
       "title": "Znalazłeś problem?",
-      "p1": "Jeśli znajdziesz lukę bezpieczeństwa w CashPilotClub, zgłoś ją prywatnie przez <a href=\"{advisoryUrl}\">GitHub security advisory</a>. Pytania zadawaj w <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
+      "p1": "Jeśli znajdziesz lukę bezpieczeństwa w CashPilot Club, zgłoś ją prywatnie przez <a href=\"{advisoryUrl}\">GitHub security advisory</a>. Pytania zadawaj w <a href=\"{discussionsUrl}\">GitHub Discussions</a>."
     }
   },
   "security": {
     "metaTitle": "Bezpieczeństwo",
-    "description": "Jak CashPilotClub odgradza, utwardza i przypina po digest aplikacje zarobkowe firm trzecich oraz podpisuje własne obrazy, z kodem, testami, uczciwymi ograniczeniami i porównaniem z innymi.",
+    "description": "Jak CashPilot Club odgradza, utwardza i przypina po digest aplikacje zarobkowe firm trzecich oraz podpisuje własne obrazy, z kodem, testami, uczciwymi ograniczeniami i porównaniem z innymi.",
     "hero": {
       "pill": "Odgrodzony, przypięty, podpisany i open source",
-      "title": "Earnery to zamknięte aplikacje od nieznajomych. CashPilotClub uruchamia je tak, jakby były wrogie.",
+      "title": "Earnery to zamknięte aplikacje od nieznajomych. CashPilot Club uruchamia je tak, jakby były wrogie.",
       "lead": "Open source, GPL-3.0. Każde domyślne zabezpieczenie poniżej ma link do kodu i testu, które pilnują, by działało tak, jak piszemy."
     },
     "demo": {
       "title": "Ten sam wrogi kontener, dwie konfiguracje",
-      "lead": "Nieszkodliwy kontener testowy zachowuje się jak wrogi earner. Zobacz, dokąd sięga przy domyślnych ustawieniach CashPilotClub, a dokąd w typowym stosie.",
+      "lead": "Nieszkodliwy kontener testowy zachowuje się jak wrogi earner. Zobacz, dokąd sięga przy domyślnych ustawieniach CashPilot Club, a dokąd w typowym stosie.",
       "rerun": "Uruchom samodzielnie"
     },
     "defaults": {
@@ -1054,7 +1054,7 @@
         "title": "Secure VM (jedna maszyna wirtualna na komputer)",
         "body": "Uruchamia earnery w maszynie wirtualnej na tym samym komputerze. Dostają osobne jądro gościa i pozostają odgrodzone od Twojej sieci LAN, hosta i tailnetu. Na Linuksie instalacja, sprawdzenie i usunięcie to po jednym poleceniu.",
         "cost": "Na Linuksie: 580 do 810 MB RAM z jednym earnerem (najwyżej 2 GB) i około 1,7 GB na dysku",
-        "scope": "Zakres: x86_64 Linux z KVM lub macOS 26 albo nowszy na Macu z układem Apple w CashPilotClub Desktop 2.3.0. Maszyna wirtualna na Macu jest dla earnerów dostępnych tylko jako aplikacja desktopowa i potrzebuje 6 GB RAM oraz do 80 GB na dysku.",
+        "scope": "Zakres: x86_64 Linux z KVM lub macOS 26 albo nowszy na Macu z układem Apple w CashPilot Club Desktop 2.3.0. Maszyna wirtualna na Macu jest dla earnerów dostępnych tylko jako aplikacja desktopowa i potrzebuje 6 GB RAM oraz do 80 GB na dysku.",
         "link": "Przeczytaj poradnik Secure VM",
         "closes": "Dotarciem exploita jądra do hosta",
         "effort": "Jedno polecenie na Linuksie"
@@ -1131,7 +1131,7 @@
       },
       "fee": {
         "title": "Brak opłat",
-        "text": "Darmowe oprogramowanie GPL-3.0. CashPilotClub nie dolicza żadnej opłaty i kopie tylko do Twojego portfela. Jedynym naszym dochodem są linki polecające, a każdy z nich jest oznaczony."
+        "text": "Darmowe oprogramowanie GPL-3.0. CashPilot Club nie dolicza żadnej opłaty i kopie tylko do Twojego portfela. Jedynym naszym dochodem są linki polecające, a każdy z nich jest oznaczony."
       },
       "keyServer": {
         "title": "Brak serwera kluczy",
@@ -1264,7 +1264,7 @@
     "report": {
       "title": "Zgłoś problem",
       "lead": "Nie otwieraj publicznego zgłoszenia dla luki bezpieczeństwa. Użyj prywatnych kanałów z security.txt.",
-      "advisoryLabel": "Zgłoszenia CashPilotClub (preferowane)",
+      "advisoryLabel": "Zgłoszenia CashPilot Club (preferowane)",
       "siteAdvisoryLabel": "Zgłoszenia strony internetowej",
       "emailLabel": "E-mail",
       "policyLabel": "Polityka i plik RFC 9116"
@@ -1311,7 +1311,7 @@
           "text": "Własne ustawienia Dockera, obraz :latest oraz menedżer z dostępem do surowego gniazda Dockera."
         },
         "defaults": {
-          "name": "Domyślne CashPilotClub",
+          "name": "Domyślne CashPilot Club",
           "text": "Świeża instalacja Docker Compose bez żadnych zmian."
         },
         "added": {

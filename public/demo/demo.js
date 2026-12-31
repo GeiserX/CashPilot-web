@@ -1,4 +1,4 @@
-// Demo of the CashPilotClub dashboard, with invented sample data.
+// Demo of the CashPilot Club dashboard, with invented sample data.
 // Made by scripts/ui_demo_export.mjs in GeiserX/CashPilot. It answers the
 // app's API calls from api.json, refuses every write, and keeps the clock at
 // the time of the export so the sample data does not age.
@@ -53,7 +53,7 @@
     if (url.pathname in pages) { e.preventDefault(); location.href = prefix + pages[url.pathname] + url.hash; }
     else if (closed.some((p) => url.pathname === p || url.pathname.startsWith(p + '/'))) {
       e.preventDefault();
-      notice('That page is not part of the demo. Install CashPilotClub to use it.');
+      notice('That page is not part of the demo. Install CashPilot Club to use it.');
     }
   }, true);
   document.addEventListener('submit', (e) => { e.preventDefault(); notice(READ_ONLY); }, true);
@@ -76,7 +76,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     const bar = document.createElement('div');
     bar.id = 'demo-bar';
-    bar.innerHTML = '<strong>Demo, sample data.</strong> <span>Every box, balance and payout here is invented. Changes to the sample data are not saved.</span> <a href="/download/">Get CashPilotClub</a>';
+    bar.innerHTML = '<strong>Demo, sample data.</strong> <span>Every box, balance and payout here is invented. Changes to the sample data are not saved.</span> <a href="/download/">Get CashPilot Club</a>';
     document.body.prepend(bar);
   });
 })();
