@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Application de bureau",
         "text": "CashPilotClub dans une fenêtre sur votre ordinateur. Elle fait tourner les services sur cet ordinateur et affiche le tableau de bord.",
-        "skills": "Installer Docker s'il manque. Sous Linux, cela demande les bases du terminal.",
+        "skills": "Installer Docker ou Podman si aucun des deux n'est présent. Sous Linux, cela demande les bases du terminal.",
         "tools": "Un ordinateur Windows, Mac ou Linux qui reste allumé"
       },
       "server": {

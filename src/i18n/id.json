@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Aplikasi desktop",
         "text": "CashPilotClub dalam satu jendela di komputer Anda. Aplikasi ini menjalankan layanan di komputer tersebut dan menampilkan dasbor.",
-        "skills": "Memasang Docker jika belum ada. Di Linux, ini memerlukan dasar-dasar memakai terminal.",
+        "skills": "Memasang Docker atau Podman jika keduanya belum ada. Di Linux, ini memerlukan dasar-dasar memakai terminal.",
         "tools": "Komputer Windows, Mac, atau Linux yang selalu menyala"
       },
       "server": {

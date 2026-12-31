@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Ứng dụng máy tính",
         "text": "CashPilotClub trong một cửa sổ trên máy tính của bạn. Ứng dụng chạy các dịch vụ trên chính máy đó và hiển thị bảng điều khiển.",
-        "skills": "Cài Docker nếu chưa có. Trên Linux, việc này cần biết dùng terminal cơ bản.",
+        "skills": "Cài Docker hoặc Podman nếu chưa có cả hai. Trên Linux, việc này cần biết dùng terminal cơ bản.",
         "tools": "Một máy tính Windows, Mac hoặc Linux luôn bật"
       },
       "server": {

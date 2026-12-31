@@ -494,7 +494,7 @@
       "desktop": {
         "title": "App de escritorio",
         "text": "CashPilotClub en una ventana de tu ordenador. Ejecuta los servicios en ese ordenador y muestra el panel.",
-        "skills": "Instalar Docker si falta. En Linux requiere un uso básico de la terminal.",
+        "skills": "Instalar Docker o Podman si no tienes ninguno de los dos. En Linux requiere un uso básico de la terminal.",
         "tools": "Un ordenador con Windows, Mac o Linux que esté siempre encendido"
       },
       "server": {

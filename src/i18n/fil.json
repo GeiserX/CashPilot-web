@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Desktop app",
         "text": "Ang CashPilotClub sa isang window sa computer mo. Pinapatakbo nito ang mga service sa computer na iyon at ipinapakita ang dashboard.",
-        "skills": "Mag-install ng Docker kung wala pa. Sa Linux, kailangan nito ng basic na paggamit ng terminal.",
+        "skills": "Mag-install ng Docker o Podman kung wala pa ang alinman sa dalawa. Sa Linux, kailangan nito ng basic na paggamit ng terminal.",
         "tools": "Isang Windows, Mac o Linux na computer na laging bukas"
       },
       "server": {

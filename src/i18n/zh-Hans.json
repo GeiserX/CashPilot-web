@@ -494,7 +494,7 @@
       "desktop": {
         "title": "桌面应用",
         "text": "在你电脑的窗口中运行 CashPilotClub。它会在这台电脑上运行服务并显示仪表盘。",
-        "skills": "如果没有 Docker，需要先安装。在 Linux 上，这需要会基本的终端操作。",
+        "skills": "如果 Docker 和 Podman 都没有，需要先安装其中一个。在 Linux 上，这需要会基本的终端操作。",
         "tools": "一台一直开着的 Windows、Mac 或 Linux 电脑"
       },
       "server": {

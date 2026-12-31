@@ -16,13 +16,17 @@ describe("download page help", () => {
       expect(arch).toMatch(/<code>uname -m<\/code>.*<code>x86_64<\/code>.*x86_64.*<code>aarch64<\/code>.*Arm64/);
     });
 
-    test(`${file}: says that the desktop app needs Docker, and Linux the terminal`, () => {
+    test(`${file}: says that the desktop app needs Docker or Podman, and Linux the terminal`, () => {
       const { desktop, android } = download(file).paths;
       expect(desktop.skills).not.toBe(android.skills);
-      expect(desktop.skills).toContain("Docker");
+      expect(desktop.skills).toMatch(/Docker.*Podman/);
       expect(desktop.skills).toContain("Linu");
     });
   }
+
+  test("English says that either runtime will do, and that Linux needs a terminal", () => {
+    expect(download("en.json").paths.desktop.skills).toMatch(/^Install Docker or Podman if .*neither.*Linux.*terminal/);
+  });
 
   test("English says to move the Mac app to the Applications folder", () => {
     expect(download("en.json").macos.requires).toContain("Applications folder");
@@ -33,6 +37,8 @@ describe("download page help", () => {
   });
 
   test("the footer sends people to the download page, not to the archived repository", () => {
-    expect(read("src/components/Footer.astro")).not.toContain("repo.desktop");
+    const footer = read("src/components/Footer.astro");
+    expect(footer).toContain('<a href={t.href("/download/")}>{t("footer.desktop")}</a>');
+    expect(footer).not.toContain("repo.desktop");
   });
 });

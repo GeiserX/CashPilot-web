@@ -494,7 +494,7 @@
       "desktop": {
         "title": "App para desktop",
         "text": "O CashPilotClub em uma janela no seu computador. Ele roda os serviços nesse computador e mostra o painel.",
-        "skills": "Instalar o Docker se ele faltar. No Linux, isso exige uso básico do terminal.",
+        "skills": "Instalar o Docker ou o Podman se faltarem os dois. No Linux, isso exige uso básico do terminal.",
         "tools": "Um computador com Windows, Mac ou Linux que fique ligado"
       },
       "server": {

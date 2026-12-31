@@ -494,7 +494,7 @@
       "desktop": {
         "title": "데스크톱 앱",
         "text": "컴퓨터의 창에서 실행되는 CashPilotClub입니다. 그 컴퓨터에서 서비스를 실행하고 대시보드를 보여 줍니다.",
-        "skills": "Docker가 없으면 설치하기. Linux에서는 기본적인 터미널 사용이 필요합니다.",
+        "skills": "Docker와 Podman이 모두 없으면 둘 중 하나를 설치하기. Linux에서는 기본적인 터미널 사용이 필요합니다.",
         "tools": "계속 켜 두는 Windows, Mac 또는 Linux 컴퓨터"
       },
       "server": {

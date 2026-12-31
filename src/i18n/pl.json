@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Aplikacja na komputer",
         "text": "CashPilotClub w oknie na twoim komputerze. Uruchamia usługi na tym komputerze i pokazuje panel.",
-        "skills": "Instalacja Dockera, jeśli go brakuje. W Linuksie wymaga to podstaw pracy w terminalu.",
+        "skills": "Instalacja Dockera lub Podmana, jeśli brakuje obu. W Linuksie wymaga to podstaw pracy w terminalu.",
         "tools": "Stale włączony komputer: Windows, Mac lub Linux"
       },
       "server": {

@@ -494,7 +494,7 @@
       "desktop": {
         "title": "Masaüstü uygulaması",
         "text": "Bilgisayarınızda bir pencerede CashPilotClub. Hizmetleri o bilgisayarda çalıştırır ve paneli gösterir.",
-        "skills": "Docker yoksa kurmak. Linux'ta bunun için temel terminal kullanımı gerekir.",
+        "skills": "Docker da Podman da yoksa birini kurmak. Linux'ta bunun için temel terminal kullanımı gerekir.",
         "tools": "Sürekli açık kalan bir Windows, Mac veya Linux bilgisayar"
       },
       "server": {
