@@ -1,5 +1,5 @@
 {
-  "desktop": { "repo": "GeiserX/CashPilot", "tag": "v4.0.6" },
+  "desktop": { "repo": "GeiserX/CashPilot", "tag": "v4.0.7" },
   "android": "v1.4.1",
-  "web": "v4.0.6"
+  "web": "v4.0.7"
 }
